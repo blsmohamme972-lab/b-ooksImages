@@ -2,7 +2,7 @@
 """Find images in the library.
 
 Usage:
-  python3 tools/search.py <words...> [--book SLUG] [--limit N] [--json] [--status reviewed]
+  python3 tools/search.py <words...> [--book SLUG] [--limit N] [--json] [--status reviewed] [--tag ct --tag echo]
 
 Ranking: BM25 over caption (x3), tags (x3), the book's own text about the figure
 ("context", x1), chapter/section (x1) and book title (x0.5). Words are normalised
@@ -97,47 +97,84 @@ def doc_terms(e):
     return c
 
 
-def build(slugs):
-    docs = []
-    for s in slugs:
-        for e in read_catalog(s):
-            docs.append((e, doc_terms(e)))
-    return docs
+_INDEX = None
 
 
-def search(words, slugs=None, limit=20, status=None):
-    docs = build(slugs or all_slugs())
-    if status:
-        docs = [d for d in docs if d[0]["status"] == status]
-    n = len(docs) or 1
-    df = Counter()
-    for _, c in docs:
-        df.update(c.keys())
-    avg = sum(sum(c.values()) for _, c in docs) / n or 1
-    q = []   # list of (weight, [alternative stems])
+def _catalog_key():
+    from common import CATALOG_DIR
+    return tuple(sorted((f.name, f.stat().st_mtime_ns, f.stat().st_size) for f in CATALOG_DIR.glob("*.jsonl")))
+
+
+def load_index():
+    """Inverted index over every catalog entry, cached on disk (rebuilt only when a catalog file changes)."""
+    global _INDEX
+    if _INDEX is not None:
+        return _INDEX
+    import os
+    import pickle
+    from pathlib import Path
+    cache = Path(os.environ.get("BOOKS_INDEX_CACHE", Path.home() / ".cache" / "b-ooks-index.pkl"))
+    key = _catalog_key()
+    if cache.exists():
+        try:
+            data = pickle.loads(cache.read_bytes())
+            if data["key"] == key:
+                _INDEX = data
+                return _INDEX
+        except Exception:
+            pass
+    entries, post, lens = [], {}, []
+    for slug in all_slugs():
+        for e in read_catalog(slug):
+            c = doc_terms(e)
+            i = len(entries)
+            entries.append(e)
+            lens.append(sum(c.values()))
+            for t, f in c.items():
+                post.setdefault(t, []).append((i, f))
+    _INDEX = {"key": key, "entries": entries, "post": post, "lens": lens, "df": {t: len(v) for t, v in post.items()}}
+    try:
+        cache.parent.mkdir(parents=True, exist_ok=True)
+        cache.write_bytes(pickle.dumps(_INDEX))
+    except Exception:
+        pass
+    return _INDEX
+
+
+def search(words, slugs=None, limit=20, status=None, tags=None):
+    ix = load_index()
+    entries, post, lens, df = ix["entries"], ix["post"], ix["lens"], ix["df"]
+    n = len(entries) or 1
+    avg = (sum(lens) / n) or 1
+    q = []   # list of (word, {alternative stems})
     for w in tokens(" ".join(words)):
         alts = {w}
         for x in _SYN.get(w, ()):
             alts.update(tokens(x))
         q.append((w, alts))
     k1, b = 1.4, 0.6
+    allow = set(slugs) if slugs else None
+    per_doc = {}      # doc index -> {query position: best score}
+    for qi, (w, alts) in enumerate(q):
+        for a in alts:
+            idf = math.log(1 + (n - df.get(a, 0) + 0.5) / (df.get(a, 0) + 0.5))
+            for i, f in post.get(a, ()):
+                s = idf * f * (k1 + 1) / (f + k1 * (1 - b + b * lens[i] / avg))
+                s *= 1.0 if a == w else 0.7
+                d = per_doc.setdefault(i, {})
+                if s > d.get(qi, 0.0):
+                    d[qi] = s
     res = []
-    for e, c in docs:
-        ln = sum(c.values())
-        score, hit = 0.0, 0
-        for w, alts in q:
-            best = 0.0
-            for a in alts:
-                f = c.get(a, 0)
-                if f:
-                    idf = math.log(1 + (n - df[a] + 0.5) / (df[a] + 0.5))
-                    s = idf * f * (k1 + 1) / (f + k1 * (1 - b + b * ln / avg))
-                    best = max(best, s * (1.0 if a == w else 0.7))
-            if best:
-                hit += 1
-            score += best
-        if hit:
-            res.append((score * (0.5 + 0.5 * hit / max(len(q), 1)), hit, e))
+    for i, d in per_doc.items():
+        e = entries[i]
+        if allow and e["source"]["slug"] not in allow:
+            continue
+        if status and e["status"] != status:
+            continue
+        if tags and not (set(tags) & set(e.get("tags") or [])):
+            continue
+        hit = len(d)
+        res.append((sum(d.values()) * (0.5 + 0.5 * hit / max(len(q), 1)), hit, e))
     res.sort(key=lambda r: -r[0])
     return res[:limit], len(q)
 
@@ -149,8 +186,9 @@ def main():
     ap.add_argument("--limit", type=int, default=20)
     ap.add_argument("--json", action="store_true")
     ap.add_argument("--status")
+    ap.add_argument("--tag", action="append", help="keep only images with this tag (repeatable), e.g. --tag ct --tag echo")
     a = ap.parse_args()
-    res, nq = search(a.words, [a.book] if a.book else None, a.limit, a.status)
+    res, nq = search(a.words, [a.book] if a.book else None, a.limit, a.status, a.tag)
     if a.json:
         print(json.dumps([e for _, _, e in res], ensure_ascii=False, indent=1))
         return
