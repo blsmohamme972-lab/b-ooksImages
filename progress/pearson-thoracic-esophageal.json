@@ -1,0 +1,1383 @@
+{
+  "book": "pearson-thoracic-esophageal",
+  "status": "extracted",
+  "total_pages": 2651,
+  "next_page": 2652,
+  "figures_expected": 1734,
+  "images_cataloged": 2075,
+  "needs_review": 56,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        2651
+      ],
+      "added": 2075
+    }
+  ],
+  "excluded": {
+    "pearson-thoracic-esophageal:p0002-u1": {
+      "figure": null,
+      "pdf_page": 2,
+      "reason": "no caption",
+      "caption": "Thomas W. Rice, MD Daniel and Karen Lee Chair in Thoracic Surgery Head, Section of General Thoracic Surgery Cleveland Clinic Professor of Surgery, Cleveland Clinic Lerner College of Medicine Cleveland"
+    },
+    "pearson-thoracic-esophageal:p0006-u1": {
+      "figure": null,
+      "pdf_page": 6,
+      "reason": "no caption",
+      "caption": "Robert J. Ginsberg was a Canadian thoracic surgeon who became one of the most recognized world leaders in thoracic oncology. His success was the result of great leadership capability, drive, and innov"
+    },
+    "pearson-thoracic-esophageal:p0035-u1": {
+      "figure": null,
+      "pdf_page": 35,
+      "reason": "no caption",
+      "caption": "TABLE 2-2 Preoperative Values for Assessing Risk Before Major Lung Resection"
+    },
+    "pearson-thoracic-esophageal:fig-2.1": {
+      "figure": "2.1",
+      "pdf_page": 37,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 2-1 An algorithm for assessing risk of mortality and postoperative complications based on pulmonary function in patients who are candidates for major lung resection. DLCO, diffusing capacity of"
+    },
+    "pearson-thoracic-esophageal:fig-2.2": {
+      "figure": "2.2",
+      "pdf_page": 39,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 2-2 An algorithm for evaluating and minimizing the risk of cardiovascular complications in patients undergoing thoracic surgical procedures. CABG, coronary artery bypass grafting."
+    },
+    "pearson-thoracic-esophageal:p0053-u1": {
+      "figure": null,
+      "pdf_page": 53,
+      "reason": "no caption",
+      "caption": "TABLE 3-3 Normal Predicted Ranges of Selected Pulmonary Function Variables, as Percentage of Predicted*"
+    },
+    "pearson-thoracic-esophageal:fig-3.9": {
+      "figure": "3.9",
+      "pdf_page": 54,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 3-9 Interpretation chart. Simpliﬁ ed algorithm for interpretation of pulmonary function tests in clinical practice. It presents classic patterns for various pulmonary disorders. Many factors ma"
+    },
+    "pearson-thoracic-esophageal:fig-4.3": {
+      "figure": "4.3",
+      "pdf_page": 67,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 4-3 Algorithm for the preoperative cardiac assessment of elderly patients for thoracic (noncardiac) surgery."
+    },
+    "pearson-thoracic-esophageal:fig-4.4": {
+      "figure": "4.4",
+      "pdf_page": 67,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 4-4 Algorithm for the preoperative cardiac assessment of patients with intermediate-risk factors for cardiac disease for thoracic surgery. Based on the recommendations of the American College o"
+    },
+    "pearson-thoracic-esophageal:p0094-u1": {
+      "figure": null,
+      "pdf_page": 94,
+      "reason": "no caption",
+      "caption": "TABLE 5-2 Post-Thoracotomy Pain Pathways"
+    },
+    "pearson-thoracic-esophageal:p0118-u1": {
+      "figure": null,
+      "pdf_page": 118,
+      "reason": "no caption",
+      "caption": "TABLE 7-3 Indications for Rigid Bronchoscopy"
+    },
+    "pearson-thoracic-esophageal:fig-7.5": {
+      "figure": "7.5",
+      "pdf_page": 120,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 7-5 A schematic diagram illustrating the modiﬁ ed Sanders jet ventilation technique for ventilation through a rigid bronchoscope. The wall oxygen supply at 50 psi is connected to a reducing val"
+    },
+    "pearson-thoracic-esophageal:fig-14.7": {
+      "figure": "14.7",
+      "pdf_page": 194,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 14-7 An algorithm for managing postpneumonectomy bronchopleural ﬁ stula."
+    },
+    "pearson-thoracic-esophageal:p0239-u1": {
+      "figure": null,
+      "pdf_page": 239,
+      "reason": "no caption",
+      "caption": "TABLE 17-1 Characteristics of Modes of Ventilation During Airway Surgery"
+    },
+    "pearson-thoracic-esophageal:p0330-u1": {
+      "figure": null,
+      "pdf_page": 330,
+      "reason": "no caption",
+      "caption": "TABLE 25-1 Distinguishing Clinical Features of Unilateral and Bilateral Vocal Fold Paralysis"
+    },
+    "pearson-thoracic-esophageal:p0337-u1": {
+      "figure": null,
+      "pdf_page": 337,
+      "reason": "no caption",
+      "caption": "TABLE 26-1 Histology of Primary Tracheal Tumors*"
+    },
+    "pearson-thoracic-esophageal:fig-26.3": {
+      "figure": "26.3",
+      "pdf_page": 339,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 26-3 Actuarial survival curves according to histologic type from a French multi-institutional study. NS, Not signiﬁ cant. (MODIFIED FROM REGNARD JF, FOURQUIER P, LEVASSEUR P: RESULTS AND PROGNO"
+    },
+    "pearson-thoracic-esophageal:fig-26.5": {
+      "figure": "26.5",
+      "pdf_page": 339,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 26-5 Actuarial survival according to completeness of resection of adenoid cystic carcinomas. (MODIFIED FROM REGNARD JF, FOURQUIER P, LEVASSEUR P: RESULTS AND PROGNOSTIC FACTORS IN RESECTIONS OF"
+    },
+    "pearson-thoracic-esophageal:fig-26.7": {
+      "figure": "26.7",
+      "pdf_page": 340,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 26-7 Actuarial survival of tracheal carcinoma by type of resection. TR, tracheal resection; LTR, laryngotracheal resection; CR, carinal resection. (MODIFIED FROM GAISSERT HA, GRILLO HC, SHADMEH"
+    },
+    "pearson-thoracic-esophageal:fig-26.8": {
+      "figure": "26.8",
+      "pdf_page": 341,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 26-8 Actuarial survival of adenoid cystic carcinoma (ACC) after resection by airway margin. Note 15-year observation interval. (MODIFIED FROM GAISSERT HA, GRILLO HC, SHADMEHR MB, ET AL: LONG-TE"
+    },
+    "pearson-thoracic-esophageal:fig-26.9": {
+      "figure": "26.9",
+      "pdf_page": 341,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 26-9 Actuarial survival of squamous cell carcinoma (SCC) after resection by airway margin. Note 10-year observation interval. (MODIFIED FROM GAISSERT HA, GRILLO HC, SHADMEHR MB, ET AL: LONG-TER"
+    },
+    "pearson-thoracic-esophageal:fig-26.10": {
+      "figure": "26.10",
+      "pdf_page": 342,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 26-10 Actuarial survival of primary tracheal carcinoma by lymph node status. ACC, adenoid cystic carcinoma; SCC, squamous cell carcinoma. (MODIFIED FROM GAISSERT HA, GRILLO HC, SHADMEHR MB, ET "
+    },
+    "pearson-thoracic-esophageal:fig-28.5": {
+      "figure": "28.5",
+      "pdf_page": 354,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 28-5 Algorithm for diagnosis of CAO."
+    },
+    "pearson-thoracic-esophageal:fig-28.6": {
+      "figure": "28.6",
+      "pdf_page": 355,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 28-6 Algorithm for treatment of benign tracheal stenosis."
+    },
+    "pearson-thoracic-esophageal:fig-28.11": {
+      "figure": "28.11",
+      "pdf_page": 357,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 28-11 Algorithm for treatment of non–life-threatening malignant airway obstruction."
+    },
+    "pearson-thoracic-esophageal:fig-28.12": {
+      "figure": "28.12",
+      "pdf_page": 358,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 28-12 Algorithm for treatment of life-threatening malignant airway obstruction."
+    },
+    "pearson-thoracic-esophageal:p0367-u1": {
+      "figure": null,
+      "pdf_page": 367,
+      "reason": "no caption",
+      "caption": "TABLE 29-1 Effects of Early and Late Tracheostomy on Duration of Ventilation in Days"
+    },
+    "pearson-thoracic-esophageal:p0367-u2": {
+      "figure": null,
+      "pdf_page": 367,
+      "reason": "no caption",
+      "caption": "TABLE 29-2 Effects of Early and Late Tracheostomy on Length of Stay in the Critical Care Unit in Days"
+    },
+    "pearson-thoracic-esophageal:p0369-u1": {
+      "figure": null,
+      "pdf_page": 369,
+      "reason": "no caption",
+      "caption": "TABLE 29-3 Prospective Randomized Trials Comparing Open to Percutaneous Tracheostomy"
+    },
+    "pearson-thoracic-esophageal:p0396-u1": {
+      "figure": null,
+      "pdf_page": 396,
+      "reason": "no caption",
+      "caption": "TABLE 31-2 International Experience With Pediatric Partial Cricotracheal Resection"
+    },
+    "pearson-thoracic-esophageal:p0403-u1": {
+      "figure": null,
+      "pdf_page": 403,
+      "reason": "no caption",
+      "caption": "When dividing the airway at the site selected, completely encircl- ing the trachea, without injury to either the adjacent esophagus or to the membranous wall of the trachea, can sometimes be difﬁ cult"
+    },
+    "pearson-thoracic-esophageal:p0416-u1": {
+      "figure": null,
+      "pdf_page": 416,
+      "reason": "no caption",
+      "caption": "TABLE 34-1 Complications and Results After Tracheal Resection"
+    },
+    "pearson-thoracic-esophageal:p0416-u2": {
+      "figure": null,
+      "pdf_page": 416,
+      "reason": "no caption",
+      "caption": "RISK FACTORS FOR ANASTOMOTIC COMPLICATIONS"
+    },
+    "pearson-thoracic-esophageal:fig-38.2": {
+      "figure": "38.2",
+      "pdf_page": 469,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 38-2 Management algorithm of massive hemoptysis."
+    },
+    "pearson-thoracic-esophageal:p0470-u1": {
+      "figure": null,
+      "pdf_page": 470,
+      "reason": "no caption",
+      "caption": "If ﬂ exible endoscopy can be carried out during a pause in the bleeding, it may be possible to localize bleeding to the seg- mental bronchus level. If so, bleeding can be controlled by placement of Fo"
+    },
+    "pearson-thoracic-esophageal:p0496-u1": {
+      "figure": null,
+      "pdf_page": 496,
+      "reason": "no caption",
+      "caption": "TABLE 41-3 Results of Surgical Resection for Bronchiectasis"
+    },
+    "pearson-thoracic-esophageal:p0500-u1": {
+      "figure": null,
+      "pdf_page": 500,
+      "reason": "no caption",
+      "caption": "TABLE 42-2 Bacteriology of Community-Acquired Pneumonia (CAP)"
+    },
+    "pearson-thoracic-esophageal:fig-42.1": {
+      "figure": "42.1",
+      "pdf_page": 502,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 42-1 Flow chart for antibiotic treatment of community-acquired pneumonia (CAP). COPD, chronic obstructive pulmonary disease."
+    },
+    "pearson-thoracic-esophageal:p0520-u1": {
+      "figure": null,
+      "pdf_page": 520,
+      "reason": "no caption",
+      "caption": "TABLE 43-1 Milestones in the Evolution of the Description of Tuberculosis"
+    },
+    "pearson-thoracic-esophageal:p0542-u1": {
+      "figure": null,
+      "pdf_page": 542,
+      "reason": "no caption",
+      "caption": "Section 3 Lung 522"
+    },
+    "pearson-thoracic-esophageal:p0543-u1": {
+      "figure": null,
+      "pdf_page": 543,
+      "reason": "no caption",
+      "caption": "Turkey"
+    },
+    "pearson-thoracic-esophageal:p0549-u1": {
+      "figure": null,
+      "pdf_page": 549,
+      "reason": "no caption",
+      "caption": "Acute infection Obstruction Mass Rule out malignancy"
+    },
+    "pearson-thoracic-esophageal:p0571-u1": {
+      "figure": null,
+      "pdf_page": 571,
+      "reason": "no caption",
+      "caption": "Chapter 45 Parasitic Diseases of the Lung and Pleura 551"
+    },
+    "pearson-thoracic-esophageal:p0572-u1": {
+      "figure": null,
+      "pdf_page": 572,
+      "reason": "no caption",
+      "caption": "Section 3 Lung 552"
+    },
+    "pearson-thoracic-esophageal:p0573-u1": {
+      "figure": null,
+      "pdf_page": 573,
+      "reason": "no caption",
+      "caption": "Chapter 45 Parasitic Diseases of the Lung and Pleura 553"
+    },
+    "pearson-thoracic-esophageal:p0574-u1": {
+      "figure": null,
+      "pdf_page": 574,
+      "reason": "no caption",
+      "caption": "Section 3 Lung 554"
+    },
+    "pearson-thoracic-esophageal:p0589-u1": {
+      "figure": null,
+      "pdf_page": 589,
+      "reason": "no caption",
+      "caption": "TABLE 46-1 Clues From Blood and Urine Tests for Patients Who Have Interstitial Lung Disease"
+    },
+    "pearson-thoracic-esophageal:p0590-u1": {
+      "figure": null,
+      "pdf_page": 590,
+      "reason": "no caption",
+      "caption": "TABLE 46-2 Useful Chest Radiographic Patterns"
+    },
+    "pearson-thoracic-esophageal:p0591-u1": {
+      "figure": null,
+      "pdf_page": 591,
+      "reason": "no caption",
+      "caption": "TABLE 46-3 Useful High-Resolution Computed Tomography Patterns in Interstitial Lung Disease"
+    },
+    "pearson-thoracic-esophageal:p0597-u1": {
+      "figure": null,
+      "pdf_page": 597,
+      "reason": "no caption",
+      "caption": "TABLE 46-4 Diffuse Lung Diseases and Selected Occupational Causes"
+    },
+    "pearson-thoracic-esophageal:p0605-u1": {
+      "figure": null,
+      "pdf_page": 605,
+      "reason": "no caption",
+      "caption": "TABLE 47-3 Radiographic Features of Pulmonary Infections in the Immunocompromised Host"
+    },
+    "pearson-thoracic-esophageal:p0606-u1": {
+      "figure": null,
+      "pdf_page": 606,
+      "reason": "no caption",
+      "caption": "TABLE 47-4 Recommendations for Vaccine Prevention of Community-Acquired Pneumonia"
+    },
+    "pearson-thoracic-esophageal:p0619-u1": {
+      "figure": null,
+      "pdf_page": 619,
+      "reason": "no caption",
+      "caption": "TABLE 48-2 Characteristics of Idiopathic Forms of Interstitial Lung Disease"
+    },
+    "pearson-thoracic-esophageal:p0630-u1": {
+      "figure": null,
+      "pdf_page": 630,
+      "reason": "no caption",
+      "caption": "TABLE 49-2 Noninvasive Ventilation Initial Settings"
+    },
+    "pearson-thoracic-esophageal:fig-51.4": {
+      "figure": "51.4",
+      "pdf_page": 646,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 51-4 Kaplan-Meier freedom from stent closure after airway bypass in dogs; data stratiﬁ ed by treatment group. Group A, one treatment only with mitomycin C; Group B, treatment for 4 weeks (once "
+    },
+    "pearson-thoracic-esophageal:fig-52.4": {
+      "figure": "52.4",
+      "pdf_page": 657,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 52-4 Serial chest CTs of a left hemithorax giant bulla that underwent spontaneous regression. A, Initial presentation. B, Several months later."
+    },
+    "pearson-thoracic-esophageal:p0682-u1": {
+      "figure": null,
+      "pdf_page": 682,
+      "reason": "no caption",
+      "caption": "TABLE 54-1 Factors Used to Predict Risk of Death While on the Lung Transplant Waitlist"
+    },
+    "pearson-thoracic-esophageal:p0682-u2": {
+      "figure": null,
+      "pdf_page": 682,
+      "reason": "no caption",
+      "caption": "TABLE 54-2 Factors That Predict Survival After Lung Transplantation"
+    },
+    "pearson-thoracic-esophageal:p0684-u1": {
+      "figure": null,
+      "pdf_page": 684,
+      "reason": "no caption",
+      "caption": "TABLE 54-3 Standard Lung Donor Selection Criteria"
+    },
+    "pearson-thoracic-esophageal:fig-54.20": {
+      "figure": "54.20",
+      "pdf_page": 707,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 54-20 Kaplan-Meier survival by diagnosis for adult lung transplantations performed between January 1994 and June 2003. Alpha-1, α1-antitrypsin deﬁ ciency emphysema; CF, cystic ﬁ brosis; COPD, c"
+    },
+    "pearson-thoracic-esophageal:fig-54.21": {
+      "figure": "54.21",
+      "pdf_page": 708,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 54-21 Actuarial survival of lung transplantation for emphysema by type of procedure (single versus bilateral lung transplantation). (FROM CASSIVI SD, ET AL: THIRTEEN-YEAR EXPERIENCE IN LUNG TRA"
+    },
+    "pearson-thoracic-esophageal:fig-54.22": {
+      "figure": "54.22",
+      "pdf_page": 708,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 54-22 Actuarial survival of lung transplantation for emphysema by era (1988-1994, 1995-2000). (FROM CASSIVI SD, ET AL: THIRTEEN-YEAR EXPERIENCE IN LUNG TRANSPLANTATION FOR EMPHYSEMA. ANN THORAC"
+    },
+    "pearson-thoracic-esophageal:fig-54.25": {
+      "figure": "54.25",
+      "pdf_page": 709,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 54-25 Graph showing survival of lung transplant recipients after 443 operations at Washington University in St. Louis from 1988 to November 1998. Survival was stratiﬁ ed according to the underl"
+    },
+    "pearson-thoracic-esophageal:fig-54.26": {
+      "figure": "54.26",
+      "pdf_page": 710,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 54-26 Forced expiratory volume in 1 second (FEV1) in all patients undergoing lung transplantation for pulmonary ﬁ brosis. The orange line describes bilateral transplant recipients, and the blue"
+    },
+    "pearson-thoracic-esophageal:fig-54.27": {
+      "figure": "54.27",
+      "pdf_page": 710,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 54-27 Kaplan-Meier survival estimates for 45 patients undergoing transplantation for interstitial pulmonary ﬁ brosis from 1988 to 1998. Error bars at each event represent 70% conﬁ dence interva"
+    },
+    "pearson-thoracic-esophageal:p0723-u1": {
+      "figure": null,
+      "pdf_page": 723,
+      "reason": "no caption",
+      "caption": "TABLE 56-3 Survival Rates for Patients With Typical Carcinoid Tumors"
+    },
+    "pearson-thoracic-esophageal:p0725-u1": {
+      "figure": null,
+      "pdf_page": 725,
+      "reason": "no caption",
+      "caption": "TABLE 56-4 Adenoid Cystic Carcinoma Series"
+    },
+    "pearson-thoracic-esophageal:p0734-u1": {
+      "figure": null,
+      "pdf_page": 734,
+      "reason": "no caption",
+      "caption": "TABLE 57-1 Relative Risk (RR) of Lung Cancer Among Ex-Smokers,* by Length of Time Since Smoking Cessation and Number of Cigarettes Formerly Smoked, Among a Cohort of U.S. Veterans"
+    },
+    "pearson-thoracic-esophageal:p0737-u1": {
+      "figure": null,
+      "pdf_page": 737,
+      "reason": "no caption",
+      "caption": "TABLE 57-2 Case-Control Studies Comparing People With and Without a Family History of Lung Cancer"
+    },
+    "pearson-thoracic-esophageal:p0739-u1": {
+      "figure": null,
+      "pdf_page": 739,
+      "reason": "no caption",
+      "caption": "p21WAF1"
+    },
+    "pearson-thoracic-esophageal:p0740-u1": {
+      "figure": null,
+      "pdf_page": 740,
+      "reason": "no caption",
+      "caption": "TABLE 57-4 Impact of Aberrant TP53 on Response to Chemotherapy in Patients With Locally Advanced or Metastatic NSCLC"
+    },
+    "pearson-thoracic-esophageal:p0740-u2": {
+      "figure": null,
+      "pdf_page": 740,
+      "reason": "no caption",
+      "caption": "TABLE 57-5 Impact of Aberrant TP53 on Response to Induction Treatment in Patients With Locally Advanced NSCLC"
+    },
+    "pearson-thoracic-esophageal:p0743-u1": {
+      "figure": null,
+      "pdf_page": 743,
+      "reason": "no caption",
+      "caption": "TABLE 57-6 Summary of Bcl-2 Expression Studies in NSCLC"
+    },
+    "pearson-thoracic-esophageal:p0775-u1": {
+      "figure": null,
+      "pdf_page": 775,
+      "reason": "no caption",
+      "caption": "TABLE 60-1 Differential Diagnosis of the Solitary Pulmonary Nodule"
+    },
+    "pearson-thoracic-esophageal:p0776-u1": {
+      "figure": null,
+      "pdf_page": 776,
+      "reason": "no caption",
+      "caption": "TABLE 60-2 Association of Clinical and Radiographic Features With the Likelihood of Malignancy"
+    },
+    "pearson-thoracic-esophageal:p0777-u1": {
+      "figure": null,
+      "pdf_page": 777,
+      "reason": "no caption",
+      "caption": "and was moved from stage IIIA to stage IIB. These changes were ratiﬁ ed by both the AJCC and the UICC."
+    },
+    "pearson-thoracic-esophageal:fig-61.4": {
+      "figure": "61.4",
+      "pdf_page": 792,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 61-4 Survival for completely resected stage II non–small cell lung cancer depends on the number of N1 nodes. (FROM MARTINI N, ET AL: INCIDENCE OF LOCAL RECURRENCE AND SECOND PRIMARY TUMORS IN R"
+    },
+    "pearson-thoracic-esophageal:fig-62.1": {
+      "figure": "62.1",
+      "pdf_page": 802,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 62-1 Overall survival curves comparing perioperative chemotherapy vs. surgery alone for stage IIA NSCLC. (FROM ROTH JA, ATKINSON EN, FOSSELLA F, ET AL: LONG-TERM FOLLOW-UP OF PATIENTS ENROLLED "
+    },
+    "pearson-thoracic-esophageal:fig-62.2": {
+      "figure": "62.2",
+      "pdf_page": 802,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 62-2 Overall survival curves comparing perioperative chemotherapy vs. surgery alone for stage IIA NSCLC. (FROM ROSELL R, GOMEZ-CODINA J, CAMPS C, ET AL: PRERESECTIONAL CHEMOTHERAPY IN STAGE III"
+    },
+    "pearson-thoracic-esophageal:p0807-u1": {
+      "figure": null,
+      "pdf_page": 807,
+      "reason": "no caption",
+      "caption": "TABLE 62-4 Pattern of Failure After Surgery for Lung Cancer"
+    },
+    "pearson-thoracic-esophageal:p0811-u1": {
+      "figure": null,
+      "pdf_page": 811,
+      "reason": "no caption",
+      "caption": "TABLE 63-1 Postresection Survival in Patients With Primary Non–Small Cell Lung Cancer"
+    },
+    "pearson-thoracic-esophageal:p0813-u1": {
+      "figure": null,
+      "pdf_page": 813,
+      "reason": "no caption",
+      "caption": "TABLE 63-4 General Criteria for Nonresectability"
+    },
+    "pearson-thoracic-esophageal:p0825-u1": {
+      "figure": null,
+      "pdf_page": 825,
+      "reason": "no caption",
+      "caption": "TABLE 65-1 Deﬁ nitive Radiotherapy for Inoperable Early-Stage Lung Cancer"
+    },
+    "pearson-thoracic-esophageal:p0825-u2": {
+      "figure": null,
+      "pdf_page": 825,
+      "reason": "no caption",
+      "caption": "TABLE 65-2 Selected Results of Stereotactic Body Radiotherapy for Early-Stage Non–Small Cell Lung Cancer"
+    },
+    "pearson-thoracic-esophageal:p0828-u1": {
+      "figure": null,
+      "pdf_page": 828,
+      "reason": "no caption",
+      "caption": "TABLE 65-4 Randomized Phase III Trials Comparing Concurrent Radiotherapy and Chemotherapy With Radiotherapy Alone for Locoregionally Conﬁ ned Unresectable Non–Small Cell Lung Cancer"
+    },
+    "pearson-thoracic-esophageal:p0829-u1": {
+      "figure": null,
+      "pdf_page": 829,
+      "reason": "no caption",
+      "caption": "TABLE 65-6 Selected Phase II and Phase III Trials of Concurrent Chemotherapy and Radiotherapy Followed by Consolidation Chemotherapy in Patients With Locoregionally Conﬁ ned Unresectable Non–Small Cel"
+    },
+    "pearson-thoracic-esophageal:p0831-u1": {
+      "figure": null,
+      "pdf_page": 831,
+      "reason": "no caption",
+      "caption": "TABLE 65-7 Randomized Studies of Palliative Radiotherapy for Thoracic Symptoms in Patients With Lung Cancer"
+    },
+    "pearson-thoracic-esophageal:p0834-u1": {
+      "figure": null,
+      "pdf_page": 834,
+      "reason": "no caption",
+      "caption": "TABLE 65-10 Randomized Studies Comparing Doublet Versus Single-Agent Chemotherapy"
+    },
+    "pearson-thoracic-esophageal:p0835-u1": {
+      "figure": null,
+      "pdf_page": 835,
+      "reason": "no caption",
+      "caption": "TABLE 65-11 Randomized Trials Comparing Doublet Chemotherapy Regimens"
+    },
+    "pearson-thoracic-esophageal:p0844-u1": {
+      "figure": null,
+      "pdf_page": 844,
+      "reason": "no caption",
+      "caption": "TABLE 66-1 Thoracic Conditions Commonly Requiring Palliation: Investigation/Treatment Options"
+    },
+    "pearson-thoracic-esophageal:p0848-u1": {
+      "figure": null,
+      "pdf_page": 848,
+      "reason": "no caption",
+      "caption": "TABLE 67-1 Established Active Single Agents in the Treatment of Small Cell Lung Cancer"
+    },
+    "pearson-thoracic-esophageal:p0850-u1": {
+      "figure": null,
+      "pdf_page": 850,
+      "reason": "no caption",
+      "caption": "TABLE 67-3 Frequently Used Chemotherapy Combinations for Small Cell Lung Cancer"
+    },
+    "pearson-thoracic-esophageal:p0852-u1": {
+      "figure": null,
+      "pdf_page": 852,
+      "reason": "no caption",
+      "caption": "TABLE 67-4 Randomized Trials of Early Versus Late Thoracic Irradiation With Chemotherapy"
+    },
+    "pearson-thoracic-esophageal:p0855-u1": {
+      "figure": null,
+      "pdf_page": 855,
+      "reason": "no caption",
+      "caption": "TABLE 67-5 Survival of Patients With SCLC Treated With Surgery Alone"
+    },
+    "pearson-thoracic-esophageal:p0855-u2": {
+      "figure": null,
+      "pdf_page": 855,
+      "reason": "no caption",
+      "caption": "TABLE 67-6 Survival of Patients Treated With Adjuvant Chemotherapy After Surgical Resection of SCLC, by Pathologic Stage"
+    },
+    "pearson-thoracic-esophageal:p0856-u1": {
+      "figure": null,
+      "pdf_page": 856,
+      "reason": "no caption",
+      "caption": "TABLE 67-7 Prospective Phase II Trials of Induction Chemotherapy Followed by Surgery for LSCLC"
+    },
+    "pearson-thoracic-esophageal:p0858-u1": {
+      "figure": null,
+      "pdf_page": 858,
+      "reason": "no caption",
+      "caption": "TABLE 67-8 Summary of Retrospective Analyses of Response, Survival, and Toxicity in Elderly Patients Treated With Chemotherapy for Small Cell Lung Cancer*"
+    },
+    "pearson-thoracic-esophageal:p0874-u1": {
+      "figure": null,
+      "pdf_page": 874,
+      "reason": "no caption",
+      "caption": "TABLE 69-4 Probability of a New Primary Cancer Versus Metastasis in Patients Presenting With a Solitary Lung Opacity After Prior Treatment for Malignant Tumor"
+    },
+    "pearson-thoracic-esophageal:p0927-u1": {
+      "figure": null,
+      "pdf_page": 927,
+      "reason": "no caption",
+      "caption": "TABLE 74-2 Operative Mortality and Survival Results After Sleeve Resection"
+    },
+    "pearson-thoracic-esophageal:p0928-u1": {
+      "figure": null,
+      "pdf_page": 928,
+      "reason": "no caption",
+      "caption": "TABLE 74-5 Comparison of Survival Between Sleeve Lobectomy and Pneumonectomy"
+    },
+    "pearson-thoracic-esophageal:p0981-u1": {
+      "figure": null,
+      "pdf_page": 981,
+      "reason": "no caption",
+      "caption": "From Mountain CF, Dresler CM: Regional lymph node classiﬁ cation for lung cancer staging. Chest 111:1718, 1997."
+    },
+    "pearson-thoracic-esophageal:p0997-u1": {
+      "figure": null,
+      "pdf_page": 997,
+      "reason": "no caption",
+      "caption": "TABLE 80-2 Speciﬁ cations of Some Mechanical Staplers (Autosuture, United States Surgical, Norwalk, CT)"
+    },
+    "pearson-thoracic-esophageal:p1018-u1": {
+      "figure": null,
+      "pdf_page": 1018,
+      "reason": "no caption",
+      "caption": "telemonitoring. Surg Endosc 16:1389-1402, 2002. McKenna RJ Jr: New approaches to the minimally invasive treatment"
+    },
+    "pearson-thoracic-esophageal:p1023-u1": {
+      "figure": null,
+      "pdf_page": 1023,
+      "reason": "no caption",
+      "caption": "TABLE 82-1 Partial Pressures of Gases in Air and Blood*"
+    },
+    "pearson-thoracic-esophageal:p1054-u1": {
+      "figure": null,
+      "pdf_page": 1054,
+      "reason": "no caption",
+      "caption": "the same technique was used with ultrasound guidance, the rate of pneumothorax was 0%."
+    },
+    "pearson-thoracic-esophageal:p1064-u1": {
+      "figure": null,
+      "pdf_page": 1064,
+      "reason": "no caption",
+      "caption": "TABLE 85-3 Primary Organ Site or Neoplasm Type in Female Patients With Malignant Pleural Effusions"
+    },
+    "pearson-thoracic-esophageal:p1064-u2": {
+      "figure": null,
+      "pdf_page": 1064,
+      "reason": "no caption",
+      "caption": "From Johnson WW: The malignant pleural effusion: A review of cytopathologic diagnoses of 584 specimens from 472 consecutive patients. Cancer 56:905, 1985."
+    },
+    "pearson-thoracic-esophageal:p1065-u1": {
+      "figure": null,
+      "pdf_page": 1065,
+      "reason": "no caption",
+      "caption": "TABLE 85-4 Primary Tumor Site in Patients With Malignant Pleural Effusion"
+    },
+    "pearson-thoracic-esophageal:p1067-u1": {
+      "figure": null,
+      "pdf_page": 1067,
+      "reason": "no caption",
+      "caption": "TABLE 85-5 Results of Tetracycline Pleurodesis in Pleural Effusions"
+    },
+    "pearson-thoracic-esophageal:p1068-u1": {
+      "figure": null,
+      "pdf_page": 1068,
+      "reason": "no caption",
+      "caption": "TABLE 85-6 Results of Studies of Talc Pleurodesis for Malignant Pleural Effusions"
+    },
+    "pearson-thoracic-esophageal:p1069-u1": {
+      "figure": null,
+      "pdf_page": 1069,
+      "reason": "no caption",
+      "caption": "TABLE 85-7 Results of the Principal Randomized, Controlled Studies of Pleurodesis in the Treatment of Pleurisy"
+    },
+    "pearson-thoracic-esophageal:fig-85.6": {
+      "figure": "85.6",
+      "pdf_page": 1071,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 85-6 Algorithm for the management of pleural effusions. (ADAPTED FROM ANTUNES VB, ET AL: BTS GUIDELINES FOR THE MANAGEMENT OF MALIGNANT PLEURAL EFFUSIONS. THORAX 58[SUPPL II]: II29-II38, 2003; "
+    },
+    "pearson-thoracic-esophageal:p1080-u1": {
+      "figure": null,
+      "pdf_page": 1080,
+      "reason": "no caption",
+      "caption": "urokinase)"
+    },
+    "pearson-thoracic-esophageal:p1082-u1": {
+      "figure": null,
+      "pdf_page": 1082,
+      "reason": "no caption",
+      "caption": "TABLE 86-7 Thoracoscopic Treatment of Empyema"
+    },
+    "pearson-thoracic-esophageal:p1114-u1": {
+      "figure": null,
+      "pdf_page": 1114,
+      "reason": "no caption",
+      "caption": "Continuous air flow (one-way valve) Intrapleural pressure Mediastinal shift (alteration of lung mechanics) Ventilation Shunt Oxygenation Cardiac stroke volume Heart rate"
+    },
+    "pearson-thoracic-esophageal:p1114-u2": {
+      "figure": null,
+      "pdf_page": 1114,
+      "reason": "no caption",
+      "caption": "Continuous air flow (one-way valve) Intrapleural pressure Mediastinal shift (alteration of lung mechanics) Ventilation Shunt Oxygenation Cardiac stroke volume Heart rate"
+    },
+    "pearson-thoracic-esophageal:p1133-u1": {
+      "figure": null,
+      "pdf_page": 1133,
+      "reason": "no caption",
+      "caption": "TABLE 90-2 Chylothorax: Principles and Modalities of Treatment"
+    },
+    "pearson-thoracic-esophageal:fig-90.5-p1137": {
+      "figure": "90.5",
+      "pdf_page": 1137,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 90-5 Algorithm for the treatment of chylothorax. NPO, nothing by mouth; VATS, video- assisted thocacoscopy."
+    },
+    "pearson-thoracic-esophageal:p1148-u1": {
+      "figure": null,
+      "pdf_page": 1148,
+      "reason": "no caption",
+      "caption": "TABLE 91-4 Eligibility Criteria for Extrapleural Pneumonectomy"
+    },
+    "pearson-thoracic-esophageal:p1156-u1": {
+      "figure": null,
+      "pdf_page": 1156,
+      "reason": "no caption",
+      "caption": "TABLE 92-2 Interaction Among Pathogenetic Mechanisms and Contributing Factors Favoring the Accumulation of Pleural Fluid in Patients With Cancer"
+    },
+    "pearson-thoracic-esophageal:p1157-u1": {
+      "figure": null,
+      "pdf_page": 1157,
+      "reason": "no caption",
+      "caption": "TABLE 92-4 Most Common Neoplasms Associated With Malignant Pleural Effusions"
+    },
+    "pearson-thoracic-esophageal:p1189-u1": {
+      "figure": null,
+      "pdf_page": 1189,
+      "reason": "no caption",
+      "caption": "HISTORICAL READINGS"
+    },
+    "pearson-thoracic-esophageal:fig-103.16": {
+      "figure": "103.16",
+      "pdf_page": 1280,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 103-16 The positions of irrigation and drainage catheters during closed treatment of sternomediastinitis. (FROM BLANCHARD A, HURNI M, RUCHAT P, ET AL: INCIDENCE OF DEEP AND SUPERFICIAL STERNAL "
+    },
+    "pearson-thoracic-esophageal:fig-104.16": {
+      "figure": "104.16",
+      "pdf_page": 1299,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 104-16 A, Distribution of positive provocative movement, showing the percentage of patients who exhibited positive signs with each provocative movement (arm elevation to reproduce thoracic outl"
+    },
+    "pearson-thoracic-esophageal:fig-105.3": {
+      "figure": "105.3",
+      "pdf_page": 1309,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 105-3 Survival rates in patients with malignant neoplasms of the chest wall. The total number of patients used to generate this graph was 44 rather than 47 because 2 patients with ﬁ brosarcomas"
+    },
+    "pearson-thoracic-esophageal:fig-105.12": {
+      "figure": "105.12",
+      "pdf_page": 1313,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 105-12 Percentage of patients with malignant chest wall tumors free from recurrent tumors by extent of resection margin. Zero time on the abscissa represents the day of the chest wall resection"
+    },
+    "pearson-thoracic-esophageal:p1351-u1": {
+      "figure": null,
+      "pdf_page": 1351,
+      "reason": "no caption",
+      "caption": "PECTUS CARINATUM"
+    },
+    "pearson-thoracic-esophageal:p1411-u1": {
+      "figure": null,
+      "pdf_page": 1411,
+      "reason": "no caption",
+      "caption": "TABLE 115-2 Results of Operative Plication for Acquired Elevated Diaphragm"
+    },
+    "pearson-thoracic-esophageal:p1423-u1": {
+      "figure": null,
+      "pdf_page": 1423,
+      "reason": "no caption",
+      "caption": "TABLE 116-4 Results of Plication for Diaphragmatic Elevation in the Adult Population"
+    },
+    "pearson-thoracic-esophageal:p1423-u2": {
+      "figure": null,
+      "pdf_page": 1423,
+      "reason": "no caption",
+      "caption": "TABLE 116-5 Dyspnea Scores and Physiologic Measurements Before and After Unilateral Diaphragmatic Plication (N = 17)"
+    },
+    "pearson-thoracic-esophageal:fig-117.4": {
+      "figure": "117.4",
+      "pdf_page": 1428,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 117-4 Flow chart of decision making in case of early diagnosis of congenital diaphragmatic hernia (CDH). Prenatal therapy (FETO) is offered as an alternative to postnatal therapy or termination"
+    },
+    "pearson-thoracic-esophageal:p1432-u1": {
+      "figure": null,
+      "pdf_page": 1432,
+      "reason": "no caption",
+      "caption": "TABLE 117-2 Comparison of Recent Series of Fetal Endoscopic Tracheal Occlusion (FETO) Therapy"
+    },
+    "pearson-thoracic-esophageal:p1438-u1": {
+      "figure": null,
+      "pdf_page": 1438,
+      "reason": "no caption",
+      "caption": "TABLE 118-1 Diaphragmatic Abnormalities and Suggested Surgical Approaches"
+    },
+    "pearson-thoracic-esophageal:p1454-u1": {
+      "figure": null,
+      "pdf_page": 1454,
+      "reason": "no caption",
+      "caption": "TABLE 119-1 Outcome of Plication in Children"
+    },
+    "pearson-thoracic-esophageal:p1455-u1": {
+      "figure": null,
+      "pdf_page": 1455,
+      "reason": "no caption",
+      "caption": "TABLE 119-2 Outcome of Plication in Adults (Nonventilated Patients)"
+    },
+    "pearson-thoracic-esophageal:p1531-u1": {
+      "figure": null,
+      "pdf_page": 1531,
+      "reason": "no caption",
+      "caption": "TABLE 125-1 Acute Necrotizing Mediastinitis Case Series: 1990-2004"
+    },
+    "pearson-thoracic-esophageal:p1548-u1": {
+      "figure": null,
+      "pdf_page": 1548,
+      "reason": "no caption",
+      "caption": "TABLE 127-1 Less Common Causes of Acute Pericarditis"
+    },
+    "pearson-thoracic-esophageal:p1561-u1": {
+      "figure": null,
+      "pdf_page": 1561,
+      "reason": "no caption",
+      "caption": "TABLE 128-2 Masaoka Staging System*"
+    },
+    "pearson-thoracic-esophageal:p1567-u1": {
+      "figure": null,
+      "pdf_page": 1567,
+      "reason": "no caption",
+      "caption": "TABLE 128-4 Myasthenia Gravis Foundation of America Postintervention Status*"
+    },
+    "pearson-thoracic-esophageal:p1568-u1": {
+      "figure": null,
+      "pdf_page": 1568,
+      "reason": "no caption",
+      "caption": "TABLE 128-5 Outcomes in Myasthenia Gravis Patients With Medical Therapy Versus Thymectomy"
+    },
+    "pearson-thoracic-esophageal:fig-128.3": {
+      "figure": "128.3",
+      "pdf_page": 1569,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 128-3 Kaplan-Meier curve for time to complete stable remission after thymectomy. (FROM SHRAGER JB, DEEB ME, MICK R, ET AL: TRANSCERVICAL THYMECTOMY FOR MYASTHENIA GRAVIS ACHIEVES RESULTS COMPAR"
+    },
+    "pearson-thoracic-esophageal:fig-128.4": {
+      "figure": "128.4",
+      "pdf_page": 1569,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 128-4 Disease-free survival curve after thymectomy according to Masaoka staging system. This Kaplan-Meier survival curve is representative of the survival in patients with thymoma. (FROM KONDO "
+    },
+    "pearson-thoracic-esophageal:p1600-u1": {
+      "figure": null,
+      "pdf_page": 1600,
+      "reason": "no caption",
+      "caption": "TABLE 131-5 Survival by Histologic Class of Thymoma"
+    },
+    "pearson-thoracic-esophageal:p1602-u1": {
+      "figure": null,
+      "pdf_page": 1602,
+      "reason": "no caption",
+      "caption": "TABLE 131-6 Incidence of Histologic Classes of Thymomas"
+    },
+    "pearson-thoracic-esophageal:p1616-u1": {
+      "figure": null,
+      "pdf_page": 1616,
+      "reason": "no caption",
+      "caption": "TABLE 131-18 Recurrence Rates With and Without Postoperative Radiotherapy by Stage"
+    },
+    "pearson-thoracic-esophageal:fig-132.7": {
+      "figure": "132.7",
+      "pdf_page": 1629,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 132-7 Long-term survival by the worst pathologic diagnosis microscopically identiﬁ ed in the residual mass. Survival curves were generated from two institutional reports. GCT, germ cell tumor. "
+    },
+    "pearson-thoracic-esophageal:p1651-u1": {
+      "figure": null,
+      "pdf_page": 1651,
+      "reason": "no caption",
+      "caption": "TABLE 135-1 Classiﬁ cation of Mesenchymal Tumors of the Mediastinum"
+    },
+    "pearson-thoracic-esophageal:p1708-u1": {
+      "figure": null,
+      "pdf_page": 1708,
+      "reason": "no caption",
+      "caption": "3.5%, but it has been reported as high as 12.3% (Cirino et al, 2000).4"
+    },
+    "pearson-thoracic-esophageal:p1710-u1": {
+      "figure": null,
+      "pdf_page": 1710,
+      "reason": "no caption",
+      "caption": "TABLE 140-2 Middle Mediastinum and Therapeutic VATS Applications"
+    },
+    "pearson-thoracic-esophageal:p1711-u1": {
+      "figure": null,
+      "pdf_page": 1711,
+      "reason": "no caption",
+      "caption": "TABLE 140-3 Posterior Mediastinum and Therapeutic VATS Applications"
+    },
+    "pearson-thoracic-esophageal:fig-141.9": {
+      "figure": "141.9",
+      "pdf_page": 1720,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 141-9 Kaplan-Meier cumulative estimate of CSR rate after VATS thymectomy."
+    },
+    "pearson-thoracic-esophageal:p1722-u1": {
+      "figure": null,
+      "pdf_page": 1722,
+      "reason": "no caption",
+      "caption": "TABLE 141-3 Results of Minimal Access Thymectomy Approaches for Myasthenia Gravis"
+    },
+    "pearson-thoracic-esophageal:p1727-u1": {
+      "figure": null,
+      "pdf_page": 1727,
+      "reason": "no caption",
+      "caption": "TABLE 142-2 Comparison of Selected Published Series of Thymectomy for Myasthenia Gravis Via Transcervical, Video-Assisted Thoracoscopic, and Maximal Combined Transcervical-Transthoracic Approaches"
+    },
+    "pearson-thoracic-esophageal:p1731-u1": {
+      "figure": null,
+      "pdf_page": 1731,
+      "reason": "no caption",
+      "caption": "TABLE 143-1 Estimated Blood Loss Based on Initial Vital Signs in a 70-kg Man"
+    },
+    "pearson-thoracic-esophageal:p1742-u1": {
+      "figure": null,
+      "pdf_page": 1742,
+      "reason": "no caption",
+      "caption": "TABLE 143-4 Early Operative Indications"
+    },
+    "pearson-thoracic-esophageal:fig-2.31": {
+      "figure": "2.31",
+      "pdf_page": 1864,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 2-31 Schematic illustration showing the correlation between radial thickness of the musculature (left) and three-dimensional manometric pressure image (right) at the human esophagogastric junct"
+    },
+    "pearson-thoracic-esophageal:p1878-u1": {
+      "figure": null,
+      "pdf_page": 1878,
+      "reason": "no caption",
+      "caption": "TABLE 3-3 Primary Idiopathic Motor Disorders"
+    },
+    "pearson-thoracic-esophageal:p1889-u1": {
+      "figure": null,
+      "pdf_page": 1889,
+      "reason": "no caption",
+      "caption": "TABLE 4-3 Extraesophageal Manifestations of GERD"
+    },
+    "pearson-thoracic-esophageal:fig-4.6-p1892": {
+      "figure": "4.6",
+      "pdf_page": 1892,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 4-6 Algorithm for evaluation of extraesophageal symptoms of GERD using ambulatory pH monitoring. PPI, proton pump inhibitor; H2RA, histamine 2–receptor antagonist."
+    },
+    "pearson-thoracic-esophageal:fig-4.7-p1892": {
+      "figure": "4.7",
+      "pdf_page": 1892,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 4-7 Algorithm for evaluation of extraesophageal symptoms of GERD using combined MII-pH testing. MII, multichannel intraluminal impedance; PPIs, proton pump inhibitors."
+    },
+    "pearson-thoracic-esophageal:p1948-u1": {
+      "figure": null,
+      "pdf_page": 1948,
+      "reason": "no caption",
+      "caption": "TABLE 8-1 Diagnostic and Therapeutic Indications for Upper Endoscopy"
+    },
+    "pearson-thoracic-esophageal:fig-9.3-p1955": {
+      "figure": "9.3",
+      "pdf_page": 1955,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 9-3 Computerized three-dimensional image of the lower esophageal sphincter (LES) in a healthy volunteer (A) and a patient with Barrett’s esophagus (B). A catheter with four to eight radial side"
+    },
+    "pearson-thoracic-esophageal:fig-9.12": {
+      "figure": "9.12",
+      "pdf_page": 1963,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 9-12 Comparison of standard manometric techniques and sphincter pressure vector volume (SPVV) analysis in the identiﬁ cation of a mechanically defective lower esophageal sphincter. SPVV identiﬁ"
+    },
+    "pearson-thoracic-esophageal:fig-9.20": {
+      "figure": "9.20",
+      "pdf_page": 1970,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 9-20 A, Frequency of patients who experience at least one episode of chest pain during ambulatory 24-hour esophageal manometry and their underlying motor abnormality as diagnosed by 24-hour man"
+    },
+    "pearson-thoracic-esophageal:fig-9.23": {
+      "figure": "9.23",
+      "pdf_page": 1971,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 9-23 Frequency of esophageal contractions per minute versus duration of single reﬂ ux episodes derived from seven healthy volunteers. Each square represents one reﬂ ux episode. Transformation o"
+    },
+    "pearson-thoracic-esophageal:fig-9.26": {
+      "figure": "9.26",
+      "pdf_page": 1973,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 9-26 A, Median contraction amplitude in the distal esophagus in normal volunteers and patient groups during the supine, upright, and meal periods. Stricture or Barrett’s esophagus versus all ot"
+    },
+    "pearson-thoracic-esophageal:p1976-u1": {
+      "figure": null,
+      "pdf_page": 1976,
+      "reason": "no caption",
+      "caption": "TABLE 9-3 Normal Values for Ambulatory Esophageal pH Monitoring in 50 Healthy Volunteers"
+    },
+    "pearson-thoracic-esophageal:fig-9.35": {
+      "figure": "9.35",
+      "pdf_page": 1978,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 9-35 Cumulative descending frequency distribution graph of the prevalence of total study time in which bilirubin was detected above distinct absorbance thresholds in 25 healthy subjects. Data a"
+    },
+    "pearson-thoracic-esophageal:fig-13.3": {
+      "figure": "13.3",
+      "pdf_page": 2027,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 13-3 Forest plot of randomized controlled trials comparing H2RAs with placebo in the treatment of esophagitis over 4 to 8 weeks. (FROM PRESTON C, DONNELLAN C, MOAYYEDI P: MEDICAL TREATMENTS FOR"
+    },
+    "pearson-thoracic-esophageal:fig-13.5": {
+      "figure": "13.5",
+      "pdf_page": 2028,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 13-5 Forest plot of randomized controlled trials comparing PPIs with placebo in the treatment of esophagitis over 4 to 8 weeks. (FROM PRESTON C, DONNELLAN C, MOAYYEDI P: MEDICAL TREATMENTS FOR "
+    },
+    "pearson-thoracic-esophageal:fig-13.6": {
+      "figure": "13.6",
+      "pdf_page": 2029,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 13-6 Forest plot of randomized controlled trials comparing PPIs and H2RAs in the treatment of esophagitis over 4 to 8 weeks. (FROM PRESTON C, DONNELLAN C, MOAYYEDI P: MEDICAL TREATMENTS FOR THE"
+    },
+    "pearson-thoracic-esophageal:p2037-u1": {
+      "figure": null,
+      "pdf_page": 2037,
+      "reason": "no caption",
+      "caption": "TABLE 14-1 Normal Values for Esophageal Exposure to pH < 4 (n = 50)"
+    },
+    "pearson-thoracic-esophageal:p2050-u1": {
+      "figure": null,
+      "pdf_page": 2050,
+      "reason": "no caption",
+      "caption": "TABLE 15-1 Signs and Symptoms of Gastroesophageal Reﬂ ux Disease"
+    },
+    "pearson-thoracic-esophageal:p2065-u1": {
+      "figure": null,
+      "pdf_page": 2065,
+      "reason": "no caption",
+      "caption": "TABLE 17-1 Paraesophageal Hernia: Reported Incidence of GERD"
+    },
+    "pearson-thoracic-esophageal:p2071-u1": {
+      "figure": null,
+      "pdf_page": 2071,
+      "reason": "no caption",
+      "caption": "TABLE 18-1 Effect of Obesity on the Pathophysiology of Reﬂ ux Disease"
+    },
+    "pearson-thoracic-esophageal:p2105-u1": {
+      "figure": null,
+      "pdf_page": 2105,
+      "reason": "no caption",
+      "caption": "TABLE 22-2 Comparative Results of Laparoscopic Antireﬂ ux Surgery Series"
+    },
+    "pearson-thoracic-esophageal:p2118-u1": {
+      "figure": null,
+      "pdf_page": 2118,
+      "reason": "no caption",
+      "caption": "TABLE 23-1 Follow-up and Outcome: 1524 Mark IV Operations at Various Centers"
+    },
+    "pearson-thoracic-esophageal:p2133-u1": {
+      "figure": null,
+      "pdf_page": 2133,
+      "reason": "no caption",
+      "caption": "TABLE 25-2 Dor and Toupet Open Fundoplications: Early Results*"
+    },
+    "pearson-thoracic-esophageal:p2134-u1": {
+      "figure": null,
+      "pdf_page": 2134,
+      "reason": "no caption",
+      "caption": "TABLE 25-3 Dor and Toupet Open Fundoplications: Late Results"
+    },
+    "pearson-thoracic-esophageal:p2134-u2": {
+      "figure": null,
+      "pdf_page": 2134,
+      "reason": "no caption",
+      "caption": "TABLE 25-4 Dor and Toupet Laparoscopic Fundoplications: Early Results"
+    },
+    "pearson-thoracic-esophageal:p2135-u1": {
+      "figure": null,
+      "pdf_page": 2135,
+      "reason": "no caption",
+      "caption": "TABLE 25-5 Dor and Toupet Laparoscopic Fundoplications: Intermediate-Term Results"
+    },
+    "pearson-thoracic-esophageal:p2159-u1": {
+      "figure": null,
+      "pdf_page": 2159,
+      "reason": "no caption",
+      "caption": "TABLE 28-1 Results of Open Transthoracic Repair of Large Hiatal Hernia With Collis Gastroplasty"
+    },
+    "pearson-thoracic-esophageal:p2196-u1": {
+      "figure": null,
+      "pdf_page": 2196,
+      "reason": "no caption",
+      "caption": "TABLE 31-1 Reported Series of Open Reoperations With More Than 20 Cases*"
+    },
+    "pearson-thoracic-esophageal:p2206-u1": {
+      "figure": null,
+      "pdf_page": 2206,
+      "reason": "no caption",
+      "caption": "TABLE 32-1 Results of Laparoscopic Repair of Failed Antireﬂ ux Surgery"
+    },
+    "pearson-thoracic-esophageal:p2220-u1": {
+      "figure": null,
+      "pdf_page": 2220,
+      "reason": "no caption",
+      "caption": "TABLE 35-1 Prevalence of Long- and Short-Segment Barrett’s Esophagus in Endoscopic Series"
+    },
+    "pearson-thoracic-esophageal:fig-35.2-p2221": {
+      "figure": "35.2",
+      "pdf_page": 2221,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 35-2 Incidence of new diagnosis of BE and SSBE in Olmsted County residents between 1965 and 1997. Also shown is the annual utilization rate for upper gastrointestinal endoscopy in the same popu"
+    },
+    "pearson-thoracic-esophageal:p2222-u1": {
+      "figure": null,
+      "pdf_page": 2222,
+      "reason": "no caption",
+      "caption": "TABLE 35-2 Lower Esophageal Sphincter Function and Esophageal Acid and Bile Exposure in Patients With Intestinal Metaplasia in the Distal Esophagus"
+    },
+    "pearson-thoracic-esophageal:p2229-u1": {
+      "figure": null,
+      "pdf_page": 2229,
+      "reason": "no caption",
+      "caption": "TABLE 36-2 Histology of Eosinophilic Esophagitis Versus GERD"
+    },
+    "pearson-thoracic-esophageal:p2240-u1": {
+      "figure": null,
+      "pdf_page": 2240,
+      "reason": "no caption",
+      "caption": "TABLE 36-4 Re-interpretation of High-Grade Dysplasia in Barrett’s Esophagus in 237 of 485 Patients"
+    },
+    "pearson-thoracic-esophageal:fig-40.7-p2277": {
+      "figure": "40.7",
+      "pdf_page": 2277,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 40-7 World map showing geographic regions of high incidence of esophageal cancer."
+    },
+    "pearson-thoracic-esophageal:fig-40.8-p2278": {
+      "figure": "40.8",
+      "pdf_page": 2278,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 40-8 Trends in age-adjusted incidence rates of squamous cell carcinomas and adenocarcinomas of the esophagus among American men by race. (COURTESY OF DR. W. J. BLOT.)"
+    },
+    "pearson-thoracic-esophageal:p2278-u1": {
+      "figure": null,
+      "pdf_page": 2278,
+      "reason": "no caption",
+      "caption": "1989"
+    },
+    "pearson-thoracic-esophageal:fig-42.10-p2311": {
+      "figure": "42.10",
+      "pdf_page": 2311,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 42-10 Survival curves according to pathologic disease stage. pCR, pathologic complete response after chemoradiotherapy; T0N1, patients with sterilization of the primary tumor but positive nodal"
+    },
+    "pearson-thoracic-esophageal:fig-42.11": {
+      "figure": "42.11",
+      "pdf_page": 2312,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 42-11 Survival curves according to R category of resection. R0, macroscopic and microscopic disease clearance; R1, microscopic residual disease; R2, macroscopic residual disease."
+    },
+    "pearson-thoracic-esophageal:p2317-u1": {
+      "figure": null,
+      "pdf_page": 2317,
+      "reason": "no caption",
+      "caption": "TABLE 43-1 Transthoracic Esophagectomy for Esophageal Cancer"
+    },
+    "pearson-thoracic-esophageal:p2324-u1": {
+      "figure": null,
+      "pdf_page": 2324,
+      "reason": "no caption",
+      "caption": "TABLE 44-2 Results of Surgical Therapy of Type II Adenocarcinomas of the Esophagogastric Junction"
+    },
+    "pearson-thoracic-esophageal:p2324-u2": {
+      "figure": null,
+      "pdf_page": 2324,
+      "reason": "no caption",
+      "caption": "TABLE 44-3 Results of Surgical Therapy of Type III Adenocarcinomas of the Esophagogastric Junction"
+    },
+    "pearson-thoracic-esophageal:fig-46.1-p2332": {
+      "figure": "46.1",
+      "pdf_page": 2332,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 46-1 Increase in cell survival (SF [surviving fraction] plotted on a log scale) by splitting the radiation dose (Dose) in fractions."
+    },
+    "pearson-thoracic-esophageal:fig-46.2-p2332": {
+      "figure": "46.2",
+      "pdf_page": 2332,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 46-2 Cells vary in radiosensitivity as they progress through the cell cycle from G1 through S, G2, and M. (SF [surviving fraction] plotted on a log scale)."
+    },
+    "pearson-thoracic-esophageal:p2334-u1": {
+      "figure": null,
+      "pdf_page": 2334,
+      "reason": "no caption",
+      "caption": "TABLE 46-1 Lymph Node Mapping"
+    },
+    "pearson-thoracic-esophageal:p2336-u1": {
+      "figure": null,
+      "pdf_page": 2336,
+      "reason": "no caption",
+      "caption": "TABLE 46-2 Potential Inﬂ uence of FDG-PET on Irradiated Volume When Discordant Findings Were Found"
+    },
+    "pearson-thoracic-esophageal:p2339-u1": {
+      "figure": null,
+      "pdf_page": 2339,
+      "reason": "no caption",
+      "caption": "TABLE 47-1 Activity of Single-Agent Chemotherapy"
+    },
+    "pearson-thoracic-esophageal:p2358-u1": {
+      "figure": null,
+      "pdf_page": 2358,
+      "reason": "no caption",
+      "caption": "TABLE 48-3 Thermal (Nd:YAG) Laser Treatment for Relief of Malignant Esophageal Obstruction"
+    },
+    "pearson-thoracic-esophageal:p2407-u1": {
+      "figure": null,
+      "pdf_page": 2407,
+      "reason": "no caption",
+      "caption": "TABLE 52-2 Transthoracic Esophagectomy Versus Transhiatal Esophagectomy for Carcinoma—a Meta-Analysis (7527 Patients)"
+    },
+    "pearson-thoracic-esophageal:fig-55.1-p2424": {
+      "figure": "55.1",
+      "pdf_page": 2424,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 55-1 Patient management algorithm used to select the type of operation performed based on the extent of disease present and the physiologic status of the patient. EMR, endoscopic mucosal resect"
+    },
+    "pearson-thoracic-esophageal:p2437-u1": {
+      "figure": null,
+      "pdf_page": 2437,
+      "reason": "no caption",
+      "caption": "TABLE 56-1 Morbidity and Mortality of Three-Field Lymph Node Dissection"
+    },
+    "pearson-thoracic-esophageal:p2437-u2": {
+      "figure": null,
+      "pdf_page": 2437,
+      "reason": "no caption",
+      "caption": "Celiac trunk"
+    },
+    "pearson-thoracic-esophageal:p2447-u1": {
+      "figure": null,
+      "pdf_page": 2447,
+      "reason": "no caption",
+      "caption": "TABLE 58-1 Outcome for Selected Series of Thoracoscopic Esophageal Mobilization for Esophagectomy"
+    },
+    "pearson-thoracic-esophageal:p2448-u1": {
+      "figure": null,
+      "pdf_page": 2448,
+      "reason": "no caption",
+      "caption": "TABLE 58-3 Outcome for Selected Series of Total Laparoscopic Transhiatal Esophagectomy"
+    },
+    "pearson-thoracic-esophageal:p2452-u1": {
+      "figure": null,
+      "pdf_page": 2452,
+      "reason": "no caption",
+      "caption": "TABLE 58-4 Outcome for Selected Series of Thoracoscopic and Laparoscopic Esophagectomy With Cervical Anastomosis"
+    },
+    "pearson-thoracic-esophageal:p2453-u1": {
+      "figure": null,
+      "pdf_page": 2453,
+      "reason": "no caption",
+      "caption": "TABLE 58-5 Outcome for Selected Case Reports and Case Series of Laparoscopic and Thoracoscopic Ivor Lewis Esophagectomy"
+    },
+    "pearson-thoracic-esophageal:p2464-u1": {
+      "figure": null,
+      "pdf_page": 2464,
+      "reason": "no caption",
+      "caption": "TABLE 59-2 Summary of Modern Operative Results for Long-Segment Colon Interposition in Several Series"
+    },
+    "pearson-thoracic-esophageal:p2465-u1": {
+      "figure": null,
+      "pdf_page": 2465,
+      "reason": "no caption",
+      "caption": "TABLE 59-3 Perioperative Complications Occurring in 263 Consecutive Resections for Esophageal Adenocarcinoma"
+    },
+    "pearson-thoracic-esophageal:p2474-u1": {
+      "figure": null,
+      "pdf_page": 2474,
+      "reason": "no caption",
+      "caption": "TABLE 60-1 Methods of Reconstruction After Pharyngolaryngectomy"
+    },
+    "pearson-thoracic-esophageal:fig-61.1-p2477": {
+      "figure": "61.1",
+      "pdf_page": 2477,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 61-1 Reconstructive options for the circumferential pharyngoesophageal defect are shown in the algorithm. The preferred reconstruction (shown in bold type) is the tubed radial forearm free ﬂ ap"
+    },
+    "pearson-thoracic-esophageal:fig-63.3": {
+      "figure": "63.3",
+      "pdf_page": 2495,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 63-3 Health perceptions (A), energy (B), mental health (C), physical functioning (D), social functioning (E), pain (F), and role functioning (G) measured with the MOS SF-20 during 3 years for p"
+    },
+    "pearson-thoracic-esophageal:p2496-u1": {
+      "figure": null,
+      "pdf_page": 2496,
+      "reason": "no caption",
+      "caption": "TABLE 63-3 Studies Using Validated Quality-of-Life Questionnaires in Patients With Esophageal Cancer Undergoing Palliative Treatment"
+    },
+    "pearson-thoracic-esophageal:p2511-u1": {
+      "figure": null,
+      "pdf_page": 2511,
+      "reason": "no caption",
+      "caption": "TABLE 64-2 Causes of Neurologic Dysphagia: Results With Cricopharyngeal Myotomy"
+    },
+    "pearson-thoracic-esophageal:p2530-u1": {
+      "figure": null,
+      "pdf_page": 2530,
+      "reason": "no caption",
+      "caption": "TABLE 65-2 Zenker’s Diverticulum: Postoperative Complications"
+    },
+    "pearson-thoracic-esophageal:p2532-u1": {
+      "figure": null,
+      "pdf_page": 2532,
+      "reason": "no caption",
+      "caption": "TABLE 65-3 Open Approach"
+    },
+    "pearson-thoracic-esophageal:p2537-u1": {
+      "figure": null,
+      "pdf_page": 2537,
+      "reason": "no caption",
+      "caption": "TABLE 65-10 Postoperative Complications"
+    },
+    "pearson-thoracic-esophageal:p2539-u1": {
+      "figure": null,
+      "pdf_page": 2539,
+      "reason": "no caption",
+      "caption": "TABLE 66-1 Classiﬁ cation of Primary Esophageal Motility Abnormalities"
+    },
+    "pearson-thoracic-esophageal:p2589-u1": {
+      "figure": null,
+      "pdf_page": 2589,
+      "reason": "no caption",
+      "caption": "TABLE 71-2 Age and Sex Distribution for 949 Adults With Endoscopically Conﬁ rmed Foreign Body or Food Impaction"
+    },
+    "pearson-thoracic-esophageal:p2589-u2": {
+      "figure": null,
+      "pdf_page": 2589,
+      "reason": "no caption",
+      "caption": "TABLE 71-1 Outcome of Endoscopy in 2018 Adults With a History of Foreign Body or Food Impaction"
+    },
+    "pearson-thoracic-esophageal:p2590-u1": {
+      "figure": null,
+      "pdf_page": 2590,
+      "reason": "no caption",
+      "caption": "TABLE 71-5 Esophageal Injury Due to Foreign Body Ingestion in 2018 Adults"
+    },
+    "pearson-thoracic-esophageal:p2590-u2": {
+      "figure": null,
+      "pdf_page": 2590,
+      "reason": "no caption",
+      "caption": "TABLE 71-5 Esophageal Injury Due to Foreign Body Ingestion in 2018 Adults"
+    }
+  },
+  "excluded_count": 226,
+  "audit_missing": [
+    "2.117",
+    "54.19",
+    "56.8"
+  ]
+}

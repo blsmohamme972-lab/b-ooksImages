@@ -91,16 +91,13 @@ python3 tools/extract.py <slug> --pages-per-run 400  # or do a chunk (use for ve
 A 600-page book takes ~20 s. **On a book you have not run before, first test ~40 pages
 from the middle of the book (a scratch run: delete its outputs afterwards, so progress stays
 contiguous from page 1), look at the images and captions, and fix the script if needed.**
-Known: Doty's Cardiac Surgery (operative atlas) and Netter have no "Figure n.n" captions
-(Doty's plates have only a running page title and in-image labels), so they need a different
-caption rule before extraction; do not run them with the default script. The script finds every caption ("Figure/FIG./Fig. n.n"),
-crops the drawing/photo that belongs to it (also when the figure is on the page before its
-caption), writes `images/<slug>/fig-<n.n>.jpg`, appends to `catalog/<slug>.jsonl`, and
-updates `progress/<slug>.json`. Images with no caption anywhere near (covers, logos, scanned tables)
-are NOT saved; they are logged in `progress/<slug>.json` `"excluded"` with reason "no caption".
-A caption it cannot match to a picture is saved as a whole page with
-`status: needs_review` and a `review_reason`. It never overwrites existing entries, so
-re-running is safe.
+Special books: **Doty** has its legend ("Figure 11-2 A ... B ...") on the page *before* the
+drawings page, so it is extracted with `python3 tools/extract_doty.py doty-cardiac` (done).
+**Netter's Atlas in Drive is the Spanish edition** (plates, no "Figure n.n" legends); the repo is
+English only, so it has NOT been extracted; ask the user before touching it.
+Mixed layouts are normal: if a book has many `needs_review` entries, find the layout cause
+(`python3 tools/extract.py <slug> --redo-review` retries them with tighter grouping) before
+cropping by hand.
 
 ### 4. Check nothing is missing
 
@@ -108,7 +105,10 @@ re-running is safe.
 python3 tools/audit.py <slug>
 ```
 
-Lists every figure number the book's text mentions that has no image. For each one: find
+Lists every figure number the book's text mentions that has no image (ignoring chapters
+excluded by the book's scope), and where a legend-like line for it exists. Figure numbers still
+listed stay in `audit_missing` in `progress/<slug>.json`, which keeps the book from being marked
+`done`; many are cross-references to other books/chapters. For each one: find
 it in the PDF and add it (re-run extract on that page with `--start/--end`, or fix with
 `review.py`), or, if the text cites a figure that does not exist (e.g. a figure in another
 book), add the number to `"audit_ok"` in `progress/<slug>.json`.

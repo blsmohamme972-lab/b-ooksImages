@@ -19,7 +19,8 @@ def refresh(slug, prog):
     prog["needs_review"] = sum(1 for e in entries if e["status"] == "needs_review")
     prog["figures_expected"] = len({e["figure"] for e in entries if e.get("figure")})
     if prog["status"] in ("extracted", "done"):
-        prog["status"] = "done" if prog["needs_review"] == 0 else "extracted"
+        clean = prog["needs_review"] == 0 and not prog.get("audit_missing")
+        prog["status"] = "done" if clean else "extracted"
     return prog
 
 
@@ -35,20 +36,21 @@ def main():
         total = prog.get("total_pages") or "?"
         done_pages = (prog.get("next_page", 1) - 1)
         rows.append((slug, prog["status"], f"{done_pages}/{total}", prog.get("images_cataloged", 0),
-                     prog.get("needs_review", 0)))
+                     prog.get("needs_review", 0), len(prog.get("audit_missing", []))))
         if nxt is None and prog["status"] == "in_progress":
             nxt = f"CONTINUE extracting {slug} from page {prog['next_page']}"
         elif nxt is None and prog["status"] == "extracted":
-            nxt = f"REVIEW {slug}: {prog['needs_review']} images need review (tools/review.py list {slug})"
+            nxt = (f"REVIEW {slug}: {prog['needs_review']} images need review (tools/review.py list {slug}), "
+                   f"{len(prog.get('audit_missing', []))} figure numbers unresolved (tools/audit.py {slug})")
     if nxt is None:
-        for slug, st, *_ in rows:
+        for slug, st, *_r in rows:
             if st == "not_started":
                 nxt = f"START {slug} ({len(get_book(slug)['parts'])} Drive part(s))"
                 break
     w = max(len(r[0]) for r in rows)
-    print(f"{'book'.ljust(w)}  {'status':12} {'pages':>11} {'images':>7} {'review':>7}")
+    print(f"{'book'.ljust(w)}  {'status':12} {'pages':>11} {'images':>7} {'review':>7} {'audit':>6}")
     for r in rows:
-        print(f"{r[0].ljust(w)}  {r[1]:12} {r[2]:>11} {r[3]:>7} {r[4]:>7}")
+        print(f"{r[0].ljust(w)}  {r[1]:12} {r[2]:>11} {r[3]:>7} {r[4]:>7} {r[5]:>6}")
     tot = sum(r[3] for r in rows)
     print(f"\nTotal images: {tot}")
     print(f"NEXT: {nxt or 'everything is done — re-list the Drive folder for new sources'}")

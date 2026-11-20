@@ -1,0 +1,2417 @@
+{
+  "book": "sabiston-chest",
+  "status": "extracted",
+  "total_pages": 2682,
+  "next_page": 2683,
+  "figures_expected": 1573,
+  "images_cataloged": 1578,
+  "needs_review": 21,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        2682
+      ],
+      "added": 1578
+    }
+  ],
+  "excluded": {
+    "sabiston-chest:p0003-u1": {
+      "figure": null,
+      "pdf_page": 3,
+      "reason": "no caption",
+      "caption": "EDITION 10 SABISTON AND SPENCER SURGERY"
+    },
+    "sabiston-chest:p0004-u1": {
+      "figure": null,
+      "pdf_page": 4,
+      "reason": "no caption",
+      "caption": "Last digit is the print number: 9 8 7 6 5 4 3 2 1"
+    },
+    "sabiston-chest:p0034-u1": {
+      "figure": null,
+      "pdf_page": 34,
+      "reason": "no caption",
+      "caption": "CHAPTER 1 — Anatomy of the Thorax 5"
+    },
+    "sabiston-chest:p0038-u1": {
+      "figure": null,
+      "pdf_page": 38,
+      "reason": "no caption",
+      "caption": "arteries"
+    },
+    "sabiston-chest:p0038-u2": {
+      "figure": null,
+      "pdf_page": 38,
+      "reason": "no caption",
+      "caption": "the scapula"
+    },
+    "sabiston-chest:p0047-u1": {
+      "figure": null,
+      "pdf_page": 47,
+      "reason": "no caption",
+      "caption": "Tracheobronchial tree"
+    },
+    "sabiston-chest:p0095-u1": {
+      "figure": null,
+      "pdf_page": 95,
+      "reason": "no caption",
+      "caption": "leaves, weeding, or pushing a power mower?"
+    },
+    "sabiston-chest:p0095-u2": {
+      "figure": null,
+      "pdf_page": 95,
+      "reason": "no caption",
+      "caption": "Table 3.1 Duke Activity Status Index"
+    },
+    "sabiston-chest:p0097-u1": {
+      "figure": null,
+      "pdf_page": 97,
+      "reason": "no caption",
+      "caption": "with an attenuation between −910 and −500 Hounsfield units as “functional lung tissue,” and in a manner analogous to that used for radionuclide scanning, an estimate of remaining func- tional lung tis"
+    },
+    "sabiston-chest:fig-3.1": {
+      "figure": "3.1",
+      "pdf_page": 98,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 3.1 Cardiac evaluation algorithm. ACC, American College of Cardiology; AHA, American Heart Association; CHF, chronic heart failure; HR, heart rate; METs, metabolic equivalents; MI, myocardial inf"
+    },
+    "sabiston-chest:p0103-u1": {
+      "figure": null,
+      "pdf_page": 103,
+      "reason": "no caption",
+      "caption": "patient’s functional status preoperatively, the operative find- ings and events, and the postoperative anatomy that will dic- tate each patient’s needs and restrictions. Members of the team include th"
+    },
+    "sabiston-chest:p0105-u1": {
+      "figure": null,
+      "pdf_page": 105,
+      "reason": "no caption",
+      "caption": "Table 4.1 Oral Medication Use the Day Before and Day of Surgery (Elective Surgery)"
+    },
+    "sabiston-chest:p0106-u1": {
+      "figure": null,
+      "pdf_page": 106,
+      "reason": "no caption",
+      "caption": "multicenter cross-sectional observational study. J Surg Oncol. 2022;125(5):933–942."
+    },
+    "sabiston-chest:p0107-u1": {
+      "figure": null,
+      "pdf_page": 107,
+      "reason": "no caption",
+      "caption": "Technol. 2009;3:1261–1269."
+    },
+    "sabiston-chest:p0108-u1": {
+      "figure": null,
+      "pdf_page": 108,
+      "reason": "no caption",
+      "caption": "CHAPTER 4 — PERIOPERATIVE CARE OF THE THORACIC SURGICAL PATIENT 79"
+    },
+    "sabiston-chest:p0109-u1": {
+      "figure": null,
+      "pdf_page": 109,
+      "reason": "no caption",
+      "caption": "Table 4.4 Risk Stratification of Anticoagulated Patients for Further Thromboembolic Events"
+    },
+    "sabiston-chest:p0113-u1": {
+      "figure": null,
+      "pdf_page": 113,
+      "reason": "no caption",
+      "caption": "org/guidelines/vte."
+    },
+    "sabiston-chest:fig-4.2": {
+      "figure": "4.2",
+      "pdf_page": 114,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 4.2 Suggested algorithm for multimodal strategy for pain management of patients undergoing thoracic surgery. NSAIDs, Nonsteroidal anti-inflammatory drugs. (From Bottiger BA, Esper SA, Stafford-Sm"
+    },
+    "sabiston-chest:fig-4.3": {
+      "figure": "4.3",
+      "pdf_page": 115,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 4.3 Suggested algorithm for pain management following thoracotomy. COX-2, Cyclooxygenase 2; IV, intravenous; LA, local anesthetic; NSAID, nonsteroidal anti-inflammatory drug; PCA, patient-control"
+    },
+    "sabiston-chest:p0116-u1": {
+      "figure": null,
+      "pdf_page": 116,
+      "reason": "no caption",
+      "caption": "CHAPTER 4 — PERIOPERATIVE CARE OF THE THORACIC SURGICAL PATIENT 87"
+    },
+    "sabiston-chest:fig-4.4": {
+      "figure": "4.4",
+      "pdf_page": 118,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 4.4 Suggested algorithm for management of perioperative non–ST-segment elevation myocardial infarction (NSTEMI). *Risk of bleeding increased after major surgery and may preclude use. ACE, Angiote"
+    },
+    "sabiston-chest:fig-4.5": {
+      "figure": "4.5",
+      "pdf_page": 119,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 4.5 Suggested algorithm for management of perioperative ST-segment elevation myocardial infarction (STEMI). CABG, Coronary artery bypass grafting; HMG–CoA, 3-hydroxy-3-methylglutaryl–coenzyme A; "
+    },
+    "sabiston-chest:fig-4.6": {
+      "figure": "4.6",
+      "pdf_page": 120,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 4.6 Suggested algorithm for management of postoperative atrial fibrillation. AF, Atrial fibrillation; ASA, acetylsalicylic acid (aspirin); COPD, chronic obstructive pulmonary disease; DOAC, direc"
+    },
+    "sabiston-chest:p0132-u1": {
+      "figure": null,
+      "pdf_page": 132,
+      "reason": "no caption",
+      "caption": "Adapted from ASGE endoscopy and endoscopic ultrasound guidelines.9"
+    },
+    "sabiston-chest:p0134-u1": {
+      "figure": null,
+      "pdf_page": 134,
+      "reason": "no caption",
+      "caption": "Adapted from the original chapter by Backhaus, Cheng, and Wood."
+    },
+    "sabiston-chest:p0143-u1": {
+      "figure": null,
+      "pdf_page": 143,
+      "reason": "no caption",
+      "caption": "10. Observe and monitor the patient in the recovery room for a reasonable time."
+    },
+    "sabiston-chest:p0144-u1": {
+      "figure": null,
+      "pdf_page": 144,
+      "reason": "no caption",
+      "caption": "116 SECTION 1 — THORACIC SURGERY"
+    },
+    "sabiston-chest:p0147-u1": {
+      "figure": null,
+      "pdf_page": 147,
+      "reason": "no caption",
+      "caption": "CHAPTER 6 — Endoscopic Therapies for Thoracic Diseases 119"
+    },
+    "sabiston-chest:p0161-u1": {
+      "figure": null,
+      "pdf_page": 161,
+      "reason": "no caption",
+      "caption": "Computed tomography (CT) is not essential for every patient with chest trauma and should not be performed in the severely hemodynamically unstable patient or in the presence of obvious life-threatenin"
+    },
+    "sabiston-chest:p0164-u1": {
+      "figure": null,
+      "pdf_page": 164,
+      "reason": "no caption",
+      "caption": "The indications for ED thoracotomy have been widely debated.35 ED thoracotomy clearly plays a role in penetrat- ing thoracic trauma, particularly in the setting of trauma patients with cardiac tampona"
+    },
+    "sabiston-chest:p0171-u1": {
+      "figure": null,
+      "pdf_page": 171,
+      "reason": "no caption",
+      "caption": "ECG, Electrocardiogram."
+    },
+    "sabiston-chest:p0184-u1": {
+      "figure": null,
+      "pdf_page": 184,
+      "reason": "no caption",
+      "caption": "A complete discussion of complications following tho- racic trauma is beyond the scope of this chapter, but the more common problems are listed in Box 7.4. Many com- plications and their therapies are"
+    },
+    "sabiston-chest:p0185-u1": {
+      "figure": null,
+      "pdf_page": 185,
+      "reason": "no caption",
+      "caption": "Pneumonia remains the most common infectious com- plication after any polytrauma, particularly those involv- ing the thorax. The incidence increases with the duration of endotracheal intubation, and i"
+    },
+    "sabiston-chest:p0239-u1": {
+      "figure": null,
+      "pdf_page": 239,
+      "reason": "no caption",
+      "caption": "indeterminate pulmonary nodule that is larger than 8 mm (smaller nodules that are malignant can be missed by PET/ CT). If the nodule has glucose avidity and a maximum stan- dard unit value (SUVmax) of"
+    },
+    "sabiston-chest:p0253-u1": {
+      "figure": null,
+      "pdf_page": 253,
+      "reason": "no caption",
+      "caption": "SARCOIDOSIS"
+    },
+    "sabiston-chest:p0258-u1": {
+      "figure": null,
+      "pdf_page": 258,
+      "reason": "no caption",
+      "caption": "IgG, Immunoglobulin G."
+    },
+    "sabiston-chest:p0268-u1": {
+      "figure": null,
+      "pdf_page": 268,
+      "reason": "no caption",
+      "caption": "CHAPTER 12 — Infectious Lung Diseases 243"
+    },
+    "sabiston-chest:p0272-u1": {
+      "figure": null,
+      "pdf_page": 272,
+      "reason": "no caption",
+      "caption": "No"
+    },
+    "sabiston-chest:p0274-u1": {
+      "figure": null,
+      "pdf_page": 274,
+      "reason": "no caption",
+      "caption": "346(18):1383–1393."
+    },
+    "sabiston-chest:p0290-u1": {
+      "figure": null,
+      "pdf_page": 290,
+      "reason": "no caption",
+      "caption": "of carbon dioxide."
+    },
+    "sabiston-chest:fig-13.1": {
+      "figure": "13.1",
+      "pdf_page": 292,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 13.1 Survival curves for bilateral and single-lung transplant recipients at Washington University from 1988 to 2002."
+    },
+    "sabiston-chest:fig-13.5": {
+      "figure": "13.5",
+      "pdf_page": 295,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 13.5 Kaplan-Meier survival graph after bilateral lung volume reduction surgery (LVRS)."
+    },
+    "sabiston-chest:fig-13.6": {
+      "figure": "13.6",
+      "pdf_page": 296,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 13.6 (A,B) National Emphysema Treatment Trial survival curves."
+    },
+    "sabiston-chest:fig-13.8-p298": {
+      "figure": "13.8",
+      "pdf_page": 298,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 13.8 Freedom from listing and freedom from transplantation in 99 patients thought to be eligible for either lung volume reduction sur- gery (LVRS) or transplantation at the time of bilateral LVRS"
+    },
+    "sabiston-chest:p0303-u1": {
+      "figure": null,
+      "pdf_page": 303,
+      "reason": "no caption",
+      "caption": "Interstitial Lung Disease (ILD): Recent worldwide changes in allocation of donor lungs, including the Lung Allocation Score (LAS) in the United States and Eurotransplant, have dramatically increased l"
+    },
+    "sabiston-chest:p0304-u1": {
+      "figure": null,
+      "pdf_page": 304,
+      "reason": "no caption",
+      "caption": "NSIP, nonspecific interstitial pneumonia."
+    },
+    "sabiston-chest:p0305-u1": {
+      "figure": null,
+      "pdf_page": 305,
+      "reason": "no caption",
+      "caption": "There is limited lung transplant experience in human immunodeficiency virus (HIV) seropositive patients and hence it remains a matter of debate."
+    },
+    "sabiston-chest:p0306-u1": {
+      "figure": null,
+      "pdf_page": 306,
+      "reason": "no caption",
+      "caption": "website."
+    },
+    "sabiston-chest:p0307-u1": {
+      "figure": null,
+      "pdf_page": 307,
+      "reason": "no caption",
+      "caption": "Extracorporeal membrane oxygenation (ECMO) offers optimizing gas exchange and end-organ perfusion to actively deteriorating and severely ill patients who might otherwise die before a suitable donor lu"
+    },
+    "sabiston-chest:p0308-u1": {
+      "figure": null,
+      "pdf_page": 308,
+      "reason": "no caption",
+      "caption": "The main concern regarding DCD is the warm ischemic time (WIT) between withdrawal of life-sustaining therapy (WLST) and procurement. Levvey et al. defined WIT as the period between a drop of systolic "
+    },
+    "sabiston-chest:p0322-u1": {
+      "figure": null,
+      "pdf_page": 322,
+      "reason": "no caption",
+      "caption": "Table 14.3 Chronic Lung Allograft Dysfunction Staging"
+    },
+    "sabiston-chest:fig-14.21": {
+      "figure": "14.21",
+      "pdf_page": 324,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 14.21 Overall survival of all 1500 transplanted patients as a function of time. Ninety-five percent confidence limits are represented by the thin lines. (From Balsara KR, Krupnick AS, Bell JM, et"
+    },
+    "sabiston-chest:fig-14.22": {
+      "figure": "14.22",
+      "pdf_page": 325,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 14.22 Overall survival stratified by diagnosis groups, including cystic fibrosis (CF), chronic obstructive pulmonary disease (COPD), idiopathic pulmonary fibrosis (IPF), and other (including pulm"
+    },
+    "sabiston-chest:p0334-u1": {
+      "figure": null,
+      "pdf_page": 334,
+      "reason": "no caption",
+      "caption": "310 SECTION 1 — THORACIC SURGERY"
+    },
+    "sabiston-chest:p0335-u1": {
+      "figure": null,
+      "pdf_page": 335,
+      "reason": "no caption",
+      "caption": "Based on evidence available to date, there is a clear net benefit of lung cancer screening with LDCT in high-risk individuals when implemented optimally. More studies are needed to assess the optimal "
+    },
+    "sabiston-chest:p0337-u1": {
+      "figure": null,
+      "pdf_page": 337,
+      "reason": "no caption",
+      "caption": "CHAPTER 15 — LUNG CANCER SCREENING: CHALLENGES FOR THE THORACIC SURGEON 313"
+    },
+    "sabiston-chest:p0349-u1": {
+      "figure": null,
+      "pdf_page": 349,
+      "reason": "no caption",
+      "caption": "CHAPTER 16 — Lung Cancer Workup and Staging 325"
+    },
+    "sabiston-chest:p0354-u1": {
+      "figure": null,
+      "pdf_page": 354,
+      "reason": "no caption",
+      "caption": "330 SECTION 1 — THORACIC SURGERY"
+    },
+    "sabiston-chest:p0355-u1": {
+      "figure": null,
+      "pdf_page": 355,
+      "reason": "no caption",
+      "caption": "CHAPTER 16 — Lung Cancer Workup and Staging 331"
+    },
+    "sabiston-chest:p0367-u1": {
+      "figure": null,
+      "pdf_page": 367,
+      "reason": "no caption",
+      "caption": "CHAPTER 17 — Lung Cancer: Surgical Treatment 343"
+    },
+    "sabiston-chest:p0371-u1": {
+      "figure": null,
+      "pdf_page": 371,
+      "reason": "no caption",
+      "caption": "Table 17.3 Recent Series of Carinal Resections in Non–Small Cell Lung Cancer"
+    },
+    "sabiston-chest:p0373-u1": {
+      "figure": null,
+      "pdf_page": 373,
+      "reason": "no caption",
+      "caption": "CHAPTER 17 — Lung Cancer: Surgical Treatment 349"
+    },
+    "sabiston-chest:p0375-u1": {
+      "figure": null,
+      "pdf_page": 375,
+      "reason": "no caption",
+      "caption": "CHAPTER 17 — Lung Cancer: Surgical Treatment 351"
+    },
+    "sabiston-chest:p0376-u1": {
+      "figure": null,
+      "pdf_page": 376,
+      "reason": "no caption",
+      "caption": "Table 17.7 Ongoing Trials Using Consolidation Immunotherapy in Non–Small Cell Lung Cancer"
+    },
+    "sabiston-chest:p0376-u2": {
+      "figure": null,
+      "pdf_page": 376,
+      "reason": "no caption",
+      "caption": "352 SECTION 1 — THORACIC SURGERY"
+    },
+    "sabiston-chest:p0397-u1": {
+      "figure": null,
+      "pdf_page": 397,
+      "reason": "no caption",
+      "caption": "CHAPTER 19 — Lung Cancer: Multimodal Therapy 373"
+    },
+    "sabiston-chest:p0398-u1": {
+      "figure": null,
+      "pdf_page": 398,
+      "reason": "no caption",
+      "caption": "374 SECTION 1 — THORACIC SURGERY"
+    },
+    "sabiston-chest:p0399-u1": {
+      "figure": null,
+      "pdf_page": 399,
+      "reason": "no caption",
+      "caption": "CHAPTER 19 — Lung Cancer: Multimodal Therapy 375"
+    },
+    "sabiston-chest:p0399-u2": {
+      "figure": null,
+      "pdf_page": 399,
+      "reason": "no caption",
+      "caption": "PacCarbo, Paclitaxel+carboplatin; NSCLC, non–small cell lung cancer."
+    },
+    "sabiston-chest:p0401-u1": {
+      "figure": null,
+      "pdf_page": 401,
+      "reason": "no caption",
+      "caption": "CHAPTER 19 — Lung Cancer: Multimodal Therapy 377"
+    },
+    "sabiston-chest:p0407-u1": {
+      "figure": null,
+      "pdf_page": 407,
+      "reason": "no caption",
+      "caption": "CHAPTER 20 — Lung Cancer: Surgical Strategies for Tumors Invading the Chest Wall 383"
+    },
+    "sabiston-chest:p0409-u1": {
+      "figure": null,
+      "pdf_page": 409,
+      "reason": "no caption",
+      "caption": "M1c IVB IVB IVB IVB"
+    },
+    "sabiston-chest:p0412-u1": {
+      "figure": null,
+      "pdf_page": 412,
+      "reason": "no caption",
+      "caption": "Fig. 20.3, cont’d (F) The patient is repositioned. The initial dissection is through a posterolateral thoracotomy with elevation of the scapula after division of the latissimus dorsi muscle and reflec"
+    },
+    "sabiston-chest:p0421-u1": {
+      "figure": null,
+      "pdf_page": 421,
+      "reason": "no caption",
+      "caption": "CHAPTER 20 — Lung Cancer: Surgical Strategies for Tumors Invading the Chest Wall 397"
+    },
+    "sabiston-chest:p0427-u1": {
+      "figure": null,
+      "pdf_page": 427,
+      "reason": "no caption",
+      "caption": "CHAPTER 21 — Anterior Approach to Superior Sulcus Lesions 403"
+    },
+    "sabiston-chest:p0435-u1": {
+      "figure": null,
+      "pdf_page": 435,
+      "reason": "no caption",
+      "caption": "8. Chardack WM, MacCallum JD. Pancoast syndrome due to bron-"
+    },
+    "sabiston-chest:p0444-u1": {
+      "figure": null,
+      "pdf_page": 444,
+      "reason": "no caption",
+      "caption": "Table 22.2 Summary of Studies Comparing Bronchopulmonary Typical and Atypical Carcinoid Tumors"
+    },
+    "sabiston-chest:p0448-u1": {
+      "figure": null,
+      "pdf_page": 448,
+      "reason": "no caption",
+      "caption": "CHAPTER 22 — OTHER PRIMARY TUMORS OF THE LUNG 425"
+    },
+    "sabiston-chest:p0462-u1": {
+      "figure": null,
+      "pdf_page": 462,
+      "reason": "no caption",
+      "caption": "a Most common because of greater prevalence."
+    },
+    "sabiston-chest:p0462-u2": {
+      "figure": null,
+      "pdf_page": 462,
+      "reason": "no caption",
+      "caption": "Movement from the extracellular space into a vascular compartment is termed intravasation. Cancer cells have been shown to degrade basement membranes via the local release of extracellular matrix-degr"
+    },
+    "sabiston-chest:p0465-u1": {
+      "figure": null,
+      "pdf_page": 465,
+      "reason": "no caption",
+      "caption": "Table 23.1 Most Common Site of Metastasis and Percentage With Isolated Disease"
+    },
+    "sabiston-chest:p0466-u1": {
+      "figure": null,
+      "pdf_page": 466,
+      "reason": "no caption",
+      "caption": "these criteria."
+    },
+    "sabiston-chest:p0468-u1": {
+      "figure": null,
+      "pdf_page": 468,
+      "reason": "no caption",
+      "caption": "proposal for pulmonary metastases. The results of analysis of 5206 cases of resected pulmonary metastases. Chest Surg Clin N Am. 1998;8:197–202."
+    },
+    "sabiston-chest:p0468-u2": {
+      "figure": null,
+      "pdf_page": 468,
+      "reason": "no caption",
+      "caption": "Nodal status"
+    },
+    "sabiston-chest:p0477-u1": {
+      "figure": null,
+      "pdf_page": 477,
+      "reason": "no caption",
+      "caption": "Electrocardiographic abnormalities are common and result from the abnormal configuration of the chest wall producing displacement of the heart into the left thoracic cavity.23 Patients with a history "
+    },
+    "sabiston-chest:p0483-u1": {
+      "figure": null,
+      "pdf_page": 483,
+      "reason": "no caption",
+      "caption": "H"
+    },
+    "sabiston-chest:p0483-u2": {
+      "figure": null,
+      "pdf_page": 483,
+      "reason": "no caption",
+      "caption": "Fig. 24.3, cont’d (H) The pectus bar that was previously bent into a convex shape is then attached to the umbilical tape and slowly guided through the right subcutaneous tunnel under thoracoscopic vis"
+    },
+    "sabiston-chest:p0487-u1": {
+      "figure": null,
+      "pdf_page": 487,
+      "reason": "no caption",
+      "caption": "E F G"
+    },
+    "sabiston-chest:p0487-u2": {
+      "figure": null,
+      "pdf_page": 487,
+      "reason": "no caption",
+      "caption": "E F G"
+    },
+    "sabiston-chest:p0487-u3": {
+      "figure": null,
+      "pdf_page": 487,
+      "reason": "no caption",
+      "caption": "Before After"
+    },
+    "sabiston-chest:p0487-u4": {
+      "figure": null,
+      "pdf_page": 487,
+      "reason": "no caption",
+      "caption": "Costal cartilage Retrosternal strut"
+    },
+    "sabiston-chest:p0487-u5": {
+      "figure": null,
+      "pdf_page": 487,
+      "reason": "no caption",
+      "caption": "Costal cartilage Retrosternal strut"
+    },
+    "sabiston-chest:p0487-u6": {
+      "figure": null,
+      "pdf_page": 487,
+      "reason": "no caption",
+      "caption": "H I J"
+    },
+    "sabiston-chest:p0502-u1": {
+      "figure": null,
+      "pdf_page": 502,
+      "reason": "no caption",
+      "caption": "480 SECTION 1 — THORACIC SURGERY"
+    },
+    "sabiston-chest:p0502-u2": {
+      "figure": null,
+      "pdf_page": 502,
+      "reason": "no caption",
+      "caption": "From Shamberger RC, Welch KJ. Sternal defects. Pediatr Surg Int. 1990;5:156. With permission."
+    },
+    "sabiston-chest:p0522-u1": {
+      "figure": null,
+      "pdf_page": 522,
+      "reason": "no caption",
+      "caption": "Atherosclerosiss"
+    },
+    "sabiston-chest:p0522-u2": {
+      "figure": null,
+      "pdf_page": 522,
+      "reason": "no caption",
+      "caption": "Table 26.1 Symptoms of Thoracic Outlet Syndrome"
+    },
+    "sabiston-chest:p0544-u1": {
+      "figure": null,
+      "pdf_page": 544,
+      "reason": "no caption",
+      "caption": "CHAPTER 27 — Spontaneous Pneumothorax 523"
+    },
+    "sabiston-chest:p0559-u1": {
+      "figure": null,
+      "pdf_page": 559,
+      "reason": "no caption",
+      "caption": "538 SECTION 1 — THORACIC SURGERY"
+    },
+    "sabiston-chest:p0561-u1": {
+      "figure": null,
+      "pdf_page": 561,
+      "reason": "no caption",
+      "caption": "Advocates of early surgical intervention after esophagec- tomy support the idea of reintervention if the leak is con- sistently greater than 2 L during 2 consecutive days.5 An interesting perspective "
+    },
+    "sabiston-chest:p0561-u2": {
+      "figure": null,
+      "pdf_page": 561,
+      "reason": "no caption",
+      "caption": "Table 29.3 Outcomes after Treatment of Postoperative Chylothorax"
+    },
+    "sabiston-chest:p0573-u1": {
+      "figure": null,
+      "pdf_page": 573,
+      "reason": "no caption",
+      "caption": "Table 30.1 Nonrandomized Trials of Common Sclerosant Agents"
+    },
+    "sabiston-chest:p0574-u1": {
+      "figure": null,
+      "pdf_page": 574,
+      "reason": "no caption",
+      "caption": "CHAPTER 30 — Malignant Pleural and Pericardial Effusions 553"
+    },
+    "sabiston-chest:p0585-u1": {
+      "figure": null,
+      "pdf_page": 585,
+      "reason": "no caption",
+      "caption": "564 SECTION 1 — THORACIC SURGERY"
+    },
+    "sabiston-chest:p0585-u2": {
+      "figure": null,
+      "pdf_page": 585,
+      "reason": "no caption",
+      "caption": "Table 31.2 Pleural Tumor Classification"
+    },
+    "sabiston-chest:p0588-u1": {
+      "figure": null,
+      "pdf_page": 588,
+      "reason": "no caption",
+      "caption": "Molecular Features"
+    },
+    "sabiston-chest:p0592-u1": {
+      "figure": null,
+      "pdf_page": 592,
+      "reason": "no caption",
+      "caption": "CHAPTER 31 — Pleural Tumors 571"
+    },
+    "sabiston-chest:p0622-u1": {
+      "figure": null,
+      "pdf_page": 622,
+      "reason": "no caption",
+      "caption": "eventration"
+    },
+    "sabiston-chest:fig-34.18": {
+      "figure": "34.18",
+      "pdf_page": 665,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 34.18 The distinction between high-resolution manometry (HRM) and esophageal pressure topography (EPT). The HRM catheter consists of 21 to 36 closely spaced pressure sensors. The position of pres"
+    },
+    "sabiston-chest:p0671-u1": {
+      "figure": null,
+      "pdf_page": 671,
+      "reason": "no caption",
+      "caption": "Testing for reflux that is nonacidic or weakly acidic can be gained by multichannel intraluminal esophageal imped- ance monitoring. This type of measurement determines the resistance to the flow of cu"
+    },
+    "sabiston-chest:p0689-u1": {
+      "figure": null,
+      "pdf_page": 689,
+      "reason": "no caption",
+      "caption": "Sarcoidosis Crohn disease"
+    },
+    "sabiston-chest:p0693-u1": {
+      "figure": null,
+      "pdf_page": 693,
+      "reason": "no caption",
+      "caption": "674 SECTION 1 — THORACIC SURGERY"
+    },
+    "sabiston-chest:p0695-u1": {
+      "figure": null,
+      "pdf_page": 695,
+      "reason": "no caption",
+      "caption": "676 SECTION 1 — THORACIC SURGERY"
+    },
+    "sabiston-chest:p0706-u1": {
+      "figure": null,
+      "pdf_page": 706,
+      "reason": "no caption",
+      "caption": "Patient with esophageal hemangiomas may present with dysphagia and bleeding. Most of these lesions are found in the lower esophagus, where they may be mistaken for esophageal varices. EUS examination "
+    },
+    "sabiston-chest:p0708-u1": {
+      "figure": null,
+      "pdf_page": 708,
+      "reason": "no caption",
+      "caption": "Secondary"
+    },
+    "sabiston-chest:p0763-u1": {
+      "figure": null,
+      "pdf_page": 763,
+      "reason": "no caption",
+      "caption": "MRC, Medical Research Council; NS, not significant; SCC, squamous cell carcinoma; UD, undifferentiated carcinoma; Vb, vinblastine."
+    },
+    "sabiston-chest:p0765-u1": {
+      "figure": null,
+      "pdf_page": 765,
+      "reason": "no caption",
+      "caption": "CHAPTER 39 — MULTIMODALITY THERAPY FOR ESOPHAGEAL CANCER 747"
+    },
+    "sabiston-chest:p0766-u1": {
+      "figure": null,
+      "pdf_page": 766,
+      "reason": "no caption",
+      "caption": "748 SECTION 1 — THORACIC SURGERY"
+    },
+    "sabiston-chest:p0768-u1": {
+      "figure": null,
+      "pdf_page": 768,
+      "reason": "no caption",
+      "caption": "TABLE 39.4 Randomized Trials of Adjuvant Therapies for Esophageal Cancer"
+    },
+    "sabiston-chest:p0776-u1": {
+      "figure": null,
+      "pdf_page": 776,
+      "reason": "no caption",
+      "caption": "CHAPTER 40 — MEDIASTINAL ANATOMY AND MEDIASTINOSCOPY 759"
+    },
+    "sabiston-chest:p0788-u1": {
+      "figure": null,
+      "pdf_page": 788,
+      "reason": "no caption",
+      "caption": "that type A, B1 and B2 thymomas share favorable clinical outcomes.8"
+    },
+    "sabiston-chest:p0789-u1": {
+      "figure": null,
+      "pdf_page": 789,
+      "reason": "no caption",
+      "caption": "772 SECTION 1 — THORACIC SURGERY"
+    },
+    "sabiston-chest:p0797-u1": {
+      "figure": null,
+      "pdf_page": 797,
+      "reason": "no caption",
+      "caption": "780 SECTION 1 — THORACIC SURGERY"
+    },
+    "sabiston-chest:p0822-u1": {
+      "figure": null,
+      "pdf_page": 822,
+      "reason": "no caption",
+      "caption": "• Paraganglioma (pheochromocytoma)"
+    },
+    "sabiston-chest:p0865-u1": {
+      "figure": null,
+      "pdf_page": 865,
+      "reason": "no caption",
+      "caption": "COMPLEX ROBOTIC SURGERY OPERATIONS"
+    },
+    "sabiston-chest:p0866-u1": {
+      "figure": null,
+      "pdf_page": 866,
+      "reason": "no caption",
+      "caption": "A more recent study by Oh et al. evaluated the diagnostic yield, accuracy, and safety of ENB for high-risk pulmonary"
+    },
+    "sabiston-chest:p0893-u1": {
+      "figure": null,
+      "pdf_page": 893,
+      "reason": "no caption",
+      "caption": "von Willebrand factor Thromboxane A2 Thromboplastin Factor V Platelet activating factor Plasminogen activator inhibitor"
+    },
+    "sabiston-chest:fig-49.7": {
+      "figure": "49.7",
+      "pdf_page": 917,
+      "reason": "ECG tracing",
+      "caption": "Fig. 49.7 (A) Relations between ventricular states in the cardiac cycle. Shown are the dynamics of changes in the ECG, intracellular Ca2+, left ventricular (LV) volumes and pressures during the heartb"
+    },
+    "sabiston-chest:fig-49.10": {
+      "figure": "49.10",
+      "pdf_page": 920,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 49.10 (Dependence of tension (ventricular pressure) on sar- comere length (ventricular volume). (A) Measurements are shown in which a linear muscle preparation (papillary muscle or trabecula) was"
+    },
+    "sabiston-chest:fig-49.11": {
+      "figure": "49.11",
+      "pdf_page": 921,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 49.11 (A) Plot of the relation between ventricular volume and isovolumic pressure development. The association of changes in sarcomere length with increasing volumes emphasizes that the measureme"
+    },
+    "sabiston-chest:p0948-u1": {
+      "figure": null,
+      "pdf_page": 948,
+      "reason": "no caption",
+      "caption": "This serious, yet treatable, prothrombotic disease devel- ops in 1% to 3% of heparin-treated patients and dramati- cally increases their risk of thrombosis.29 HIT antibodies (IgM and IgG), occur more "
+    },
+    "sabiston-chest:p0957-u1": {
+      "figure": null,
+      "pdf_page": 957,
+      "reason": "no caption",
+      "caption": "From BleedingWeb.com with permission."
+    },
+    "sabiston-chest:p0959-u1": {
+      "figure": null,
+      "pdf_page": 959,
+      "reason": "no caption",
+      "caption": "From BleedingWeb.com with permission."
+    },
+    "sabiston-chest:p0966-u1": {
+      "figure": null,
+      "pdf_page": 966,
+      "reason": "no caption",
+      "caption": "Until recently, the preferred access site for cardiac catheteriza- tion and coronary angiography in the United States remained the femoral artery, with less utilization of other accesses such as radia"
+    },
+    "sabiston-chest:p0966-u2": {
+      "figure": null,
+      "pdf_page": 966,
+      "reason": "no caption",
+      "caption": "• Active bleeding or severe anemia • Severe coagulopathy • Advanced renal dysfunction • Uncontrolled hypertension • Significant electrolyte imbalance (e.g., severe hypokalemia) • Active infection or u"
+    },
+    "sabiston-chest:fig-52.9-p975": {
+      "figure": "52.9",
+      "pdf_page": 975,
+      "reason": "ECG tracing",
+      "caption": "Fig. 52.9 Normal cardiac chamber pressures and pressure tracings. (A) Normal right atrial (RA) waveform. Waves: a, from atrial systole; v, from ventricular systole. Arrows indicate the timing of the a"
+    },
+    "sabiston-chest:p0976-u1": {
+      "figure": null,
+      "pdf_page": 976,
+      "reason": "no caption",
+      "caption": "PULMONARY CAPILLARY WEDGE PRESSURE A wedge pressure is obtained using a balloon-tipped cath- eter “wedged” into a distal PA; this transduces pressure from the downstream circulation (i.e., the left at"
+    },
+    "sabiston-chest:fig-53.1": {
+      "figure": "53.1",
+      "pdf_page": 989,
+      "reason": "ECG tracing",
+      "caption": "Fig. 53.1 Ruptured aorta. Non-ECG-gated contrast-enhanced car- diovascular computed tomography (CCT) axial image of the aorta at the level of the aortic arch. There is a contained rupture of the as- c"
+    },
+    "sabiston-chest:fig-53.2": {
+      "figure": "53.2",
+      "pdf_page": 990,
+      "reason": "ECG tracing",
+      "caption": "Fig. 53.2 Aortic dissection. Axial images of aortic dissection from the same patient. (A) T1-weighted spin-echo cardiovascular magnetic reso- nance (CMR) showing a dissection flap (arrow) in the ascen"
+    },
+    "sabiston-chest:fig-53.6": {
+      "figure": "53.6",
+      "pdf_page": 991,
+      "reason": "ECG tracing",
+      "caption": "Fig. 53.6 Aortic coarctation. Non-ECG-gated contrast-enhanced axial cardiovascular computed tomography (CCT) image at the level of the aortic arch showing severe focal narrowing of the aorta (arrow)."
+    },
+    "sabiston-chest:fig-53.25": {
+      "figure": "53.25",
+      "pdf_page": 1001,
+      "reason": "ECG tracing",
+      "caption": "Fig. 53.25 Non-ECG gated contrast-enhanced cardiovascular com- puted tomography (CCT) axial CCT image of a patient with pericardial constriction and pericardial calcification (arrowheads)."
+    },
+    "sabiston-chest:fig-54.3": {
+      "figure": "54.3",
+      "pdf_page": 1010,
+      "reason": "ECG tracing",
+      "caption": "Fig. 54.3 Ischemic cascade. The development of abnormalities associated with coronary artery disease (CAD) generally follow a specific sequence of events, starting with decreases in flow that produce "
+    },
+    "sabiston-chest:p1012-u1": {
+      "figure": null,
+      "pdf_page": 1012,
+      "reason": "no caption",
+      "caption": "A study of patients who underwent a combination of exer- cise and pharmacologic stress not only felt better than those who only underwent pharmacologic stress but also had bet- ter image quality in re"
+    },
+    "sabiston-chest:fig-55.12": {
+      "figure": "55.12",
+      "pdf_page": 1031,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 55.12 Endocardial border tracings of the left ventricle (LV) from the apical four-chamber view during diastole and systole are used to cal- culate LV volumes. Using concordant LV volume calculati"
+    },
+    "sabiston-chest:fig-55.14": {
+      "figure": "55.14",
+      "pdf_page": 1033,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 55.14 Global longitudinal strain for a patient with cardiac amyloidosis. Longitudinal shortening is calculated from apical four-chamber (A), two-chamber (B) and three-chamber views (C). The polar"
+    },
+    "sabiston-chest:p1054-u1": {
+      "figure": null,
+      "pdf_page": 1054,
+      "reason": "no caption",
+      "caption": "with three-vessel disease or severe stenosis of the proximal left anterior descending artery.44 Randomized comparisons have been performed of CABG and PTCA, BMS, and DES (Table 56.1). The largest comp"
+    },
+    "sabiston-chest:p1055-u1": {
+      "figure": null,
+      "pdf_page": 1055,
+      "reason": "no caption",
+      "caption": "1044 SECTION 2 — ADULT CARDIAC SURGERY"
+    },
+    "sabiston-chest:fig-56.3": {
+      "figure": "56.3",
+      "pdf_page": 1056,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 56.3 Kaplan-Meier event-free survival analysis of repeat revas- cularization (A), and death, stroke, or myocardial infarction (B). CABG, Coronary artery bypass graft surgery; PCI, percutaneous co"
+    },
+    "sabiston-chest:p1056-u1": {
+      "figure": null,
+      "pdf_page": 1056,
+      "reason": "no caption",
+      "caption": "0"
+    },
+    "sabiston-chest:p1059-u1": {
+      "figure": null,
+      "pdf_page": 1059,
+      "reason": "no caption",
+      "caption": "1048 SECTION 2 — ADULT CARDIAC SURGERY"
+    },
+    "sabiston-chest:p1063-u1": {
+      "figure": null,
+      "pdf_page": 1063,
+      "reason": "no caption",
+      "caption": "intervention."
+    },
+    "sabiston-chest:p1076-u1": {
+      "figure": null,
+      "pdf_page": 1076,
+      "reason": "no caption",
+      "caption": "CHAPTER 57 — Management of Acute Coronary Syndromes 1065"
+    },
+    "sabiston-chest:p1079-u1": {
+      "figure": null,
+      "pdf_page": 1079,
+      "reason": "no caption",
+      "caption": "Table 57.2 Selected Recommendations for Anti-Ischemic Therapy"
+    },
+    "sabiston-chest:p1084-u1": {
+      "figure": null,
+      "pdf_page": 1084,
+      "reason": "no caption",
+      "caption": "CHAPTER 57 — Management of Acute Coronary Syndromes 1073"
+    },
+    "sabiston-chest:p1094-u1": {
+      "figure": null,
+      "pdf_page": 1094,
+      "reason": "no caption",
+      "caption": "Stage of Heart Failure (HF): Presence or Absence of a HF Stage by ACCF/AHA Criteria"
+    },
+    "sabiston-chest:p1094-u2": {
+      "figure": null,
+      "pdf_page": 1094,
+      "reason": "no caption",
+      "caption": "Heart failure may be classified symptomatically based on its clinical severity (Table 58.2). Despite the varied causes and classifications of heart failure, the manifestations all reflect intravascula"
+    },
+    "sabiston-chest:p1095-u1": {
+      "figure": null,
+      "pdf_page": 1095,
+      "reason": "no caption",
+      "caption": "Table 58.3 Compensatory Mechanisms in Heart Failure"
+    },
+    "sabiston-chest:fig-58.2": {
+      "figure": "58.2",
+      "pdf_page": 1098,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 58.2 The effect of angiotensin-converting enzyme (ACE) inhibi- tors on the total mortality (A) and total mortality plus readmission for heart failure (B) in patients with heart failure or left ve"
+    },
+    "sabiston-chest:p1101-u1": {
+      "figure": null,
+      "pdf_page": 1101,
+      "reason": "no caption",
+      "caption": "Table 58.6 Diuretics Commonly Used in the Treatment of Heart Failure"
+    },
+    "sabiston-chest:p1103-u1": {
+      "figure": null,
+      "pdf_page": 1103,
+      "reason": "no caption",
+      "caption": "1092 SECTION 2 — ADULT CARDIAC SURGERY"
+    },
+    "sabiston-chest:p1108-u1": {
+      "figure": null,
+      "pdf_page": 1108,
+      "reason": "no caption",
+      "caption": "Excessive alcohol use"
+    },
+    "sabiston-chest:p1108-u2": {
+      "figure": null,
+      "pdf_page": 1108,
+      "reason": "no caption",
+      "caption": "CHAPTER 58 — The Pharmacologic Management of Heart Failure 1097"
+    },
+    "sabiston-chest:p1110-u1": {
+      "figure": null,
+      "pdf_page": 1110,
+      "reason": "no caption",
+      "caption": "CHAPTER 58 — The Pharmacologic Management of Heart Failure 1099"
+    },
+    "sabiston-chest:p1110-u2": {
+      "figure": null,
+      "pdf_page": 1110,
+      "reason": "no caption",
+      "caption": "presentation of these patients accounts for the commonly used descriptive term flash pulmonary edema. In this setting, patients are often hemodynamically unstable and develop"
+    },
+    "sabiston-chest:p1111-u1": {
+      "figure": null,
+      "pdf_page": 1111,
+      "reason": "no caption",
+      "caption": "Table 58.13 Beneficial Effects of Oral Pharmacotherapy for Chronic Heart Failure"
+    },
+    "sabiston-chest:fig-59.12": {
+      "figure": "59.12",
+      "pdf_page": 1125,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 59.12 PARTNER 2 trial 5-year analysis: no difference in death or disabling stroke between transcatheter aortic valve replacement (TAVR) and surgical aortic valve replacement (SAVR). CI, Confidenc"
+    },
+    "sabiston-chest:fig-59.13": {
+      "figure": "59.13",
+      "pdf_page": 1126,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 59.13 PARTNER 3 trial 2-year analysis: death or disabling stroke. CI, Confidence interval; HR, hazard ratio; P, probability; TAVR, transcath- eter aortic valve replacement. (From Leon MB, Mack MJ"
+    },
+    "sabiston-chest:fig-59.14": {
+      "figure": "59.14",
+      "pdf_page": 1126,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 59.14 PARTNER 2 trial 5-year analysis: Impact of aortic regurgitation on mortality. CI, Confidence interval; P, probability. (From Makkar RR, Thourani VH, Mack MJ, et al. Five-year outcomes of tr"
+    },
+    "sabiston-chest:fig-60.3": {
+      "figure": "60.3",
+      "pdf_page": 1135,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 60.3 Kaplan-Meier estimates comparing transcatheter edge-to-edge repair with MitraClip versus surgical mitral valve (MV) repair or replacement for (A) the primary endpoint (composite freedom from"
+    },
+    "sabiston-chest:fig-60.4": {
+      "figure": "60.4",
+      "pdf_page": 1136,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 60.4 Kaplan-Meier estimates of survival in the (A) COAPT trial and (B) MITRA-FR trial. In the COAPT trial, patients undergoing edge-to- edge repair experienced a survival benefit at the 2-year ma"
+    },
+    "sabiston-chest:p1149-u1": {
+      "figure": null,
+      "pdf_page": 1149,
+      "reason": "no caption",
+      "caption": "Poor functional capacity Atrial fibrillation Left main coronary artery disease"
+    },
+    "sabiston-chest:fig-61.1": {
+      "figure": "61.1",
+      "pdf_page": 1150,
+      "reason": "ECG tracing",
+      "caption": "Fig. 61.1 Monitoring. Parameters monitored during complex car- diac surgery include a multiple-lead electrocardiogram, intracranial pressure, pulmonary artery pressure, one or multiple arterial lines,"
+    },
+    "sabiston-chest:fig-62.1": {
+      "figure": "62.1",
+      "pdf_page": 1168,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 62.1 The graph shows the relationship between postoperative car- diac index and probability of death for adults after mitral valve replace- ment. (Reproduced with permission from Kouchoukos NT. D"
+    },
+    "sabiston-chest:fig-62.2": {
+      "figure": "62.2",
+      "pdf_page": 1170,
+      "reason": "ECG tracing",
+      "caption": "Fig. 62.2 Pulmonary artery pressure waveforms recorded from a pulmonary artery catheter as it passes through the right atrium and right ven- tricle to the pulmonary artery and wedge positions. Right v"
+    },
+    "sabiston-chest:fig-62.9": {
+      "figure": "62.9",
+      "pdf_page": 1175,
+      "reason": "ECG tracing",
+      "caption": "Fig. 62.9 Atrial flutter in postoperative cardiac patients. Electro- cardiograph leads II and III show atrial flutter with 2:1 atrioventricu- lar block. (A) and (B) are not continuous. At the black do"
+    },
+    "sabiston-chest:fig-62.10": {
+      "figure": "62.10",
+      "pdf_page": 1176,
+      "reason": "ECG tracing",
+      "caption": "Fig. 62.10 Bipolar atrial electrogram (AEG) showing atrial flutter is seen in the upper trace, with simultaneous electrocardiograph leads II and III that show atrial flutter with 2:1 atrioventricular "
+    },
+    "sabiston-chest:p1183-u1": {
+      "figure": null,
+      "pdf_page": 1183,
+      "reason": "no caption",
+      "caption": "Circulation. 1995;22:45–51."
+    },
+    "sabiston-chest:fig-62.14": {
+      "figure": "62.14",
+      "pdf_page": 1184,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 62.14 (A) Unadjusted Kaplan-Meier survival plot is shown for patients with and without mediastinitis after coronary artery bypass graft (CABG) surgery. The numbers of surviving patients in each g"
+    },
+    "sabiston-chest:p1198-u1": {
+      "figure": null,
+      "pdf_page": 1198,
+      "reason": "no caption",
+      "caption": "structures. Despite their rarity, rapid diagnosis and appro- priate intervention can produce good outcomes. While it appears that the thoracic trauma mortality rate has been overall higher in this con"
+    },
+    "sabiston-chest:p1198-u2": {
+      "figure": null,
+      "pdf_page": 1198,
+      "reason": "no caption",
+      "caption": "Table 63.5 Retrospective Reviews on Combat Thoracic Injuries From Iraq and Afghanistan"
+    },
+    "sabiston-chest:fig-64.4": {
+      "figure": "64.4",
+      "pdf_page": 1210,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 64.4 Hematocrit (Hct) postoperatively is associated with wors- ened neurocognitive function on postoperative day 4 (POD4). Top graph: Patients’ hematocrit levels versus their change in standardiz"
+    },
+    "sabiston-chest:fig-65.13": {
+      "figure": "65.13",
+      "pdf_page": 1224,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 65.13 Time course of physiologic and hematologic mean values for patient with cardiopulmonary bypass (CPB). Mean values for activated clotting time (ACT) expressed in seconds per 100 for both Hem"
+    },
+    "sabiston-chest:p1226-u1": {
+      "figure": null,
+      "pdf_page": 1226,
+      "reason": "no caption",
+      "caption": "1216 SECTION 2 — ADULT CARDIAC SURGERY"
+    },
+    "sabiston-chest:p1239-u1": {
+      "figure": null,
+      "pdf_page": 1239,
+      "reason": "no caption",
+      "caption": "CPB, Cardiopulmonary bypass; LVAD, left ventricular assist device; RV, right ventricle."
+    },
+    "sabiston-chest:p1240-u1": {
+      "figure": null,
+      "pdf_page": 1240,
+      "reason": "no caption",
+      "caption": "1230 SECTION 2 — ADULT CARDIAC SURGERY"
+    },
+    "sabiston-chest:p1241-u1": {
+      "figure": null,
+      "pdf_page": 1241,
+      "reason": "no caption",
+      "caption": "and cardiogenic shock. Herz. 2017;42(1):27–44."
+    },
+    "sabiston-chest:p1249-u1": {
+      "figure": null,
+      "pdf_page": 1249,
+      "reason": "no caption",
+      "caption": "1. Gibbon JH Jr. Application of a mechanical heart and lung appara-"
+    },
+    "sabiston-chest:fig-67.5": {
+      "figure": "67.5",
+      "pdf_page": 1261,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 67.5 Algorithm of treatment strategies for deep sternal wound infection. RV, Right ventricular; VAC, vacuum-assisted closure."
+    },
+    "sabiston-chest:fig-68.11": {
+      "figure": "68.11",
+      "pdf_page": 1276,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 68.11 Myocardial oxygen consumption and stroke work. Energetic plots of myocardial oxygen consumption versus stroke work before (preischemia) and after (postischemia) unoxygenated crystalloid car"
+    },
+    "sabiston-chest:fig-68.13": {
+      "figure": "68.13",
+      "pdf_page": 1278,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 68.13 Warm retrograde cardioplegia distribution. Percentage microsphere recovery according to anatomic site. Data are presented as the mean ± the standard error of the mean. The asterisk (*) deno"
+    },
+    "sabiston-chest:fig-69.1": {
+      "figure": "69.1",
+      "pdf_page": 1288,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 69.1 Observed-to-expected mortality ratio for all isolated coronary artery bypass graft patients for the period 2000–2005. Graph shows the results of logistic modeling for patient risk. The de- c"
+    },
+    "sabiston-chest:p1290-u1": {
+      "figure": null,
+      "pdf_page": 1290,
+      "reason": "no caption",
+      "caption": "measurement in adult cardiac surgery. Part 1: conceptual framework and measure selection. Ann Thorac Surg. 2007;83(suppl 4):S3–12."
+    },
+    "sabiston-chest:p1306-u1": {
+      "figure": null,
+      "pdf_page": 1306,
+      "reason": "no caption",
+      "caption": "Patients with Marfan syndrome should be followed at regular time intervals. Doppler echocardiography is the best diagnostic tool for monitoring changes in the mitral valve and aortic root. Patients wi"
+    },
+    "sabiston-chest:p1306-u2": {
+      "figure": null,
+      "pdf_page": 1306,
+      "reason": "no caption",
+      "caption": "1296 SECTION 2 — ADULT CARDIAC SURGERY"
+    },
+    "sabiston-chest:p1328-u1": {
+      "figure": null,
+      "pdf_page": 1328,
+      "reason": "no caption",
+      "caption": "A"
+    },
+    "sabiston-chest:p1328-u2": {
+      "figure": null,
+      "pdf_page": 1328,
+      "reason": "no caption",
+      "caption": "A"
+    },
+    "sabiston-chest:fig-71.9": {
+      "figure": "71.9",
+      "pdf_page": 1332,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 71.9 (A) Incidence of stroke in 656 patients undergoing deep hypothermia with circulatory arrest according to the length of time of circulatory arrest (left column). (B) Relationship between circ"
+    },
+    "sabiston-chest:p1333-u1": {
+      "figure": null,
+      "pdf_page": 1333,
+      "reason": "no caption",
+      "caption": "1324 SECTION 2 — ADULT CARDIAC SURGERY"
+    },
+    "sabiston-chest:p1352-u1": {
+      "figure": null,
+      "pdf_page": 1352,
+      "reason": "no caption",
+      "caption": "Although atherosclerosis is often construed as a cause of distal aortic aneurysm, it may be merely a concomitant con- dition rather than a distinct cause."
+    },
+    "sabiston-chest:p1364-u1": {
+      "figure": null,
+      "pdf_page": 1364,
+      "reason": "no caption",
+      "caption": "artery (after completion of left heart bypass)"
+    },
+    "sabiston-chest:p1371-u1": {
+      "figure": null,
+      "pdf_page": 1371,
+      "reason": "no caption",
+      "caption": "Fig. 72.13, cont’d (E) After the proximal anastomosis is completed, LHB is stopped. The aorta is opened longitudinally down to the aortic bifurcation. The celiac and superior mesenteric arteries are c"
+    },
+    "sabiston-chest:p1372-u1": {
+      "figure": null,
+      "pdf_page": 1372,
+      "reason": "no caption",
+      "caption": "Fig. 72.13, cont’d (G) The distal anastomosis is constructed before the visceral arteries are reattached; cold renal and isothermic perfusion of visceral arteries continues. (Used with permission of B"
+    },
+    "sabiston-chest:p1373-u1": {
+      "figure": null,
+      "pdf_page": 1373,
+      "reason": "no caption",
+      "caption": "Fig. 72.13, cont’d (H) The completed repair is shown. Alternate attachment strategies include a four-vessel island patch (top inset) and a three- vessel island patch with separate reattachment of the "
+    },
+    "sabiston-chest:p1378-u1": {
+      "figure": null,
+      "pdf_page": 1378,
+      "reason": "no caption",
+      "caption": "Fig. 72.16, cont’d (C) This trunk is retrieved during the second-stage procedure and (D) used to create the proximal anastomosis. (E) The com- pleted extent II thoracoabdominal aortic aneurysm repair "
+    },
+    "sabiston-chest:p1380-u1": {
+      "figure": null,
+      "pdf_page": 1380,
+      "reason": "no caption",
+      "caption": "Fig. 72.17, cont’d (B) During the first-stage procedure, the thoracoabdominal aorta is replaced with a graft whose proximal portion is invagi- nated and anastomosed along the folded edge to create the"
+    },
+    "sabiston-chest:p1381-u1": {
+      "figure": null,
+      "pdf_page": 1381,
+      "reason": "no caption",
+      "caption": "Fig. 72.17, cont’d (C) At the end of the first-stage procedure, the graft trunk remains suspended inside the descending thoracic aortic graft. (D) At the second stage with median sternotomy, the graft"
+    },
+    "sabiston-chest:p1393-u1": {
+      "figure": null,
+      "pdf_page": 1393,
+      "reason": "no caption",
+      "caption": "<24h 4 6 8 10 12 14 16 18 20 22 24 26 28 30 Days following presentation"
+    },
+    "sabiston-chest:fig-73.8": {
+      "figure": "73.8",
+      "pdf_page": 1411,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 73.8 (A) All-cause probability of mortality (expressed as hazard ratio [HR]) out to 15 years for operated Medicare patients with acute type A aortic dissec- tions stratified by transfer status, h"
+    },
+    "sabiston-chest:p1412-u1": {
+      "figure": null,
+      "pdf_page": 1412,
+      "reason": "no caption",
+      "caption": "0 200"
+    },
+    "sabiston-chest:p1412-u2": {
+      "figure": null,
+      "pdf_page": 1412,
+      "reason": "no caption",
+      "caption": "20"
+    },
+    "sabiston-chest:fig-73.9": {
+      "figure": "73.9",
+      "pdf_page": 1413,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 73.9 (A) The geographic location of each hospital in the study that treated a Medicare beneficiary with a type A aortic dissection stratified by proximal aortic and arch surgery volume. The hospi"
+    },
+    "sabiston-chest:fig-73.18.325": {
+      "figure": "73.18.325",
+      "pdf_page": 1426,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 73.18.325 There was no difference in survival between the acute and chronic dissection cases. Commercial hybrid inte- grated stent-graft devices being employed today include the Terumo Vascutek T"
+    },
+    "sabiston-chest:fig-73.20": {
+      "figure": "73.20",
+      "pdf_page": 1428,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 73.20 Competing risk analysis illustrating cumulative incidence of late death and reoperation in 172 patients with the Marfan syndrome with an acute (n = 94) or chronic (n = 78) type A aortic dis"
+    },
+    "sabiston-chest:fig-73.21": {
+      "figure": "73.21",
+      "pdf_page": 1431,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 73.21 Ten-year adjusted survival estimates for two cohorts of Stanford University patients with acute type A dissections comparing those operated upon in 2000–2009 with the more recent patients ("
+    },
+    "sabiston-chest:fig-73.22": {
+      "figure": "73.22",
+      "pdf_page": 1431,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 73.22 Kaplan-Meier survival analysis without weighting comparing patients with acute type A aortic dissection who underwent an opera- tion before 2000, in 2000–2009, and in 2010–2019. Survival af"
+    },
+    "sabiston-chest:fig-73.23": {
+      "figure": "73.23",
+      "pdf_page": 1432,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 73.23 Midterm Kaplan-Meier survival estimates after application of stabilized inverse probability weighting comparing patients who under- went total arch versus hemiarch replacement at Stanford. "
+    },
+    "sabiston-chest:fig-73.24": {
+      "figure": "73.24",
+      "pdf_page": 1432,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 73.24 Cumulative incidence of downstream thoracic aortic reoperation at 30 days (A) and after 1 year (B) from 2000 to 2019 at Stanford University. After implementing the competing risk model with"
+    },
+    "sabiston-chest:fig-73.25": {
+      "figure": "73.25",
+      "pdf_page": 1433,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 73.25 (A) Overall 10- to 15-year survival was in the 50% to 60% range at 15 years for 477 patients with acute type A aortic dissec- tion operated upon at the University of Michi- gan between 1996"
+    },
+    "sabiston-chest:fig-73.26": {
+      "figure": "73.26",
+      "pdf_page": 1435,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 73.26 (A) Overall survival for 343 patients with an acute type aortic dissection undergoing operation using a “tailored strategy” at Cornell between 1997 and 2019. The Kaplan-Meier curves are str"
+    },
+    "sabiston-chest:p1448-u1": {
+      "figure": null,
+      "pdf_page": 1448,
+      "reason": "no caption",
+      "caption": "resonance imaging; TEVAR, thoracic endovascular aortic repair."
+    },
+    "sabiston-chest:fig-74.4": {
+      "figure": "74.4",
+      "pdf_page": 1455,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 74.4 (A) Various pathoanatomic scenarios illustrating how the false lumen can evolve in patients with chronic type B dissections. The key variables which influence whether the false lumen thrombo"
+    },
+    "sabiston-chest:fig-74.6": {
+      "figure": "74.6",
+      "pdf_page": 1460,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 74.6 Magnetic resonance phase-contrast false lumen flow assessment as a high risk factor predicting prognosis in 78 patients with previ- ously repaired type A dissection and 53 with medically tre"
+    },
+    "sabiston-chest:p1461-u1": {
+      "figure": null,
+      "pdf_page": 1461,
+      "reason": "no caption",
+      "caption": "Pattern I"
+    },
+    "sabiston-chest:p1461-u2": {
+      "figure": null,
+      "pdf_page": 1461,
+      "reason": "no caption",
+      "caption": "0"
+    },
+    "sabiston-chest:fig-74.18": {
+      "figure": "74.18",
+      "pdf_page": 1472,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 74.18 (A) Actuarial survival for all patients with acute type B dissections subdivided according to initial treatment method. There was no statistically significant difference in survival between"
+    },
+    "sabiston-chest:fig-74.20": {
+      "figure": "74.20",
+      "pdf_page": 1473,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 74.20 Survival (A) and cumulative incidence function (%) of reintervention with death as competing risk (B) curves for patients who under- went balloon fraction fenestration (BFF). Vertical bars "
+    },
+    "sabiston-chest:fig-74.21": {
+      "figure": "74.21",
+      "pdf_page": 1474,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 74.21 Cleveland Clinic treatment decision-making algorithm for patients with chronic distal aortic dissection. The main treatment modes are conservative medical therapy and surveillance vs. open "
+    },
+    "sabiston-chest:fig-75.4": {
+      "figure": "75.4",
+      "pdf_page": 1483,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 75.4 Algorithm for managing type A dissection in the setting of malperfusion syndrome. ICU, Intensive care unit; MPS, malperfu- sion syndrome. (From Yang B, Rosati CM, Norton EL, et al. Endovas- "
+    },
+    "sabiston-chest:fig-75.5": {
+      "figure": "75.5",
+      "pdf_page": 1485,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 75.5 Institutional thoracic aortic endovascular repair spinal cord ischemia (SCI)-prevention algorithm. All patients with complete left subclavian artery (LSA) coverage with no preservation of an"
+    },
+    "sabiston-chest:p1497-u1": {
+      "figure": null,
+      "pdf_page": 1497,
+      "reason": "no caption",
+      "caption": "1488 SECTION 2 — ADULT CARDIAC SURGERY"
+    },
+    "sabiston-chest:p1512-u1": {
+      "figure": null,
+      "pdf_page": 1512,
+      "reason": "no caption",
+      "caption": "Table 77.1 Risk Factors for Stroke After Cardiac Surgery"
+    },
+    "sabiston-chest:p1546-u1": {
+      "figure": null,
+      "pdf_page": 1546,
+      "reason": "no caption",
+      "caption": "Table 80.1 Mechanical Valve Choices"
+    },
+    "sabiston-chest:p1547-u1": {
+      "figure": null,
+      "pdf_page": 1547,
+      "reason": "no caption",
+      "caption": "CHAPTER 80 — Valve Replacement Therapy: History, Valve Types, and Options 1539"
+    },
+    "sabiston-chest:p1557-u1": {
+      "figure": null,
+      "pdf_page": 1557,
+      "reason": "no caption",
+      "caption": "The choice of valve prosthesis can be a challenging deci- sion faced by both the surgeon and patient. The first and most important step in the process is choosing between a mechanical and bioprostheti"
+    },
+    "sabiston-chest:p1561-u1": {
+      "figure": null,
+      "pdf_page": 1561,
+      "reason": "no caption",
+      "caption": "(m/s)​"
+    },
+    "sabiston-chest:fig-82.13": {
+      "figure": "82.13",
+      "pdf_page": 1587,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 82.13 Algorithm for annulus and cusp management in bicuspid aortic valve repair."
+    },
+    "sabiston-chest:fig-82.17": {
+      "figure": "82.17",
+      "pdf_page": 1589,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 82.17 (A) Survival and (B) freedom from aortic valve (AV) reoperation or replacement in an unselected cohort of patients undergoing AV repair. (C) Recurrence of aortic insufficiency (AI) accordin"
+    },
+    "sabiston-chest:fig-82.18": {
+      "figure": "82.18",
+      "pdf_page": 1590,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 82.18 (A) Survival, (B) freedom from aortic valve (AV) reoperation or replacement, and (C) freedom from thromboembolism and bleeding in patients undergoing bicuspid aortic valve repair. (D) Patie"
+    },
+    "sabiston-chest:p1599-u1": {
+      "figure": null,
+      "pdf_page": 1599,
+      "reason": "no caption",
+      "caption": "CHAPTER 83 — Surgical Treatment of Mitral Valve Disease 1591"
+    },
+    "sabiston-chest:p1600-u1": {
+      "figure": null,
+      "pdf_page": 1600,
+      "reason": "no caption",
+      "caption": "1592 SECTION 2 — ADULT CARDIAC SURGERY"
+    },
+    "sabiston-chest:fig-83.14": {
+      "figure": "83.14",
+      "pdf_page": 1607,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 83.14 Impact of preoperative left ventricular dysfunction on survival under conservative management for mitral regurgitation. (A) All-cause mortality stratified by ejection fraction (EF). (B) Ass"
+    },
+    "sabiston-chest:fig-83.33": {
+      "figure": "83.33",
+      "pdf_page": 1622,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 83.33 Age-dependent hazard of death with a biologic prosthesis, as compared with a mechanical prosthesis, in the aortic valve (A) or mitral valve position (B). The hazard ratio for death among re"
+    },
+    "sabiston-chest:fig-83.34": {
+      "figure": "83.34",
+      "pdf_page": 1623,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 83.34 Functional status after surgical commissurotomy in rela- tion to time since the initial surgery. Note the declining percentage of patients in New York Heart Association class I. In addition"
+    },
+    "sabiston-chest:fig-83.39": {
+      "figure": "83.39",
+      "pdf_page": 1626,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 83.39 Hazard functions for mitral valve reoperation in patients with mitral regurgitation who underwent mitral valve repair or replace- ment. (From Sand ME, Naftel DC, Blackstone EH, et al. A com"
+    },
+    "sabiston-chest:fig-83.40": {
+      "figure": "83.40",
+      "pdf_page": 1627,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 83.40 Actuarial survival after primary valve replacement, first reoperative valve replacement, and second reoperative valve replace- ment. The purple dashed dot line represents survival for an ag"
+    },
+    "sabiston-chest:p1629-u1": {
+      "figure": null,
+      "pdf_page": 1629,
+      "reason": "no caption",
+      "caption": "CHAPTER 83 — Surgical Treatment of Mitral Valve Disease 1621"
+    },
+    "sabiston-chest:fig-83.42": {
+      "figure": "83.42",
+      "pdf_page": 1630,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 83.42 Hazard of reoperation after mitral valve replacement with a mechanical or biologic prosthesis. While both prosthesis types demonstrate early peaking phases, the hazard function for biologic"
+    },
+    "sabiston-chest:p1630-u1": {
+      "figure": null,
+      "pdf_page": 1630,
+      "reason": "no caption",
+      "caption": "1622 SECTION 2 — ADULT CARDIAC SURGERY"
+    },
+    "sabiston-chest:fig-83.43": {
+      "figure": "83.43",
+      "pdf_page": 1631,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 83.43 Actuarial survival after mitral valve repair performed via conventional sternotomy or minithoracotomy in a propensity score- matched cohort. MICS, Minithoracotomy approach; OPEN, median ste"
+    },
+    "sabiston-chest:p1646-u1": {
+      "figure": null,
+      "pdf_page": 1646,
+      "reason": "no caption",
+      "caption": "Mediastinal fibrosis"
+    },
+    "sabiston-chest:p1681-u1": {
+      "figure": null,
+      "pdf_page": 1681,
+      "reason": "no caption",
+      "caption": "infective endocarditis: executive summary. J Thorac Cardiovasc Surg. 2017;153(6):1241–1258.e29. doi:10.1016/j.jtcvs.2016.09.093."
+    },
+    "sabiston-chest:p1698-u1": {
+      "figure": null,
+      "pdf_page": 1698,
+      "reason": "no caption",
+      "caption": "Patients with significant pectus excavatum or other chest wall deformities should also be addressed with a sternotomy- based approach. The issue here becomes exposure of the valve itself. With the ant"
+    },
+    "sabiston-chest:p1710-u1": {
+      "figure": null,
+      "pdf_page": 1710,
+      "reason": "no caption",
+      "caption": "Table 88.1 Commonly Encountered Pacing Modes"
+    },
+    "sabiston-chest:fig-88.7": {
+      "figure": "88.7",
+      "pdf_page": 1711,
+      "reason": "ECG tracing",
+      "caption": "Fig. 88.7 Example of DDD pacing mode on a 12-lead electrocardiogram."
+    },
+    "sabiston-chest:p1714-u1": {
+      "figure": null,
+      "pdf_page": 1714,
+      "reason": "no caption",
+      "caption": "AV, Atrioventricular: LV, left ventricular; RV, right ventricular. Modified from Kusumoto et al. 2019.38 See text for further discussion."
+    },
+    "sabiston-chest:p1714-u2": {
+      "figure": null,
+      "pdf_page": 1714,
+      "reason": "no caption",
+      "caption": "Table 88.3 Select Indications for Implantable Cardioverter-Defibrillator (ICD) Implantation"
+    },
+    "sabiston-chest:fig-89.1": {
+      "figure": "89.1",
+      "pdf_page": 1725,
+      "reason": "ECG tracing",
+      "caption": "Fig. 89.1 Five-catheter electrophysiology study. During electrophysiology (EP) studies and ablation procedures, electrograms (EGMs) are visu- alized in real time to aid the electrophysiologist in mult"
+    },
+    "sabiston-chest:fig-89.6": {
+      "figure": "89.6",
+      "pdf_page": 1730,
+      "reason": "ECG tracing",
+      "caption": "Fig. 89.6 Activation mapping of a focal atrial tachycardia originating from the right superior pulmonary vein. (A) Right anterior oblique (RAO) projection of the left atrium. The right superior pulmon"
+    },
+    "sabiston-chest:fig-89.9": {
+      "figure": "89.9",
+      "pdf_page": 1733,
+      "reason": "ECG tracing",
+      "caption": "Fig. 89.9 Electrocardiogram (ECG) of typical atrial flutter. This 12-lead ECG depicts the appearance of a typical counterclockwise atrial flutter. The flutter waves are found diffusely throughout all "
+    },
+    "sabiston-chest:fig-90.14": {
+      "figure": "90.14",
+      "pdf_page": 1753,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 90.14 Atrial tachyarrhythmia (ATA) recurrence free survival and cumulative incidence function (CIF) curves for competing events (ATA recur- rence and death) following Cox-Maze IV procedure. Patie"
+    },
+    "sabiston-chest:fig-90.16": {
+      "figure": "90.16",
+      "pdf_page": 1754,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 90.16 Freedom from atrial tachyarrhythmias off of antiarrhythmic medications in patients who underwent full posterior left atrial isolation (box lesion) and those who did not. (From Henn MC, Lanc"
+    },
+    "sabiston-chest:p1779-u1": {
+      "figure": null,
+      "pdf_page": 1779,
+      "reason": "no caption",
+      "caption": "CHAPTER 91 — Coronary Artery Bypass Grafting 1773"
+    },
+    "sabiston-chest:p1784-u1": {
+      "figure": null,
+      "pdf_page": 1784,
+      "reason": "no caption",
+      "caption": "1778 SECTION 2 — ADULT CARDIAC SURGERY"
+    },
+    "sabiston-chest:fig-92.1": {
+      "figure": "92.1",
+      "pdf_page": 1799,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 92.1 Annual volume of off-pump coronary artery bypass grafting (CABG) operations reported to the Society of Thoracic Surgeons as a percentage of total CABG cases. (From Bakaeen FD, Shroyer ALW, G"
+    },
+    "sabiston-chest:fig-92.2": {
+      "figure": "92.2",
+      "pdf_page": 1800,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 92.2 The unadjusted cumulative mortality rates among the off-pump (solid blue line) and on-pump (dashed orange line) cohorts as well as 95% confidence intervals (CI) for cumulative mortality (sha"
+    },
+    "sabiston-chest:fig-92.3": {
+      "figure": "92.3",
+      "pdf_page": 1802,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 92.3 Weighted random effects meta-regression analysis regressing the log odds ratio (OR) of all-cause mortality (A), myocardial infarction (MI) (B), and stroke (C) against the control group all-c"
+    },
+    "sabiston-chest:fig-92.4": {
+      "figure": "92.4",
+      "pdf_page": 1803,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 92.4 Long-term mortality in different subgroups based on the length of follow-up. 95% CI, 95% Confidence interval; IRR, incidence rate ratio; ONCABG, on-pump coronary artery bypass surgery; OPCAB"
+    },
+    "sabiston-chest:fig-92.12": {
+      "figure": "92.12",
+      "pdf_page": 1808,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 92.12 Comparison of the 30-day risk of stroke in patients treated with off-pump coronary artery bypass surgery (CABG) versus those treated with on-pump CABG in the overall sensitivity analysis of"
+    },
+    "sabiston-chest:fig-92.13": {
+      "figure": "92.13",
+      "pdf_page": 1809,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 92.13 Odds ratios (OR) with 95% confidence interval for stroke: OR < 1 means the treatment in top left is better. anOPCAB, Anaortic off-pump coronary artery bypass grafting; CABG, on-pump coronar"
+    },
+    "sabiston-chest:fig-93.8": {
+      "figure": "93.8",
+      "pdf_page": 1823,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 93.8 Proposed algorithm for the choice of conduits in coronary artery bypass grafting. CABG, Coronary artery bypass grafting; DSWI, deep sternal wound infection; GEA, gastroepiploic artery; ITA, "
+    },
+    "sabiston-chest:p1834-u1": {
+      "figure": null,
+      "pdf_page": 1834,
+      "reason": "no caption",
+      "caption": "Retrograde Aortic Dissection The overall incidence of this dreaded complication in minimally invasive cardiac surgery remains low. Gillinov et al. described a 0.1% risk in their 1000 robotic mitral va"
+    },
+    "sabiston-chest:p1834-u2": {
+      "figure": null,
+      "pdf_page": 1834,
+      "reason": "no caption",
+      "caption": "The HYBRID (Hybrid Revascularization for Multivessel Coronary Artery Disease) trial evaluated 200 patients ran- domly assigned to undergo conventional CABG vs. a hybrid approach, and revealed similar "
+    },
+    "sabiston-chest:p1858-u1": {
+      "figure": null,
+      "pdf_page": 1858,
+      "reason": "no caption",
+      "caption": "A"
+    },
+    "sabiston-chest:fig-96.14": {
+      "figure": "96.14",
+      "pdf_page": 1861,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 96.14 Actuarial survival rates for two different preoperative left ventricular end-diastolic diameter (LVEDD) cohorts after restric- tive annuloplasty, comparing LVEDD greater than 65 mm and LVED"
+    },
+    "sabiston-chest:p1867-u1": {
+      "figure": null,
+      "pdf_page": 1867,
+      "reason": "no caption",
+      "caption": "The majority of mitral valve replacements have tradition- ally been biologic because of the perceived short life expec- tancy of these patients.159 Reoperation for biologic valve degeneration is unusu"
+    },
+    "sabiston-chest:p1876-u1": {
+      "figure": null,
+      "pdf_page": 1876,
+      "reason": "no caption",
+      "caption": "1870 SECTION 2 — ADULT CARDIAC SURGERY"
+    },
+    "sabiston-chest:p1881-u1": {
+      "figure": null,
+      "pdf_page": 1881,
+      "reason": "no caption",
+      "caption": "Table 97.2 Recent Clinical Experiencea With Surgical Repair of Postinfarction Ventricular Septal Defect"
+    },
+    "sabiston-chest:p1900-u1": {
+      "figure": null,
+      "pdf_page": 1900,
+      "reason": "no caption",
+      "caption": "BOX 99.2 Diagnostic Signs of Constrictive Pericarditis"
+    },
+    "sabiston-chest:p1900-u2": {
+      "figure": null,
+      "pdf_page": 1900,
+      "reason": "no caption",
+      "caption": "PULSUS PARADOXUS Cardiac tamponade is associated with pulsus paradoxus, which is defined as a fall in systolic blood pressure of greater"
+    },
+    "sabiston-chest:fig-99.4": {
+      "figure": "99.4",
+      "pdf_page": 1903,
+      "reason": "ECG tracing",
+      "caption": "Fig. 99.4 Technique of subxiphoid pericardiocentesis with electro- cardiographic monitoring. Note negative QRS deflection, indicating myocardial contact. ECG, Electrocardiogram."
+    },
+    "sabiston-chest:p1903-u1": {
+      "figure": null,
+      "pdf_page": 1903,
+      "reason": "no caption",
+      "caption": "structures"
+    },
+    "sabiston-chest:fig-100.9": {
+      "figure": "100.9",
+      "pdf_page": 1923,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 100.9 Survival following septal myectomy stratified by preoperative atrial fibrillation (Preop AF) and concomitant surgical ablation. After adjustment for multiple comorbidities, long-term surviv"
+    },
+    "sabiston-chest:fig-100.11": {
+      "figure": "100.11",
+      "pdf_page": 1925,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 100.11 Survival of male and female patients with obstructive hypertrophic cardiomyopathy after septal myectomy is similar to that of an age- and gender-matched population during the first decade."
+    },
+    "sabiston-chest:fig-100.12": {
+      "figure": "100.12",
+      "pdf_page": 1926,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 100.12 Implantable cardioverter-defibrillator (ICD) discharge rates among patients with hypertrophic cardiomyopathy who had septal myectomy compared to those who did not undergo operation (nonmye"
+    },
+    "sabiston-chest:fig-100.14": {
+      "figure": "100.14",
+      "pdf_page": 1927,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 100.14 Unadjusted and adjusted survival of patients undergoing early septal reduction therapy (SRT) and medical management after a 6-month landmark period. The unadjusted survival curves stratifi"
+    },
+    "sabiston-chest:fig-101.2": {
+      "figure": "101.2",
+      "pdf_page": 1936,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 101.2 Patient flow chart for acute cardiogenic shock. BTD, Bridge to decision; ECMO, extracorporeal membrane oxygenation; IABP, intra- aortic balloon pump; LVAD, left ventricular assist device; M"
+    },
+    "sabiston-chest:p1937-u1": {
+      "figure": null,
+      "pdf_page": 1937,
+      "reason": "no caption",
+      "caption": "1932 SECTION 2 — ADULT CARDIAC SURGERY"
+    },
+    "sabiston-chest:p1938-u1": {
+      "figure": null,
+      "pdf_page": 1938,
+      "reason": "no caption",
+      "caption": "Table 101.2 Predictors of Right Ventricular Failure"
+    },
+    "sabiston-chest:p1954-u1": {
+      "figure": null,
+      "pdf_page": 1954,
+      "reason": "no caption",
+      "caption": "CHAPTER 102 — Heart Transplantation 1949"
+    },
+    "sabiston-chest:p1954-u2": {
+      "figure": null,
+      "pdf_page": 1954,
+      "reason": "no caption",
+      "caption": "INR, international normalized ratio."
+    },
+    "sabiston-chest:fig-102.5": {
+      "figure": "102.5",
+      "pdf_page": 1955,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 102.5 Indications for orthotopic heart transplantation. (A and B) Algorithm for selecting patients with advanced heart failure for heart transplantation. BP, Blood pressure; CHD, congestive heart"
+    },
+    "sabiston-chest:fig-102.7": {
+      "figure": "102.7",
+      "pdf_page": 1959,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 102.7 Guidelines for an algorithm for the management of potential heart donors. BG, blood glucose; CVP, indicates central venous pres- sure; Hb, hemoglobin; HCT, hematocrit; LVEF, left ventricula"
+    },
+    "sabiston-chest:p1967-u1": {
+      "figure": null,
+      "pdf_page": 1967,
+      "reason": "no caption",
+      "caption": "1962 SECTION 2 — ADULT CARDIAC SURGERY"
+    },
+    "sabiston-chest:p1968-u1": {
+      "figure": null,
+      "pdf_page": 1968,
+      "reason": "no caption",
+      "caption": "Table 102.5 Acute Mediated Rejection, Grade"
+    },
+    "sabiston-chest:p1968-u2": {
+      "figure": null,
+      "pdf_page": 1968,
+      "reason": "no caption",
+      "caption": "Table 102.4 Acute Cellular Rejection, Gradeb"
+    },
+    "sabiston-chest:p1970-u1": {
+      "figure": null,
+      "pdf_page": 1970,
+      "reason": "no caption",
+      "caption": "CHAPTER 102 — Heart Transplantation 1965"
+    },
+    "sabiston-chest:p1981-u1": {
+      "figure": null,
+      "pdf_page": 1981,
+      "reason": "no caption",
+      "caption": "FiO2, Fractional inspired oxygen concentration; PO2, pressure of oxygen."
+    },
+    "sabiston-chest:p1986-u1": {
+      "figure": null,
+      "pdf_page": 1986,
+      "reason": "no caption",
+      "caption": "IV, Intravenously; POD, postoperative day."
+    },
+    "sabiston-chest:p1986-u2": {
+      "figure": null,
+      "pdf_page": 1986,
+      "reason": "no caption",
+      "caption": "IV, Intravenous; PO, orally; POD, postoperative day."
+    },
+    "sabiston-chest:fig-103.7": {
+      "figure": "103.7",
+      "pdf_page": 1989,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 103.7 Freedom from obliterative bronchiolitis (OB) and cardiac allograft vasculopathy (CAV), or accelerated graft coronary disease, after heart-lung transplantation. (Modified from Chambers DC, C"
+    },
+    "sabiston-chest:fig-103.9": {
+      "figure": "103.9",
+      "pdf_page": 1991,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 103.9 Survival following heart-lung transplantation based upon data from the International Society for Heart and Lung Transplantation (ISHLT) Registry for 1992 to June 2017. Conditional survival "
+    },
+    "sabiston-chest:p1997-u1": {
+      "figure": null,
+      "pdf_page": 1997,
+      "reason": "no caption",
+      "caption": "LV, Left ventricular"
+    },
+    "sabiston-chest:p1999-u1": {
+      "figure": null,
+      "pdf_page": 1999,
+      "reason": "no caption",
+      "caption": "Ostium atrioventriculare sinistrum"
+    },
+    "sabiston-chest:p2001-u1": {
+      "figure": null,
+      "pdf_page": 2001,
+      "reason": "no caption",
+      "caption": "NONISCHEMIC CARDIOMYOPATHY"
+    },
+    "sabiston-chest:fig-104.17": {
+      "figure": "104.17",
+      "pdf_page": 2009,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 104.17 Kaplan-Meier survival curve in a large series of patients from the San Donato Hospital in Italy. (A) Survival in the overall population. (B) Survival by ejection fraction (EF) ≤35%. (C) Su"
+    },
+    "sabiston-chest:fig-104.22": {
+      "figure": "104.22",
+      "pdf_page": 2011,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 104.22 Inducible ventricular tachycardia (VT) at electrophysi- ologic study before and after surgical ventricular restoration in a large population treated at the Cardiothoracic Centre of Monaco."
+    },
+    "sabiston-chest:fig-104.24": {
+      "figure": "104.24",
+      "pdf_page": 2014,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 104.24 Kaplan-Meier curve for all-cause mortality per gender with two-sided 95% confidence interval (A); estimated cumulative incidence curves with two-sided 95% confidence interval per gender: a"
+    },
+    "sabiston-chest:p2022-u1": {
+      "figure": null,
+      "pdf_page": 2022,
+      "reason": "no caption",
+      "caption": "CHAPTER 105 — Regenerative Cell-Based Therapy for the Treatment of Cardiac Disease 2017"
+    },
+    "sabiston-chest:p2024-u1": {
+      "figure": null,
+      "pdf_page": 2024,
+      "reason": "no caption",
+      "caption": "CHAPTER 105 — Regenerative Cell-Based Therapy for the Treatment of Cardiac Disease 2019"
+    },
+    "sabiston-chest:p2045-u1": {
+      "figure": null,
+      "pdf_page": 2045,
+      "reason": "no caption",
+      "caption": "2040 SECTION 2 — ADULT CARDIAC SURGERY"
+    },
+    "sabiston-chest:p2048-u1": {
+      "figure": null,
+      "pdf_page": 2048,
+      "reason": "no caption",
+      "caption": "Doerge et al. 1996 36 14/36 (39%) 8/14 (57%) 9/36 (25%)"
+    },
+    "sabiston-chest:fig-106.3": {
+      "figure": "106.3",
+      "pdf_page": 2052,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 106.3 Algorithm for treatment for patients with confirmed chronic thromboembolic pulmonary hypertension (CTEPH). BPA, Balloon pul- monary angioplasty."
+    },
+    "sabiston-chest:p2055-u1": {
+      "figure": null,
+      "pdf_page": 2055,
+      "reason": "no caption",
+      "caption": "2050 SECTION 2 — ADULT CARDIAC SURGERY"
+    },
+    "sabiston-chest:p2055-u2": {
+      "figure": null,
+      "pdf_page": 2055,
+      "reason": "no caption",
+      "caption": "numbers are postoperative values obtained just prior to removal of the Swan-Ganz catheter."
+    },
+    "sabiston-chest:p2055-u3": {
+      "figure": null,
+      "pdf_page": 2055,
+      "reason": "no caption",
+      "caption": "numbers are postoperative values obtained just prior to removal of the Swan-Ganz catheter."
+    },
+    "sabiston-chest:p2056-u1": {
+      "figure": null,
+      "pdf_page": 2056,
+      "reason": "no caption",
+      "caption": "Table 106.5 Pulmonary Endarterectomy Series of More Than 50 patients: 2012–2021"
+    },
+    "sabiston-chest:p2066-u1": {
+      "figure": null,
+      "pdf_page": 2066,
+      "reason": "no caption",
+      "caption": "cells, have been shown to be effective. Unfortunately, the application of viral-mediated gene therapy paradigms to neoplasms of the heart and the great vessels has the same problems of targeting, tran"
+    },
+    "sabiston-chest:p2068-u1": {
+      "figure": null,
+      "pdf_page": 2068,
+      "reason": "no caption",
+      "caption": "39 (50.2)"
+    },
+    "sabiston-chest:fig-107.4": {
+      "figure": "107.4",
+      "pdf_page": 2069,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 107.4 Imaging algorithm for identification of cardiac neoplasms Chemo, Chemotherapy; PA, pulmonary artery. (Adapted from Kassi M, Polsani V, Schutt RC. Differentiating benign from malignant cardi"
+    },
+    "sabiston-chest:p2076-u1": {
+      "figure": null,
+      "pdf_page": 2076,
+      "reason": "no caption",
+      "caption": "CHAPTER 107 — Neoplasms of the Heart and Great Vessels 2071"
+    },
+    "sabiston-chest:fig-108.5": {
+      "figure": "108.5",
+      "pdf_page": 2086,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 108.5 Development of the neural crest, anterior heart field, and outflow tract. (A) The cardiac neural crest migrates into pharyngeal arches 3, 4, and 6, where it plays a crucial role in the patt"
+    },
+    "sabiston-chest:p2088-u1": {
+      "figure": null,
+      "pdf_page": 2088,
+      "reason": "no caption",
+      "caption": "(Continued)"
+    },
+    "sabiston-chest:p2111-u1": {
+      "figure": null,
+      "pdf_page": 2111,
+      "reason": "no caption",
+      "caption": "Fig. 110.4—cont’d (C) Apical four-chamber sweep. The transducer is positioned over the apex and angled to obtain a cross-sectional view of the atria and ventricles as shown in level 2. The transducer "
+    },
+    "sabiston-chest:p2112-u1": {
+      "figure": null,
+      "pdf_page": 2112,
+      "reason": "no caption",
+      "caption": "2108 SECTION 3 — CONGENITAL HEART SURGERY"
+    },
+    "sabiston-chest:p2112-u2": {
+      "figure": null,
+      "pdf_page": 2112,
+      "reason": "no caption",
+      "caption": "Fig. 110.4—cont’d (E) Parasternal short-axis sweep. From the parasternal long-axis view, the transducer is rotated clockwise ~90 degrees. The sweep progresses from a plane that shows right and left at"
+    },
+    "sabiston-chest:p2113-u1": {
+      "figure": null,
+      "pdf_page": 2113,
+      "reason": "no caption",
+      "caption": "CHAPTER 110 — ECHOCARDIOGRAPHY, MAGNETIC RESONANCE IMAGING, AND COMPUTED TOMOGRAPHY 2109"
+    },
+    "sabiston-chest:p2113-u2": {
+      "figure": null,
+      "pdf_page": 2113,
+      "reason": "no caption",
+      "caption": "Fig. 110.4—cont’d (G) Suprasternal notch view in the transverse plane. The left innominate vein (Innom. V) is seen draining into the superior vena cava (SVC). The distal ascending aorta (Ao) is seen s"
+    },
+    "sabiston-chest:p2115-u1": {
+      "figure": null,
+      "pdf_page": 2115,
+      "reason": "no caption",
+      "caption": "Fig. 110.5—cont’d (B) Level 2 is parallel to the transthoracic parasternal short-axis view. In level 2a, the atrial septum is imaged by a slight rightward tilt of the transducer. In level 2B, the aort"
+    },
+    "sabiston-chest:fig-110.8": {
+      "figure": "110.8",
+      "pdf_page": 2119,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 110.8 Rationale for indexing linear measurements to the square root of body surface area. (A) Plot of aortic valve annulus diameter against body surface area (BSA) showing a nonlinear curve. (B) "
+    },
+    "sabiston-chest:p2122-u1": {
+      "figure": null,
+      "pdf_page": 2122,
+      "reason": "no caption",
+      "caption": "Table 110.1 Summary of Magnetic Resonance Imaging Techniques"
+    },
+    "sabiston-chest:fig-110.11": {
+      "figure": "110.11",
+      "pdf_page": 2123,
+      "reason": "ECG tracing",
+      "caption": "Fig. 110.11 ECG-triggered, breath-hold, proton density-weighted, fast spin echo with double inversion recovery images showing severe coarctation of the descending aorta at the level of the diaphragm i"
+    },
+    "sabiston-chest:fig-110.16": {
+      "figure": "110.16",
+      "pdf_page": 2126,
+      "reason": "ECG tracing",
+      "caption": "Fig. 110.16 ECG-synchronized three-dimensional phase contrast cardiovascular magnetic resonance (CMR) with 3D velocity encod- ing, permitting creation of a physiologically accurate representation of i"
+    },
+    "sabiston-chest:fig-110.19": {
+      "figure": "110.19",
+      "pdf_page": 2128,
+      "reason": "ECG tracing",
+      "caption": "Fig. 110.19 Assessment of myocardial viability in multiple planes in a patient with aortic valve disease after aortic valve reconstruction. Non-viable myocardium produced bright signal (red arrows) on"
+    },
+    "sabiston-chest:p2144-u1": {
+      "figure": null,
+      "pdf_page": 2144,
+      "reason": "no caption",
+      "caption": "2140 SECTION 3 — CONGENITAL HEART SURGERY"
+    },
+    "sabiston-chest:p2144-u2": {
+      "figure": null,
+      "pdf_page": 2144,
+      "reason": "no caption",
+      "caption": "Fig. 111.8, cont’d."
+    },
+    "sabiston-chest:p2146-u1": {
+      "figure": null,
+      "pdf_page": 2146,
+      "reason": "no caption",
+      "caption": "Fig. 111.9, cont’d."
+    },
+    "sabiston-chest:p2150-u1": {
+      "figure": null,
+      "pdf_page": 2150,
+      "reason": "no caption",
+      "caption": "Fig. 111.12, cont’d."
+    },
+    "sabiston-chest:p2152-u1": {
+      "figure": null,
+      "pdf_page": 2152,
+      "reason": "no caption",
+      "caption": "Fig. 111.13, cont’d."
+    },
+    "sabiston-chest:p2154-u1": {
+      "figure": null,
+      "pdf_page": 2154,
+      "reason": "no caption",
+      "caption": "D E"
+    },
+    "sabiston-chest:p2154-u2": {
+      "figure": null,
+      "pdf_page": 2154,
+      "reason": "no caption",
+      "caption": "Fig. 111.14, cont’d."
+    },
+    "sabiston-chest:p2154-u3": {
+      "figure": null,
+      "pdf_page": 2154,
+      "reason": "no caption",
+      "caption": "Fig. 111.14, cont’d."
+    },
+    "sabiston-chest:p2158-u1": {
+      "figure": null,
+      "pdf_page": 2158,
+      "reason": "no caption",
+      "caption": "2154 SECTION 3 — CONGENITAL HEART SURGERY"
+    },
+    "sabiston-chest:p2195-u1": {
+      "figure": null,
+      "pdf_page": 2195,
+      "reason": "no caption",
+      "caption": "CHAPTER 113 — SURGICAL APPROACHES AND CARDIOPULMONARY BYPASS FOR PEDIATRIC CARDIAC SURGERY 2191"
+    },
+    "sabiston-chest:p2195-u2": {
+      "figure": null,
+      "pdf_page": 2195,
+      "reason": "no caption",
+      "caption": "1/2\" 38.6 >4400 NA >3750 >5500"
+    },
+    "sabiston-chest:p2197-u1": {
+      "figure": null,
+      "pdf_page": 2197,
+      "reason": "no caption",
+      "caption": "CHAPTER 113 — SURGICAL APPROACHES AND CARDIOPULMONARY BYPASS FOR PEDIATRIC CARDIAC SURGERY 2193"
+    },
+    "sabiston-chest:p2197-u2": {
+      "figure": null,
+      "pdf_page": 2197,
+      "reason": "no caption",
+      "caption": "16 Medtronic DLP angled metal 1.9"
+    },
+    "sabiston-chest:p2197-u3": {
+      "figure": null,
+      "pdf_page": 2197,
+      "reason": "no caption",
+      "caption": "plastic"
+    },
+    "sabiston-chest:p2198-u1": {
+      "figure": null,
+      "pdf_page": 2198,
+      "reason": "no caption",
+      "caption": "14 LivaNova Curved Tip 2.8"
+    },
+    "sabiston-chest:p2198-u2": {
+      "figure": null,
+      "pdf_page": 2198,
+      "reason": "no caption",
+      "caption": "Medtronic One-Piece 3.8"
+    },
+    "sabiston-chest:p2198-u3": {
+      "figure": null,
+      "pdf_page": 2198,
+      "reason": "no caption",
+      "caption": "2194 SECTION 3 — CONGENITAL HEART SURGERY"
+    },
+    "sabiston-chest:p2198-u4": {
+      "figure": null,
+      "pdf_page": 2198,
+      "reason": "no caption",
+      "caption": "29 Biomedicus (6.5)"
+    },
+    "sabiston-chest:p2200-u1": {
+      "figure": null,
+      "pdf_page": 2200,
+      "reason": "no caption",
+      "caption": "Table 113.10 System for Determining Selection of Components"
+    },
+    "sabiston-chest:p2225-u1": {
+      "figure": null,
+      "pdf_page": 2225,
+      "reason": "no caption",
+      "caption": "CHAPTER 114 — Mechanical Circulatory Support in Children 2221"
+    },
+    "sabiston-chest:p2225-u2": {
+      "figure": null,
+      "pdf_page": 2225,
+      "reason": "no caption",
+      "caption": "PREOPERATIVE STABILIZATION ECMO can be beneficial for critically ill patients awaiting cardiac surgery, enabling preoperative stabilization and optimization or prevention of end-organ dysfunction befo"
+    },
+    "sabiston-chest:p2227-u1": {
+      "figure": null,
+      "pdf_page": 2227,
+      "reason": "no caption",
+      "caption": "CHAPTER 114 — Mechanical Circulatory Support in Children 2223"
+    },
+    "sabiston-chest:p2227-u2": {
+      "figure": null,
+      "pdf_page": 2227,
+      "reason": "no caption",
+      "caption": "Table 114.5 ECMO Circuit Guidelines: Boston Children’s Hospital"
+    },
+    "sabiston-chest:p2230-u1": {
+      "figure": null,
+      "pdf_page": 2230,
+      "reason": "no caption",
+      "caption": "Children with complex structural cardiac defects may have associated abnormalities with systemic venous dam- age (e.g., heterotaxy syndrome), or they may have under- gone previous cardiac catheterizat"
+    },
+    "sabiston-chest:p2231-u1": {
+      "figure": null,
+      "pdf_page": 2231,
+      "reason": "no caption",
+      "caption": "CHAPTER 114 — Mechanical Circulatory Support in Children 2227"
+    },
+    "sabiston-chest:p2242-u1": {
+      "figure": null,
+      "pdf_page": 2242,
+      "reason": "no caption",
+      "caption": "The end-diastolic volume increases in patients with an increased Qp/Qs ratio, but the time course over which irreversible ventricular dysfunction develops is variable. Generally, if surgical intervent"
+    },
+    "sabiston-chest:p2242-u2": {
+      "figure": null,
+      "pdf_page": 2242,
+      "reason": "no caption",
+      "caption": "Severe outflow obstruction in the newborn may be associ- ated with ventricular hypertrophy and vessel hypoplasia distal to the level of obstruction. In addition, the increased pressure load can cause "
+    },
+    "sabiston-chest:p2243-u1": {
+      "figure": null,
+      "pdf_page": 2243,
+      "reason": "no caption",
+      "caption": "After repairing defects with large L-R shunts, pulmonary artery pressures may remain elevated immediately after bypass, as the pulmonary arteries initially remain reactive to factors that increase PVR"
+    },
+    "sabiston-chest:p2247-u1": {
+      "figure": null,
+      "pdf_page": 2247,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "sabiston-chest:p2250-u1": {
+      "figure": null,
+      "pdf_page": 2250,
+      "reason": "no caption",
+      "caption": "Risk factors for developing pediatric delirium include young age (<2 years), baseline developmental delay, use of benzodiazepines, inadequate pain control, mechanical ven- tilation, and higher severit"
+    },
+    "sabiston-chest:p2253-u1": {
+      "figure": null,
+      "pdf_page": 2253,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "sabiston-chest:p2254-u1": {
+      "figure": null,
+      "pdf_page": 2254,
+      "reason": "no caption",
+      "caption": "Patients usually benefit from early tracheal extubation after creating a cavopulmonary connection, such as a bidi- rectional Glenn shunt or a modified Fontan procedure. Pulmonary blood flow is enhance"
+    },
+    "sabiston-chest:p2255-u1": {
+      "figure": null,
+      "pdf_page": 2255,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "sabiston-chest:fig-120.1": {
+      "figure": "120.1",
+      "pdf_page": 2329,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 120.1 Lung buds arise from the primitive foregut with sys- temic venous drainage during early embryologic development. At later stages, an outpouching from the common atrium extends and bifurcate"
+    },
+    "sabiston-chest:fig-120.5": {
+      "figure": "120.5",
+      "pdf_page": 2334,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 120.5 Sites of obstruction commonly associated with tradi- tional baffle repair of scimitar syndrome. Diagram depicts traditional baffle repair of scimitar syndrome. The stars depict sites of pot"
+    },
+    "sabiston-chest:fig-121.12": {
+      "figure": "121.12",
+      "pdf_page": 2363,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 121.12 Proposed algorithm for management of unbalanced complete atrioventricular canal (UCAVC) defects . AVV, Atrioventricular valve; AVVI, atrioventricular valve index; CAVVA, common atrioventri"
+    },
+    "sabiston-chest:p2363-u1": {
+      "figure": null,
+      "pdf_page": 2363,
+      "reason": "no caption",
+      "caption": "CHAPTER 121 — Atrioventricular Canal Defects 2359"
+    },
+    "sabiston-chest:p2379-u1": {
+      "figure": null,
+      "pdf_page": 2379,
+      "reason": "no caption",
+      "caption": "CHAPTER 122 — Ventricular Septal Defect and Double-Outlet Right Ventricle 2375"
+    },
+    "sabiston-chest:p2429-u1": {
+      "figure": null,
+      "pdf_page": 2429,
+      "reason": "no caption",
+      "caption": "CHAPTER 125 — PULMONARY ATRESIA WITH VENTRICULAR SEPTAL DEFECT 2425"
+    },
+    "sabiston-chest:fig-127.5": {
+      "figure": "127.5",
+      "pdf_page": 2458,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 127.5 A simplified decision-making algorithm based on aortic valve diameter for the management of interrupted aortic arch with left ven- tricular outflow tract (LVOT) hypoplasia. LVOTO, Left vent"
+    },
+    "sabiston-chest:fig-128.12": {
+      "figure": "128.12",
+      "pdf_page": 2481,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 128.12 (A) Survival rate comparison of discrete and diffuse ste- nosis, in years. (B) Freedom from reoperation of discrete and diffuse stenosis, in percent."
+    },
+    "sabiston-chest:fig-128.16": {
+      "figure": "128.16",
+      "pdf_page": 2488,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 128.16 Freedom from late events in mechanical aortic valve replacements."
+    },
+    "sabiston-chest:fig-130.2": {
+      "figure": "130.2",
+      "pdf_page": 2518,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 130.2 The normal left ventricular (LV) wall thickness in transpo- sition of the great arteries (TGA) after birth. The solid line shows the decreased development of LV mass in TGA that results fro"
+    },
+    "sabiston-chest:p2525-u1": {
+      "figure": null,
+      "pdf_page": 2525,
+      "reason": "no caption",
+      "caption": "Aorta Aorta"
+    },
+    "sabiston-chest:fig-130.6": {
+      "figure": "130.6",
+      "pdf_page": 2527,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 130.6 (A) Estimated survival among 929 hospital survivors af- ter correction, stratified by type of operation: Senning versus Mus- tard versus arterial switch. (B) Estimated freedom from reoperat"
+    },
+    "sabiston-chest:fig-131.4": {
+      "figure": "131.4",
+      "pdf_page": 2545,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 131.4 Algorithm for management of congenitally corrected transposition. The yellow diamonds represent decision points in the management pathway where a detailed hemodynamic"
+    },
+    "sabiston-chest:p2558-u1": {
+      "figure": null,
+      "pdf_page": 2558,
+      "reason": "no caption",
+      "caption": "2554 SECTION 3 — CONGENITAL HEART SURGERY"
+    },
+    "sabiston-chest:fig-133.5": {
+      "figure": "133.5",
+      "pdf_page": 2581,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 133.5 Data from the Congenital Heart Surgeons’ Society study comparing outcome of the Norwood procedure with a Blalock-Taussig shunt (NW-BT), right ventricle to pulmonary artery shunt (NW-RVPA), "
+    },
+    "sabiston-chest:p2582-u1": {
+      "figure": null,
+      "pdf_page": 2582,
+      "reason": "no caption",
+      "caption": "It is common to have an elevated SVR postoperatively and this can result in an increased Qp/Qs with reduced"
+    },
+    "sabiston-chest:fig-133.6": {
+      "figure": "133.6",
+      "pdf_page": 2583,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 133.6 Bivariate plot of mean arterial pressure versus somatic regional oxygen saturation (rSO2R) dividing regions of high cardiac output (CO), high systemic vascular resistance (SVR), low SVR, an"
+    },
+    "sabiston-chest:p2618-u1": {
+      "figure": null,
+      "pdf_page": 2618,
+      "reason": "no caption",
+      "caption": "Several classifications have been proposed for EM. In gen- eral, classification systems of EM are difficult, given the tre- mendous anatomic variation:"
+    },
+    "sabiston-chest:fig-135.5": {
+      "figure": "135.5",
+      "pdf_page": 2620,
+      "reason": "ECG tracing",
+      "caption": "Fig. 135.5 Electrocardiogram of a patient with severe Ebstein mal- formation showing the typical changes, with prolongation of the PR interval (226 ms), right bundle-branch block, and somewhat bizarre"
+    },
+    "sabiston-chest:fig-135.6": {
+      "figure": "135.6",
+      "pdf_page": 2620,
+      "reason": "ECG tracing",
+      "caption": "Fig. 135.6 Electrocardiogram of a patient with severe Ebstein mal- formation, showing sinus rhythm with preexcitation (Wolff-Parkinson- White syndrome). A delta wave is noted in the ascending limb of "
+    },
+    "sabiston-chest:p2642-u1": {
+      "figure": null,
+      "pdf_page": 2642,
+      "reason": "no caption",
+      "caption": "ASD is one of the most common congenital heart defects and includes a few distinct subtypes—secundum ASD, pri- mum ASD, sinus venosus defect (Fig. 136.2), and coronary sinus defect—each with its own s"
+    },
+    "sabiston-chest:fig-136.5": {
+      "figure": "136.5",
+      "pdf_page": 2647,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 136.5 Long-term survival curve after correction of tetralogy of Fallot. (Adapted from Nollert G, Fischlein T, Bouterwek S, et al. Long- term survival in patients with repair of tetralogy of Fallo"
+    },
+    "sabiston-chest:p2652-u1": {
+      "figure": null,
+      "pdf_page": 2652,
+      "reason": "no caption",
+      "caption": "2648 SECTION 3 — CONGENITAL HEART SURGERY"
+    },
+    "sabiston-chest:p2657-u1": {
+      "figure": null,
+      "pdf_page": 2657,
+      "reason": "no caption",
+      "caption": "CHAPTER 137 — Quality Improvement: Surgical Performance 2653"
+    },
+    "sabiston-chest:p2674-u1": {
+      "figure": null,
+      "pdf_page": 2674,
+      "reason": "no caption",
+      "caption": "2670 SECTION 3 — CONGENITAL HEART SURGERY"
+    },
+    "sabiston-chest:fig-137.7": {
+      "figure": "137.7",
+      "pdf_page": 2677,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 137.7 Kaplan-Meier estimate of freedom from reintervention based on technical performance score. There was a statistically sig- nificant difference between the class 1 (no or trivial residua) ver"
+    },
+    "sabiston-chest:fig-137.8": {
+      "figure": "137.8",
+      "pdf_page": 2677,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 137.8 Kaplan-Meier survival analysis. Post-discharge reinter- ventions based on technical performance score (TPS) at discharge from index complete atrioventricular septal defect repair. Class 1 i"
+    },
+    "sabiston-chest:fig-137.9": {
+      "figure": "137.9",
+      "pdf_page": 2677,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 137.9 Freedom from post-discharge reintervention based on technical performance score (TPS) for patients who had undergone repair of partial or transitional atrioventricular septal defects. Class"
+    },
+    "sabiston-chest:fig-137.10": {
+      "figure": "137.10",
+      "pdf_page": 2678,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 137.10 (A) Freedom from reintervention on the mitral valve based on technical performance score (TPS) at index mitral surgery. (B) Transplant-free survival based on TPS at index mitral surgery. C"
+    },
+    "sabiston-chest:fig-137.11": {
+      "figure": "137.11",
+      "pdf_page": 2678,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 137.11 Freedom from post-discharge reintervention based on technical performance score (TPS) for patients who had undergone arterial switch operation with or without ventricular septal defect clo"
+    },
+    "sabiston-chest:fig-137.12": {
+      "figure": "137.12",
+      "pdf_page": 2678,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 137.12 Transplant-free survival based on technical perfor- mance score (TPS) for patients who had undergone Norwood proce- dure for single ventricle anatomy. Class 3 TPS had significantly higher "
+    }
+  },
+  "excluded_count": 397,
+  "audit_missing": [
+    "39.1",
+    "39.2",
+    "39.5",
+    "39.11",
+    "39.12",
+    "39.13",
+    "39.14",
+    "39.15",
+    "39.22",
+    "78.17",
+    "80.9"
+  ]
+}

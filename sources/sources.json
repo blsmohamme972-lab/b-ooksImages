@@ -64,7 +64,11 @@
           "id": "1SikWtnrOewK-DBH9GKnBoXLXHCakdquM",
           "size": 28817086
         }
-      ]
+      ],
+      "include_chapters": [
+        "— (14|15|16|17|18|19|39|40|41|66|67|68|69|70|71|72|73|74|75|76|78|79|87|94) "
+      ],
+      "scope_note": "Cardiology textbook: only imaging, aorta/peripheral vascular, valves, pericardium, transplant/MCS, adult congenital, tumors, PE/DVT chapters are in scope."
     },
     {
       "slug": "rutherford-vascular",
