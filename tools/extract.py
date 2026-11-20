@@ -16,6 +16,8 @@ How a figure is found (nothing is skipped silently):
   * a caption with no visual nearby -> the whole page is saved, status needs_review;
   * visuals on a page with no caption -> saved as "uncaptioned", status needs_review.
 Existing catalog entries (and anything in progress "dropped") are never overwritten.
+Out-of-scope figures (tools/scope.py: charts, tables, ECGs, excluded chapters) are not
+saved but are logged in progress "excluded" with the reason.
 """
 import argparse
 import datetime as dt
@@ -24,6 +26,7 @@ import sys
 
 import pymupdf
 
+from scope import caption_exclusion, chapter_exclusion
 from common import (IMAGES_DIR, ROOT, get_book, load_sources, norm_label, read_catalog,
                     read_progress, write_catalog, write_progress)
 
@@ -42,16 +45,22 @@ def clean(t):
 
 
 def chapter_map(doc):
-    toc = doc.get_toc(simple=True)
-    starts = sorted((p, t) for lvl, t, p in toc if lvl <= 2 and p > 0)
+    """page -> "Chapter title" or "Chapter title — Section title" (from the PDF bookmarks)."""
+    toc = [(lvl, clean(t), p) for lvl, t, p in doc.get_toc(simple=True) if lvl <= 2 and p > 0]
+    marks = sorted(toc, key=lambda x: (x[2], x[0]))
+
     def lookup(pno):
-        title = None
-        for p, t in starts:
-            if p <= pno:
-                title = t
-            else:
+        top = sub = None
+        for lvl, t, p in marks:
+            if p > pno:
                 break
-        return clean(title) if title else None
+            if lvl == 1:
+                top, sub = t, None
+            else:
+                sub = t
+        if top and sub:
+            return f"{top} — {sub}"
+        return top or sub
     return lookup
 
 
@@ -122,6 +131,10 @@ def captions_on(page):
             continue
         m = CAPTION_RE.match(text)
         if m:
+            rest = text[m.end():].lstrip(" .:–—-\n")
+            # "Figure 3.16 outlines the evolution..." is a body sentence, not a legend
+            if rest[:1].islower() and not re.match(r"\s*(FIGURE|FIG|PLATE)", text):
+                continue
             caps.append({"label": norm_label(m.group(1)), "text": clean(text),
                          "rect": pymupdf.Rect(x0, y0, x1, y1)})
     return caps
@@ -194,16 +207,25 @@ def main():
                 "drive_folder_id": folder, "drive_files": [p["name"] for p in book["parts"]],
                 "drive_file_ids": [p["id"] for p in book["parts"]]}
 
+    excluded = prog.setdefault("excluded", {})
+    force = set(prog.get("force_include", []))
+
     def add(eid, label, caption, rect, pno, status, reason, kind):
         nonlocal added
         if eid in entries or eid in dropped:
             return
+        if label not in force and eid not in force:
+            why = chapter_exclusion(book, chapter(pno)) or caption_exclusion(caption)
+            if why:   # out of scope: logged, not saved
+                excluded[eid] = {"figure": label, "pdf_page": pno, "reason": why,
+                                 "caption": (caption or "")[:200]}
+                return
         fname = eid.split(":", 1)[1] + ".jpg"
         rel = f"images/{a.slug}/{fname}"
         page = doc[pno - 1]
         w, h = render(page, rect, ROOT / rel)
         e = {"id": eid, "file": rel, "kind": kind, "figure": label, "caption": caption,
-             "caption_ar": "", "tags": [], "chapter": chapter(pno),
+             "tags": [], "chapter": chapter(pno),
              "source": dict(src_base, pdf_page=pno, printed_page=page.get_label() or None,
                             citation=f"{book['title']}{', ' + book['edition'] + ' ed.' if book.get('edition') else ''}"
                                      f"{', Figure ' + label if label else ''}, PDF page {pno}"),
@@ -288,7 +310,7 @@ def main():
                       "no image found near caption (figure may be on previous/next page): whole page saved"
                 add(eid, label, c["text"], doc[pno - 1].rect, pno, "needs_review", why, "figure")
         for j, g in enumerate(info["loose"], 1):
-            add(f"{a.slug}:p{pno:04d}-u{j}", None, nearby_text(doc[pno - 1], g), g, pno,
+            add(f"{a.slug}:p{pno:04d}-u{j}", None, nearby_text(doc[pno - 1], g) or f"Uncaptioned image, PDF page {pno}", g, pno,
                 "needs_review", "no caption found for this image: write a caption, or drop if decorative",
                 "uncaptioned")
 
@@ -315,6 +337,7 @@ def main():
         "status": "extracted" if end >= n else "in_progress",
         "images_cataloged": len(allv),
         "needs_review": sum(1 for e in allv if e["status"] == "needs_review"),
+        "excluded_count": len(excluded),
         "figures_expected": len({e["figure"] for e in allv if e["figure"]}),
     })
     prog.setdefault("sessions", []).append({

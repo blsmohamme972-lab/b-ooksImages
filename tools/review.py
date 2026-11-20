@@ -2,7 +2,7 @@
 """Review / enrich catalog entries.
 
   python3 tools/review.py list <slug> [--status needs_review] [--limit N]
-  python3 tools/review.py set <id> [--caption TEXT] [--caption-ar TEXT] [--tags a,b,c]
+  python3 tools/review.py set <id> [--caption TEXT] [--tags a,b,c]
                                    [--figure 3.1] [--ok]
   python3 tools/review.py crop <id> <x0> <y0> <x1> <y1> [--page N] [--pdf PATH]
         re-render the image from its PDF page; box is in fractions 0..1 of the page
@@ -11,6 +11,12 @@
   python3 tools/review.py drop <id> --reason TEXT
         delete a decorative/duplicate image; recorded in progress "dropped" so it
         is never re-added. Every drop needs a reason (nothing disappears silently).
+
+  python3 tools/review.py excluded <slug>
+        list figures skipped as out of scope (charts, tables, ECGs, chapters), with reasons
+  python3 tools/review.py include <slug> <figure-label-or-id>
+        undo a wrong exclusion: adds it to "force_include"; then re-run
+        tools/extract.py <slug> --start P --end P on its page (P is shown by `excluded`)
 
 --ok marks the entry status "reviewed".
 """
@@ -37,10 +43,12 @@ def main():
     l = sub.add_parser("list"); l.add_argument("slug"); l.add_argument("--status", default="needs_review")
     l.add_argument("--limit", type=int, default=50)
     s = sub.add_parser("set"); s.add_argument("id"); s.add_argument("--caption")
-    s.add_argument("--caption-ar"); s.add_argument("--tags"); s.add_argument("--figure")
+    s.add_argument("--tags"); s.add_argument("--figure")
     s.add_argument("--ok", action="store_true")
     c = sub.add_parser("crop"); c.add_argument("id"); c.add_argument("box", nargs=4, type=float)
     c.add_argument("--pdf"); c.add_argument("--page", type=int, help="take the crop from this PDF page instead")
+    x = sub.add_parser("excluded"); x.add_argument("slug")
+    i = sub.add_parser("include"); i.add_argument("slug"); i.add_argument("label")
     d = sub.add_parser("drop"); d.add_argument("id"); d.add_argument("--reason", required=True)
     a = ap.parse_args()
 
@@ -54,10 +62,29 @@ def main():
                 print(f"    why: {e['review_reason']}")
         return
 
+    if a.cmd == "excluded":
+        ex = read_progress(a.slug).get("excluded", {})
+        print(f"{len(ex)} excluded")
+        for eid, v in ex.items():
+            print(f"- {eid}  p{v['pdf_page']}  [{v['reason']}]  {v['caption'][:150]}")
+        return
+    if a.cmd == "include":
+        prog = read_progress(a.slug)
+        ex = prog.get("excluded", {})
+        hits = [k for k, v in ex.items() if k == a.label or v.get("figure") == a.label]
+        if not hits:
+            raise SystemExit(f"{a.label} is not in the excluded list of {a.slug}")
+        prog.setdefault("force_include", []).append(a.label)
+        for k in hits:
+            p = ex.pop(k)["pdf_page"]
+            print(f"now run: python3 tools/extract.py {a.slug} --start {p} --end {p}")
+        prog["excluded_count"] = len(ex)
+        write_progress(a.slug, prog)
+        return
+
     slug, entries, e = find(a.id)
     if a.cmd == "set":
         if a.caption is not None: e["caption"] = a.caption
-        if a.caption_ar is not None: e["caption_ar"] = a.caption_ar
         if a.tags is not None: e["tags"] = [t.strip() for t in a.tags.split(",") if t.strip()]
         if a.figure is not None: e["figure"] = a.figure
         if a.ok:

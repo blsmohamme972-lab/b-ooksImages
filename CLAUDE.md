@@ -12,7 +12,7 @@ Two kinds of jobs come here. Identify which one you were given.
 ## Job A — "find me an image" (using the library)
 
 ```bash
-python3 tools/search.py coarctation CT            # words in caption / tags / chapter / Arabic caption
+python3 tools/search.py coarctation CT            # words in caption / tags / chapter
 python3 tools/search.py "mitral valve" --book khonsari-safeguards
 python3 tools/search.py 54.23                     # by figure number
 python3 tools/search.py aortic valve --json       # full records
@@ -56,6 +56,24 @@ cached in `~/.cache/b-ooks-sources/` and must never be committed. If the direct 
 fails, use the Google Drive MCP `download_file_content` tool for each part instead and join
 them in name order (`cat a b c > book.pdf`), then pass `--pdf` to the tools below.
 
+### 2b. Set the book's scope (first session on a book only)
+
+```bash
+python3 tools/toc.py <slug> --level 1
+```
+
+Scope of the library: **cardiac, thoracic and vascular surgery, and the imaging
+(CT, MRI, echo, angiography, X-ray) of those fields.** Exclude statistical tables and
+charts and unimportant/decorative images. For broad books (Netter, Braunwald, Feigenbaum)
+put regexes for out-of-scope chapters in `"exclude_chapters"` (or in-scope ones in
+`"include_chapters"`) for that book in `sources/sources.json`. Caption rules in
+`tools/scope.py` also skip tables, charts/algorithms and ECG tracings. Everything skipped
+is logged in `progress/<slug>.json` `"excluded"` with its reason.
+
+Books in scope: Doty, Khonsari, Cardiac Surgery in the Adult, Mavroudis, Sabiston & Spencer,
+Shields, Pearson, Rutherford, Haimovici, Netter, Braunwald, Feigenbaum. (Kirklin is in Drive;
+the user has not yet confirmed whether to include it — ask before starting it.)
+
 ### 3. Extract
 
 ```bash
@@ -93,8 +111,12 @@ Open each flagged image with the Read tool, then one of:
 - drop a decorative/duplicate one: `python3 tools/review.py drop <id> --reason "chapter banner"`
 
 Optional enrichment that makes search better (do it when time allows, a batch at a time):
-`python3 tools/review.py set <id> --caption-ar "..." --tags "echo,mitral regurgitation"`.
-Never invent content: captions come from the book; Arabic captions translate the book caption.
+`python3 tools/review.py set <id> --tags "echo,mitral regurgitation"`.
+Never invent content: captions come from the book. The repo is English only.
+
+Also check scope (see "Scope" below): `python3 tools/review.py excluded <slug>` lists what
+was skipped; undo a wrong exclusion with `review.py include`. Drop kept images that are
+statistical charts/tables the caption filter missed (`review.py drop <id> --reason "chart"`).
 
 ### 6. Validate, commit, push, merge — then hand off
 
@@ -128,7 +150,6 @@ give them different books.
  "kind": "figure",                     // or "uncaptioned"
  "figure": "3.3",
  "caption": "FIG. 3.3 Purse-string suture within the coronary sinus ...",   // from the book
- "caption_ar": "",                     // optional Arabic caption
  "tags": [],                           // optional search keywords
  "chapter": "Chapter 3 ...",
  "source": {"book": "...", "edition": "...", "slug": "...", "pdf_page": 61, "printed_page": null,
