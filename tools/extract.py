@@ -124,24 +124,81 @@ def page_visuals(page):
     return groups, scanned
 
 
-def captions_on(page):
-    caps = []
-    for b in page.get_text("blocks"):
-        x0, y0, x1, y1, text, _, btype = b
-        if btype != 0:
+def panels_on(page):
+    """Light-gray filled boxes (publisher 'figure boxes') that enclose a legend and its picture."""
+    out = []
+    area = page.rect.width * page.rect.height
+    for d in page.get_drawings():
+        fill = d.get("fill")
+        items = d.get("items", [])
+        if d.get("type") != "f" or not fill or len(items) != 1 or items[0][0] != "re":
             continue
-        m = CAPTION_RE.match(text)
-        if m:
-            rest = text[m.end():].lstrip(" .:–—-\n")
-            # "Figure 3.16 outlines the evolution..." is a body sentence, not a legend
-            if rest[:1].islower() and not re.match(r"\s*(FIGURE|FIG|PLATE)", text):
+        if min(fill) > 0.985 or max(fill) < 0.5:            # white page / dark
+            continue
+        r = pymupdf.Rect(d["rect"]) & page.rect
+        if r.width * r.height > 6000 and r.width * r.height < 0.55 * area:
+            out.append(r)
+    merged = []                     # a figure box is often two stacked panels (picture, legend)
+    for r in out:
+        r = pymupdf.Rect(r)
+        again = True
+        while again:
+            again = False
+            for m in merged:
+                if (m + (-3, -3, 3, 3)).intersects(r):
+                    merged.remove(m)
+                    r |= m
+                    again = True
+                    break
+        merged.append(r)
+    return [m for m in merged if m.width * m.height < 0.55 * area]
+
+
+def captions_on(page):
+    """Every legend on the page, found line by line (two legends can share one text block)."""
+    caps = []
+    for b in page.get_text("dict")["blocks"]:
+        if b["type"] != 0:
+            continue
+        cur = None
+        for ln in b["lines"]:
+            txt = "".join(sp["text"] for sp in ln["spans"])
+            if not txt.strip():
                 continue
-            caps.append({"label": norm_label(m.group(1)), "text": clean(text),
-                         "rect": pymupdf.Rect(x0, y0, x1, y1)})
+            m = CAPTION_RE.match(txt)
+            ok = False
+            if m:
+                rest = txt[m.end():].lstrip(" .:\u2002\u2009\u00a0–—-")
+                # "Figure 3.16 outlines ..." / "Figure 78.6, 10 days ..." are body sentences
+                upper = re.match(r"\s*(FIGURE|FIG|PLATE)", txt)
+                ok = not ((rest[:1].islower() or rest[:1] in ",;)") and not upper)
+                # mixed-case "Figure 13.4 . Although ..." (space before the period) is running text
+                if ok and not upper and re.match(r"\s+\.", txt[m.end():]):
+                    ok = False
+            if ok:
+                if cur:
+                    caps.append(cur)
+                cur = {"label": norm_label(m.group(1)), "text": txt, "rect": pymupdf.Rect(ln["bbox"])}
+            elif cur:
+                cur["text"] += " " + txt
+                cur["rect"] |= pymupdf.Rect(ln["bbox"])
+        if cur:
+            caps.append(cur)
+    for c in caps:
+        c["text"] = clean(c["text"])
     return caps
 
 
-def cost(g, c):
+def cost(g, c, panels=()):
+    cr = c["rect"]
+    if panels:
+        inside = lambda r, p: (r & p).get_area() >= 0.6 * max(r.get_area(), 1)
+        pc = [p for p in panels if inside(cr, p)]
+        same = any(inside(g, p) for p in pc)
+        if same:
+            return -1000 + abs(g.y0 - cr.y1)
+        if pc:                       # caption sits in a panel that does not hold this picture
+            return 5000
     cr = c["rect"]
     overlap = min(g.x1, cr.x1) - max(g.x0, cr.x0)
     # captions sit under/over their own figure: penalise horizontal misalignment
@@ -264,11 +321,15 @@ def main():
             return any(r.height > 34 and r.y0 >= top - 2 and r.y1 <= bot + 2 and r.x0 < max(g.x1, cr.x1)
                        and r.x1 > min(g.x0, cr.x0) for r in body)
 
+        panels = panels_on(page)
         for g in groups:
             ok = [k for k in range(len(caps)) if not blocked(g, caps[k])]
             if ok:
-                i = min(ok, key=lambda k: cost(g, caps[k]))
-                assigned[i].append(g)
+                i = min(ok, key=lambda k: cost(g, caps[k], panels))
+                if cost(g, caps[i], panels) >= 5000:     # its legend is on another page
+                    loose.append(g)
+                else:
+                    assigned[i].append(g)
             elif not is_banner(g):
                 loose.append(g)
         return {"pno": pno, "caps": caps, "assigned": assigned, "loose": loose, "scanned": scanned}
@@ -330,6 +391,15 @@ def main():
                 if got:
                     c["stolen"] = got
         if prev:
+            # legend above its picture, picture continues at the top of this page
+            H = doc[pno - 1].rect.height
+            for i, c in enumerate(prev["caps"]):
+                if not prev["assigned"][i] and not c.get("stolen"):
+                    tops = [g for g in cur["loose"] if g.y0 < 0.25 * H]
+                    if tops:
+                        g = min(tops, key=lambda r: r.y0)
+                        cur["loose"].remove(g)
+                        c["stolen"] = (pno, g)
             emit(prev)
         prev = cur
         if pno % 50 == 0:

@@ -1,10 +1,10 @@
 {
   "book": "mavroudis-pediatric",
-  "status": "in_progress",
+  "status": "done",
   "total_pages": 1123,
-  "next_page": 701,
-  "figures_expected": 447,
-  "images_cataloged": 448,
+  "next_page": 1124,
+  "figures_expected": 680,
+  "images_cataloged": 689,
   "needs_review": 0,
   "sessions": [
     {
@@ -14,6 +14,22 @@
         700
       ],
       "added": 451
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        701,
+        1123
+      ],
+      "added": 228
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        1123
+      ],
+      "added": 17
     }
   ],
   "excluded": {
@@ -112,17 +128,110 @@
       "pdf_page": 674,
       "reason": "no caption",
       "caption": "(C) (D)"
+    },
+    "mavroudis-pediatric:fig-31.2": {
+      "figure": "31.2",
+      "pdf_page": 722,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 31.2 Kaplan–Meier survival curves in 474 children, adolescent, and young adult hypertrophic cardiomyopathy (HCM) patients, with relevant comparisons between subgroups and to expected all-cause "
+    },
+    "mavroudis-pediatric:fig-31.14": {
+      "figure": "31.14",
+      "pdf_page": 730,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 31.14 Time-related development of peak instantaneous left ventricular outﬂow tract (LVOT) gradient greater than 30 mmHg (“obstruction”) in all 120 children, according to patient age. The propor"
+    },
+    "mavroudis-pediatric:p0740-u1": {
+      "figure": null,
+      "pdf_page": 740,
+      "reason": "no caption",
+      "caption": "Recurrent laryngeal nerve Course of Vagus nerve (under retractor)"
+    },
+    "mavroudis-pediatric:fig-32.11": {
+      "figure": "32.11",
+      "pdf_page": 743,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 32.11 Bivariate plot of mean arterial pressure versus somatic regional oxygen saturation (rSO2R), dividing regions of high cardiac output (CO), high systemic vascular resistance (SVR), low SVR,"
+    },
+    "mavroudis-pediatric:fig-35.9": {
+      "figure": "35.9",
+      "pdf_page": 794,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 35.9 Actuarial survival stratiﬁed by the presence of simple total anomalous pulmonary venous connection (continuous line) versus total anomalous pulmonary venous connection associated with othe"
+    },
+    "mavroudis-pediatric:fig-35.10": {
+      "figure": "35.10",
+      "pdf_page": 794,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 35.10 Survival after repair of total anomalous pulmonary venous drainage (<30 days mortality excluded) for all patients (continuous line) versus patients with postrepair pulmonary vein stenosis"
+    },
+    "mavroudis-pediatric:fig-35.12": {
+      "figure": "35.12",
+      "pdf_page": 796,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 35.12 Unadjusted freedom from reoperation or death for patients with post-repair pulmonary vein stenosis stratiﬁed by sutureless technique versus other surgical techniques. Source: Yun TJ 2005 "
+    },
+    "mavroudis-pediatric:fig-42.16": {
+      "figure": "42.16",
+      "pdf_page": 926,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 42.16 The right ventricle (RV) is shown retracted, making sure to avoid hemodynamic compromise. Bipolar epicardial steroid eluting (Medtronic) leads are being place close to the right ventricul"
+    },
+    "mavroudis-pediatric:fig-47.2": {
+      "figure": "47.2",
+      "pdf_page": 1018,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 47.2 The importance of calculating pulmonary vascular resistance in patients with congenital heart disease. In this plot, the formula for indexed pulmonary vascular resistance (PVRi) is used to"
+    },
+    "mavroudis-pediatric:fig-47.3": {
+      "figure": "47.3",
+      "pdf_page": 1023,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 47.3 Unadjusted (Kaplan–Meier) cumulative mortality curves according to glomerular ﬁltration rate (GFR) group. Patients with moderate or severe GFR reduction (<60 mL/min/1.73 m2) had a ﬁvefold "
+    },
+    "mavroudis-pediatric:fig-47.5": {
+      "figure": "47.5",
+      "pdf_page": 1045,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 47.5 Kaplan–Meier curve with 95% conﬁdence interval showing actuarial freedom from arrhythmia recurrence in 111 patients who underwent Fontan conversion with arrhythmia surgery. Source: Mavroud"
+    },
+    "mavroudis-pediatric:fig-47.6": {
+      "figure": "47.6",
+      "pdf_page": 1048,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 47.6 (A) Actuarial survival after Fontan procedure in 21 adult patients. (B) Actuarial freedom from reoperation in 19 adult"
+    },
+    "mavroudis-pediatric:fig-47.7": {
+      "figure": "47.7",
+      "pdf_page": 1050,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 47.7 (A) Kaplan–Meier event-free survival curve for reaching the combined clinical end point. Fibrosis−, patients without late gadolinium enhancement (LGE); Fibrosis+, patients with LGE. Log-ra"
+    },
+    "mavroudis-pediatric:fig-48.1": {
+      "figure": "48.1",
+      "pdf_page": 1091,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 48.1 A graph inversely relating courage and knowledge. Source: Mavroudis et al. 2003 / with permission of Elsevier."
     }
   },
-  "excluded_count": 16,
+  "excluded_count": 30,
   "dropped": [
     "mavroudis-pediatric:fig-9.5",
     "mavroudis-pediatric:fig-10.4",
-    "mavroudis-pediatric:fig-26.7"
+    "mavroudis-pediatric:fig-26.7",
+    "mavroudis-pediatric:fig-8.1A",
+    "mavroudis-pediatric:fig-15.9-p320",
+    "mavroudis-pediatric:fig-36.6-p805",
+    "mavroudis-pediatric:fig-34.3"
   ],
   "drop_reasons": {
     "mavroudis-pediatric:fig-9.5": "statistical scatter plot (R, p value)",
     "mavroudis-pediatric:fig-10.4": "statistical box plot",
-    "mavroudis-pediatric:fig-26.7": "text-only timeline schematic, no anatomy/imaging"
-  }
+    "mavroudis-pediatric:fig-26.7": "text-only timeline schematic, no anatomy/imaging",
+    "mavroudis-pediatric:fig-8.1A": "false caption: body-text sentence, not a legend",
+    "mavroudis-pediatric:fig-15.9-p320": "false caption: body-text sentence, not a legend",
+    "mavroudis-pediatric:fig-36.6-p805": "false caption: body-text sentence, not a legend",
+    "mavroudis-pediatric:fig-34.3": "classification tree diagram (text only)"
+  },
+  "audit_missing": []
 }

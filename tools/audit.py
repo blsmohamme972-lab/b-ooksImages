@@ -34,7 +34,9 @@ def main():
             for lab in ONE.findall(m.group(1)):
                 mentioned.setdefault(norm_label(lab), pno)
     have = {e["figure"] for e in read_catalog(a.slug) if e.get("figure")}
-    ok = set(prog.get("audit_ok", [])) | {v["figure"] for v in prog.get("excluded", {}).values() if v.get("figure")}
+    have |= {re.sub(r"[A-Za-z]+$", "", h) for h in have}      # 27.4A/27.4F count as figure 27.4
+    dropped = {d.split(":fig-", 1)[1].split("-p")[0] for d in prog.get("dropped", []) if ":fig-" in d}
+    ok = set(prog.get("audit_ok", [])) | dropped | {v["figure"] for v in prog.get("excluded", {}).values() if v.get("figure")}
     missing = sorted((l for l in mentioned if l not in have and l not in ok),
                      key=lambda l: [int(x) if x.isdigit() else 0 for x in l.split(".")])
     print(f"{a.slug}: pages 1-{last}: {len(mentioned)} figure numbers mentioned, "

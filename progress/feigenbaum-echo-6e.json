@@ -1,10 +1,10 @@
 {
   "book": "feigenbaum-echo-6e",
-  "status": "in_progress",
+  "status": "done",
   "total_pages": 1723,
-  "next_page": 263,
-  "figures_expected": 110,
-  "images_cataloged": 110,
+  "next_page": 1724,
+  "figures_expected": 1265,
+  "images_cataloged": 1265,
   "needs_review": 0,
   "sessions": [
     {
@@ -30,9 +30,61 @@
         262
       ],
       "added": 13
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        263,
+        1723
+      ],
+      "added": 1156
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        1723
+      ],
+      "added": 63
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        1723
+      ],
+      "added": 1265
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        1723
+      ],
+      "added": 1265
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        1723
+      ],
+      "added": 1265
     }
   ],
   "excluded": {
+    "feigenbaum-echo-6e:p0001-u1": {
+      "figure": null,
+      "pdf_page": 1,
+      "reason": "no caption",
+      "caption": "6"
+    },
+    "feigenbaum-echo-6e:p0004-u1": {
+      "figure": null,
+      "pdf_page": 4,
+      "reason": "no caption",
+      "caption": ""
+    },
     "feigenbaum-echo-6e:fig-1.1": {
       "figure": "1.1",
       "pdf_page": 12,
@@ -195,17 +247,17 @@
       "reason": "chapter out of scope",
       "caption": "FIGURE 2.16. Parasternal long-axis images demonstrate the effect of gain on the appearance on the echocardiographic image. A: Gain is adjusted appropriately to allow recording of all relevant informat"
     },
-    "feigenbaum-echo-6e:fig-2.18": {
-      "figure": "2.18",
-      "pdf_page": 60,
-      "reason": "chapter out of scope",
-      "caption": "FIGURE 2.18. Some of the key steps in image creation are illustrated graphically. See text for details."
-    },
     "feigenbaum-echo-6e:fig-2.17": {
       "figure": "2.17",
       "pdf_page": 59,
       "reason": "chapter out of scope",
       "caption": "FIGURE 2.17. A block diagram shows the components of an echograph. The various steps needed to create an image, beginning at the transducer and continuing to the display, are included. See text for de"
+    },
+    "feigenbaum-echo-6e:fig-2.18": {
+      "figure": "2.18",
+      "pdf_page": 60,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.18. Some of the key steps in image creation are illustrated graphically. See text for details."
     },
     "feigenbaum-echo-6e:fig-2.19": {
       "figure": "2.19",
@@ -331,12 +383,6 @@
       "figure": "2.39",
       "pdf_page": 87,
       "reason": "chapter out of scope",
-      "caption": "Figure 2.39 shows a sample volume at the level of the mitral valve in a patient with mitral regurgitation. High velocity flow occurs in systole and is directed away from the transducer. Because this v"
-    },
-    "feigenbaum-echo-6e:fig-2.39-p87": {
-      "figure": "2.39",
-      "pdf_page": 87,
-      "reason": "chapter out of scope",
       "caption": "FIGURE 2.39. An example of aliasing is provided. Using pulsed wave Doppler imaging, the sample volume is placed in the left atrium, just beyond the mitral valve. In systole, mitral regurgitation produ"
     },
     "feigenbaum-echo-6e:fig-2.40": {
@@ -411,6 +457,12 @@
       "reason": "chapter out of scope",
       "caption": "FIGURE 2.51. An example of tissue Doppler imaging is provided. See text for details. LA, left atrium; LV, left ventricle."
     },
+    "feigenbaum-echo-6e:p0116-u1": {
+      "figure": null,
+      "pdf_page": 116,
+      "reason": "no caption",
+      "caption": "FIGURE 3.3. Transesophageal echocardiogram concentrating on the left atrial appendage in a patient with atrial fibrillation,"
+    },
     "feigenbaum-echo-6e:fig-3.17": {
       "figure": "3.17",
       "pdf_page": 132,
@@ -422,20 +474,140 @@
       "pdf_page": 229,
       "reason": "statistical chart / algorithm",
       "caption": "FIGURE 4.40. Graphic representation of the impact of collateral flow in the setting of acute myocardial infarction. The graph on the left depicts the wall motion score at baseline and at 1 month in pa"
+    },
+    "feigenbaum-echo-6e:p0285-u1": {
+      "figure": null,
+      "pdf_page": 285,
+      "reason": "no caption",
+      "caption": "TABLE 5.3 Two Dimensional Echocardiographic Measurements"
+    },
+    "feigenbaum-echo-6e:fig-6.9": {
+      "figure": "6.9",
+      "pdf_page": 325,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 6.9. Automated endocardial border definition used for automatic quantitation (AQ ) of the instantaneous left ventricular volume. Top: The AQ algorithm has been activated and the endocardial bor"
+    },
+    "feigenbaum-echo-6e:p0335-u1": {
+      "figure": null,
+      "pdf_page": 335,
+      "reason": "no caption",
+      "caption": "dyskinesis in which a wall moves away from the center of the ventricle. Because wall thickening and endocardial motion are intrinsically tied, virtually all regional wall motion abnormalities are expe"
+    },
+    "feigenbaum-echo-6e:fig-6.19": {
+      "figure": "6.19",
+      "pdf_page": 340,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 6.19. Schematic diagram of normal endocardial wall motion without translational motion. Top: The outer dark circle represents the diastolic thickness of the left ventricle and the inner lighter"
+    },
+    "feigenbaum-echo-6e:fig-6.21": {
+      "figure": "6.21",
+      "pdf_page": 342,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 6.21. Effect of translational motion in a heart with normal contraction, using the diastolic center of mass for the determination of both diastolic and systolic radian length. Note in the schem"
+    },
+    "feigenbaum-echo-6e:fig-6.25": {
+      "figure": "6.25",
+      "pdf_page": 347,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 6.25. Schematic representation of centerline chordal shortening. For this method, diastolic and systolic contours of the endocardium are traced. A line midway between the two contours is then c"
+    },
+    "feigenbaum-echo-6e:fig-6.42": {
+      "figure": "6.42",
+      "pdf_page": 370,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 6.42. Schematic demonstrates the mechanism for determining an endocardial-epicardial gradient. For the interrogation line with an angle of incidence (Î¸) of 0 degrees, no correction would be ne"
+    },
+    "feigenbaum-echo-6e:p0509-u1": {
+      "figure": null,
+      "pdf_page": 509,
+      "reason": "no caption",
+      "caption": "Because flow rate is the product of the TVI and the cross-sectional area, this relationship can be used to solve for the cross-sectional area as follows:"
+    },
+    "feigenbaum-echo-6e:fig-10.26": {
+      "figure": "10.26",
+      "pdf_page": 622,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 10.26. The simple parameter of maximal jet velocity (V max ) is a patients with aortic stenosis. Event-free survival curves for three groups of p plotted. A highly significant difference in sur"
+    },
+    "feigenbaum-echo-6e:fig-10.41": {
+      "figure": "10.41",
+      "pdf_page": 632,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 10.41. The slope, or rate of deceleration, of the aortic regurgitatio severity. In this example, the deceleration slope is plotted to permit calculat milliseconds). The deceleration time is 2,9"
+    },
+    "feigenbaum-echo-6e:p0717-u1": {
+      "figure": null,
+      "pdf_page": 717,
+      "reason": "no caption",
+      "caption": "proximal velocity hemisphere by using a relatively low Nyquist limit and by shifting the baseline toward the direction of regurgitant flow. One can then determine the velocity of flow in the hemispher"
+    },
+    "feigenbaum-echo-6e:p0776-u1": {
+      "figure": null,
+      "pdf_page": 776,
+      "reason": "no caption",
+      "caption": "FIGURE 12.14. Parasternal short-axis view color Doppler flow images recorded in patients with mild (A) , moderate (B) , and"
+    },
+    "feigenbaum-echo-6e:fig-13.23": {
+      "figure": "13.23",
+      "pdf_page": 845,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 13.23. A meta-analysis of studies that examine whether vegetation size could predict the risk of systemic emboli. The pooled odds ratio for increased risk associated with large vegetation was 2"
+    },
+    "feigenbaum-echo-6e:fig-15.3": {
+      "figure": "15.3",
+      "pdf_page": 943,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 15.3. Schematic diagram of normal endocardial wall motion. The outer dark circle represents the diastolic thickness of the left ventricle and the inner lighter shaded circle represents the exte"
+    },
+    "feigenbaum-echo-6e:fig-15.12": {
+      "figure": "15.12",
+      "pdf_page": 957,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 15.12. Schematic demonstrates posterior dyskinesis with no translational or rotational motion. The dark outer circle represents the contour of the ventricle in diastole and the inner circle rep"
+    },
+    "feigenbaum-echo-6e:fig-16.42": {
+      "figure": "16.42",
+      "pdf_page": 1121,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 16.42. This graph is taken from a meta-analysis that included both approaches to detecting myocardial viability. Pooled data from 24 clinical stu were analyzed. The relationship between viabili"
+    },
+    "feigenbaum-echo-6e:p1150-u1": {
+      "figure": null,
+      "pdf_page": 1150,
+      "reason": "no caption",
+      "caption": "FIGURE 17.11. Examples of left ventricular dP/dt calculated from the continuous wave Doppler spectral display of mitral"
+    },
+    "feigenbaum-echo-6e:p1591-u1": {
+      "figure": null,
+      "pdf_page": 1591,
+      "reason": "no caption",
+      "caption": "FIGURE 21.36. Transesophageal echocardiography is used to assess the left atrial appendage for thrombus. A: A normal left atrial appendage is demonstrated. B: The arrows indicate small pectinate muscl"
     }
   },
-  "excluded_count": 65,
+  "excluded_count": 85,
   "dropped": [
     "feigenbaum-echo-6e:p0001-u1",
     "feigenbaum-echo-6e:p0004-u1",
-    "feigenbaum-echo-6e:fig-3.16"
+    "feigenbaum-echo-6e:fig-3.16",
+    "feigenbaum-echo-6e:fig-6.46-p375",
+    "feigenbaum-echo-6e:fig-13.4-p823",
+    "feigenbaum-echo-6e:fig-13.8-p824",
+    "feigenbaum-echo-6e:fig-14.44-p914",
+    "feigenbaum-echo-6e:fig-17.45-p1192",
+    "feigenbaum-echo-6e:fig-18.38-p1280",
+    "feigenbaum-echo-6e:fig-21.3B"
   ],
   "drop_reasons": {
     "feigenbaum-echo-6e:p0001-u1": "cover/front-matter art, not a figure",
     "feigenbaum-echo-6e:p0004-u1": "front-matter decoration, no caption",
-    "feigenbaum-echo-6e:fig-3.16": "false caption: body-text sentence 'Figure 3.16 outlines...'; page shows Fig 3.13 which is cataloged separately"
+    "feigenbaum-echo-6e:fig-3.16": "false caption: body-text sentence 'Figure 3.16 outlines...'; page shows Fig 3.13 which is cataloged separately",
+    "feigenbaum-echo-6e:fig-6.46-p375": "false caption: running-text line 'Figure n.n . ...', not a legend",
+    "feigenbaum-echo-6e:fig-13.4-p823": "false caption: running-text line 'Figure n.n . ...', not a legend",
+    "feigenbaum-echo-6e:fig-13.8-p824": "false caption: running-text line 'Figure n.n . ...', not a legend",
+    "feigenbaum-echo-6e:fig-14.44-p914": "false caption: running-text line 'Figure n.n . ...', not a legend",
+    "feigenbaum-echo-6e:fig-17.45-p1192": "false caption: running-text line 'Figure n.n . ...', not a legend",
+    "feigenbaum-echo-6e:fig-18.38-p1280": "false caption: running-text line 'Figure n.n . ...', not a legend",
+    "feigenbaum-echo-6e:fig-21.3B": "false caption: running-text line 'Figure n.n . ...', not a legend"
   },
-  "audit_missing": [
-    "5.14"
-  ]
+  "audit_missing": []
 }

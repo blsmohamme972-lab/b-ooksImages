@@ -1,10 +1,10 @@
 {
   "book": "haimovici-vascular-6e",
-  "status": "in_progress",
+  "status": "done",
   "total_pages": 1321,
-  "next_page": 401,
-  "figures_expected": 284,
-  "images_cataloged": 289,
+  "next_page": 1322,
+  "figures_expected": 786,
+  "images_cataloged": 801,
   "needs_review": 0,
   "sessions": [
     {
@@ -14,6 +14,22 @@
         400
       ],
       "added": 291
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        401,
+        1321
+      ],
+      "added": 494
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        1321
+      ],
+      "added": 19
     }
   ],
   "excluded": {
@@ -226,15 +242,608 @@
       "pdf_page": 315,
       "reason": "no caption",
       "caption": "Table 19.18 Results of PTA Versus Primary Stent Placement in Infrapopliteal Iliac Vessels"
+    },
+    "haimovici-vascular-6e:p0416-u1": {
+      "figure": null,
+      "pdf_page": 416,
+      "reason": "no caption",
+      "caption": "Unfortunately, some fundamental trials that have inﬂ uenced medical management, CEA, and CAS were developed at a time when some of these medications were not available or when their importance was not"
+    },
+    "haimovici-vascular-6e:p0431-u1": {
+      "figure": null,
+      "pdf_page": 431,
+      "reason": "no caption",
+      "caption": "Table 31.2 Incidence of Cranial Nerve Dysfunction Following CEA"
+    },
+    "haimovici-vascular-6e:p0463-u1": {
+      "figure": null,
+      "pdf_page": 463,
+      "reason": "no caption",
+      "caption": "Table 34.1 Straight Artery Model"
+    },
+    "haimovici-vascular-6e:p0463-u2": {
+      "figure": null,
+      "pdf_page": 463,
+      "reason": "no caption",
+      "caption": "Table 34.2 Slightly Tortuous Artery Model"
+    },
+    "haimovici-vascular-6e:p0463-u3": {
+      "figure": null,
+      "pdf_page": 463,
+      "reason": "no caption",
+      "caption": "Table 34.3 Severely Tortuous Vessel Anatomy"
+    },
+    "haimovici-vascular-6e:p0508-u1": {
+      "figure": null,
+      "pdf_page": 508,
+      "reason": "no caption",
+      "caption": "Table 38.1 Outcome after Elephant Trunk Hybrid Aortic Arch Repair"
+    },
+    "haimovici-vascular-6e:p0513-u1": {
+      "figure": null,
+      "pdf_page": 513,
+      "reason": "no caption",
+      "caption": "Table 38.2 Outcome after Arch Debranching Hybrid Aortic Arch Repair"
+    },
+    "haimovici-vascular-6e:p0544-u1": {
+      "figure": null,
+      "pdf_page": 544,
+      "reason": "no caption",
+      "caption": "D"
+    },
+    "haimovici-vascular-6e:p0547-u1": {
+      "figure": null,
+      "pdf_page": 547,
+      "reason": "no caption",
+      "caption": "Table 40.2 Outcomes of 409 Open TAAA Repairs Performed in 2006 – 2009"
+    },
+    "haimovici-vascular-6e:p0553-u1": {
+      "figure": null,
+      "pdf_page": 553,
+      "reason": "no caption",
+      "caption": "thrombus in the truncal vessels or from within a proxi- mal aneurysm sac."
+    },
+    "haimovici-vascular-6e:p0557-u1": {
+      "figure": null,
+      "pdf_page": 557,
+      "reason": "no caption",
+      "caption": "Diabetes m ellitus"
+    },
+    "haimovici-vascular-6e:p0558-u1": {
+      "figure": null,
+      "pdf_page": 558,
+      "reason": "no caption",
+      "caption": "Table 41.3 Transperitoneal vs Retroperitoneal Approach to Open AAA Repair: Advantages and Disadvantages (2,111 – 115)"
+    },
+    "haimovici-vascular-6e:p0587-u1": {
+      "figure": null,
+      "pdf_page": 587,
+      "reason": "no caption",
+      "caption": "Table 43.2 Results of Fenestrated Stent Grafts for Juxtarenal and Suprarenal Abdominal Aortic Aneurysms"
+    },
+    "haimovici-vascular-6e:p0590-u1": {
+      "figure": null,
+      "pdf_page": 590,
+      "reason": "no caption",
+      "caption": "Table 43.3 Early Outcomes of Branched Stent Grafts for Thoracoabdominal Aortic Aneurysms"
+    },
+    "haimovici-vascular-6e:p0591-u1": {
+      "figure": null,
+      "pdf_page": 591,
+      "reason": "no caption",
+      "caption": "Table 43.4 Results of Branched Stent Grafts to the Internal Iliac Artery for Aortoiliac Aneurysms"
+    },
+    "haimovici-vascular-6e:p0620-u1": {
+      "figure": null,
+      "pdf_page": 620,
+      "reason": "no caption",
+      "caption": "Table 47.1 Treatment of Aaortic - graft Infections, Using Pooled Data from Major Series Reported Since 1985"
+    },
+    "haimovici-vascular-6e:p0632-u1": {
+      "figure": null,
+      "pdf_page": 632,
+      "reason": "no caption",
+      "caption": "Table 48.2 Open - surgical Results for Para - anastomotic Aortic Aneurysms Repair: True versus False Aneurysms"
+    },
+    "haimovici-vascular-6e:p0632-u2": {
+      "figure": null,
+      "pdf_page": 632,
+      "reason": "no caption",
+      "caption": "Table 48.3 Open - surgical Results for Para - anastomotic Aortic Aneurysms Repair: Symptomatic versus Asymptomatic Aneurysms"
+    },
+    "haimovici-vascular-6e:p0655-u1": {
+      "figure": null,
+      "pdf_page": 655,
+      "reason": "no caption",
+      "caption": "Atherosclerotic disease is the predisposing factor for this type of mesenteric ischemia. In contrast to embolic acute mesenteric ischemia, thrombosis occurs more proximally and typically at the origin"
+    },
+    "haimovici-vascular-6e:p0658-u1": {
+      "figure": null,
+      "pdf_page": 658,
+      "reason": "no caption",
+      "caption": "Table 50.2 EtioIogy of Mesenteric Venous Thrombosis"
+    },
+    "haimovici-vascular-6e:p0700-u1": {
+      "figure": null,
+      "pdf_page": 700,
+      "reason": "no caption",
+      "caption": "Table 53.1 PTA for Fibrodysplastic Renovascular Hypertension in Adults"
+    },
+    "haimovici-vascular-6e:p0702-u1": {
+      "figure": null,
+      "pdf_page": 702,
+      "reason": "no caption",
+      "caption": "Table 53.3 Open Surgical Therapy for Developmental (Dysplastic) Renovascular Hypertension in Children"
+    },
+    "haimovici-vascular-6e:p0721-u1": {
+      "figure": null,
+      "pdf_page": 721,
+      "reason": "no caption",
+      "caption": "Table 55.3 Results in the TOPAS Trial of Recombinant Urokinase Versus Surgery for Acute Peripheral Arterial Occlusion"
+    },
+    "haimovici-vascular-6e:p0755-u1": {
+      "figure": null,
+      "pdf_page": 755,
+      "reason": "no caption",
+      "caption": "742 Chapter 57"
+    },
+    "haimovici-vascular-6e:p0756-u1": {
+      "figure": null,
+      "pdf_page": 756,
+      "reason": "no caption",
+      "caption": "Endovascular Treatment of Aortoiliac Artery Stenosis and Occlusions 743"
+    },
+    "haimovici-vascular-6e:p0758-u1": {
+      "figure": null,
+      "pdf_page": 758,
+      "reason": "no caption",
+      "caption": "Table 57.5 Outcomes Following Endovascular Treatment of Severe AIOD"
+    },
+    "haimovici-vascular-6e:fig-59.7": {
+      "figure": "59.7",
+      "pdf_page": 777,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 59.7 Cumulative life - table primary graft patency rates for the 20 bypasses to foot branches. Number of patients at risk and standard error are shown at each interval. (Reproduced with permiss"
+    },
+    "haimovici-vascular-6e:p0805-u1": {
+      "figure": null,
+      "pdf_page": 805,
+      "reason": "no caption",
+      "caption": "Figures 62.3 (Continued)"
+    },
+    "haimovici-vascular-6e:p0808-u1": {
+      "figure": null,
+      "pdf_page": 808,
+      "reason": "no caption",
+      "caption": "Table 62.1 Comparison of Tibial Angioplasty and Popliteal to Distal Bypass in a Meta - analysis of 30 Studies"
+    },
+    "haimovici-vascular-6e:p0828-u1": {
+      "figure": null,
+      "pdf_page": 828,
+      "reason": "no caption",
+      "caption": "Table 64.1 Results of Endovascular Treatment of Popliteal Artery Aneurysm"
+    },
+    "haimovici-vascular-6e:p0830-u1": {
+      "figure": null,
+      "pdf_page": 830,
+      "reason": "no caption",
+      "caption": "Table 64.2 Outcome of Preoperative Thrombolysis in Patients with Acute Limb Ischemia Caused by Popliteal Artery Aneurysm"
+    },
+    "haimovici-vascular-6e:p0868-u1": {
+      "figure": null,
+      "pdf_page": 868,
+      "reason": "no caption",
+      "caption": "A Figure 68.4 Intravenous digital subtraction angiography demonstrates normal arterial positioning on the right side with the foot in neutral position. On the left side, lateral displacement of the po"
+    },
+    "haimovici-vascular-6e:p0878-u1": {
+      "figure": null,
+      "pdf_page": 878,
+      "reason": "no caption",
+      "caption": "attempts to achieve extended blockade with phenol or alcohol injections via the same approach."
+    },
+    "haimovici-vascular-6e:p0887-u1": {
+      "figure": null,
+      "pdf_page": 887,
+      "reason": "no caption",
+      "caption": "Table 70.1 Nonatherosclerotic diseases of small arteries"
+    },
+    "haimovici-vascular-6e:p0891-u1": {
+      "figure": null,
+      "pdf_page": 891,
+      "reason": "no caption",
+      "caption": "Table 70.2 Guidelines for diagnosis of Takayasu ’ s arteritis"
+    },
+    "haimovici-vascular-6e:p0892-u1": {
+      "figure": null,
+      "pdf_page": 892,
+      "reason": "no caption",
+      "caption": "Table 70.3 Operated cases of Takayasu ’ s arteritis in J apan from 1981 to 1990"
+    },
+    "haimovici-vascular-6e:fig-71.1": {
+      "figure": "71.1",
+      "pdf_page": 913,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 71.1 An outpatient surveillance algorithm after lower limb endovascular or lower limb bypass procedures. ABI, ankle brachial index; PSV, peak systolic velocity."
+    },
+    "haimovici-vascular-6e:p0914-u1": {
+      "figure": null,
+      "pdf_page": 914,
+      "reason": "no caption",
+      "caption": "Table 71.3 Diagnostic Methods and Duplex Ultrasound Criteria for Reintervention after Common Surgical and Endovascular Peripheral Arterial Interventions"
+    },
+    "haimovici-vascular-6e:p0944-u1": {
+      "figure": null,
+      "pdf_page": 944,
+      "reason": "no caption",
+      "caption": "Table 74.1 Terms Used to Describe Post - traumatic Pain Syndromes (Complex Regional Pain Syndrome) and Causalgia"
+    },
+    "haimovici-vascular-6e:p0963-u1": {
+      "figure": null,
+      "pdf_page": 963,
+      "reason": "no caption",
+      "caption": "Table 75.1 Clinical Features to Distinguish Primary from Secondary Raynaud ’ s Syndrome"
+    },
+    "haimovici-vascular-6e:p0964-u1": {
+      "figure": null,
+      "pdf_page": 964,
+      "reason": "no caption",
+      "caption": "Laboratory testing"
+    },
+    "haimovici-vascular-6e:p0992-u1": {
+      "figure": null,
+      "pdf_page": 992,
+      "reason": "no caption",
+      "caption": "the operating room of a variety of anatomic variations and anomalies of the scalene muscles (10 – 15) ."
+    },
+    "haimovici-vascular-6e:p1004-u1": {
+      "figure": null,
+      "pdf_page": 1004,
+      "reason": "no caption",
+      "caption": "Table 77.4 Summary of Results of Operations for TOS from Several Series *"
+    },
+    "haimovici-vascular-6e:fig-79.2": {
+      "figure": "79.2",
+      "pdf_page": 1016,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 79.2 Algorithm of origin and sequence of clinicopathologic events associated with arterial thoracic outlet syndrome. Reproduced by permission from Haimovici"
+    },
+    "haimovici-vascular-6e:p1021-u1": {
+      "figure": null,
+      "pdf_page": 1021,
+      "reason": "no caption",
+      "caption": "Table 79.1 Management of the cervical rib with arterial complications (1815 – 1955)"
+    },
+    "haimovici-vascular-6e:p1022-u1": {
+      "figure": null,
+      "pdf_page": 1022,
+      "reason": "no caption",
+      "caption": "Table 79.2 Management of the cervical rib with arterial complications (1956 – 1965)"
+    },
+    "haimovici-vascular-6e:p1022-u2": {
+      "figure": null,
+      "pdf_page": 1022,
+      "reason": "no caption",
+      "caption": "22 16"
+    },
+    "haimovici-vascular-6e:p1022-u3": {
+      "figure": null,
+      "pdf_page": 1022,
+      "reason": "no caption",
+      "caption": "Table 79.2 Management of the cervical rib with arterial complications (1956 – 1965)"
+    },
+    "haimovici-vascular-6e:fig-79.7": {
+      "figure": "79.7",
+      "pdf_page": 1023,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 79.7 Algorithm of treatment options for arterial thoracic outlet syndrome. Reproduced by permission from Sanders RJ, Haug C. Review of arterial thoracic outlet syndrome with a report of ﬁ ve ne"
+    },
+    "haimovici-vascular-6e:p1039-u1": {
+      "figure": null,
+      "pdf_page": 1039,
+      "reason": "no caption",
+      "caption": "Table 81.1 Sympathectomy and Palmar Hyperhidrosis. By kind permission of Mohammed Moawad."
+    },
+    "haimovici-vascular-6e:p1039-u2": {
+      "figure": null,
+      "pdf_page": 1039,
+      "reason": "no caption",
+      "caption": "Table 81.2 Sympathectomy and Axillary Hyperhidrosis. By kind permission of Mohammed Moawad."
+    },
+    "haimovici-vascular-6e:p1069-u1": {
+      "figure": null,
+      "pdf_page": 1069,
+      "reason": "no caption",
+      "caption": "Table 83.1 Indications for Prolonged Venous Access"
+    },
+    "haimovici-vascular-6e:fig-83.2": {
+      "figure": "83.2",
+      "pdf_page": 1070,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 83.2 The percutaneous indwelling double - lumen venous catheter is placed using the Seldinger technique. The double - lumen indwelling catheter with Dacron cuff is placed percutaneously, throug"
+    },
+    "haimovici-vascular-6e:p1082-u1": {
+      "figure": null,
+      "pdf_page": 1082,
+      "reason": "no caption",
+      "caption": "Table 83.3 Clinical Recommendations from the 2008 Society for Vascular Surgery Clinical Practice Guidelines for the Surgical Placement and Maintenance of Arteriovenous Hemodialysis Access (83) ."
+    },
+    "haimovici-vascular-6e:p1089-u1": {
+      "figure": null,
+      "pdf_page": 1089,
+      "reason": "no caption",
+      "caption": "Table 84.1 Child – Pugh classiﬁ cation"
+    },
+    "haimovici-vascular-6e:fig-87.2": {
+      "figure": "87.2",
+      "pdf_page": 1130,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 87.2 Algorithm for the treatment of saphenous - vein incompetence."
+    },
+    "haimovici-vascular-6e:p1139-u1": {
+      "figure": null,
+      "pdf_page": 1139,
+      "reason": "no caption",
+      "caption": "Table 88.1 Rate of Pulmonary Embolism ( PE ) with Superﬁ cial Venous Thrombophlebitis ( SVT )"
+    },
+    "haimovici-vascular-6e:fig-89.3": {
+      "figure": "89.3",
+      "pdf_page": 1148,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 89.3 Algorithm for the management of patients with calf - vein thrombosis."
+    },
+    "haimovici-vascular-6e:fig-89.4": {
+      "figure": "89.4",
+      "pdf_page": 1150,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 89.4 Algorithm for the management of patients with iliofemoral deep vein thrombosis."
+    },
+    "haimovici-vascular-6e:p1153-u1": {
+      "figure": null,
+      "pdf_page": 1153,
+      "reason": "no caption",
+      "caption": "Table 89.2 Venous Thrombectomy with Arteriovenous Fistula: Long - term Iliac Vein Patency"
+    },
+    "haimovici-vascular-6e:p1153-u2": {
+      "figure": null,
+      "pdf_page": 1153,
+      "reason": "no caption",
+      "caption": "Table 89.3 Venous Thrombectomy with Arteriovenous Fistula: Long - term Valve Competence of Femoral - popliteal Venous Segment"
+    },
+    "haimovici-vascular-6e:p1168-u1": {
+      "figure": null,
+      "pdf_page": 1168,
+      "reason": "no caption",
+      "caption": "For mechanical IVC interruption to be effective, the ﬁ lter must be placed in a position where it can prevent a potential clot from reaching the cardiopulmonary cir- culation. Over 90% of PEs originat"
+    },
+    "haimovici-vascular-6e:p1172-u1": {
+      "figure": null,
+      "pdf_page": 1172,
+      "reason": "no caption",
+      "caption": "Table 91.2 Permanent Filters"
+    },
+    "haimovici-vascular-6e:p1172-u2": {
+      "figure": null,
+      "pdf_page": 1172,
+      "reason": "no caption",
+      "caption": "Table 91.3 Retrievable Filters"
+    },
+    "haimovici-vascular-6e:p1199-u1": {
+      "figure": null,
+      "pdf_page": 1199,
+      "reason": "no caption",
+      "caption": "Table 93.1 Early Results of Radiofrequency Ablation"
+    },
+    "haimovici-vascular-6e:fig-94.3": {
+      "figure": "94.3",
+      "pdf_page": 1211,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 94.3 Treatment Algorithm for Chronic Venous Insufﬁ ciency with Perforating Veins Incompetence."
+    },
+    "haimovici-vascular-6e:p1214-u1": {
+      "figure": null,
+      "pdf_page": 1214,
+      "reason": "no caption",
+      "caption": "Table 94.2 Published Data of Subfascial Endoscopic Perforator Surgery for the Treatment of Severe Venous Insufﬁ ency with Perforator - vein Incompetence. (Modiﬁ ed from table 5: Kalra M, Gloviczki. Su"
+    },
+    "haimovici-vascular-6e:p1230-u1": {
+      "figure": null,
+      "pdf_page": 1230,
+      "reason": "no caption",
+      "caption": "Table 96.1 Secondary Lymphedema"
+    },
+    "haimovici-vascular-6e:p1230-u2": {
+      "figure": null,
+      "pdf_page": 1230,
+      "reason": "no caption",
+      "caption": "Table 96.1 Secondary Lymphedema"
+    },
+    "haimovici-vascular-6e:p1232-u1": {
+      "figure": null,
+      "pdf_page": 1232,
+      "reason": "no caption",
+      "caption": "standing edema of any etiology, in which subcutaneous ﬁ brosis has occurred, will have non - pitting edema."
+    },
+    "haimovici-vascular-6e:p0051-u1": {
+      "figure": null,
+      "pdf_page": 51,
+      "reason": "no caption",
+      "caption": "Figure 2.1"
+    },
+    "haimovici-vascular-6e:p0051-u2": {
+      "figure": null,
+      "pdf_page": 51,
+      "reason": "no caption",
+      "caption": "Figure 2.2"
+    },
+    "haimovici-vascular-6e:p0051-u3": {
+      "figure": null,
+      "pdf_page": 51,
+      "reason": "no caption",
+      "caption": "Figure 2.3"
+    },
+    "haimovici-vascular-6e:p0052-u1": {
+      "figure": null,
+      "pdf_page": 52,
+      "reason": "no caption",
+      "caption": "Figure 2.4"
+    },
+    "haimovici-vascular-6e:p0052-u2": {
+      "figure": null,
+      "pdf_page": 52,
+      "reason": "no caption",
+      "caption": "Figure 2.5"
+    },
+    "haimovici-vascular-6e:p0053-u1": {
+      "figure": null,
+      "pdf_page": 53,
+      "reason": "no caption",
+      "caption": "Figure 2.6"
+    },
+    "haimovici-vascular-6e:p0053-u2": {
+      "figure": null,
+      "pdf_page": 53,
+      "reason": "no caption",
+      "caption": "Figure 2.7"
+    },
+    "haimovici-vascular-6e:p0053-u3": {
+      "figure": null,
+      "pdf_page": 53,
+      "reason": "no caption",
+      "caption": "Figure 2.8"
+    },
+    "haimovici-vascular-6e:p0055-u1": {
+      "figure": null,
+      "pdf_page": 55,
+      "reason": "no caption",
+      "caption": "Figure 2.9"
+    },
+    "haimovici-vascular-6e:p0055-u2": {
+      "figure": null,
+      "pdf_page": 55,
+      "reason": "no caption",
+      "caption": "Figure 2.10"
+    },
+    "haimovici-vascular-6e:p0055-u3": {
+      "figure": null,
+      "pdf_page": 55,
+      "reason": "no caption",
+      "caption": "Figure 2.11"
+    },
+    "haimovici-vascular-6e:p0056-u1": {
+      "figure": null,
+      "pdf_page": 56,
+      "reason": "no caption",
+      "caption": "Figure 2.12"
+    },
+    "haimovici-vascular-6e:p0056-u2": {
+      "figure": null,
+      "pdf_page": 56,
+      "reason": "no caption",
+      "caption": "Figure 2.13"
+    },
+    "haimovici-vascular-6e:p0056-u3": {
+      "figure": null,
+      "pdf_page": 56,
+      "reason": "no caption",
+      "caption": "Figure 2.14"
+    },
+    "haimovici-vascular-6e:p0057-u1": {
+      "figure": null,
+      "pdf_page": 57,
+      "reason": "no caption",
+      "caption": "Figure 2.15"
+    },
+    "haimovici-vascular-6e:p0057-u2": {
+      "figure": null,
+      "pdf_page": 57,
+      "reason": "no caption",
+      "caption": "Table 2.1 Infrainguinal Procedures"
+    },
+    "haimovici-vascular-6e:p0057-u3": {
+      "figure": null,
+      "pdf_page": 57,
+      "reason": "no caption",
+      "caption": "Superﬁ cial femoral, tibioperoneal, or popliteal artery balloon angioplasty"
+    },
+    "haimovici-vascular-6e:p0781-u1": {
+      "figure": null,
+      "pdf_page": 781,
+      "reason": "no caption",
+      "caption": "Figure 60.1"
+    },
+    "haimovici-vascular-6e:p0784-u1": {
+      "figure": null,
+      "pdf_page": 784,
+      "reason": "no caption",
+      "caption": "Figure 60.2"
+    },
+    "haimovici-vascular-6e:p0784-u2": {
+      "figure": null,
+      "pdf_page": 784,
+      "reason": "no caption",
+      "caption": "Figure 60.6"
+    },
+    "haimovici-vascular-6e:p0784-u3": {
+      "figure": null,
+      "pdf_page": 784,
+      "reason": "no caption",
+      "caption": "Figure 60.4"
+    },
+    "haimovici-vascular-6e:p0784-u4": {
+      "figure": null,
+      "pdf_page": 784,
+      "reason": "no caption",
+      "caption": "Figure 60.2"
+    },
+    "haimovici-vascular-6e:p0784-u5": {
+      "figure": null,
+      "pdf_page": 784,
+      "reason": "no caption",
+      "caption": "Figure 60.6"
+    },
+    "haimovici-vascular-6e:p0785-u1": {
+      "figure": null,
+      "pdf_page": 785,
+      "reason": "no caption",
+      "caption": "It is well known that infrainguinal revascularization procedures, both endovascular and open, are associated"
+    },
+    "haimovici-vascular-6e:p0785-u2": {
+      "figure": null,
+      "pdf_page": 785,
+      "reason": "no caption",
+      "caption": "Figure 60.8"
+    },
+    "haimovici-vascular-6e:p0785-u3": {
+      "figure": null,
+      "pdf_page": 785,
+      "reason": "no caption",
+      "caption": "Figure 60.8"
     }
   },
-  "excluded_count": 35,
+  "excluded_count": 131,
   "dropped": [
     "haimovici-vascular-6e:fig-25.2",
-    "haimovici-vascular-6e:fig-28.3"
+    "haimovici-vascular-6e:fig-28.3",
+    "haimovici-vascular-6e:fig-15.15-p270",
+    "haimovici-vascular-6e:fig-28.3-p387",
+    "haimovici-vascular-6e:fig-38.4-p512"
   ],
   "drop_reasons": {
     "haimovici-vascular-6e:fig-25.2": "false caption: body sentence 'Figure 25.2 A depicts...'; real figure cataloged separately",
-    "haimovici-vascular-6e:fig-28.3": "false caption: body sentence 'Figure 28.3 C and D indicate...'; real figure cataloged separately"
+    "haimovici-vascular-6e:fig-28.3": "false caption: body sentence 'Figure 28.3 C and D indicate...'; real figure cataloged separately",
+    "haimovici-vascular-6e:fig-15.15-p270": "false caption: body-text sentence, not a legend",
+    "haimovici-vascular-6e:fig-28.3-p387": "false caption: body-text sentence, not a legend",
+    "haimovici-vascular-6e:fig-38.4-p512": "false caption: body-text sentence, not a legend"
+  },
+  "audit_missing": [],
+  "audit_ok": [
+    "54.12",
+    "78.6",
+    "92.5"
+  ],
+  "audit_notes": {
+    "54.12": "cited as a source credit from another book",
+    "78.6": "body-text mention, no such figure",
+    "92.5": "statistical curves, out of scope"
   }
 }
