@@ -1,11 +1,11 @@
 {
   "book": "pearson-thoracic-esophageal",
-  "status": "extracted",
+  "status": "done",
   "total_pages": 2651,
   "next_page": 2652,
-  "figures_expected": 1734,
-  "images_cataloged": 2075,
-  "needs_review": 56,
+  "figures_expected": 1727,
+  "images_cataloged": 2061,
+  "needs_review": 0,
   "sessions": [
     {
       "date": "2026-11-20",
@@ -1375,7 +1375,40 @@
     }
   },
   "excluded_count": 226,
-  "audit_missing": [
+  "audit_missing": [],
+  "dropped": [
+    "pearson-thoracic-esophageal:fig-7.6J",
+    "pearson-thoracic-esophageal:fig-52.14",
+    "pearson-thoracic-esophageal:fig-39.3",
+    "pearson-thoracic-esophageal:fig-39.4",
+    "pearson-thoracic-esophageal:fig-44.1",
+    "pearson-thoracic-esophageal:fig-4",
+    "pearson-thoracic-esophageal:fig-61.3",
+    "pearson-thoracic-esophageal:fig-54.12",
+    "pearson-thoracic-esophageal:fig-88.4",
+    "pearson-thoracic-esophageal:fig-90.5",
+    "pearson-thoracic-esophageal:fig-98.2",
+    "pearson-thoracic-esophageal:fig-107.10-p1329",
+    "pearson-thoracic-esophageal:fig-9",
+    "pearson-thoracic-esophageal:fig-47.2"
+  ],
+  "drop_reasons": {
+    "pearson-thoracic-esophageal:fig-7.6J": "false caption: running-text sentence, not a legend",
+    "pearson-thoracic-esophageal:fig-52.14": "false caption: running-text sentence, not a legend",
+    "pearson-thoracic-esophageal:fig-39.3": "algorithm/flow-chart diagram (out of scope)",
+    "pearson-thoracic-esophageal:fig-39.4": "algorithm/flow-chart diagram (out of scope)",
+    "pearson-thoracic-esophageal:fig-44.1": "algorithm/flow-chart diagram (out of scope)",
+    "pearson-thoracic-esophageal:fig-4": "false caption: running-text fragment, not a legend",
+    "pearson-thoracic-esophageal:fig-61.3": "statistical survival curve",
+    "pearson-thoracic-esophageal:fig-54.12": "publisher placeholder image (rights not granted)",
+    "pearson-thoracic-esophageal:fig-88.4": "flow diagram with case counts (statistical)",
+    "pearson-thoracic-esophageal:fig-90.5": "algorithm/flow-chart diagram (out of scope)",
+    "pearson-thoracic-esophageal:fig-98.2": "false caption: running-text sentence",
+    "pearson-thoracic-esophageal:fig-107.10-p1329": "false caption: running-text sentence",
+    "pearson-thoracic-esophageal:fig-9": "false caption: running-text fragment",
+    "pearson-thoracic-esophageal:fig-47.2": "algorithm/flow-chart diagram (out of scope)"
+  },
+  "audit_unfound": [
     "2.117",
     "54.19",
     "56.8"

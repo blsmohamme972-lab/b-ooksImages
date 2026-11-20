@@ -14,6 +14,11 @@
 
   python3 tools/review.py add <slug> <figure-label> --page N --box x0 y0 x1 y1 --caption TEXT
         add a figure the extractor missed (box = fractions of the page); status "reviewed"
+  python3 tools/review.py cropgroups <id> <i,j,...>
+        crop to the union of the numbered picture boxes drawn by tools/review_sheet.py; --ok is implied
+  python3 tools/review.py cropabove <id> [<id> ...]
+        crop the area directly above each figure's legend, inside the legend's column, up to the
+        nearest text above (grid pages where several figures were merged into one box)
   python3 tools/review.py excluded <slug>
         list figures skipped as out of scope (charts, tables, ECGs, chapters), with reasons
   python3 tools/review.py include <slug> <figure-label-or-id>
@@ -52,6 +57,8 @@ def main():
     ad = sub.add_parser("add"); ad.add_argument("slug"); ad.add_argument("label")
     ad.add_argument("--page", type=int, required=True); ad.add_argument("--caption", required=True)
     ad.add_argument("--box", nargs=4, type=float, required=True); ad.add_argument("--pdf")
+    ca = sub.add_parser("cropabove"); ca.add_argument("ids", nargs="+"); ca.add_argument("--pdf")
+    cg = sub.add_parser("cropgroups"); cg.add_argument("id"); cg.add_argument("idx"); cg.add_argument("--pdf"); cg.add_argument("--page", type=int, help="take the picture from this PDF page (figure printed before its legend)")
     x = sub.add_parser("excluded"); x.add_argument("slug")
     i = sub.add_parser("include"); i.add_argument("slug"); i.add_argument("label")
     d = sub.add_parser("drop"); d.add_argument("id"); d.add_argument("--reason", required=True)
@@ -97,6 +104,53 @@ def main():
         prog["images_cataloged"] = len(entries)
         write_progress(a.slug, prog)
         print("added", eid)
+        return
+    if a.cmd == "cropabove":
+        from extract import captions_on, render, norm_label
+        for eid in a.ids:
+            slug, entries, e = find(eid)
+            doc = pymupdf.open(a.pdf or str(CACHE_DIR / slug / f"{slug}.pdf"))
+            page = doc[e["source"]["pdf_page"] - 1]
+            caps = [c for c in captions_on(page) if c["label"] == e["figure"]]
+            if not caps:
+                print("no legend found on the page for", eid); continue
+            cap = caps[0]["rect"]
+            lo = cap.x0 - 4; hi = cap.x1 + 4
+            top = 48.0                                           # below running header
+            for b in page.get_text("blocks"):
+                r = pymupdf.Rect(b[:4])
+                if b[6] == 0 and r.y1 <= cap.y0 - 4 and r.x0 < hi and r.x1 > lo and len(b[4].strip()) > 3:
+                    top = max(top, r.y1 + 2)
+            clip = pymupdf.Rect(lo + 3, top + 4, hi - 3, cap.y0 - 9)
+            if clip.height < 40:
+                print("too small, skipped", eid); continue
+            e["width"], e["height"] = render(page, clip, ROOT / e["file"])
+            e["status"] = "reviewed"; e.pop("review_reason", None)
+            write_catalog(slug, entries)
+            print("cropped", e["file"])
+        prog = read_progress(slug); prog["needs_review"] = sum(1 for x in read_catalog(slug) if x["status"] == "needs_review")
+        write_progress(slug, prog)
+        return
+    if a.cmd == "cropgroups":
+        from extract import page_visuals, render
+        slug, entries, e = find(a.id)
+        doc = pymupdf.open(a.pdf or str(CACHE_DIR / slug / f"{slug}.pdf"))
+        if a.page:
+            e["source"]["pdf_page"] = a.page
+            e["source"]["citation"] = re.sub(r"PDF page \d+", f"PDF page {a.page}", e["source"]["citation"])
+        page = doc[e["source"]["pdf_page"] - 1]
+        groups = page_visuals(page, tight=True)[0]
+        rect = None
+        for i in [int(v) for v in a.idx.split(",")]:
+            rect = pymupdf.Rect(groups[i - 1]) if rect is None else rect | groups[i - 1]
+        e["width"], e["height"] = render(page, rect, ROOT / e["file"])
+        e["status"] = "reviewed"
+        e.pop("review_reason", None)
+        write_catalog(slug, entries)
+        prog = read_progress(slug)
+        prog["needs_review"] = sum(1 for x in entries if x["status"] == "needs_review")
+        write_progress(slug, prog)
+        print("cropped", e["file"])
         return
     if a.cmd == "excluded":
         ex = read_progress(a.slug).get("excluded", {})

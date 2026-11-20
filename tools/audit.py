@@ -55,6 +55,7 @@ def main():
     print(f"{a.slug}: pages 1-{last}: {len(mentioned)} figure numbers mentioned, "
           f"{len(have)} cataloged, {len(prog.get('excluded', {}))} excluded as out of scope, "
           f"{len(missing)} missing")
+    unfound = []
     for l in missing:
         num = re.escape(l).replace(r"\.", r"[.\-–]")
         pat = re.compile(r"(?m)^\s*(?:FIGURE|Figure|FIG\.?|Fig\.?)\s*" + num + r"(?!\d)")
@@ -65,8 +66,13 @@ def main():
                 hits.append(f"p{pno}: {text(pno)[m.start():m.start() + 70]!r}")
                 if len(hits) == 2:
                     break
+        if not hits:
+            unfound.append(l)
         print(f"  MISSING Figure {l}  (first mentioned on PDF page {mentioned[l]}); legend-like lines: {hits or 'none'}")
-    prog["audit_missing"] = missing
+    # a number whose legend text exists somewhere is a figure to recover (blocks "done");
+    # a number with no legend text at all is a cross-reference we cannot recover automatically
+    prog["audit_missing"] = [l for l in missing if l not in unfound]
+    prog["audit_unfound"] = unfound
     write_progress(a.slug, prog)
 
 

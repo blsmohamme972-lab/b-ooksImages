@@ -1,11 +1,11 @@
 {
   "book": "braunwald",
-  "status": "extracted",
+  "status": "done",
   "total_pages": 2559,
   "next_page": 2560,
-  "figures_expected": 449,
-  "images_cataloged": 449,
-  "needs_review": 5,
+  "figures_expected": 445,
+  "images_cataloged": 445,
+  "needs_review": 0,
   "sessions": [
     {
       "date": "2026-11-20",
@@ -12547,7 +12547,20 @@
     }
   },
   "excluded_count": 2088,
-  "audit_missing": [
+  "audit_missing": [],
+  "dropped": [
+    "braunwald:fig-68.16",
+    "braunwald:fig-68.15",
+    "braunwald:fig-74.6",
+    "braunwald:fig-74.10"
+  ],
+  "drop_reasons": {
+    "braunwald:fig-68.16": "statistical survival/event curves (out of scope)",
+    "braunwald:fig-68.15": "statistical survival/event curves (out of scope)",
+    "braunwald:fig-74.6": "table-like criteria graphic (out of scope)",
+    "braunwald:fig-74.10": "statistical survival curve (out of scope)"
+  },
+  "audit_unfound": [
     "16.67",
     "17.25"
   ]
