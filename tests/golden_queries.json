@@ -1,0 +1,23 @@
+{
+  "note": "Natural-language queries with the image(s) that should be found. Run: python3 tools/eval_search.py. Add a query whenever a real search fails; never remove one to make the score look better.",
+  "queries": [
+    {"q": "wrapping the pulmonary autograft in a Dacron tube graft", "expect": ["khonsari-safeguards:fig-5.43"]},
+    {"q": "retrograde cardioplegia coronary sinus purse-string", "expect": ["khonsari-safeguards:fig-3.3"]},
+    {"q": "groin arterial cannulation femoral", "expect": ["khonsari-safeguards:fig-2.12"]},
+    {"q": "left ventricular vent through the pulmonary artery", "expect": ["khonsari-safeguards:fig-4.6"]},
+    {"q": "removing calcium from the aortic annulus", "expect": ["khonsari-safeguards:fig-5.6"]},
+    {"q": "brachial plexus injury from sternal retractor", "expect": ["khonsari-safeguards:fig-1.2"]},
+    {"q": "types of ASD ostium secundum primum sinus venosus", "expect": ["khonsari-safeguards:fig-19.1"]},
+    {"q": "where to put the sternal retractor blades", "expect": ["khonsari-safeguards:fig-1.3"]},
+    {"q": "step by step distal anastomosis of a bypass graft", "expect": ["khonsari-safeguards:fig-9.26", "khonsari-safeguards:fig-9.27", "khonsari-safeguards:fig-9.28"]},
+    {"q": "tear in the left ventricular apex repair", "expect": ["khonsari-safeguards:fig-4.2"]},
+    {"q": "bubble study PFO right to left shunt agitated saline", "expect": ["feigenbaum-echo-6e:fig-4.33"]},
+    {"q": "interatrial septum aneurysm saline contrast", "expect": ["feigenbaum-echo-6e:fig-4.34"]},
+    {"q": "contrast to see tricuspid regurgitation jet", "expect": ["feigenbaum-echo-6e:fig-4.29"]},
+    {"q": "papillary muscle shadow artifact apical four chamber", "expect": ["feigenbaum-echo-6e:fig-4.14"]},
+    {"q": "ASD detected with bubble contrast echo", "expect": ["feigenbaum-echo-6e:fig-4.31"]},
+    {"q": "strain imaging normal versus abnormal LV segment", "expect": ["feigenbaum-echo-6e:fig-3.18"]},
+    {"q": "pseudoaneurysm of the apex on echo", "expect": ["feigenbaum-echo-6e:fig-4.28"]},
+    {"q": "real time 3D echo full volume long and short axis", "expect": ["feigenbaum-echo-6e:fig-3.32"]}
+  ]
+}
