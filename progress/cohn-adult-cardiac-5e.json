@@ -1,10 +1,10 @@
 {
   "book": "cohn-adult-cardiac-5e",
-  "status": "in_progress",
+  "status": "done",
   "total_pages": 1454,
-  "next_page": 701,
-  "figures_expected": 352,
-  "images_cataloged": 354,
+  "next_page": 1455,
+  "figures_expected": 792,
+  "images_cataloged": 818,
   "needs_review": 0,
   "sessions": [
     {
@@ -14,6 +14,22 @@
         700
       ],
       "added": 358
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        701,
+        1454
+      ],
+      "added": 439
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        1454
+      ],
+      "added": 35
     }
   ],
   "excluded": {
@@ -448,19 +464,616 @@
       "pdf_page": 695,
       "reason": "statistical chart / algorithm",
       "caption": "FIGURE 28-11 Freedom from ascending aortic complications for patients with a bicuspid aortic valve with an ascending aortic diameter of <4 cm, 4.0 to 4.5 cm, and 4.5 to 4.9 cm at the time of aortic va"
+    },
+    "cohn-adult-cardiac-5e:p0716-u1": {
+      "figure": null,
+      "pdf_page": 716,
+      "reason": "no caption",
+      "caption": "Duran and Gunning at Oxford described a method for orthotopic (subcoronary) implantation of an aortic homo- graft valve in 19624 and in 1962 both Donald Ross in Lon- don,5 and Sir Brian Barratt-Boyes "
+    },
+    "cohn-adult-cardiac-5e:p0738-u1": {
+      "figure": null,
+      "pdf_page": 738,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0752-u1": {
+      "figure": null,
+      "pdf_page": 752,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:fig-31.6": {
+      "figure": "31.6",
+      "pdf_page": 760,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 31-6 Survival after surgery for aortic valve endocarditis. (A) Survival after surgery for left-sided infective endocarditis (IE), stratified by the involved valve. Each symbol represents a deat"
+    },
+    "cohn-adult-cardiac-5e:p0764-u1": {
+      "figure": null,
+      "pdf_page": 764,
+      "reason": "no caption",
+      "caption": "Reoperative minimal access aortic valve surgery is discussed in detail at the end of this chapter. We will first outline the known benefits and salient principles of and the essential ingredi- ents fo"
+    },
+    "cohn-adult-cardiac-5e:p0772-u1": {
+      "figure": null,
+      "pdf_page": 772,
+      "reason": "no caption",
+      "caption": "PIVOTAL TRIALS"
+    },
+    "cohn-adult-cardiac-5e:p0780-u1": {
+      "figure": null,
+      "pdf_page": 780,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0782-u1": {
+      "figure": null,
+      "pdf_page": 782,
+      "reason": "no caption",
+      "caption": "Annular Size, Shape, and Dynamics"
+    },
+    "cohn-adult-cardiac-5e:fig-34.8": {
+      "figure": "34.8",
+      "pdf_page": 790,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 34-8 Treatment strategies for mitral stenosis. MVA, mitral valve area; NYHA, New York Heart Association functional class; PAWP, pulmonary artery wedge pressure; PBV, percutaneous balloon valvul"
+    },
+    "cohn-adult-cardiac-5e:fig-34.18": {
+      "figure": "34.18",
+      "pdf_page": 807,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 34-18 Survival after coronary artery bypass grafting (CABG) alone or with concomitant mitral valve (MV) annuloplasty for ischemic mitral regurgitation. Vertical bars are 68% confidence limits. "
+    },
+    "cohn-adult-cardiac-5e:p0818-u1": {
+      "figure": null,
+      "pdf_page": 818,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0846-u1": {
+      "figure": null,
+      "pdf_page": 846,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0856-u1": {
+      "figure": null,
+      "pdf_page": 856,
+      "reason": "no caption",
+      "caption": "More effective antimicrobial agents have improved the early and long-term outcomes of patients treated for endocar- ditis. However, endocarditis is still associated with high rates of complications, m"
+    },
+    "cohn-adult-cardiac-5e:fig-38.6": {
+      "figure": "38.6",
+      "pdf_page": 864,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 38-6 Survival after surgery for left-sided infective endocarditis (IE). Each symbol represents a death and vertical bars 68% confidence limits, equivalent to ± 1 standard error. Filled circles,"
+    },
+    "cohn-adult-cardiac-5e:p0868-u1": {
+      "figure": null,
+      "pdf_page": 868,
+      "reason": "no caption",
+      "caption": "Leaflets"
+    },
+    "cohn-adult-cardiac-5e:p0876-u1": {
+      "figure": null,
+      "pdf_page": 876,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0906-u1": {
+      "figure": null,
+      "pdf_page": 906,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0910-u1": {
+      "figure": null,
+      "pdf_page": 910,
+      "reason": "no caption",
+      "caption": "Current experience with the NeoChord DS1000 is limited to slightly more than 100 patients. The Transapical Artificial Chordae Tendinae feasibility trial showed acute procedural success in 26 out of 30"
+    },
+    "cohn-adult-cardiac-5e:p0916-u1": {
+      "figure": null,
+      "pdf_page": 916,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0918-u1": {
+      "figure": null,
+      "pdf_page": 918,
+      "reason": "no caption",
+      "caption": "F"
+    },
+    "cohn-adult-cardiac-5e:p0918-u2": {
+      "figure": null,
+      "pdf_page": 918,
+      "reason": "no caption",
+      "caption": "(E) Carbomedics bileaflet. (F) ATS bileaflet. (G) On-X bileaflet. FIGURE 42-1 (Continued )"
+    },
+    "cohn-adult-cardiac-5e:p0918-u3": {
+      "figure": null,
+      "pdf_page": 918,
+      "reason": "no caption",
+      "caption": "F"
+    },
+    "cohn-adult-cardiac-5e:p0946-u1": {
+      "figure": null,
+      "pdf_page": 946,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0948-u1": {
+      "figure": null,
+      "pdf_page": 948,
+      "reason": "no caption",
+      "caption": "Eisenmenger syndrome and primary pulmonary hyper- tension lead to the same pathophysiology of progressive right ventricular dilatation, tricuspid annular enlargement, and valvular incompetence. A righ"
+    },
+    "cohn-adult-cardiac-5e:fig-43.10": {
+      "figure": "43.10",
+      "pdf_page": 960,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 43-10 Meta-analysis of bioprosthetic vs mechanical valves replacing the tricuspid valve. (A) Survival hazard. (B) Survival curve of hospital survivors."
+    },
+    "cohn-adult-cardiac-5e:p0964-u1": {
+      "figure": null,
+      "pdf_page": 964,
+      "reason": "no caption",
+      "caption": "Repair of multiple lesions was necessary even in the early development of operative management of valvular heart disease (Table 44-1). The first triple-valve replacement during a single operation was "
+    },
+    "cohn-adult-cardiac-5e:p0972-u1": {
+      "figure": null,
+      "pdf_page": 972,
+      "reason": "no caption",
+      "caption": "Cooke and White170"
+    },
+    "cohn-adult-cardiac-5e:p0976-u1": {
+      "figure": null,
+      "pdf_page": 976,
+      "reason": "no caption",
+      "caption": "Class II Class III Class IV"
+    },
+    "cohn-adult-cardiac-5e:p0977-u1": {
+      "figure": null,
+      "pdf_page": 977,
+      "reason": "no caption",
+      "caption": "Tumor location"
+    },
+    "cohn-adult-cardiac-5e:p0986-u1": {
+      "figure": null,
+      "pdf_page": 986,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0995-u1": {
+      "figure": null,
+      "pdf_page": 995,
+      "reason": "no caption",
+      "caption": "2 4 6 8 10"
+    },
+    "cohn-adult-cardiac-5e:p1004-u1": {
+      "figure": null,
+      "pdf_page": 1004,
+      "reason": "no caption",
+      "caption": "Despite this, recently improved durability of tissue valves, as well as the availability of stentless valves and homografts, has led to surgeons placing bioprostheses in progressively younger age grou"
+    },
+    "cohn-adult-cardiac-5e:p1022-u1": {
+      "figure": null,
+      "pdf_page": 1022,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p1024-u1": {
+      "figure": null,
+      "pdf_page": 1024,
+      "reason": "no caption",
+      "caption": "Sennertus is credited with the first description of the dis- section process, but the earliest detailed descriptions of the clinical entity appeared in the seventeenth and eighteenth centuries, during"
+    },
+    "cohn-adult-cardiac-5e:p1031-u1": {
+      "figure": null,
+      "pdf_page": 1031,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:fig-47.24": {
+      "figure": "47.24",
+      "pdf_page": 1050,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 47-24 Survival curves for patients with type B aortic dis- section managed with medical, endovascular, or surgical treatment according to the IRAD. (Reproduced with permission from Fattori R, T"
+    },
+    "cohn-adult-cardiac-5e:p1058-u1": {
+      "figure": null,
+      "pdf_page": 1058,
+      "reason": "no caption",
+      "caption": "Peripheral arterial ligation was developed in the 1800s by John Hunter, who demonstrated safe and reproducible means of ligating certain peripheral arteries.4 Innovative measures used to cause thrombo"
+    },
+    "cohn-adult-cardiac-5e:p1060-u1": {
+      "figure": null,
+      "pdf_page": 1060,
+      "reason": "no caption",
+      "caption": "Chapter 48 Ascending and Arch Aortic Aneurysms 1039"
+    },
+    "cohn-adult-cardiac-5e:fig-48.13": {
+      "figure": "48.13",
+      "pdf_page": 1067,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 48-13 Actuarial survival estimates of 72 patients followed nonoperatively with thoracic aneurysms and dissections."
+    },
+    "cohn-adult-cardiac-5e:fig-48.14": {
+      "figure": "48.14",
+      "pdf_page": 1068,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 48-14 The incidence of acute dissection or rupture of thoracic aneurysms according to size. The height of the column cor- responds to the total number of patients and the blue area to the propo"
+    },
+    "cohn-adult-cardiac-5e:p1074-u1": {
+      "figure": null,
+      "pdf_page": 1074,
+      "reason": "no caption",
+      "caption": "Distal repair may be done as either a total arch, hemi- arch, open distal, or clamped distal anastomosis. Aneurysmal extension into the proximal aortic arch is a common variant and is well treated wit"
+    },
+    "cohn-adult-cardiac-5e:p1083-u1": {
+      "figure": null,
+      "pdf_page": 1083,
+      "reason": "no caption",
+      "caption": "I J"
+    },
+    "cohn-adult-cardiac-5e:p1083-u2": {
+      "figure": null,
+      "pdf_page": 1083,
+      "reason": "no caption",
+      "caption": "I J"
+    },
+    "cohn-adult-cardiac-5e:p1083-u3": {
+      "figure": null,
+      "pdf_page": 1083,
+      "reason": "no caption",
+      "caption": "(Continued ) (I) Anastomosis of trifurcated graft to ascending aortic graft. (J) Completed aortic arch repair. (K-L) Alternative sequence of brachiocephalic reconstruction to minimize DHCA. FIGURE 48-"
+    },
+    "cohn-adult-cardiac-5e:p1083-u4": {
+      "figure": null,
+      "pdf_page": 1083,
+      "reason": "no caption",
+      "caption": "(Continued ) (I) Anastomosis of trifurcated graft to ascending aortic graft. (J) Completed aortic arch repair. (K-L) Alternative sequence of brachiocephalic reconstruction to minimize DHCA. FIGURE 48-"
+    },
+    "cohn-adult-cardiac-5e:fig-48.35": {
+      "figure": "48.35",
+      "pdf_page": 1090,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 48-35 Long term freedom from reoperation following full aortic root replacement and separate ascending aortic and valve replacemnt. (Reproduced with permission from Sioris T, David TE, Ivanov J"
+    },
+    "cohn-adult-cardiac-5e:fig-48.37": {
+      "figure": "48.37",
+      "pdf_page": 1091,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 48-37 Freedom from reoperation (Kaplan-Meier) of patients with Marfan syndrome [Group A] versus those without fibril- linopathic etiologies [Group B]. (Reproduced with permission from Detter C,"
+    },
+    "cohn-adult-cardiac-5e:p1096-u1": {
+      "figure": null,
+      "pdf_page": 1096,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p1104-u1": {
+      "figure": null,
+      "pdf_page": 1104,
+      "reason": "no caption",
+      "caption": "All extents"
+    },
+    "cohn-adult-cardiac-5e:p1122-u1": {
+      "figure": null,
+      "pdf_page": 1122,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p1130-u1": {
+      "figure": null,
+      "pdf_page": 1130,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p1134-u1": {
+      "figure": null,
+      "pdf_page": 1134,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p1148-u1": {
+      "figure": null,
+      "pdf_page": 1148,
+      "reason": "no caption",
+      "caption": "In addition, approximately 2.5 million Americans develop deep vein thrombosis (DVT) each year, and more than 90% of clinically detected pulmonary emboli are associated with lower extremity DVT. Howeve"
+    },
+    "cohn-adult-cardiac-5e:fig-52.2": {
+      "figure": "52.2",
+      "pdf_page": 1149,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 52-2 Annual incidence of venous thromboembolism in the United States stratified for age. Males have a significantly higher incidence rate of venous thromboembolism than females. Both curves fit"
+    },
+    "cohn-adult-cardiac-5e:p1166-u1": {
+      "figure": null,
+      "pdf_page": 1166,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p1168-u1": {
+      "figure": null,
+      "pdf_page": 1168,
+      "reason": "no caption",
+      "caption": "In order to minimize the morbidity associated with surgical ablation, a method of using a transvenous catheter for the delivery of energy directly to cardiac tissue was sought. In 1981, Scheinman and "
+    },
+    "cohn-adult-cardiac-5e:fig-53.3": {
+      "figure": "53.3",
+      "pdf_page": 1173,
+      "reason": "ECG tracing",
+      "caption": "FIGURE 53-3 (A) Diagrammatic representation of typical atrioventricular nodal re-entrant tachycardia. Surface ECG shows narrow complex tachycardia with no clear P waves. The re-entrant circuit (blue a"
+    },
+    "cohn-adult-cardiac-5e:fig-53.4": {
+      "figure": "53.4",
+      "pdf_page": 1175,
+      "reason": "ECG tracing",
+      "caption": "FIGURE 53-4 (A) Diagrammatic representation of atrioventricular re-entrant tachycardia. This macro re-entrant circuit (gray arrows) uses the AV node and an accessory pathway (AP), in this case a right"
+    },
+    "cohn-adult-cardiac-5e:p1188-u1": {
+      "figure": null,
+      "pdf_page": 1188,
+      "reason": "no caption",
+      "caption": "The following sections describe the historical aspects and the current status of surgery for AF, including the introduc- tion of minimally invasive techniques."
+    },
+    "cohn-adult-cardiac-5e:p1202-u1": {
+      "figure": null,
+      "pdf_page": 1202,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:fig-55.21A": {
+      "figure": "55.21A",
+      "pdf_page": 1222,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 55-21A Duration of lead implantation (Dwell Time) ver- sus incidence of incomplete lead extraction. Incidence decreases from 23% for 12- to 25-year leads to 6% for 0- to 3-year leads. Lead frag"
+    },
+    "cohn-adult-cardiac-5e:p1234-u1": {
+      "figure": null,
+      "pdf_page": 1234,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p1236-u1": {
+      "figure": null,
+      "pdf_page": 1236,
+      "reason": "no caption",
+      "caption": "REDUCING CUMULATIVE THERAPEUTIC TRAUMA"
+    },
+    "cohn-adult-cardiac-5e:p1246-u1": {
+      "figure": null,
+      "pdf_page": 1246,
+      "reason": "no caption",
+      "caption": "The parietal layer, or fibrous pericardium, is composed mostly of dense parallel bundles of collagen, which render this layer relatively noncompliant. Because the pericardium is stiffer than cardiac m"
+    },
+    "cohn-adult-cardiac-5e:fig-57.12": {
+      "figure": "57.12",
+      "pdf_page": 1253,
+      "reason": "ECG tracing",
+      "caption": "FIGURE 57-12 ECG demonstrating diffuse ST segment elevations, characteristic of pericarditis."
+    },
+    "cohn-adult-cardiac-5e:p1258-u1": {
+      "figure": null,
+      "pdf_page": 1258,
+      "reason": "no caption",
+      "caption": "Open pericardium"
+    },
+    "cohn-adult-cardiac-5e:fig-57.17": {
+      "figure": "57.17",
+      "pdf_page": 1261,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 57-17 Kaplan-Meier curve showing a significant dif- ference (log-rank test, p = .0075) in overall survival of patients after pericardiectomy, based on the presumed cause of constric- tive peric"
+    },
+    "cohn-adult-cardiac-5e:p1261-u1": {
+      "figure": null,
+      "pdf_page": 1261,
+      "reason": "no caption",
+      "caption": "10 15"
+    },
+    "cohn-adult-cardiac-5e:p1264-u1": {
+      "figure": null,
+      "pdf_page": 1264,
+      "reason": "no caption",
+      "caption": "A pathologic classification is listed in Table 58-1. Mural thrombus is listed as a pseudotumor, although not really a cardiac tumor, its presentation may mimic myxoma clinically and pathologically. Mo"
+    },
+    "cohn-adult-cardiac-5e:p1266-u1": {
+      "figure": null,
+      "pdf_page": 1266,
+      "reason": "no caption",
+      "caption": "CLINICAL PRESENTATION The classic clinical presentation of a myxoma is intracardiac obstruction with congestive heart failure (67%); signs of embolization (29%); systemic or constitutional symptoms FI"
+    },
+    "cohn-adult-cardiac-5e:p1268-u1": {
+      "figure": null,
+      "pdf_page": 1268,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:fig-58.32": {
+      "figure": "58.32",
+      "pdf_page": 1288,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 58-32 Algorithm for initial evaluation of a pulmonary artery sarcoma."
+    },
+    "cohn-adult-cardiac-5e:fig-58.33": {
+      "figure": "58.33",
+      "pdf_page": 1288,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 58-33 Postoperative evaluation algorithm for recurrent pulmonary artery sarcoma."
+    },
+    "cohn-adult-cardiac-5e:fig-58.37": {
+      "figure": "58.37",
+      "pdf_page": 1292,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 58-37 Proposed diagnostic algorithm for cardiac tumor patients."
+    },
+    "cohn-adult-cardiac-5e:p1298-u1": {
+      "figure": null,
+      "pdf_page": 1298,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p1300-u1": {
+      "figure": null,
+      "pdf_page": 1300,
+      "reason": "no caption",
+      "caption": "MAJOR HISTOCOMPATIBILITY COMPLEX"
+    },
+    "cohn-adult-cardiac-5e:p1320-u1": {
+      "figure": null,
+      "pdf_page": 1320,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:fig-60.2": {
+      "figure": "60.2",
+      "pdf_page": 1331,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 60-2 Recommended heart donor management algorithm. (Reproduced with permission from Zaroff JG, Rosengard BR, Armstrong WF, et al: Consensus conference report: maximizing use of organs recovered"
+    },
+    "cohn-adult-cardiac-5e:p1352-u1": {
+      "figure": null,
+      "pdf_page": 1352,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:fig-61.2": {
+      "figure": "61.2",
+      "pdf_page": 1353,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 61-2 Between 1994 and 2003, the availability of donor organs held relatively constant, with an increasing number of patients placed on the waiting list. (Reproduced with permission from 2004 OP"
+    },
+    "cohn-adult-cardiac-5e:p1354-u1": {
+      "figure": null,
+      "pdf_page": 1354,
+      "reason": "no caption",
+      "caption": "Suitability for Transplantation (Phase I) Required Laboratory Tests and Studies CBC with differential, platelet, and reticulocyte count Blood type and antibody screen (ABO, Rh) Prothrombin and activat"
+    },
+    "cohn-adult-cardiac-5e:fig-61.4": {
+      "figure": "61.4",
+      "pdf_page": 1357,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 61-4 Percentage of patients on ECMO at the time of transplant by year. Only patients with no prior transplants were included. Figure created using the United Network for Organ Shar- ing (UNOS) "
+    },
+    "cohn-adult-cardiac-5e:fig-61.10": {
+      "figure": "61.10",
+      "pdf_page": 1368,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 61-10 Typical algorithm for treating acute rejection in heart-lung and lung transplant recipients."
+    },
+    "cohn-adult-cardiac-5e:fig-61.11": {
+      "figure": "61.11",
+      "pdf_page": 1368,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 61-11 Adult lung transplant recipient freedom from bronchiolitis obliterans syndrome (BOS), conditional on survival to 14 days (transplant follow-ups: April 1994 to June 2013). The dashed green"
+    },
+    "cohn-adult-cardiac-5e:fig-61.13": {
+      "figure": "61.13",
+      "pdf_page": 1372,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 61-13 Kaplan-Meier survival by procedure type for adult lung transplants reported to the ISHLT registry from January 1994 through June 2012. (Data from Yusen RD, Edwards LB, Kucheryavaya AY, et"
+    },
+    "cohn-adult-cardiac-5e:fig-61.14": {
+      "figure": "61.14",
+      "pdf_page": 1372,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 61-14 Kaplan-Meier survival by diagnosis for adult lung transplants reported to the ISHLT registry from January 1990 through June 2012. Alpha 1, Alpha 1-antitrypsin deficiency emphysema; CF, cy"
+    },
+    "cohn-adult-cardiac-5e:fig-61.17": {
+      "figure": "61.17",
+      "pdf_page": 1378,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 61-17 Kaplan-Meier survival for heart-lung transplantation, 1982 through 2012. (Data from Yusen RD, Edwards LB, Kucherya- vaya AY, et al: The registry of the International Society for Heart and"
+    },
+    "cohn-adult-cardiac-5e:p1382-u1": {
+      "figure": null,
+      "pdf_page": 1382,
+      "reason": "no caption",
+      "caption": "Treatment of advanced HF is based on three principal methodologies: medical therapy, corrective surgical interven- tion, and cardiac support or replacement. Appropriate medi- cal management with antih"
+    },
+    "cohn-adult-cardiac-5e:fig-62.4": {
+      "figure": "62.4",
+      "pdf_page": 1385,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 62-4 Kaplan-Meier survival analysis comparing end-stage heart failure patients randomized to receive either optimal medical therapy or left ventricular assist device support. The REMATCH trial "
+    },
+    "cohn-adult-cardiac-5e:fig-62.5": {
+      "figure": "62.5",
+      "pdf_page": 1385,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 62-5 Freedom from all major device malfunctions for the HeartMate VE and HeartMate XVE left ventricular assist devices. (Reproduced with permission from Pagani et al. Improved mechani- cal reli"
+    },
+    "cohn-adult-cardiac-5e:fig-62.6": {
+      "figure": "62.6",
+      "pdf_page": 1386,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 62-6 Kaplan-Meier survival analysis comparison of patients supported by continuous flow and pulsatile left ventricular assist devices. (Reproduced with permission from Slaughter et al. Advanced"
+    },
+    "cohn-adult-cardiac-5e:fig-62.11": {
+      "figure": "62.11",
+      "pdf_page": 1399,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 62-11 Actuarial freedom from major adverse events in patients supported by continuous-flow left ventricular assist devices. (Reproduced with permission from Kirklin JK, Naftel DC, Kormos RL, et"
+    },
+    "cohn-adult-cardiac-5e:fig-62.10": {
+      "figure": "62.10",
+      "pdf_page": 1399,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 62-10 Actuarial survival curve for adult recipients of primary continuous-flow left ventricular support. Patients were censored at trans- plantation or device explantation. (Reproduced with per"
+    },
+    "cohn-adult-cardiac-5e:p1412-u1": {
+      "figure": null,
+      "pdf_page": 1412,
+      "reason": "no caption",
+      "caption": "NORMAL HEART VALVE BIOLOGY Adult Valve Structure and Function"
+    },
+    "cohn-adult-cardiac-5e:fig-3.11-p78": {
+      "figure": "3.11",
+      "pdf_page": 78,
+      "reason": "ECG tracing",
+      "caption": "FIGURE 3-11 Temporal correlation of left atrial and ventricular, aortic, and systemic venous pressures, aortic flow, left ventricular volume, and surface electrocardiogram."
+    },
+    "cohn-adult-cardiac-5e:fig-13.8-p335": {
+      "figure": "13.8",
+      "pdf_page": 335,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 13-8 Nomogram relating oxygen consumption to perfu- sion flow rate and temperature. The small xs indicate clinical flow rates used by Kirklin and Barratt-Boyes. (Reproduced with permis- sion fr"
     }
   },
-  "excluded_count": 72,
+  "excluded_count": 168,
   "dropped": [
     "cohn-adult-cardiac-5e:fig-16.3",
     "cohn-adult-cardiac-5e:fig-20.2",
     "cohn-adult-cardiac-5e:fig-23.2",
-    "cohn-adult-cardiac-5e:fig-13.15"
+    "cohn-adult-cardiac-5e:fig-13.15",
+    "cohn-adult-cardiac-5e:fig-13.8",
+    "cohn-adult-cardiac-5e:fig-30.9-p745",
+    "cohn-adult-cardiac-5e:fig-35.9B",
+    "cohn-adult-cardiac-5e:fig-48.33A",
+    "cohn-adult-cardiac-5e:fig-55.2-p1205",
+    "cohn-adult-cardiac-5e:fig-61.17",
+    "cohn-adult-cardiac-5e:fig-3.11",
+    "cohn-adult-cardiac-5e:fig-45.2",
+    "cohn-adult-cardiac-5e:fig-45.4",
+    "cohn-adult-cardiac-5e:fig-45.5"
   ],
   "drop_reasons": {
     "cohn-adult-cardiac-5e:fig-16.3": "flow-chart/table graphic of cardioplegia methods",
     "cohn-adult-cardiac-5e:fig-20.2": "statistical bar chart (survival months)",
     "cohn-adult-cardiac-5e:fig-23.2": "statistical forest plot",
-    "cohn-adult-cardiac-5e:fig-13.15": "text-only coagulation schematic, no anatomy/imaging"
-  }
+    "cohn-adult-cardiac-5e:fig-13.15": "text-only coagulation schematic, no anatomy/imaging",
+    "cohn-adult-cardiac-5e:fig-13.8": "false caption: body-text sentence, not a legend",
+    "cohn-adult-cardiac-5e:fig-30.9-p745": "false caption: body-text sentence, not a legend",
+    "cohn-adult-cardiac-5e:fig-35.9B": "false caption: body-text sentence, not a legend",
+    "cohn-adult-cardiac-5e:fig-48.33A": "false caption: body-text sentence, not a legend",
+    "cohn-adult-cardiac-5e:fig-55.2-p1205": "false caption: body-text sentence, not a legend",
+    "cohn-adult-cardiac-5e:fig-61.17": "false caption: body-text sentence, not a legend",
+    "cohn-adult-cardiac-5e:fig-3.11": "physiology graph (Starling curves)",
+    "cohn-adult-cardiac-5e:fig-45.2": "physiology graph (Starling curve)",
+    "cohn-adult-cardiac-5e:fig-45.4": "decision flow-chart",
+    "cohn-adult-cardiac-5e:fig-45.5": "statistical survival curve"
+  },
+  "audit_missing": []
 }

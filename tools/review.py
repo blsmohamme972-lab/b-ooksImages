@@ -12,6 +12,8 @@
         delete a decorative/duplicate image; recorded in progress "dropped" so it
         is never re-added. Every drop needs a reason (nothing disappears silently).
 
+  python3 tools/review.py add <slug> <figure-label> --page N --box x0 y0 x1 y1 --caption TEXT
+        add a figure the extractor missed (box = fractions of the page); status "reviewed"
   python3 tools/review.py excluded <slug>
         list figures skipped as out of scope (charts, tables, ECGs, chapters), with reasons
   python3 tools/review.py include <slug> <figure-label-or-id>
@@ -47,6 +49,9 @@ def main():
     s.add_argument("--ok", action="store_true")
     c = sub.add_parser("crop"); c.add_argument("id"); c.add_argument("box", nargs=4, type=float)
     c.add_argument("--pdf"); c.add_argument("--page", type=int, help="take the crop from this PDF page instead")
+    ad = sub.add_parser("add"); ad.add_argument("slug"); ad.add_argument("label")
+    ad.add_argument("--page", type=int, required=True); ad.add_argument("--caption", required=True)
+    ad.add_argument("--box", nargs=4, type=float, required=True); ad.add_argument("--pdf")
     x = sub.add_parser("excluded"); x.add_argument("slug")
     i = sub.add_parser("include"); i.add_argument("slug"); i.add_argument("label")
     d = sub.add_parser("drop"); d.add_argument("id"); d.add_argument("--reason", required=True)
@@ -62,6 +67,37 @@ def main():
                 print(f"    why: {e['review_reason']}")
         return
 
+    if a.cmd == "add":
+        from common import norm_label
+        from context import find_context
+        from extract import render, chapter_map
+        entries = read_catalog(a.slug)
+        if not entries:
+            raise SystemExit("catalog empty; run extract.py first")
+        lab = norm_label(a.label)
+        eid = f"{a.slug}:fig-{lab}"
+        if any(e["id"] == eid for e in entries):
+            eid += f"-p{a.page}"
+        doc = pymupdf.open(a.pdf or str(CACHE_DIR / a.slug / f"{a.slug}.pdf"))
+        page = doc[a.page - 1]
+        R = page.rect
+        x0, y0, x1, y1 = a.box
+        clip = pymupdf.Rect(R.x0 + x0 * R.width, R.y0 + y0 * R.height, R.x0 + x1 * R.width, R.y0 + y1 * R.height)
+        rel = f"images/{a.slug}/{eid.split(':', 1)[1]}.jpg"
+        w, h = render(page, clip, ROOT / rel)
+        src = dict(entries[0]["source"])
+        book = src["book"] + (f", {src['edition']} ed." if src.get("edition") else "")
+        src.update(pdf_page=a.page, printed_page=page.get_label() or None,
+                   citation=f"{book}, Figure {lab}, PDF page {a.page}")
+        entries.append({"id": eid, "file": rel, "kind": "figure", "figure": lab, "caption": a.caption, "tags": [],
+                        "chapter": chapter_map(doc)(a.page), "source": src,
+                        "context": find_context(doc, a.page, lab), "width": w, "height": h, "status": "reviewed"})
+        write_catalog(a.slug, entries)
+        prog = read_progress(a.slug)
+        prog["images_cataloged"] = len(entries)
+        write_progress(a.slug, prog)
+        print("added", eid)
+        return
     if a.cmd == "excluded":
         ex = read_progress(a.slug).get("excluded", {})
         print(f"{len(ex)} excluded")
