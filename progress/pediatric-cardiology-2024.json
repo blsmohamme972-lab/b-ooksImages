@@ -1,0 +1,828 @@
+{
+  "book": "pediatric-cardiology-2024",
+  "status": "done",
+  "total_pages": 3038,
+  "next_page": 3039,
+  "figures_expected": 55,
+  "images_cataloged": 1238,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        3038
+      ],
+      "added": 1256
+    }
+  ],
+  "excluded": {
+    "pediatric-cardiology-2024:p0020-u1": {
+      "figure": null,
+      "pdf_page": 20,
+      "reason": "no caption",
+      "caption": "Ra-id Abdulla is a pediatric cardiologist with more than three decades of experience in the ﬁeld of pediatric cardiology. Dr. Abdulla currently holds the ranks of Professor of Pediatrics at the Feinbe"
+    },
+    "pediatric-cardiology-2024:p0022-u1": {
+      "figure": null,
+      "pdf_page": 22,
+      "reason": "no caption",
+      "caption": "Robert H. Anderson, BSc, MD, PhD (Hon), FRCPath, FRCS Ed (Hon) Newcastle University, Newcastle-upon-Tyne University College, London, UK"
+    },
+    "pediatric-cardiology-2024:p0023-u1": {
+      "figure": null,
+      "pdf_page": 23,
+      "reason": "no caption",
+      "caption": "xxvi About the Editors"
+    },
+    "pediatric-cardiology-2024:p0023-u2": {
+      "figure": null,
+      "pdf_page": 23,
+      "reason": "no caption",
+      "caption": "Dr. Backer is a senior pediatric heart surgeon with more than three decades experience in the ﬁeld. He is a leading academic and clinical ﬁgure in the ﬁeld of pediatric heart surgery. Dr. Backer has a"
+    },
+    "pediatric-cardiology-2024:p0024-u1": {
+      "figure": null,
+      "pdf_page": 24,
+      "reason": "no caption",
+      "caption": "About the Editors xxvii"
+    },
+    "pediatric-cardiology-2024:p0024-u2": {
+      "figure": null,
+      "pdf_page": 24,
+      "reason": "no caption",
+      "caption": "Dr. Blom is a seasoned pediatric cardiologist who practices in Leiden and Amsterdam in the Neth- erlands. He is a leading ﬁgure in pediatric electro- physiology and has assumed many leading roles in t"
+    },
+    "pediatric-cardiology-2024:p0024-u3": {
+      "figure": null,
+      "pdf_page": 24,
+      "reason": "no caption",
+      "caption": "Dr. Holzer is an internationally recognized expert in all types of transcatheter interventions for patients with congenital heart disease. He has participated in numerous research efforts for developi"
+    },
+    "pediatric-cardiology-2024:p0025-u1": {
+      "figure": null,
+      "pdf_page": 25,
+      "reason": "no caption",
+      "caption": "Dr. de Freitas is an adult congenital cardiologist with specialization in pediatric and adult cardiol- ogy. His academic interests focus on the use of multimodality noninvasive imaging for congeni- ta"
+    },
+    "pediatric-cardiology-2024:p0025-u2": {
+      "figure": null,
+      "pdf_page": 25,
+      "reason": "no caption",
+      "caption": "Dr. de Freitas is an adult congenital cardiologist with specialization in pediatric and adult cardiol- ogy. His academic interests focus on the use of multimodality noninvasive imaging for congeni- ta"
+    },
+    "pediatric-cardiology-2024:p0026-u1": {
+      "figure": null,
+      "pdf_page": 26,
+      "reason": "no caption",
+      "caption": "Lifetime Achievement Award from the Pediatric Heart Transplant Society. Dr. Pahl is credited with more than 180 book chapters and scientiﬁc articles."
+    },
+    "pediatric-cardiology-2024:p0027-u1": {
+      "figure": null,
+      "pdf_page": 27,
+      "reason": "no caption",
+      "caption": "Dr. Alsaied is a pediatric cardiologist with expertise in non-invasive imaging. His clinical and academic interests focus on non-invasive imaging, novel therapies for Fontan physiology, and imaging ma"
+    },
+    "pediatric-cardiology-2024:fig-1-p136": {
+      "figure": "1",
+      "pdf_page": 136,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Fig. 1 The “Stroop effect” is the difﬁculty encountered when attempting to name the colors of words. The words happen to be names of colors; the word is typed in colors other than what the word refers"
+    },
+    "pediatric-cardiology-2024:fig-11-p148": {
+      "figure": "11",
+      "pdf_page": 148,
+      "reason": "ECG tracing",
+      "caption": "Fig. 11 Ventricles should be identiﬁed through their fea- tures, not location within the chest or connection to atriums or arteries. (a) The left-sided ventricle in this patient with discordant atriov"
+    },
+    "pediatric-cardiology-2024:fig-2-p172": {
+      "figure": "2",
+      "pdf_page": 172,
+      "reason": "ECG tracing",
+      "caption": "Fig. 2 Characteristic electrocardiographic ﬁndings in Noonan syndrome. The electrocardiogram shows the left axis deviation with negative QRS electrical vector in aVF and an abnormal R/S ratio througho"
+    },
+    "pediatric-cardiology-2024:fig-1-p189": {
+      "figure": "1",
+      "pdf_page": 189,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Fig. 1 Disease and exposure table for understanding odds ratio (OR) and relative risk (RR) [17]"
+    },
+    "pediatric-cardiology-2024:fig-3-p221": {
+      "figure": "3",
+      "pdf_page": 221,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 3 Flow chart to determine when to offer ECMO surgery; (2) quality of life after surgery; (3) lack of data to support that surgery improves the overall prognosis; (4) potential of providing false "
+    },
+    "pediatric-cardiology-2024:fig-4-p261": {
+      "figure": "4",
+      "pdf_page": 261,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 4 Summary statistics versus time-ordered data. The bar graph on the left shows aggregate before and after (pre-/post-intervention) means, standard deviation, and initial improvement, the changes "
+    },
+    "pediatric-cardiology-2024:fig-10-p267": {
+      "figure": "10",
+      "pdf_page": 267,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 10 Statistical process control (SPC) chart (X-bar chart) of hypothetical daily commuting times. In this example, multiple days each week are averaged to create an average commuting time for each "
+    },
+    "pediatric-cardiology-2024:fig-12-p269": {
+      "figure": "12",
+      "pdf_page": 269,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 12 Algorithm for statistical process control (SPC) or Shewhart chart selection based on the type of data collected for an improvement project. (Adapted from Associates for"
+    },
+    "pediatric-cardiology-2024:p0269-u1": {
+      "figure": null,
+      "pdf_page": 269,
+      "reason": "no caption",
+      "caption": "X-Bar and S"
+    },
+    "pediatric-cardiology-2024:fig-6-p329": {
+      "figure": "6",
+      "pdf_page": 329,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Fig. 6 (continued) anterior to the pulmonary trunk, which is not appreciated on initial inspection. The arterial duct is visualized, the aortic arch extends to the left, and the brachiocephalic arteri"
+    },
+    "pediatric-cardiology-2024:fig-21-p406": {
+      "figure": "21",
+      "pdf_page": 406,
+      "reason": "ECG tracing",
+      "caption": "Fig. 21 Cardiac cycle events superimposed on ECG rhythm strip. V ventricular systole, E early diastole, A atrial systole"
+    },
+    "pediatric-cardiology-2024:fig-4-p486": {
+      "figure": "4",
+      "pdf_page": 486,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 4 Four-chamber view in a fetus with severe Ebstein’s anomaly. (a and b) Two-dimensional imaging showing cardiomegaly due to the severely dilated right atrium (RA), atrialized right ventricle (aRV"
+    },
+    "pediatric-cardiology-2024:p0547-u1": {
+      "figure": null,
+      "pdf_page": 547,
+      "reason": "no caption",
+      "caption": "reported by Photiadis et al. [30]. Even when the atrial septum is not completely intact, any degree of atrial restriction in the setting of HLHS is associated with increased early and late mortality a"
+    },
+    "pediatric-cardiology-2024:p0548-u1": {
+      "figure": null,
+      "pdf_page": 548,
+      "reason": "no caption",
+      "caption": "Video 3 HLHS with restrictive atrial septal shunt prena- tally. Note dilation of the right atrium with a thin atrial septum that bulges rightward in the setting of mitral regur- gitation. Atrial septu"
+    },
+    "pediatric-cardiology-2024:p0548-u2": {
+      "figure": null,
+      "pdf_page": 548,
+      "reason": "no caption",
+      "caption": "decompression pathway from the left atrium to the innominate vein, right SVC, and right atrium. Half of these cases may have a leftward and posteriorly deviated septum primum, which attaches to the ro"
+    },
+    "pediatric-cardiology-2024:p0551-u1": {
+      "figure": null,
+      "pdf_page": 551,
+      "reason": "no caption",
+      "caption": "Video 4 HLHS with mitral regurgitation"
+    },
+    "pediatric-cardiology-2024:p0551-u2": {
+      "figure": null,
+      "pdf_page": 551,
+      "reason": "no caption",
+      "caption": "Video 5 Another example of mitral regurgitation in HLHS"
+    },
+    "pediatric-cardiology-2024:p0552-u1": {
+      "figure": null,
+      "pdf_page": 552,
+      "reason": "no caption",
+      "caption": "Video 6 Fetal echocardiogram demonstrating abnormal four-chamber view suggesting HLHS. HLHS with mildly hypoplastic LV cavity"
+    },
+    "pediatric-cardiology-2024:p0552-u2": {
+      "figure": null,
+      "pdf_page": 552,
+      "reason": "no caption",
+      "caption": "Video 8 Fetal echocardiogram demonstrating abnormal four-chamber view suggesting HLHS. HLHS with severely hypoplastic LV cavity where the LV cavity is non-visible in a fetus with mitral atresia/aortic"
+    },
+    "pediatric-cardiology-2024:p0552-u3": {
+      "figure": null,
+      "pdf_page": 552,
+      "reason": "no caption",
+      "caption": "Video 6 Fetal echocardiogram demonstrating abnormal four-chamber view suggesting HLHS. HLHS with mildly hypoplastic LV cavity"
+    },
+    "pediatric-cardiology-2024:p0552-u4": {
+      "figure": null,
+      "pdf_page": 552,
+      "reason": "no caption",
+      "caption": "Video 7 Fetal echocardiogram demonstrating abnormal four-chamber view suggesting HLHS. HLHS with moder- ately hypoplastic LV cavity, stiff atrial septum that bulges into the right atrium suspicious fo"
+    },
+    "pediatric-cardiology-2024:p0553-u1": {
+      "figure": null,
+      "pdf_page": 553,
+      "reason": "no caption",
+      "caption": "Video 12 Example of evolving HLHS. Late gestation fetal echocardiogram in the same fetus showing that the ﬁndings evolved into hypoplastic left ventricle seen in the short-axis view"
+    },
+    "pediatric-cardiology-2024:p0553-u2": {
+      "figure": null,
+      "pdf_page": 553,
+      "reason": "no caption",
+      "caption": "Video 10 Example of evolving HLHS. An early gestation fetus with aortic stenosis, with dilated left ventricle with left ventricular dysfunction in a short-axis view"
+    },
+    "pediatric-cardiology-2024:p0553-u3": {
+      "figure": null,
+      "pdf_page": 553,
+      "reason": "no caption",
+      "caption": "Video 10 Example of evolving HLHS. An early gestation fetus with aortic stenosis, with dilated left ventricle with left ventricular dysfunction in a short-axis view"
+    },
+    "pediatric-cardiology-2024:p0553-u4": {
+      "figure": null,
+      "pdf_page": 553,
+      "reason": "no caption",
+      "caption": "Video 11 Example of evolving HLHS. Late gestation fetal echocardiogram in the same fetus showing that the ﬁndings evolved into hypoplastic left ventricle seen in a four-chamber view"
+    },
+    "pediatric-cardiology-2024:p0554-u1": {
+      "figure": null,
+      "pdf_page": 554,
+      "reason": "no caption",
+      "caption": "524 S. R. Patel and S. Srivastava"
+    },
+    "pediatric-cardiology-2024:p0554-u2": {
+      "figure": null,
+      "pdf_page": 554,
+      "reason": "no caption",
+      "caption": "stenosis/aortic atresia and those cases with aortic stenosis and evolving HLHS [20]."
+    },
+    "pediatric-cardiology-2024:p0555-u1": {
+      "figure": null,
+      "pdf_page": 555,
+      "reason": "no caption",
+      "caption": "Video 16 Left to right ﬂow across the oval foramen in case of HLHS. Sagittal modiﬁed bi-caval view showing restricted left-to-right shunt across the oval foramen"
+    },
+    "pediatric-cardiology-2024:p0555-u2": {
+      "figure": null,
+      "pdf_page": 555,
+      "reason": "no caption",
+      "caption": "Video 17 Absent aortic valve HLHS 2D and color"
+    },
+    "pediatric-cardiology-2024:p0556-u1": {
+      "figure": null,
+      "pdf_page": 556,
+      "reason": "no caption",
+      "caption": "526 S. R. Patel and S. Srivastava"
+    },
+    "pediatric-cardiology-2024:p0556-u2": {
+      "figure": null,
+      "pdf_page": 556,
+      "reason": "no caption",
+      "caption": "some forward ﬂow across the aortic valve, the ﬂow into the transverse aortic arch and the brachiocephalic branches is usually supported by the ductus arteriosus and retrograde ﬁlling of the transverse"
+    },
+    "pediatric-cardiology-2024:fig-9-p639": {
+      "figure": "9",
+      "pdf_page": 639,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 9 HD live ﬂow imaging by glass body and rendering algorithms. (a) HD live ﬂow imaging by glass body algo- rithms shows the vascular ring. Note that the glass body mode clearly demonstrates the tr"
+    },
+    "pediatric-cardiology-2024:fig-1-p793": {
+      "figure": "1",
+      "pdf_page": 793,
+      "reason": "ECG tracing",
+      "caption": "Fig. 1 Standard electrocardiogram vectors order to acquire ECG tracings with full ﬁdelity of all components (e.g., P wave, QRS, ST segment, late potentials), the typical frequency setting is 0.05–150 "
+    },
+    "pediatric-cardiology-2024:fig-2-p794": {
+      "figure": "2",
+      "pdf_page": 794,
+      "reason": "ECG tracing",
+      "caption": "Fig. 2 Electrocardiogram tracing"
+    },
+    "pediatric-cardiology-2024:fig-5-p799": {
+      "figure": "5",
+      "pdf_page": 799,
+      "reason": "ECG tracing",
+      "caption": "Fig. 5 ECG example: Left axis deviation in AV septal defect seen in the setting of ventricular septal defect (VSD) closure. In patients with tetralogy of Fallot, QRS duration \u0004180 ms during RBBB can b"
+    },
+    "pediatric-cardiology-2024:fig-10-p802": {
+      "figure": "10",
+      "pdf_page": 802,
+      "reason": "ECG tracing",
+      "caption": "Fig. 10 Long QT syndrome, type 1 voltages by age and sex have been described in population studies [1–3; Table 1 and 2]. As with any diagnostic test, the presence of atrial or ven- tricular abnormalit"
+    },
+    "pediatric-cardiology-2024:fig-11-p802": {
+      "figure": "11",
+      "pdf_page": 802,
+      "reason": "ECG tracing",
+      "caption": "Fig. 11 Long QT syndrome, type 2 voltages by age and sex have been described in population studies [1–3; Table 1 and 2]. As with any diagnostic test, the presence of atrial or ven- tricular abnormalit"
+    },
+    "pediatric-cardiology-2024:fig-14-p805": {
+      "figure": "14",
+      "pdf_page": 805,
+      "reason": "ECG tracing",
+      "caption": "Fig. 14 Left ventricular hypertrophy in Pompe disease clinician should consider all ECG ﬁndings (QRS voltage, QRS axis, QRS morphology, ST seg- ments, and T waves) together with the clinical context o"
+    },
+    "pediatric-cardiology-2024:fig-20-p809": {
+      "figure": "20",
+      "pdf_page": 809,
+      "reason": "ECG tracing",
+      "caption": "Fig. 20 Brugada pattern usually shortened QT interval and peaked Twaves (Fig. 21). As hyperkalemia worsens, further ECG changes can include PR prolongation, P-wave ﬂattening, and QRS widening. In seve"
+    },
+    "pediatric-cardiology-2024:fig-21-p809": {
+      "figure": "21",
+      "pdf_page": 809,
+      "reason": "ECG tracing",
+      "caption": "Fig. 21 Hyperkalemia usually shortened QT interval and peaked Twaves (Fig. 21). As hyperkalemia worsens, further ECG changes can include PR prolongation, P-wave ﬂattening, and QRS widening. In severe "
+    },
+    "pediatric-cardiology-2024:p0855-u1": {
+      "figure": null,
+      "pdf_page": 855,
+      "reason": "no caption",
+      "caption": "From home base, advance probe inferiorly to level of coronary sinus Then sweep by withdrawing probe superiorly until main pulmonary artery is visualized"
+    },
+    "pediatric-cardiology-2024:p0855-u2": {
+      "figure": null,
+      "pdf_page": 855,
+      "reason": "no caption",
+      "caption": "CS LA/RA/IAS MV/TV LV/RV IVS AoV/LVOT MPA/RPA/ LPA AAo"
+    },
+    "pediatric-cardiology-2024:p0856-u1": {
+      "figure": null,
+      "pdf_page": 856,
+      "reason": "no caption",
+      "caption": "Probe position"
+    },
+    "pediatric-cardiology-2024:p0857-u1": {
+      "figure": null,
+      "pdf_page": 857,
+      "reason": "no caption",
+      "caption": "Probe position"
+    },
+    "pediatric-cardiology-2024:p0858-u1": {
+      "figure": null,
+      "pdf_page": 858,
+      "reason": "no caption",
+      "caption": "Transgastric views Short-axis view 0–30\u0001"
+    },
+    "pediatric-cardiology-2024:p0858-u2": {
+      "figure": null,
+      "pdf_page": 858,
+      "reason": "no caption",
+      "caption": "(continued)"
+    },
+    "pediatric-cardiology-2024:p0859-u1": {
+      "figure": null,
+      "pdf_page": 859,
+      "reason": "no caption",
+      "caption": "Probe position"
+    },
+    "pediatric-cardiology-2024:fig-12-p961": {
+      "figure": "12",
+      "pdf_page": 961,
+      "reason": "ECG tracing",
+      "caption": "Fig. 12 Bright blood cine imaging is typically an ECG-gated, breathhold sequence with slices acquired over multiple heart beats. It can be use to calculate end diastolic and end systolic volumes, stro"
+    },
+    "pediatric-cardiology-2024:fig-33-p982": {
+      "figure": "33",
+      "pdf_page": 982,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 33 18 year old with history of osteosarcoma and Anthracycline-induced cardiomyopathy; EF on most recent echo estimated to be 41%. Native T1 bullseye plot longitudinally in a counter-directional h"
+    },
+    "pediatric-cardiology-2024:fig-1-p996": {
+      "figure": "1",
+      "pdf_page": 996,
+      "reason": "ECG tracing",
+      "caption": "Fig. 1 An example of a signal-averaged ECG. The ﬁltered QRS complex is shown with the terminal 40 milliseconds shaded in black. The root-mean- square value is the area under the curve. The duration of"
+    },
+    "pediatric-cardiology-2024:fig-2-p1043": {
+      "figure": "2",
+      "pdf_page": 1043,
+      "reason": "ECG tracing",
+      "caption": "Fig. 2 The “tangent method” for estimating the QT inter- val at rapid heart rates when the end of the T wave is obscured by the next P wave. The termination of the T throughout exercise and early reco"
+    },
+    "pediatric-cardiology-2024:fig-9-p1069": {
+      "figure": "9",
+      "pdf_page": 1069,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Fig. 9 (continued) patent ductus arteriosus into the main pulmonary artery to act as a target. Biplane imaging is crucial to performing the procedure safely. (e) A chronic total occlusion (CTO) corona"
+    },
+    "pediatric-cardiology-2024:fig-1-p1214": {
+      "figure": "1",
+      "pdf_page": 1214,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Fig. 1 Blood pressure screening and sleep hygiene. The CHILD-1 Diet (see Table 4) or CHILD-2 diet (see Table 5), as well as the DASH, Dietary Approaches to Stop Hypertension (see Table 6), should be i"
+    },
+    "pediatric-cardiology-2024:p1244-u1": {
+      "figure": null,
+      "pdf_page": 1244,
+      "reason": "no caption",
+      "caption": "GUIDELINES"
+    },
+    "pediatric-cardiology-2024:fig-4-p1253": {
+      "figure": "4",
+      "pdf_page": 1253,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 4 Flow chart depicting the six steps when evaluating adolescent and adult patients with congenital heart disease for exercise participation, Figure used with permission from Physical Activity in "
+    },
+    "pediatric-cardiology-2024:fig-5-p1254": {
+      "figure": "5",
+      "pdf_page": 1254,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 5 Flow chart depicting in detail steps 2–5. Following evaluation of the ﬁve variables and the interpretation of the CPET, an individualized recommendation can be provided (solid lines). When pati"
+    },
+    "pediatric-cardiology-2024:fig-2-p1304": {
+      "figure": "2",
+      "pdf_page": 1304,
+      "reason": "ECG tracing",
+      "caption": "Fig. 2 Normal sinus rhythm A 5 year old with structurally normal heart and normal sinus rhythm. Note small but upright p waves in leads II, III, and aVF and slightly biﬁd p waves in V1"
+    },
+    "pediatric-cardiology-2024:fig-4-p1305": {
+      "figure": "4",
+      "pdf_page": 1305,
+      "reason": "ECG tracing",
+      "caption": "Fig. 4 First-degree AV block 15-year-old female with structurally normal heart and normal biventricular function, no family history of conduction disease, incidental ﬁnding of ﬁrst-degree AV block on "
+    },
+    "pediatric-cardiology-2024:fig-5-p1306": {
+      "figure": "5",
+      "pdf_page": 1306,
+      "reason": "ECG tracing",
+      "caption": "Fig. 5 ECG with second-degree AV block 12-year-old female with history of dizziness with activity, structurally normal heart with normal biventricular function, and second-degree AV block (2:1 AV bloc"
+    },
+    "pediatric-cardiology-2024:fig-10-p1311": {
+      "figure": "10",
+      "pdf_page": 1311,
+      "reason": "ECG tracing",
+      "caption": "Fig. 10 Multifocal atrial tachycardia (MAT) 9-month-old former 27 week premature baby with chronic lung disease and bronchopulmonary dysplasia, tracheostomy depen- dent who presented with narrow QRS t"
+    },
+    "pediatric-cardiology-2024:fig-12-p1314": {
+      "figure": "12",
+      "pdf_page": 1314,
+      "reason": "ECG tracing",
+      "caption": "Fig. 12 Atrial ﬂutter Day of life 1 baby boy who presents with rapid heart rates in the nursery, and ECG demonstrates typical atrial ﬂutter with 2:1 conduction results from retrograde activation via t"
+    },
+    "pediatric-cardiology-2024:fig-13-p1315": {
+      "figure": "13",
+      "pdf_page": 1315,
+      "reason": "ECG tracing",
+      "caption": "Fig. 13 Atrial ﬁbrillation 17-year-old male with structur- ally normal heart, and normal biventricular function pre- sents with rapid onset tachycardia and ECG ﬁndings often incessant tachycardia whic"
+    },
+    "pediatric-cardiology-2024:fig-14-p1316": {
+      "figure": "14",
+      "pdf_page": 1316,
+      "reason": "ECG tracing",
+      "caption": "Fig. 14 Ventricular preexcitation 15-year-old female with incidental discovery of ventricular preexcitation on screening ECG prior to initiation of ADHD medications. Note the slurred upstroke of the Q"
+    },
+    "pediatric-cardiology-2024:fig-15-p1317": {
+      "figure": "15",
+      "pdf_page": 1317,
+      "reason": "ECG tracing",
+      "caption": "Fig. 15 (a) AV nodal reentrant tachycardia 14-year-old female with rapid onset palpitations and ECG with narrow QRS tachycardia at a rate of around 180 bpm. (b)"
+    },
+    "pediatric-cardiology-2024:fig-16-p1318": {
+      "figure": "16",
+      "pdf_page": 1318,
+      "reason": "ECG tracing",
+      "caption": "Fig. 16 Permanent junctional reciprocating tachycardia 16-year-old female presents with shortness of breath with activity and 12 lead ECG seen below. Note the negative p"
+    },
+    "pediatric-cardiology-2024:fig-17-p1319": {
+      "figure": "17",
+      "pdf_page": 1319,
+      "reason": "ECG tracing",
+      "caption": "Fig. 17 Orthodromic reentry tachycardia (ORT) 2-week-old baby boy presents with fussiness and decreased PO intake. When taken to the ER, 12 lead ECG reveals narrow QRS tachycardia with rate ~ 280 bpm "
+    },
+    "pediatric-cardiology-2024:fig-18-p1320": {
+      "figure": "18",
+      "pdf_page": 1320,
+      "reason": "ECG tracing",
+      "caption": "Fig. 18 Preexcited atrial ﬁbrillation 17-year-old male with no medical history presents during a hockey game with shortness of breath, dizziness, and near syncope. ECG"
+    },
+    "pediatric-cardiology-2024:fig-21-p1324": {
+      "figure": "21",
+      "pdf_page": 1324,
+      "reason": "ECG tracing",
+      "caption": "Fig. 21 ECG RVOT VT 16-year-old male with structurally normal heart who presented with palpitations and was found to be in a hemodynamically stable RVOT VT studies suggested that even in patients with"
+    },
+    "pediatric-cardiology-2024:fig-16-p1482": {
+      "figure": "16",
+      "pdf_page": 1482,
+      "reason": "ECG tracing",
+      "caption": "Fig. 16 ECG from an infant with a large ventricular septal defect with elevated right ventricular pressure. Note the tachycardia, right axis, right ventricular hypertrophy"
+    },
+    "pediatric-cardiology-2024:fig-17-p1483": {
+      "figure": "17",
+      "pdf_page": 1483,
+      "reason": "ECG tracing",
+      "caption": "Fig. 17 ECG from another infant with a large ventricular septal defect and pulmonary hypertension showing a Katz- Wachtel phenomenon: large R and deep S waves in the precordial septal leads V2–4 denot"
+    },
+    "pediatric-cardiology-2024:fig-8-p1501": {
+      "figure": "8",
+      "pdf_page": 1501,
+      "reason": "ECG tracing",
+      "caption": "Fig. 8 Typical ECG of a 2-week-old infant with CAVSD: Sinus rhythm 157/min, superior QRS-axis, with deep S in aVF and III, prominent and peaked P-waves with a rather long PR interval of 130 ms. Signs "
+    },
+    "pediatric-cardiology-2024:fig-5-p1518": {
+      "figure": "5",
+      "pdf_page": 1518,
+      "reason": "ECG tracing",
+      "caption": "Fig. 5 ECG on a 2-week-old with left dominant unbalanced atrioventricular canal defect with ﬁndings of left axis deviation, right atrial enlargement, prolonged PR interval, and left ventricular hypert"
+    },
+    "pediatric-cardiology-2024:fig-4-p1539": {
+      "figure": "4",
+      "pdf_page": 1539,
+      "reason": "ECG tracing",
+      "caption": "Fig. 4 12-lead electrocardiogram in a child with Ebstein anomaly showing ﬁrst degree atrioventricular block, right atrial enlargement, and right bundle branch block valve normally inserts more apicall"
+    },
+    "pediatric-cardiology-2024:fig-5-p1540": {
+      "figure": "5",
+      "pdf_page": 1540,
+      "reason": "ECG tracing",
+      "caption": "Fig. 5 12-lead electrocardiogram in an infant with severe Ebstein anomaly showing Wolff-Parkinson-White (pre-excitation). Subtle slurring of the upstroke of the QRS (delta wave) is appreciated during "
+    },
+    "pediatric-cardiology-2024:fig-8-p1546": {
+      "figure": "8",
+      "pdf_page": 1546,
+      "reason": "ECG tracing",
+      "caption": "Fig. 8 PDA stent in neonate with severe Ebstein anomaly with anatomic pulmonary atresia surface ECG usually undergo an electrophysiol- ogy study with ablation prior to surgical intervention."
+    },
+    "pediatric-cardiology-2024:fig-8-p1611": {
+      "figure": "8",
+      "pdf_page": 1611,
+      "reason": "ECG tracing",
+      "caption": "Fig. 8 Features of the electrocardiogram in double inlet left ventricle with usual atrial arrangement, left-handed ventricular topology, and discordant ventriculoarterial pulmonary outﬂow obstruction,"
+    },
+    "pediatric-cardiology-2024:fig-5-p1637": {
+      "figure": "5",
+      "pdf_page": 1637,
+      "reason": "ECG tracing",
+      "caption": "Fig. 5 ECG in a 4-day old with HLHS. Sinus rhythm and right ventricular hypertrophy are seen attention should be directed toward deﬁning if this is in fact a ductal dependent lesion to help direct the"
+    },
+    "pediatric-cardiology-2024:fig-7-p1737": {
+      "figure": "7",
+      "pdf_page": 1737,
+      "reason": "ECG tracing",
+      "caption": "Fig. 7 Postoperative electrocardiogram in 15-year-old patient with tetralogy of Fallot s/p transannular patch repair in infancy. Right bundle branch block is noted with QRS duration of 170 msec the co"
+    },
+    "pediatric-cardiology-2024:fig-8-p1738": {
+      "figure": "8",
+      "pdf_page": 1738,
+      "reason": "ECG tracing",
+      "caption": "Fig. 8 Postoperative electrocardiogram in 42-year-old patient with Tetralogy of Fallot s/p transannular patch repair in childhood, s/p surgical pulmonary valve septal defect can also be appreciated, b"
+    },
+    "pediatric-cardiology-2024:fig-7-p1760": {
+      "figure": "7",
+      "pdf_page": 1760,
+      "reason": "ECG tracing",
+      "caption": "Fig. 7 Electrocardiogram from a 2-year-old with PA-VSD. Right axis deviation. Right ventricular hypertrophy with strain pattern (upright T wave in V1 at 2 years of age)"
+    },
+    "pediatric-cardiology-2024:fig-16-p1768": {
+      "figure": "16",
+      "pdf_page": 1768,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 16 Management algorithm for newborn with TOF-PA. Algorithm was derived by the authors based on review of multiple published algorithms (references [12, 13, 30, 31])"
+    },
+    "pediatric-cardiology-2024:fig-4-p1832": {
+      "figure": "4",
+      "pdf_page": 1832,
+      "reason": "ECG tracing",
+      "caption": "Fig. 4 An electrocardiogram in a 3 month old with Shone’s complex reveals right atrial enlargement, right axis deviation and possible right ventricular hypertrophy. There is also an isolated premature"
+    },
+    "pediatric-cardiology-2024:fig-6-p1859": {
+      "figure": "6",
+      "pdf_page": 1859,
+      "reason": "ECG tracing",
+      "caption": "Fig. 6 ECG pattern in a 15-year-old showing characteristic upright Twaves (V1 to V6) with tall “R” waves (V4–V6) and deep S wave in V1 characteristic of left ventricular hypertrophy"
+    },
+    "pediatric-cardiology-2024:fig-14-p1865": {
+      "figure": "14",
+      "pdf_page": 1865,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Fig. 14 Showing the timeline of interventions for CoA"
+    },
+    "pediatric-cardiology-2024:fig-3-p1887": {
+      "figure": "3",
+      "pdf_page": 1887,
+      "reason": "ECG tracing",
+      "caption": "Fig. 3 Electrocardiogram of severe bilateral peripheral pulmonary artery stenosis with right axis deviation, right atrial enlargement, and right ventricular hypertrophy"
+    },
+    "pediatric-cardiology-2024:fig-4-p1916": {
+      "figure": "4",
+      "pdf_page": 1916,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Fig. 4 (continued) demonstrating aortic arch laterality: (d) Coronal thick-slab average demonstrating a left-sided aor- tic arch (arrow) which crosses the left main-stem bronchus; and (e) minIP imagin"
+    },
+    "pediatric-cardiology-2024:fig-16-p1930": {
+      "figure": "16",
+      "pdf_page": 1930,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Fig. 16 (continued) and posterior (arrowhead) indentation of the esophagus; (c) suprasternal sagittal echo images showing right aortic arch (** right common carotid artery, ++ right subclavian artery)"
+    },
+    "pediatric-cardiology-2024:fig-15-p1961": {
+      "figure": "15",
+      "pdf_page": 1961,
+      "reason": "ECG tracing",
+      "caption": "Fig. 15 Abnormal EKG suggestive of anomalous origin of the left coronary artery from the pulmonary artery transposition of the great arteries. Coronary artery bypass using vein grafts or left internal"
+    },
+    "pediatric-cardiology-2024:fig-1-p1975": {
+      "figure": "1",
+      "pdf_page": 1975,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 1 This illustration highlights the essential prenatal connections through which blood bypasses the pulmonary circulation to connect to the systemic circulation. Blood returning from the placenta "
+    },
+    "pediatric-cardiology-2024:fig-15-p2071": {
+      "figure": "15",
+      "pdf_page": 2071,
+      "reason": "ECG tracing",
+      "caption": "Fig. 15 Electrocardiogram from a 7-month-old boy with congenitally corrected transposition of the great arteries shows complete heart block and reversal of Q-wave distribution. Also noted is right atr"
+    },
+    "pediatric-cardiology-2024:fig-16-p2075": {
+      "figure": "16",
+      "pdf_page": 2075,
+      "reason": "ECG tracing",
+      "caption": "Fig. 16 Electrocardiogram from an 8-year-old boy with congenitally corrected transposition of the great arteries, large inlet ventricular septal defect, and sub-pulmonary"
+    },
+    "pediatric-cardiology-2024:fig-11-p2102": {
+      "figure": "11",
+      "pdf_page": 2102,
+      "reason": "ECG tracing",
+      "caption": "Fig. 11 Twelve-lead electrocardiogram in neonate with truncus arteriosus showing near-normal ﬁndings neonatal period, this test is much longer and requires general anesthesia. The spatial resolution i"
+    },
+    "pediatric-cardiology-2024:fig-5-p2113": {
+      "figure": "5",
+      "pdf_page": 2113,
+      "reason": "ECG tracing",
+      "caption": "Fig. 5 This 12-lead electrocardiogram was obtained on a newborn with complex congenital heart disease with criss-cross atrioventricular connection. Note the abnormal leftward QRS axis and features of "
+    },
+    "pediatric-cardiology-2024:fig-7-p2191": {
+      "figure": "7",
+      "pdf_page": 2191,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 7 Management algorithm for conjoined twins. Initial multidisciplinary care should focus on management of the airway, breathing, and circulation. Once stabilized from a cardiorespiratory standpoin"
+    },
+    "pediatric-cardiology-2024:fig-2-p2262": {
+      "figure": "2",
+      "pdf_page": 2262,
+      "reason": "ECG tracing",
+      "caption": "Fig. 2 Electrocardiogram. Electrocardiogram demonstrates biatrial enlargement, biventricular hypertrophy, ST segment depression in the inferolateral leads, and a nonspeciﬁc T wave abnormality because "
+    },
+    "pediatric-cardiology-2024:fig-8-p2287": {
+      "figure": "8",
+      "pdf_page": 2287,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 8 Kaplan-Meier estimates of time to death, listing for cardiac transplantation or cardiac transplantation in 155 children with left ventricular noncompaction cardiomyopathy required transplant or"
+    },
+    "pediatric-cardiology-2024:fig-9-p2288": {
+      "figure": "9",
+      "pdf_page": 2288,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 9 Kaplan-Meier estimates of time to death or cardiac transplant in 1799 children with dilated cardiomyopathy (DCM) versus 91 children with left ventricular of care in the dilated cardiomyopathy p"
+    },
+    "pediatric-cardiology-2024:fig-1-p2298": {
+      "figure": "1",
+      "pdf_page": 2298,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 1 Incidence of cardiac events after treatment for pediatric cancers. (a) Coronary artery disease, (b) valvular disease, (c) arrhythmia, and (d) heart failure. RT ¼ chest- directed radiation thera"
+    },
+    "pediatric-cardiology-2024:fig-1-p2317": {
+      "figure": "1",
+      "pdf_page": 2317,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 1 Trends in acute HF hospitalizations (AHF) and mortality using 2004-2015 data from Pediatric Health Information System database. Trend for number of AHF transient hyperthyroidism-induced DCM tha"
+    },
+    "pediatric-cardiology-2024:fig-2-p2320": {
+      "figure": "2",
+      "pdf_page": 2320,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 2 Graphical summary of a proposed algorithm for diagnosing, evaluating, and managing pediatric HF based on level of acuity. Width and shade of management bars indicate degree of academic and clin"
+    },
+    "pediatric-cardiology-2024:fig-1-p2355": {
+      "figure": "1",
+      "pdf_page": 2355,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 1 Flow diagram on indications for mechanical circulatory support in pediatrics and device selection pediatrics, evaluating risk factors for morbidity and mortality by device are interdependent as"
+    },
+    "pediatric-cardiology-2024:fig-3-p2438": {
+      "figure": "3",
+      "pdf_page": 2438,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 3 Median post-heart transplant survival by age. The overall median survival for pediatric heart transplant is now over 18 years with median survival highest in those transplanted in infancy with "
+    },
+    "pediatric-cardiology-2024:fig-1-p2462": {
+      "figure": "1",
+      "pdf_page": 2462,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 1 A schema of proteins involved in the develop- ment of cardiac cells and the cause of cardiomyopathies The contraction energy produced by sarcomere is transmit- ted to the extracellular matrix v"
+    },
+    "pediatric-cardiology-2024:p2496-u1": {
+      "figure": null,
+      "pdf_page": 2496,
+      "reason": "no caption",
+      "caption": "Fig. 2 z-Scores of the giant CAA until maximal z-score, day-to-giant, and distribution of affected coronary arteries. (Reprinted from Dietz et al. [54], with permission from authors and Elsevier)"
+    },
+    "pediatric-cardiology-2024:fig-5-p2560": {
+      "figure": "5",
+      "pdf_page": 2560,
+      "reason": "ECG tracing",
+      "caption": "Fig. 5 Classic sequence of ECG changes with acute pericarditis. (Reprinted from J Am Coll Cardiol, 75(1), Chiabrando et al. [26], Copyright (2020), with permission from Elsevier [26].)"
+    },
+    "pediatric-cardiology-2024:fig-4-p2560": {
+      "figure": "4",
+      "pdf_page": 2560,
+      "reason": "ECG tracing",
+      "caption": "Fig. 4 ECG demonstrating diffuse ST elevation and PR depression in a 14-year-old male with a history of Crohn’s disease, admitted with a Crohn’s ﬂare, who developed new myocarditis, as evidenced by el"
+    },
+    "pediatric-cardiology-2024:fig-2-p2610": {
+      "figure": "2",
+      "pdf_page": 2610,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 2 Algorithm for the assessment of reversibility in pulmonary arterial hypertension in congenital heart disease (PAH-CHD). Currently, a large grey zone exists for patients with PAH-CHD with a PVR "
+    },
+    "pediatric-cardiology-2024:fig-7-p2624": {
+      "figure": "7",
+      "pdf_page": 2624,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 7 The molecular targets, signaling pathways, and modes of action of approved pulmonary hypertension (PH) therapies. (cAMP, cyclic adenosine monophosphate; cGMP, cyclic guanosine monophosphate; ET"
+    },
+    "pediatric-cardiology-2024:fig-8-p2626": {
+      "figure": "8",
+      "pdf_page": 2626,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 8 Pediatric idiopathic/familial pulmonary arterial hypertension treatment algorithm. CCB, calcium channel blocker; ERA, endothelin receptor agonist; PDE5i, phos- phodiesterase type 5 inhibitor. #"
+    },
+    "pediatric-cardiology-2024:fig-6-p2648": {
+      "figure": "6",
+      "pdf_page": 2648,
+      "reason": "ECG tracing",
+      "caption": "Fig. 6 (a) A 12 lead ECG on a child after birth shows preexcitation; (b) a 24-hour Holter on a child a month after birth shows preexcitation and premature atrial beats; and to the various degrees of h"
+    },
+    "pediatric-cardiology-2024:fig-2-p2721": {
+      "figure": "2",
+      "pdf_page": 2721,
+      "reason": "ECG tracing",
+      "caption": "Fig. 2 20-year-old man with tricuspid atresia s/p staged palliation with lateral tunnel Fontan, in his usual state of health with junctional rhythm sinus rhythm in 35–65% of patients [12]. Necropsy st"
+    },
+    "pediatric-cardiology-2024:fig-3-p2722": {
+      "figure": "3",
+      "pdf_page": 2722,
+      "reason": "ECG tracing",
+      "caption": "Fig. 3 20-year-old man with tricuspid atresia s/p staged palliation with lateral tunnel Fontan, with palpitations and atrial tachyarrhythmia with 2:1 ventricular conduction (atrial activity best demon"
+    },
+    "pediatric-cardiology-2024:fig-10-p2729": {
+      "figure": "10",
+      "pdf_page": 2729,
+      "reason": "ECG tracing",
+      "caption": "Fig. 10 37-year-old man with tetralogy of Fallot s/p repair for scheduled clinic appointment, asymptomatic. ECG in clinic demonstrates ventricular rate 90 bpm; however, P wave morphology is not consis"
+    },
+    "pediatric-cardiology-2024:fig-1-p2780": {
+      "figure": "1",
+      "pdf_page": 2780,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Fig. 1 Health-Edwards histopathological classiﬁcation of pulmonary hypertension. (Modiﬁed from Ref. [15])"
+    }
+  },
+  "excluded_count": 125,
+  "dropped": [
+    "pediatric-cardiology-2024:fig-10-p107",
+    "pediatric-cardiology-2024:fig-2-p392",
+    "pediatric-cardiology-2024:fig-21-p405",
+    "pediatric-cardiology-2024:fig-22-p405",
+    "pediatric-cardiology-2024:fig-27-p411",
+    "pediatric-cardiology-2024:fig-7-p677",
+    "pediatric-cardiology-2024:fig-13-p686",
+    "pediatric-cardiology-2024:fig-14-p829",
+    "pediatric-cardiology-2024:fig-21-p1875",
+    "pediatric-cardiology-2024:fig-10-p1955",
+    "pediatric-cardiology-2024:fig-1-p64",
+    "pediatric-cardiology-2024:fig-7-p331",
+    "pediatric-cardiology-2024:fig-10-p334",
+    "pediatric-cardiology-2024:fig-5-p676",
+    "pediatric-cardiology-2024:fig-12-p827",
+    "pediatric-cardiology-2024:fig-9-p955",
+    "pediatric-cardiology-2024:fig-1-p1244",
+    "pediatric-cardiology-2024:fig-4-p1638"
+  ],
+  "drop_reasons": {
+    "pediatric-cardiology-2024:fig-10-p107": "statistical chart / table / algorithm / tracing (out of scope)",
+    "pediatric-cardiology-2024:fig-2-p392": "statistical chart / table / algorithm / tracing (out of scope)",
+    "pediatric-cardiology-2024:fig-21-p405": "statistical chart / table / algorithm / tracing (out of scope)",
+    "pediatric-cardiology-2024:fig-22-p405": "statistical chart / table / algorithm / tracing (out of scope)",
+    "pediatric-cardiology-2024:fig-27-p411": "statistical chart / table / algorithm / tracing (out of scope)",
+    "pediatric-cardiology-2024:fig-7-p677": "false caption: running-text fragment, not a legend",
+    "pediatric-cardiology-2024:fig-13-p686": "false caption: running-text fragment, not a legend",
+    "pediatric-cardiology-2024:fig-14-p829": "statistical chart / table / algorithm / tracing (out of scope)",
+    "pediatric-cardiology-2024:fig-21-p1875": "statistical chart / table / algorithm / tracing (out of scope)",
+    "pediatric-cardiology-2024:fig-10-p1955": "statistical chart / table / algorithm / tracing (out of scope)",
+    "pediatric-cardiology-2024:fig-1-p64": "continuation of Fig. 1/2 legends; pictures kept under their own legends",
+    "pediatric-cardiology-2024:fig-7-p331": "continuation marker ('Fig. 7 (continued)'); picture kept under Fig. 7",
+    "pediatric-cardiology-2024:fig-10-p334": "continuation marker ('Fig. 10 (continued)'); picture kept under Fig. 10",
+    "pediatric-cardiology-2024:fig-5-p676": "false caption: running-text/continuation, not a legend",
+    "pediatric-cardiology-2024:fig-12-p827": "continuation marker; picture kept under Fig. 12/13",
+    "pediatric-cardiology-2024:fig-9-p955": "MRI safety signage graphic (out of scope)",
+    "pediatric-cardiology-2024:fig-1-p1244": "exercise guideline infographic (out of scope)",
+    "pediatric-cardiology-2024:fig-4-p1638": "false caption: running-text/continuation, not a legend"
+  },
+  "audit_missing": [],
+  "audit_unfound": [
+    "2.16",
+    "2.23",
+    "73.1"
+  ],
+  "audit_ok": [
+    "2.16",
+    "2.23",
+    "73.1"
+  ],
+  "audit_notes": {
+    "2.16": "cross-reference without a legend/picture in the PDF",
+    "2.23": "cross-reference without a legend/picture in the PDF",
+    "73.1": "cross-reference without a legend/picture in the PDF"
+  }
+}

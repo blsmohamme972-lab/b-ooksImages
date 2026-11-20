@@ -1,0 +1,67 @@
+{
+  "book": "surgery-congenital-heart-defects",
+  "status": "done",
+  "total_pages": 730,
+  "next_page": 731,
+  "figures_expected": 819,
+  "images_cataloged": 820,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        730
+      ],
+      "added": 824
+    }
+  ],
+  "excluded": {
+    "surgery-congenital-heart-defects:p0002-u1": {
+      "figure": null,
+      "pdf_page": 2,
+      "reason": "no caption",
+      "caption": "MICHAEL COURTNEY"
+    },
+    "surgery-congenital-heart-defects:fig-4.15-p106": {
+      "figure": "4.15",
+      "pdf_page": 106,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 4.15. It can be seen that a high proportion (56%) of parents elected termination of pregnancy, but this is a higher rate than other centres due to the nuchal screening programme, which yields h"
+    },
+    "surgery-congenital-heart-defects:p0106-u1": {
+      "figure": null,
+      "pdf_page": 106,
+      "reason": "no caption",
+      "caption": "1998-2004"
+    }
+  },
+  "excluded_count": 3,
+  "dropped": [
+    "surgery-congenital-heart-defects:fig-4.15",
+    "surgery-congenital-heart-defects:fig-36.13-p499",
+    "surgery-congenital-heart-defects:fig-26.24",
+    "surgery-congenital-heart-defects:fig-35.3",
+    "surgery-congenital-heart-defects:fig-35.3-p482"
+  ],
+  "drop_reasons": {
+    "surgery-congenital-heart-defects:fig-4.15": "false caption: running-text fragment, not a legend",
+    "surgery-congenital-heart-defects:fig-36.13-p499": "false caption: running-text fragment, not a legend",
+    "surgery-congenital-heart-defects:fig-26.24": "false caption: running-text/continuation, not a legend",
+    "surgery-congenital-heart-defects:fig-35.3": "false caption: running-text paragraph containing 'Figure 35.3.'",
+    "surgery-congenital-heart-defects:fig-35.3-p482": "duplicate of fig-35.3 (same picture; kept the entry with the full caption)"
+  },
+  "audit_missing": [],
+  "audit_unfound": [
+    "9.20",
+    "44.11"
+  ],
+  "audit_ok": [
+    "44.11",
+    "9.20"
+  ],
+  "audit_notes": {
+    "9.20": "cross-reference without a legend/picture in the PDF",
+    "44.11": "cross-reference without a legend/picture in the PDF"
+  }
+}

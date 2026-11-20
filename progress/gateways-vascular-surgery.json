@@ -1,0 +1,1753 @@
+{
+  "book": "gateways-vascular-surgery",
+  "status": "done",
+  "total_pages": 497,
+  "next_page": 498,
+  "figures_expected": 213,
+  "images_cataloged": 213,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        497
+      ],
+      "added": 213
+    }
+  ],
+  "excluded": {
+    "gateways-vascular-surgery:p0018-u1": {
+      "figure": null,
+      "pdf_page": 18,
+      "reason": "no caption",
+      "caption": "1-1 1-2"
+    },
+    "gateways-vascular-surgery:p0020-u1": {
+      "figure": null,
+      "pdf_page": 20,
+      "reason": "no caption",
+      "caption": "Use of Clamps, Loops, and Other Devices to Interrupt Blood Flow 5"
+    },
+    "gateways-vascular-surgery:p0022-u1": {
+      "figure": null,
+      "pdf_page": 22,
+      "reason": "no caption",
+      "caption": "2-10"
+    },
+    "gateways-vascular-surgery:p0022-u2": {
+      "figure": null,
+      "pdf_page": 22,
+      "reason": "no caption",
+      "caption": "2-10"
+    },
+    "gateways-vascular-surgery:p0022-u3": {
+      "figure": null,
+      "pdf_page": 22,
+      "reason": "no caption",
+      "caption": "2-11"
+    },
+    "gateways-vascular-surgery:p0024-u1": {
+      "figure": null,
+      "pdf_page": 24,
+      "reason": "no caption",
+      "caption": "3-1"
+    },
+    "gateways-vascular-surgery:p0024-u2": {
+      "figure": null,
+      "pdf_page": 24,
+      "reason": "no caption",
+      "caption": "B"
+    },
+    "gateways-vascular-surgery:p0026-u1": {
+      "figure": null,
+      "pdf_page": 26,
+      "reason": "no caption",
+      "caption": "3-2"
+    },
+    "gateways-vascular-surgery:p0026-u2": {
+      "figure": null,
+      "pdf_page": 26,
+      "reason": "no caption",
+      "caption": "A"
+    },
+    "gateways-vascular-surgery:p0026-u3": {
+      "figure": null,
+      "pdf_page": 26,
+      "reason": "no caption",
+      "caption": "B"
+    },
+    "gateways-vascular-surgery:p0028-u1": {
+      "figure": null,
+      "pdf_page": 28,
+      "reason": "no caption",
+      "caption": "3-4"
+    },
+    "gateways-vascular-surgery:p0028-u2": {
+      "figure": null,
+      "pdf_page": 28,
+      "reason": "no caption",
+      "caption": "3-5"
+    },
+    "gateways-vascular-surgery:p0030-u1": {
+      "figure": null,
+      "pdf_page": 30,
+      "reason": "no caption",
+      "caption": "4-1"
+    },
+    "gateways-vascular-surgery:p0030-u2": {
+      "figure": null,
+      "pdf_page": 30,
+      "reason": "no caption",
+      "caption": "B"
+    },
+    "gateways-vascular-surgery:p0030-u3": {
+      "figure": null,
+      "pdf_page": 30,
+      "reason": "no caption",
+      "caption": "Saphenous vein"
+    },
+    "gateways-vascular-surgery:p0030-u4": {
+      "figure": null,
+      "pdf_page": 30,
+      "reason": "no caption",
+      "caption": "4-4"
+    },
+    "gateways-vascular-surgery:p0030-u5": {
+      "figure": null,
+      "pdf_page": 30,
+      "reason": "no caption",
+      "caption": "4-4"
+    },
+    "gateways-vascular-surgery:p0032-u1": {
+      "figure": null,
+      "pdf_page": 32,
+      "reason": "no caption",
+      "caption": "4-5 4-6"
+    },
+    "gateways-vascular-surgery:p0032-u2": {
+      "figure": null,
+      "pdf_page": 32,
+      "reason": "no caption",
+      "caption": "4-7"
+    },
+    "gateways-vascular-surgery:p0032-u3": {
+      "figure": null,
+      "pdf_page": 32,
+      "reason": "no caption",
+      "caption": "4-7"
+    },
+    "gateways-vascular-surgery:p0032-u4": {
+      "figure": null,
+      "pdf_page": 32,
+      "reason": "no caption",
+      "caption": "4-8"
+    },
+    "gateways-vascular-surgery:p0032-u5": {
+      "figure": null,
+      "pdf_page": 32,
+      "reason": "no caption",
+      "caption": "4-8"
+    },
+    "gateways-vascular-surgery:p0040-u1": {
+      "figure": null,
+      "pdf_page": 40,
+      "reason": "no caption",
+      "caption": "6-2"
+    },
+    "gateways-vascular-surgery:p0040-u2": {
+      "figure": null,
+      "pdf_page": 40,
+      "reason": "no caption",
+      "caption": "6-1"
+    },
+    "gateways-vascular-surgery:p0040-u3": {
+      "figure": null,
+      "pdf_page": 40,
+      "reason": "no caption",
+      "caption": "6-3"
+    },
+    "gateways-vascular-surgery:p0042-u1": {
+      "figure": null,
+      "pdf_page": 42,
+      "reason": "no caption",
+      "caption": "6-5"
+    },
+    "gateways-vascular-surgery:p0042-u2": {
+      "figure": null,
+      "pdf_page": 42,
+      "reason": "no caption",
+      "caption": "A"
+    },
+    "gateways-vascular-surgery:p0044-u1": {
+      "figure": null,
+      "pdf_page": 44,
+      "reason": "no caption",
+      "caption": "Distal"
+    },
+    "gateways-vascular-surgery:p0044-u2": {
+      "figure": null,
+      "pdf_page": 44,
+      "reason": "no caption",
+      "caption": "7-2"
+    },
+    "gateways-vascular-surgery:p0046-u1": {
+      "figure": null,
+      "pdf_page": 46,
+      "reason": "no caption",
+      "caption": "7-3"
+    },
+    "gateways-vascular-surgery:p0046-u2": {
+      "figure": null,
+      "pdf_page": 46,
+      "reason": "no caption",
+      "caption": "B C"
+    },
+    "gateways-vascular-surgery:p0048-u1": {
+      "figure": null,
+      "pdf_page": 48,
+      "reason": "no caption",
+      "caption": "C D"
+    },
+    "gateways-vascular-surgery:p0048-u2": {
+      "figure": null,
+      "pdf_page": 48,
+      "reason": "no caption",
+      "caption": "8-3"
+    },
+    "gateways-vascular-surgery:p0048-u3": {
+      "figure": null,
+      "pdf_page": 48,
+      "reason": "no caption",
+      "caption": "B"
+    },
+    "gateways-vascular-surgery:p0050-u1": {
+      "figure": null,
+      "pdf_page": 50,
+      "reason": "no caption",
+      "caption": "8-4"
+    },
+    "gateways-vascular-surgery:p0050-u2": {
+      "figure": null,
+      "pdf_page": 50,
+      "reason": "no caption",
+      "caption": "8-5"
+    },
+    "gateways-vascular-surgery:p0052-u1": {
+      "figure": null,
+      "pdf_page": 52,
+      "reason": "no caption",
+      "caption": "9-2"
+    },
+    "gateways-vascular-surgery:p0052-u2": {
+      "figure": null,
+      "pdf_page": 52,
+      "reason": "no caption",
+      "caption": "B"
+    },
+    "gateways-vascular-surgery:p0056-u1": {
+      "figure": null,
+      "pdf_page": 56,
+      "reason": "no caption",
+      "caption": "10-1"
+    },
+    "gateways-vascular-surgery:p0056-u2": {
+      "figure": null,
+      "pdf_page": 56,
+      "reason": "no caption",
+      "caption": "10-2"
+    },
+    "gateways-vascular-surgery:p0058-u1": {
+      "figure": null,
+      "pdf_page": 58,
+      "reason": "no caption",
+      "caption": "10-4"
+    },
+    "gateways-vascular-surgery:p0058-u2": {
+      "figure": null,
+      "pdf_page": 58,
+      "reason": "no caption",
+      "caption": "10-5"
+    },
+    "gateways-vascular-surgery:p0058-u3": {
+      "figure": null,
+      "pdf_page": 58,
+      "reason": "no caption",
+      "caption": "10-3"
+    },
+    "gateways-vascular-surgery:p0060-u1": {
+      "figure": null,
+      "pdf_page": 60,
+      "reason": "no caption",
+      "caption": "10-9"
+    },
+    "gateways-vascular-surgery:p0060-u2": {
+      "figure": null,
+      "pdf_page": 60,
+      "reason": "no caption",
+      "caption": "10-9"
+    },
+    "gateways-vascular-surgery:p0060-u3": {
+      "figure": null,
+      "pdf_page": 60,
+      "reason": "no caption",
+      "caption": "10-7"
+    },
+    "gateways-vascular-surgery:p0060-u4": {
+      "figure": null,
+      "pdf_page": 60,
+      "reason": "no caption",
+      "caption": "Restricted lumen"
+    },
+    "gateways-vascular-surgery:p0060-u5": {
+      "figure": null,
+      "pdf_page": 60,
+      "reason": "no caption",
+      "caption": "Endarterectomy plane"
+    },
+    "gateways-vascular-surgery:p0062-u1": {
+      "figure": null,
+      "pdf_page": 62,
+      "reason": "no caption",
+      "caption": "11-1"
+    },
+    "gateways-vascular-surgery:p0062-u2": {
+      "figure": null,
+      "pdf_page": 62,
+      "reason": "no caption",
+      "caption": "11-3"
+    },
+    "gateways-vascular-surgery:p0062-u3": {
+      "figure": null,
+      "pdf_page": 62,
+      "reason": "no caption",
+      "caption": "11-4"
+    },
+    "gateways-vascular-surgery:p0062-u4": {
+      "figure": null,
+      "pdf_page": 62,
+      "reason": "no caption",
+      "caption": "11-1"
+    },
+    "gateways-vascular-surgery:p0064-u1": {
+      "figure": null,
+      "pdf_page": 64,
+      "reason": "no caption",
+      "caption": "11-8"
+    },
+    "gateways-vascular-surgery:p0064-u2": {
+      "figure": null,
+      "pdf_page": 64,
+      "reason": "no caption",
+      "caption": "11-5"
+    },
+    "gateways-vascular-surgery:p0064-u3": {
+      "figure": null,
+      "pdf_page": 64,
+      "reason": "no caption",
+      "caption": "11-7"
+    },
+    "gateways-vascular-surgery:p0064-u4": {
+      "figure": null,
+      "pdf_page": 64,
+      "reason": "no caption",
+      "caption": "11-8"
+    },
+    "gateways-vascular-surgery:p0066-u1": {
+      "figure": null,
+      "pdf_page": 66,
+      "reason": "no caption",
+      "caption": "12-2"
+    },
+    "gateways-vascular-surgery:p0066-u2": {
+      "figure": null,
+      "pdf_page": 66,
+      "reason": "no caption",
+      "caption": "12-2"
+    },
+    "gateways-vascular-surgery:p0066-u3": {
+      "figure": null,
+      "pdf_page": 66,
+      "reason": "no caption",
+      "caption": "12-3"
+    },
+    "gateways-vascular-surgery:p0068-u1": {
+      "figure": null,
+      "pdf_page": 68,
+      "reason": "no caption",
+      "caption": "12-5 12-6"
+    },
+    "gateways-vascular-surgery:p0068-u2": {
+      "figure": null,
+      "pdf_page": 68,
+      "reason": "no caption",
+      "caption": "12-5 12-6"
+    },
+    "gateways-vascular-surgery:p0068-u3": {
+      "figure": null,
+      "pdf_page": 68,
+      "reason": "no caption",
+      "caption": "12-4"
+    },
+    "gateways-vascular-surgery:p0070-u1": {
+      "figure": null,
+      "pdf_page": 70,
+      "reason": "no caption",
+      "caption": "12-7"
+    },
+    "gateways-vascular-surgery:p0070-u2": {
+      "figure": null,
+      "pdf_page": 70,
+      "reason": "no caption",
+      "caption": "B"
+    },
+    "gateways-vascular-surgery:p0070-u3": {
+      "figure": null,
+      "pdf_page": 70,
+      "reason": "no caption",
+      "caption": "A"
+    },
+    "gateways-vascular-surgery:p0072-u1": {
+      "figure": null,
+      "pdf_page": 72,
+      "reason": "no caption",
+      "caption": "13-1"
+    },
+    "gateways-vascular-surgery:p0074-u1": {
+      "figure": null,
+      "pdf_page": 74,
+      "reason": "no caption",
+      "caption": "13-4"
+    },
+    "gateways-vascular-surgery:p0076-u1": {
+      "figure": null,
+      "pdf_page": 76,
+      "reason": "no caption",
+      "caption": "14-1"
+    },
+    "gateways-vascular-surgery:p0076-u2": {
+      "figure": null,
+      "pdf_page": 76,
+      "reason": "no caption",
+      "caption": "14-2"
+    },
+    "gateways-vascular-surgery:p0078-u1": {
+      "figure": null,
+      "pdf_page": 78,
+      "reason": "no caption",
+      "caption": "14-3"
+    },
+    "gateways-vascular-surgery:p0078-u2": {
+      "figure": null,
+      "pdf_page": 78,
+      "reason": "no caption",
+      "caption": "14-4"
+    },
+    "gateways-vascular-surgery:p0080-u1": {
+      "figure": null,
+      "pdf_page": 80,
+      "reason": "no caption",
+      "caption": "14-6"
+    },
+    "gateways-vascular-surgery:p0080-u2": {
+      "figure": null,
+      "pdf_page": 80,
+      "reason": "no caption",
+      "caption": "14-6"
+    },
+    "gateways-vascular-surgery:p0080-u3": {
+      "figure": null,
+      "pdf_page": 80,
+      "reason": "no caption",
+      "caption": "14-7"
+    },
+    "gateways-vascular-surgery:p0082-u1": {
+      "figure": null,
+      "pdf_page": 82,
+      "reason": "no caption",
+      "caption": "15-1"
+    },
+    "gateways-vascular-surgery:p0082-u2": {
+      "figure": null,
+      "pdf_page": 82,
+      "reason": "no caption",
+      "caption": "15-2"
+    },
+    "gateways-vascular-surgery:p0084-u1": {
+      "figure": null,
+      "pdf_page": 84,
+      "reason": "no caption",
+      "caption": "15-3"
+    },
+    "gateways-vascular-surgery:p0086-u1": {
+      "figure": null,
+      "pdf_page": 86,
+      "reason": "no caption",
+      "caption": "B"
+    },
+    "gateways-vascular-surgery:p0086-u2": {
+      "figure": null,
+      "pdf_page": 86,
+      "reason": "no caption",
+      "caption": "B"
+    },
+    "gateways-vascular-surgery:p0088-u1": {
+      "figure": null,
+      "pdf_page": 88,
+      "reason": "no caption",
+      "caption": "Left common carotid artery Brachiocephalic artery"
+    },
+    "gateways-vascular-surgery:p0088-u2": {
+      "figure": null,
+      "pdf_page": 88,
+      "reason": "no caption",
+      "caption": "16-2"
+    },
+    "gateways-vascular-surgery:p0090-u1": {
+      "figure": null,
+      "pdf_page": 90,
+      "reason": "no caption",
+      "caption": "16-4"
+    },
+    "gateways-vascular-surgery:p0090-u2": {
+      "figure": null,
+      "pdf_page": 90,
+      "reason": "no caption",
+      "caption": "16-5"
+    },
+    "gateways-vascular-surgery:p0092-u1": {
+      "figure": null,
+      "pdf_page": 92,
+      "reason": "no caption",
+      "caption": "17-1"
+    },
+    "gateways-vascular-surgery:p0092-u2": {
+      "figure": null,
+      "pdf_page": 92,
+      "reason": "no caption",
+      "caption": "17-2"
+    },
+    "gateways-vascular-surgery:p0094-u1": {
+      "figure": null,
+      "pdf_page": 94,
+      "reason": "no caption",
+      "caption": "17-3 17-4"
+    },
+    "gateways-vascular-surgery:p0094-u2": {
+      "figure": null,
+      "pdf_page": 94,
+      "reason": "no caption",
+      "caption": "17-5"
+    },
+    "gateways-vascular-surgery:p0094-u3": {
+      "figure": null,
+      "pdf_page": 94,
+      "reason": "no caption",
+      "caption": "17-3 17-4"
+    },
+    "gateways-vascular-surgery:p0096-u1": {
+      "figure": null,
+      "pdf_page": 96,
+      "reason": "no caption",
+      "caption": "17-9"
+    },
+    "gateways-vascular-surgery:p0096-u2": {
+      "figure": null,
+      "pdf_page": 96,
+      "reason": "no caption",
+      "caption": "17-8"
+    },
+    "gateways-vascular-surgery:p0096-u3": {
+      "figure": null,
+      "pdf_page": 96,
+      "reason": "no caption",
+      "caption": "17-6"
+    },
+    "gateways-vascular-surgery:p0096-u4": {
+      "figure": null,
+      "pdf_page": 96,
+      "reason": "no caption",
+      "caption": "17-7"
+    },
+    "gateways-vascular-surgery:p0096-u5": {
+      "figure": null,
+      "pdf_page": 96,
+      "reason": "no caption",
+      "caption": "17-10"
+    },
+    "gateways-vascular-surgery:p0100-u1": {
+      "figure": null,
+      "pdf_page": 100,
+      "reason": "no caption",
+      "caption": "18-2"
+    },
+    "gateways-vascular-surgery:p0100-u2": {
+      "figure": null,
+      "pdf_page": 100,
+      "reason": "no caption",
+      "caption": "18-3"
+    },
+    "gateways-vascular-surgery:p0100-u3": {
+      "figure": null,
+      "pdf_page": 100,
+      "reason": "no caption",
+      "caption": "18-1"
+    },
+    "gateways-vascular-surgery:p0102-u1": {
+      "figure": null,
+      "pdf_page": 102,
+      "reason": "no caption",
+      "caption": "18-4"
+    },
+    "gateways-vascular-surgery:p0104-u1": {
+      "figure": null,
+      "pdf_page": 104,
+      "reason": "no caption",
+      "caption": "19-2"
+    },
+    "gateways-vascular-surgery:p0104-u2": {
+      "figure": null,
+      "pdf_page": 104,
+      "reason": "no caption",
+      "caption": "19-3"
+    },
+    "gateways-vascular-surgery:p0104-u3": {
+      "figure": null,
+      "pdf_page": 104,
+      "reason": "no caption",
+      "caption": "19-4"
+    },
+    "gateways-vascular-surgery:p0104-u4": {
+      "figure": null,
+      "pdf_page": 104,
+      "reason": "no caption",
+      "caption": "19-4"
+    },
+    "gateways-vascular-surgery:p0104-u5": {
+      "figure": null,
+      "pdf_page": 104,
+      "reason": "no caption",
+      "caption": "Cephalic vein"
+    },
+    "gateways-vascular-surgery:p0106-u1": {
+      "figure": null,
+      "pdf_page": 106,
+      "reason": "no caption",
+      "caption": "20-1"
+    },
+    "gateways-vascular-surgery:p0106-u2": {
+      "figure": null,
+      "pdf_page": 106,
+      "reason": "no caption",
+      "caption": "20-2"
+    },
+    "gateways-vascular-surgery:p0108-u1": {
+      "figure": null,
+      "pdf_page": 108,
+      "reason": "no caption",
+      "caption": "20-5"
+    },
+    "gateways-vascular-surgery:p0108-u2": {
+      "figure": null,
+      "pdf_page": 108,
+      "reason": "no caption",
+      "caption": "Femoral vein in subcutaneous tunnel"
+    },
+    "gateways-vascular-surgery:p0108-u3": {
+      "figure": null,
+      "pdf_page": 108,
+      "reason": "no caption",
+      "caption": "20-4"
+    },
+    "gateways-vascular-surgery:p0108-u4": {
+      "figure": null,
+      "pdf_page": 108,
+      "reason": "no caption",
+      "caption": "Great saphenous v. Popliteal v. Femoral a. Sartorius muscle"
+    },
+    "gateways-vascular-surgery:p0110-u1": {
+      "figure": null,
+      "pdf_page": 110,
+      "reason": "no caption",
+      "caption": "Drains 20-7"
+    },
+    "gateways-vascular-surgery:p0112-u1": {
+      "figure": null,
+      "pdf_page": 112,
+      "reason": "no caption",
+      "caption": "21-2"
+    },
+    "gateways-vascular-surgery:p0112-u2": {
+      "figure": null,
+      "pdf_page": 112,
+      "reason": "no caption",
+      "caption": "21-1"
+    },
+    "gateways-vascular-surgery:p0114-u1": {
+      "figure": null,
+      "pdf_page": 114,
+      "reason": "no caption",
+      "caption": "21-3"
+    },
+    "gateways-vascular-surgery:p0114-u2": {
+      "figure": null,
+      "pdf_page": 114,
+      "reason": "no caption",
+      "caption": "C"
+    },
+    "gateways-vascular-surgery:p0116-u1": {
+      "figure": null,
+      "pdf_page": 116,
+      "reason": "no caption",
+      "caption": "22-1"
+    },
+    "gateways-vascular-surgery:p0116-u2": {
+      "figure": null,
+      "pdf_page": 116,
+      "reason": "no caption",
+      "caption": "22-2"
+    },
+    "gateways-vascular-surgery:p0118-u1": {
+      "figure": null,
+      "pdf_page": 118,
+      "reason": "no caption",
+      "caption": "22-3"
+    },
+    "gateways-vascular-surgery:p0120-u1": {
+      "figure": null,
+      "pdf_page": 120,
+      "reason": "no caption",
+      "caption": "23-1"
+    },
+    "gateways-vascular-surgery:p0120-u2": {
+      "figure": null,
+      "pdf_page": 120,
+      "reason": "no caption",
+      "caption": "23-2"
+    },
+    "gateways-vascular-surgery:p0122-u1": {
+      "figure": null,
+      "pdf_page": 122,
+      "reason": "no caption",
+      "caption": "23-3 23-4"
+    },
+    "gateways-vascular-surgery:p0122-u2": {
+      "figure": null,
+      "pdf_page": 122,
+      "reason": "no caption",
+      "caption": "23-3 23-4"
+    },
+    "gateways-vascular-surgery:p0122-u3": {
+      "figure": null,
+      "pdf_page": 122,
+      "reason": "no caption",
+      "caption": "23-5"
+    },
+    "gateways-vascular-surgery:p0126-u1": {
+      "figure": null,
+      "pdf_page": 126,
+      "reason": "no caption",
+      "caption": "24-1"
+    },
+    "gateways-vascular-surgery:p0126-u2": {
+      "figure": null,
+      "pdf_page": 126,
+      "reason": "no caption",
+      "caption": "24-2"
+    },
+    "gateways-vascular-surgery:p0126-u3": {
+      "figure": null,
+      "pdf_page": 126,
+      "reason": "no caption",
+      "caption": "24-3"
+    },
+    "gateways-vascular-surgery:p0128-u1": {
+      "figure": null,
+      "pdf_page": 128,
+      "reason": "no caption",
+      "caption": "24-4"
+    },
+    "gateways-vascular-surgery:p0128-u2": {
+      "figure": null,
+      "pdf_page": 128,
+      "reason": "no caption",
+      "caption": "Middle scalene muscle 24-6"
+    },
+    "gateways-vascular-surgery:p0128-u3": {
+      "figure": null,
+      "pdf_page": 128,
+      "reason": "no caption",
+      "caption": "Middle scalene muscle 24-6"
+    },
+    "gateways-vascular-surgery:p0130-u1": {
+      "figure": null,
+      "pdf_page": 130,
+      "reason": "no caption",
+      "caption": "24-7"
+    },
+    "gateways-vascular-surgery:p0130-u2": {
+      "figure": null,
+      "pdf_page": 130,
+      "reason": "no caption",
+      "caption": "1st rib 24-8"
+    },
+    "gateways-vascular-surgery:p0132-u1": {
+      "figure": null,
+      "pdf_page": 132,
+      "reason": "no caption",
+      "caption": "24-10"
+    },
+    "gateways-vascular-surgery:p0132-u2": {
+      "figure": null,
+      "pdf_page": 132,
+      "reason": "no caption",
+      "caption": "Lung pleura 24-9"
+    },
+    "gateways-vascular-surgery:p0134-u1": {
+      "figure": null,
+      "pdf_page": 134,
+      "reason": "no caption",
+      "caption": "25-1"
+    },
+    "gateways-vascular-surgery:p0134-u2": {
+      "figure": null,
+      "pdf_page": 134,
+      "reason": "no caption",
+      "caption": "25-2"
+    },
+    "gateways-vascular-surgery:p0136-u1": {
+      "figure": null,
+      "pdf_page": 136,
+      "reason": "no caption",
+      "caption": "25-3"
+    },
+    "gateways-vascular-surgery:p0136-u2": {
+      "figure": null,
+      "pdf_page": 136,
+      "reason": "no caption",
+      "caption": "25-5"
+    },
+    "gateways-vascular-surgery:p0136-u3": {
+      "figure": null,
+      "pdf_page": 136,
+      "reason": "no caption",
+      "caption": "25-5"
+    },
+    "gateways-vascular-surgery:p0136-u4": {
+      "figure": null,
+      "pdf_page": 136,
+      "reason": "no caption",
+      "caption": "25-5"
+    },
+    "gateways-vascular-surgery:p0138-u1": {
+      "figure": null,
+      "pdf_page": 138,
+      "reason": "no caption",
+      "caption": "26-1"
+    },
+    "gateways-vascular-surgery:p0140-u1": {
+      "figure": null,
+      "pdf_page": 140,
+      "reason": "no caption",
+      "caption": "26-2"
+    },
+    "gateways-vascular-surgery:p0142-u1": {
+      "figure": null,
+      "pdf_page": 142,
+      "reason": "no caption",
+      "caption": "26-3 26-4"
+    },
+    "gateways-vascular-surgery:p0142-u2": {
+      "figure": null,
+      "pdf_page": 142,
+      "reason": "no caption",
+      "caption": "26-3 26-4"
+    },
+    "gateways-vascular-surgery:p0142-u3": {
+      "figure": null,
+      "pdf_page": 142,
+      "reason": "no caption",
+      "caption": "26-5"
+    },
+    "gateways-vascular-surgery:p0144-u1": {
+      "figure": null,
+      "pdf_page": 144,
+      "reason": "no caption",
+      "caption": "26-6"
+    },
+    "gateways-vascular-surgery:p0144-u2": {
+      "figure": null,
+      "pdf_page": 144,
+      "reason": "no caption",
+      "caption": "26-7"
+    },
+    "gateways-vascular-surgery:p0146-u1": {
+      "figure": null,
+      "pdf_page": 146,
+      "reason": "no caption",
+      "caption": "27-2"
+    },
+    "gateways-vascular-surgery:p0146-u2": {
+      "figure": null,
+      "pdf_page": 146,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0148-u1": {
+      "figure": null,
+      "pdf_page": 148,
+      "reason": "no caption",
+      "caption": "27-4"
+    },
+    "gateways-vascular-surgery:p0148-u2": {
+      "figure": null,
+      "pdf_page": 148,
+      "reason": "no caption",
+      "caption": "27-3"
+    },
+    "gateways-vascular-surgery:p0162-u1": {
+      "figure": null,
+      "pdf_page": 162,
+      "reason": "no caption",
+      "caption": "29-3"
+    },
+    "gateways-vascular-surgery:p0162-u2": {
+      "figure": null,
+      "pdf_page": 162,
+      "reason": "no caption",
+      "caption": "Axillary roll"
+    },
+    "gateways-vascular-surgery:p0162-u3": {
+      "figure": null,
+      "pdf_page": 162,
+      "reason": "no caption",
+      "caption": "29-3"
+    },
+    "gateways-vascular-surgery:p0164-u1": {
+      "figure": null,
+      "pdf_page": 164,
+      "reason": "no caption",
+      "caption": "Left kidney"
+    },
+    "gateways-vascular-surgery:p0164-u2": {
+      "figure": null,
+      "pdf_page": 164,
+      "reason": "no caption",
+      "caption": "Celiac artery 29-5"
+    },
+    "gateways-vascular-surgery:p0164-u3": {
+      "figure": null,
+      "pdf_page": 164,
+      "reason": "no caption",
+      "caption": "Right common iliac artery 29-6 Inferior mesenteric artery"
+    },
+    "gateways-vascular-surgery:p0166-u1": {
+      "figure": null,
+      "pdf_page": 166,
+      "reason": "no caption",
+      "caption": "29-9"
+    },
+    "gateways-vascular-surgery:p0166-u2": {
+      "figure": null,
+      "pdf_page": 166,
+      "reason": "no caption",
+      "caption": "29-7"
+    },
+    "gateways-vascular-surgery:p0166-u3": {
+      "figure": null,
+      "pdf_page": 166,
+      "reason": "no caption",
+      "caption": "29-8"
+    },
+    "gateways-vascular-surgery:p0200-u1": {
+      "figure": null,
+      "pdf_page": 200,
+      "reason": "no caption",
+      "caption": "34-1"
+    },
+    "gateways-vascular-surgery:p0200-u2": {
+      "figure": null,
+      "pdf_page": 200,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0202-u1": {
+      "figure": null,
+      "pdf_page": 202,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0202-u2": {
+      "figure": null,
+      "pdf_page": 202,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0202-u3": {
+      "figure": null,
+      "pdf_page": 202,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0202-u4": {
+      "figure": null,
+      "pdf_page": 202,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0204-u1": {
+      "figure": null,
+      "pdf_page": 204,
+      "reason": "no caption",
+      "caption": "A B"
+    },
+    "gateways-vascular-surgery:p0204-u2": {
+      "figure": null,
+      "pdf_page": 204,
+      "reason": "no caption",
+      "caption": "A B"
+    },
+    "gateways-vascular-surgery:p0204-u3": {
+      "figure": null,
+      "pdf_page": 204,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0204-u4": {
+      "figure": null,
+      "pdf_page": 204,
+      "reason": "no caption",
+      "caption": "34-8"
+    },
+    "gateways-vascular-surgery:p0206-u1": {
+      "figure": null,
+      "pdf_page": 206,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0206-u2": {
+      "figure": null,
+      "pdf_page": 206,
+      "reason": "no caption",
+      "caption": "34-11 34-12"
+    },
+    "gateways-vascular-surgery:p0206-u3": {
+      "figure": null,
+      "pdf_page": 206,
+      "reason": "no caption",
+      "caption": "34-11 34-12"
+    },
+    "gateways-vascular-surgery:p0236-u1": {
+      "figure": null,
+      "pdf_page": 236,
+      "reason": "no caption",
+      "caption": "Internal oblique muscles (phantomed) 37-1"
+    },
+    "gateways-vascular-surgery:p0236-u2": {
+      "figure": null,
+      "pdf_page": 236,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0238-u1": {
+      "figure": null,
+      "pdf_page": 238,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0238-u2": {
+      "figure": null,
+      "pdf_page": 238,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0240-u1": {
+      "figure": null,
+      "pdf_page": 240,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0240-u2": {
+      "figure": null,
+      "pdf_page": 240,
+      "reason": "no caption",
+      "caption": "Extent II and III Thoracoabdominal Aortic Aneurysm Open Repair 225"
+    },
+    "gateways-vascular-surgery:p0242-u1": {
+      "figure": null,
+      "pdf_page": 242,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0242-u2": {
+      "figure": null,
+      "pdf_page": 242,
+      "reason": "no caption",
+      "caption": "37-7"
+    },
+    "gateways-vascular-surgery:p0244-u1": {
+      "figure": null,
+      "pdf_page": 244,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0244-u2": {
+      "figure": null,
+      "pdf_page": 244,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0246-u1": {
+      "figure": null,
+      "pdf_page": 246,
+      "reason": "no caption",
+      "caption": "38-1"
+    },
+    "gateways-vascular-surgery:p0246-u2": {
+      "figure": null,
+      "pdf_page": 246,
+      "reason": "no caption",
+      "caption": "38-2"
+    },
+    "gateways-vascular-surgery:p0248-u1": {
+      "figure": null,
+      "pdf_page": 248,
+      "reason": "no caption",
+      "caption": "38-4"
+    },
+    "gateways-vascular-surgery:p0248-u2": {
+      "figure": null,
+      "pdf_page": 248,
+      "reason": "no caption",
+      "caption": "Left kidney"
+    },
+    "gateways-vascular-surgery:p0250-u1": {
+      "figure": null,
+      "pdf_page": 250,
+      "reason": "no caption",
+      "caption": "38-5"
+    },
+    "gateways-vascular-surgery:p0250-u2": {
+      "figure": null,
+      "pdf_page": 250,
+      "reason": "no caption",
+      "caption": "Celiac artery"
+    },
+    "gateways-vascular-surgery:p0252-u1": {
+      "figure": null,
+      "pdf_page": 252,
+      "reason": "no caption",
+      "caption": "Crawford Type IV Thoracoabdominal Aortic Aneurysm 237"
+    },
+    "gateways-vascular-surgery:p0252-u2": {
+      "figure": null,
+      "pdf_page": 252,
+      "reason": "no caption",
+      "caption": "38-8"
+    },
+    "gateways-vascular-surgery:p0254-u1": {
+      "figure": null,
+      "pdf_page": 254,
+      "reason": "no caption",
+      "caption": "39-1"
+    },
+    "gateways-vascular-surgery:p0256-u1": {
+      "figure": null,
+      "pdf_page": 256,
+      "reason": "no caption",
+      "caption": "Aorta"
+    },
+    "gateways-vascular-surgery:p0256-u2": {
+      "figure": null,
+      "pdf_page": 256,
+      "reason": "no caption",
+      "caption": "39-2"
+    },
+    "gateways-vascular-surgery:p0258-u1": {
+      "figure": null,
+      "pdf_page": 258,
+      "reason": "no caption",
+      "caption": "Repair of Thoracoabdominal Aortic Aneurysms Secondary to Chronic Aortic Dissection 243"
+    },
+    "gateways-vascular-surgery:p0260-u1": {
+      "figure": null,
+      "pdf_page": 260,
+      "reason": "no caption",
+      "caption": "Repair of Thoracoabdominal Aortic Aneurysms Secondary to Chronic Aortic Dissection 245"
+    },
+    "gateways-vascular-surgery:p0262-u1": {
+      "figure": null,
+      "pdf_page": 262,
+      "reason": "no caption",
+      "caption": "39-9 True lumen"
+    },
+    "gateways-vascular-surgery:p0262-u2": {
+      "figure": null,
+      "pdf_page": 262,
+      "reason": "no caption",
+      "caption": "B"
+    },
+    "gateways-vascular-surgery:p0264-u1": {
+      "figure": null,
+      "pdf_page": 264,
+      "reason": "no caption",
+      "caption": "39-11"
+    },
+    "gateways-vascular-surgery:p0348-u1": {
+      "figure": null,
+      "pdf_page": 348,
+      "reason": "no caption",
+      "caption": "50-2"
+    },
+    "gateways-vascular-surgery:p0348-u2": {
+      "figure": null,
+      "pdf_page": 348,
+      "reason": "no caption",
+      "caption": "50-1"
+    },
+    "gateways-vascular-surgery:p0350-u1": {
+      "figure": null,
+      "pdf_page": 350,
+      "reason": "no caption",
+      "caption": "50-5 50-6"
+    },
+    "gateways-vascular-surgery:p0350-u2": {
+      "figure": null,
+      "pdf_page": 350,
+      "reason": "no caption",
+      "caption": "B"
+    },
+    "gateways-vascular-surgery:p0350-u3": {
+      "figure": null,
+      "pdf_page": 350,
+      "reason": "no caption",
+      "caption": "50-3"
+    },
+    "gateways-vascular-surgery:p0350-u4": {
+      "figure": null,
+      "pdf_page": 350,
+      "reason": "no caption",
+      "caption": "50-3"
+    },
+    "gateways-vascular-surgery:p0370-u1": {
+      "figure": null,
+      "pdf_page": 370,
+      "reason": "no caption",
+      "caption": "Profundus femoral artery"
+    },
+    "gateways-vascular-surgery:p0370-u2": {
+      "figure": null,
+      "pdf_page": 370,
+      "reason": "no caption",
+      "caption": "Profundus femoral artery"
+    },
+    "gateways-vascular-surgery:p0372-u1": {
+      "figure": null,
+      "pdf_page": 372,
+      "reason": "no caption",
+      "caption": "54-3"
+    },
+    "gateways-vascular-surgery:p0374-u1": {
+      "figure": null,
+      "pdf_page": 374,
+      "reason": "no caption",
+      "caption": "54-5"
+    },
+    "gateways-vascular-surgery:p0378-u1": {
+      "figure": null,
+      "pdf_page": 378,
+      "reason": "no caption",
+      "caption": "55-3"
+    },
+    "gateways-vascular-surgery:p0378-u2": {
+      "figure": null,
+      "pdf_page": 378,
+      "reason": "no caption",
+      "caption": "55-4"
+    },
+    "gateways-vascular-surgery:p0378-u3": {
+      "figure": null,
+      "pdf_page": 378,
+      "reason": "no caption",
+      "caption": "55-5"
+    },
+    "gateways-vascular-surgery:p0378-u4": {
+      "figure": null,
+      "pdf_page": 378,
+      "reason": "no caption",
+      "caption": "55-2"
+    },
+    "gateways-vascular-surgery:p0378-u5": {
+      "figure": null,
+      "pdf_page": 378,
+      "reason": "no caption",
+      "caption": "55-2"
+    },
+    "gateways-vascular-surgery:p0380-u1": {
+      "figure": null,
+      "pdf_page": 380,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0380-u2": {
+      "figure": null,
+      "pdf_page": 380,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0380-u3": {
+      "figure": null,
+      "pdf_page": 380,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0398-u1": {
+      "figure": null,
+      "pdf_page": 398,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0398-u2": {
+      "figure": null,
+      "pdf_page": 398,
+      "reason": "no caption",
+      "caption": "58-2"
+    },
+    "gateways-vascular-surgery:p0398-u3": {
+      "figure": null,
+      "pdf_page": 398,
+      "reason": "no caption",
+      "caption": "iliac artery"
+    },
+    "gateways-vascular-surgery:p0398-u4": {
+      "figure": null,
+      "pdf_page": 398,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0400-u1": {
+      "figure": null,
+      "pdf_page": 400,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0400-u2": {
+      "figure": null,
+      "pdf_page": 400,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0400-u3": {
+      "figure": null,
+      "pdf_page": 400,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0402-u1": {
+      "figure": null,
+      "pdf_page": 402,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0402-u2": {
+      "figure": null,
+      "pdf_page": 402,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0402-u3": {
+      "figure": null,
+      "pdf_page": 402,
+      "reason": "no caption",
+      "caption": "59-5"
+    },
+    "gateways-vascular-surgery:p0402-u4": {
+      "figure": null,
+      "pdf_page": 402,
+      "reason": "no caption",
+      "caption": "59-3"
+    },
+    "gateways-vascular-surgery:p0402-u5": {
+      "figure": null,
+      "pdf_page": 402,
+      "reason": "no caption",
+      "caption": "59-4"
+    },
+    "gateways-vascular-surgery:p0404-u1": {
+      "figure": null,
+      "pdf_page": 404,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0404-u2": {
+      "figure": null,
+      "pdf_page": 404,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0404-u3": {
+      "figure": null,
+      "pdf_page": 404,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "gateways-vascular-surgery:p0420-u1": {
+      "figure": null,
+      "pdf_page": 420,
+      "reason": "no caption",
+      "caption": "62-2"
+    },
+    "gateways-vascular-surgery:p0420-u2": {
+      "figure": null,
+      "pdf_page": 420,
+      "reason": "no caption",
+      "caption": "Pedal Bypass 405"
+    },
+    "gateways-vascular-surgery:p0422-u1": {
+      "figure": null,
+      "pdf_page": 422,
+      "reason": "no caption",
+      "caption": "62-4"
+    },
+    "gateways-vascular-surgery:p0422-u2": {
+      "figure": null,
+      "pdf_page": 422,
+      "reason": "no caption",
+      "caption": "62-3"
+    },
+    "gateways-vascular-surgery:p0424-u1": {
+      "figure": null,
+      "pdf_page": 424,
+      "reason": "no caption",
+      "caption": "Deep circumflex iliac artery and vein"
+    },
+    "gateways-vascular-surgery:p0426-u1": {
+      "figure": null,
+      "pdf_page": 426,
+      "reason": "no caption",
+      "caption": "Popliteal vein 63-3"
+    },
+    "gateways-vascular-surgery:p0426-u2": {
+      "figure": null,
+      "pdf_page": 426,
+      "reason": "no caption",
+      "caption": "63-2"
+    },
+    "gateways-vascular-surgery:p0436-u1": {
+      "figure": null,
+      "pdf_page": 436,
+      "reason": "no caption",
+      "caption": "Walking Sitting Gardening 65-1"
+    },
+    "gateways-vascular-surgery:p0436-u2": {
+      "figure": null,
+      "pdf_page": 436,
+      "reason": "no caption",
+      "caption": "65-2"
+    },
+    "gateways-vascular-surgery:p0438-u1": {
+      "figure": null,
+      "pdf_page": 438,
+      "reason": "no caption",
+      "caption": "65-3"
+    },
+    "gateways-vascular-surgery:p0438-u2": {
+      "figure": null,
+      "pdf_page": 438,
+      "reason": "no caption",
+      "caption": "65-4"
+    },
+    "gateways-vascular-surgery:p0440-u1": {
+      "figure": null,
+      "pdf_page": 440,
+      "reason": "no caption",
+      "caption": "65-6 A"
+    },
+    "gateways-vascular-surgery:p0440-u2": {
+      "figure": null,
+      "pdf_page": 440,
+      "reason": "no caption",
+      "caption": "65-5"
+    },
+    "gateways-vascular-surgery:p0442-u1": {
+      "figure": null,
+      "pdf_page": 442,
+      "reason": "no caption",
+      "caption": "66-1"
+    },
+    "gateways-vascular-surgery:p0442-u2": {
+      "figure": null,
+      "pdf_page": 442,
+      "reason": "no caption",
+      "caption": "66-3"
+    },
+    "gateways-vascular-surgery:p0442-u3": {
+      "figure": null,
+      "pdf_page": 442,
+      "reason": "no caption",
+      "caption": "66-3"
+    },
+    "gateways-vascular-surgery:p0444-u1": {
+      "figure": null,
+      "pdf_page": 444,
+      "reason": "no caption",
+      "caption": "67-1"
+    },
+    "gateways-vascular-surgery:p0444-u2": {
+      "figure": null,
+      "pdf_page": 444,
+      "reason": "no caption",
+      "caption": "67-2"
+    },
+    "gateways-vascular-surgery:p0446-u1": {
+      "figure": null,
+      "pdf_page": 446,
+      "reason": "no caption",
+      "caption": "67-3"
+    },
+    "gateways-vascular-surgery:p0448-u1": {
+      "figure": null,
+      "pdf_page": 448,
+      "reason": "no caption",
+      "caption": "A"
+    },
+    "gateways-vascular-surgery:p0448-u2": {
+      "figure": null,
+      "pdf_page": 448,
+      "reason": "no caption",
+      "caption": "A"
+    },
+    "gateways-vascular-surgery:p0450-u1": {
+      "figure": null,
+      "pdf_page": 450,
+      "reason": "no caption",
+      "caption": "A B"
+    },
+    "gateways-vascular-surgery:p0450-u2": {
+      "figure": null,
+      "pdf_page": 450,
+      "reason": "no caption",
+      "caption": "A B"
+    },
+    "gateways-vascular-surgery:p0454-u1": {
+      "figure": null,
+      "pdf_page": 454,
+      "reason": "no caption",
+      "caption": "B"
+    },
+    "gateways-vascular-surgery:p0456-u1": {
+      "figure": null,
+      "pdf_page": 456,
+      "reason": "no caption",
+      "caption": "70-1 70-2"
+    },
+    "gateways-vascular-surgery:p0456-u2": {
+      "figure": null,
+      "pdf_page": 456,
+      "reason": "no caption",
+      "caption": "70-1 70-2"
+    },
+    "gateways-vascular-surgery:p0456-u3": {
+      "figure": null,
+      "pdf_page": 456,
+      "reason": "no caption",
+      "caption": "70-3"
+    },
+    "gateways-vascular-surgery:p0460-u1": {
+      "figure": null,
+      "pdf_page": 460,
+      "reason": "no caption",
+      "caption": "71-1"
+    },
+    "gateways-vascular-surgery:p0460-u2": {
+      "figure": null,
+      "pdf_page": 460,
+      "reason": "no caption",
+      "caption": "71-2"
+    },
+    "gateways-vascular-surgery:p0460-u3": {
+      "figure": null,
+      "pdf_page": 460,
+      "reason": "no caption",
+      "caption": "71-1"
+    },
+    "gateways-vascular-surgery:p0460-u4": {
+      "figure": null,
+      "pdf_page": 460,
+      "reason": "no caption",
+      "caption": "71-2"
+    },
+    "gateways-vascular-surgery:p0462-u1": {
+      "figure": null,
+      "pdf_page": 462,
+      "reason": "no caption",
+      "caption": "B A"
+    },
+    "gateways-vascular-surgery:p0462-u2": {
+      "figure": null,
+      "pdf_page": 462,
+      "reason": "no caption",
+      "caption": "71-5"
+    },
+    "gateways-vascular-surgery:p0464-u1": {
+      "figure": null,
+      "pdf_page": 464,
+      "reason": "no caption",
+      "caption": "71-6"
+    },
+    "gateways-vascular-surgery:p0464-u2": {
+      "figure": null,
+      "pdf_page": 464,
+      "reason": "no caption",
+      "caption": "A B"
+    },
+    "gateways-vascular-surgery:p0466-u1": {
+      "figure": null,
+      "pdf_page": 466,
+      "reason": "no caption",
+      "caption": "72-1"
+    },
+    "gateways-vascular-surgery:p0466-u2": {
+      "figure": null,
+      "pdf_page": 466,
+      "reason": "no caption",
+      "caption": "72-1"
+    },
+    "gateways-vascular-surgery:p0466-u3": {
+      "figure": null,
+      "pdf_page": 466,
+      "reason": "no caption",
+      "caption": "72-3"
+    },
+    "gateways-vascular-surgery:p0468-u1": {
+      "figure": null,
+      "pdf_page": 468,
+      "reason": "no caption",
+      "caption": "A"
+    },
+    "gateways-vascular-surgery:p0468-u2": {
+      "figure": null,
+      "pdf_page": 468,
+      "reason": "no caption",
+      "caption": "B"
+    },
+    "gateways-vascular-surgery:p0470-u1": {
+      "figure": null,
+      "pdf_page": 470,
+      "reason": "no caption",
+      "caption": "72-5"
+    },
+    "gateways-vascular-surgery:p0470-u2": {
+      "figure": null,
+      "pdf_page": 470,
+      "reason": "no caption",
+      "caption": "B"
+    },
+    "gateways-vascular-surgery:p0472-u1": {
+      "figure": null,
+      "pdf_page": 472,
+      "reason": "no caption",
+      "caption": "73-1 73-2"
+    },
+    "gateways-vascular-surgery:p0472-u2": {
+      "figure": null,
+      "pdf_page": 472,
+      "reason": "no caption",
+      "caption": "73-1 73-2"
+    },
+    "gateways-vascular-surgery:p0472-u3": {
+      "figure": null,
+      "pdf_page": 472,
+      "reason": "no caption",
+      "caption": "73-3"
+    },
+    "gateways-vascular-surgery:p0474-u1": {
+      "figure": null,
+      "pdf_page": 474,
+      "reason": "no caption",
+      "caption": "73-4"
+    },
+    "gateways-vascular-surgery:p0480-u1": {
+      "figure": null,
+      "pdf_page": 480,
+      "reason": "no caption",
+      "caption": "75-1"
+    },
+    "gateways-vascular-surgery:p0480-u2": {
+      "figure": null,
+      "pdf_page": 480,
+      "reason": "no caption",
+      "caption": "75-2"
+    },
+    "gateways-vascular-surgery:p0482-u1": {
+      "figure": null,
+      "pdf_page": 482,
+      "reason": "no caption",
+      "caption": "75-3"
+    },
+    "gateways-vascular-surgery:p0484-u1": {
+      "figure": null,
+      "pdf_page": 484,
+      "reason": "no caption",
+      "caption": "IVC"
+    },
+    "gateways-vascular-surgery:p0484-u2": {
+      "figure": null,
+      "pdf_page": 484,
+      "reason": "no caption",
+      "caption": "Right hepatic vein"
+    },
+    "gateways-vascular-surgery:p0484-u3": {
+      "figure": null,
+      "pdf_page": 484,
+      "reason": "no caption",
+      "caption": "B"
+    },
+    "gateways-vascular-surgery:p0486-u1": {
+      "figure": null,
+      "pdf_page": 486,
+      "reason": "no caption",
+      "caption": "76-4"
+    },
+    "gateways-vascular-surgery:p0486-u2": {
+      "figure": null,
+      "pdf_page": 486,
+      "reason": "no caption",
+      "caption": "A B"
+    },
+    "gateways-vascular-surgery:p0486-u3": {
+      "figure": null,
+      "pdf_page": 486,
+      "reason": "no caption",
+      "caption": "76-3"
+    }
+  },
+  "excluded_count": 284,
+  "audit_missing": [],
+  "audit_unfound": [
+    "2.4",
+    "38.1",
+    "38.2",
+    "63.1",
+    "63.2",
+    "63.3"
+  ],
+  "audit_ok": [
+    "1.3",
+    "2.4",
+    "38.1",
+    "38.2",
+    "63.1",
+    "63.2",
+    "63.3"
+  ],
+  "audit_notes": {
+    "1.3": "cross-reference without a legend/picture in the PDF",
+    "2.4": "cross-reference without a legend/picture in the PDF",
+    "38.1": "cross-reference without a legend/picture in the PDF",
+    "38.2": "cross-reference without a legend/picture in the PDF",
+    "63.1": "cross-reference without a legend/picture in the PDF",
+    "63.2": "cross-reference without a legend/picture in the PDF",
+    "63.3": "cross-reference without a legend/picture in the PDF"
+  }
+}
