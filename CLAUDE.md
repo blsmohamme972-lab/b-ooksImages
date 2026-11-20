@@ -15,6 +15,7 @@ Two kinds of jobs come here. Identify which one you were given.
 python3 tools/search.py coarctation CT            # words in caption / tags / chapter
 python3 tools/search.py "mitral valve" --book khonsari-safeguards
 python3 tools/search.py 54.23                     # by figure number
+python3 tools/search.py coarctation --tag ct --tag mri   # only CT/MRI (tags: ct mri echo angiography radiograph ultrasound pet fluoroscopy endoscopy histology photograph specimen operative-technique anatomy)
 python3 tools/search.py aortic valve --json       # full records
 python3 tools/eval_search.py                      # search quality on tests/golden_queries.json
 ```
@@ -23,7 +24,7 @@ Ranking is BM25 over caption, tags, the book's own text about the figure (`conte
 chapter, with word normalisation and abbreviation/synonym expansion (`SYN` in
 `tools/search.py`). If a real search fails to find a good image, add that query and the right
 image id to `tests/golden_queries.json` (never delete one to raise the score), then improve
-`SYN`/tags until `eval_search.py` passes. Backfill context for a book: `python3 tools/context.py <slug>`.
+`SYN`/tags until `eval_search.py` passes. Backfill context for a book: `python3 tools/context.py <slug>`. Tags come from `python3 tools/autotag.py` (caption words only); the search index is cached in `~/.cache/b-ooks-index.pkl` and rebuilds itself when a catalog changes.
 
 Each hit gives the image path (`images/<book>/<file>.jpg`), the caption and a ready-made
 citation. Look at the image (Read tool) before using it. Always give the citation with it.
