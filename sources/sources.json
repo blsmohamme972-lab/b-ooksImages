@@ -32,7 +32,11 @@
           "id": "1GLpTgnlLNSC_J4BpGb98-sVNOFoFSpnR",
           "size": 29618162
         }
-      ]
+      ],
+      "exclude_chapters": [
+        "^(7|8) — "
+      ],
+      "scope_note": "Chapters 7 (Generating Knowledge: statistics) and 8 (Quality Assurance) are statistical/charts: out of scope."
     },
     {
       "slug": "braunwald",
@@ -273,6 +277,330 @@
           "name": "Khonsari_Cardiac_Surgery_Safeguards.pdf",
           "id": "1r5IBhF4HKnOuVpkUxb5a5uoORCJP5NI-",
           "size": 46125184
+        }
+      ]
+    },
+    {
+      "slug": "carpentier-reconstructive-valve",
+      "title": "Carpentier's Reconstructive Valve Surgery",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Carpentier_Reconstructive_Valve_Surgery.pdf",
+          "id": "1XNHBz50Z7pCtM15JmrMn1yFsalZTZjx8",
+          "size": 17020508
+        }
+      ]
+    },
+    {
+      "slug": "medical-thoracoscopy-atlas",
+      "title": "Medical Thoracoscopy / Pleuroscopy Atlas",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Medical_Thoracoscopy_Pleuroscopy_Atlas.pdf",
+          "id": "149G7HXky9FUeN4pJVbUpUekADExFsjMP",
+          "size": 10529206
+        }
+      ]
+    },
+    {
+      "slug": "bojar-perioperative-cardiac",
+      "title": "Bojar's Perioperative Care in Adult Cardiac Surgery",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Bojar_Perioperative_Care_Adult_Cardiac.pdf",
+          "id": "13bbgFUELiTFtgZ147SoWOMvryeFNMV38",
+          "size": 15410456
+        }
+      ]
+    },
+    {
+      "slug": "ts-clerkship",
+      "title": "Thoracic Surgery Clerkship",
+      "edition": "",
+      "parts": [
+        {
+          "name": "TS_Clerkship.pdf",
+          "id": "12Ccccdvt1-xpiaSAhqQSdaHv7FZpKafY",
+          "size": 26699008
+        }
+      ]
+    },
+    {
+      "slug": "gs-vascular-arterial-procedures",
+      "title": "General Surgery: Vascular Surgery Arterial Procedures",
+      "edition": "",
+      "parts": [
+        {
+          "name": "GS_Vascular_Surgery_Arterial_Procedures.pdf",
+          "id": "1V2eOmXtOKzxoChJgy6lw_vVMtJzKHmc4",
+          "size": 16056213
+        }
+      ]
+    },
+    {
+      "slug": "oxford-vascular-handbook",
+      "title": "Oxford Handbook of Vascular Surgery",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Oxford_Vascular_Surgery_Handbook.pdf",
+          "id": "1mCjCevWMBRJAlmuXEDzqCCUNF-ZH_G7F",
+          "size": 11650400
+        }
+      ]
+    },
+    {
+      "slug": "perfusion-book",
+      "title": "Perfusion Book",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Perfusion_Book.pdf",
+          "id": "1DPi81VuIUj_FvnI6TGNqG7S6Rlq1o_xt",
+          "size": 2808486
+        }
+      ]
+    },
+    {
+      "slug": "cs-clerkship",
+      "title": "Cardiac Surgery Clerkship",
+      "edition": "",
+      "parts": [
+        {
+          "name": "CS_Clerkship.pdf",
+          "id": "1kQdJu1llnLt26CxuNyY3-1Yb4NkHKjI3",
+          "size": 13248923
+        }
+      ]
+    },
+    {
+      "slug": "atlas-catheterization-chd",
+      "title": "Atlas of Catheterization in Congenital Heart Disease",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Atlas_Catheterization_CHD.pdf",
+          "id": "13Osn6Hf3NxC9c__ZcaJoKvuMCaGyEV7R",
+          "size": 52884400
+        }
+      ]
+    },
+    {
+      "slug": "mechanical-support-heart-failure",
+      "title": "Mechanical Support for Heart Failure",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Mechanical_Support_Heart_Failure.pdf",
+          "id": "1UrPd8O9xML0BI3d6rW51EFkAIBkcXL42",
+          "size": 43138719
+        }
+      ]
+    },
+    {
+      "slug": "cardiac-surgery-important-lecture",
+      "title": "Cardiac Surgery: Important Lecture",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Cardiac_Surgery_Important_Lecture.pdf",
+          "id": "1aaUnQSabYDij9NViTA98u35FnaQFGDac",
+          "size": 50489427
+        }
+      ]
+    },
+    {
+      "slug": "sba-cardiothoracic",
+      "title": "SBA Cardiothoracic Surgery",
+      "edition": "",
+      "parts": [
+        {
+          "name": "SBA_Cardiothoracic_Surgery.pdf",
+          "id": "1jWd1BfWDbi3z5_wVwGXkv6XFXBAoHv9I",
+          "size": 5325125
+        }
+      ]
+    },
+    {
+      "slug": "state-of-art-coronary-revascularization",
+      "title": "State of the Art Coronary Revascularization",
+      "edition": "",
+      "parts": [
+        {
+          "name": "State_of_the_Art_Coronary_Revascularization.pdf",
+          "id": "1c2bxUTJgmJihZF6LF-7RkA7od_t_zDQG",
+          "size": 83824318
+        }
+      ]
+    },
+    {
+      "slug": "parks-pediatric-cardiology",
+      "title": "Park's Pediatric Cardiology",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Parks_Pediatric_Cardiology.pdf",
+          "id": "1Oz9URYY0_N0Uc4Aua8iE_RDSWxuIPOLE",
+          "size": 13143021
+        }
+      ]
+    },
+    {
+      "slug": "medical-management-thoracic-surgery",
+      "title": "Medical Management of the Thoracic Surgery Patient",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Medical_Management_Thoracic_Surgery.pdf",
+          "id": "10ReKW4b9HOn59VJeQiNnFx4KnoqJsvZK",
+          "size": 29455892
+        }
+      ]
+    },
+    {
+      "slug": "tsra-clinical-scenarios",
+      "title": "TSRA Clinical Scenarios in Cardiothoracic Surgery",
+      "edition": "",
+      "parts": [
+        {
+          "name": "TSRA_Clinical_Scenarios_Cardiothoracic.pdf",
+          "id": "1_8DK8XaLFRhVmGKUcC9ksgDvb_qnV8gc",
+          "size": 4376579
+        }
+      ]
+    },
+    {
+      "slug": "master-techniques-cardiac",
+      "title": "Master Techniques in Cardiac Surgery",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Master_Techniques_Cardiac_Surgery.pdf",
+          "id": "1YcRz8dlsf5IS638uT_NI6uoHXpacKGIn",
+          "size": 22579288
+        }
+      ]
+    },
+    {
+      "slug": "bergan-vein-book",
+      "title": "Bergan's The Vein Book",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Bergan_Vein_Book.pdf",
+          "id": "18tOFLKS15gUPo87_A-VMvIG1tYJ-8HHX",
+          "size": 14081215
+        }
+      ]
+    },
+    {
+      "slug": "surgical-management-congenital",
+      "title": "Surgical Management of Congenital Heart Disease",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Surgical_Management_of_Congenital.pdf",
+          "id": "1JBEnD4ULtzFwCpwXkTrXrKud_2Jc-EFw",
+          "size": 15281216
+        }
+      ]
+    },
+    {
+      "slug": "cardiac-surgery-complete-guide",
+      "title": "Cardiac Surgery: A Complete Guide",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Cardiac_Surgery_A_Complete_Guide.pdf",
+          "id": "1ayYHS6G14EG-hbjWnMQL4vughX4Jniv3",
+          "size": 75211295
+        }
+      ]
+    },
+    {
+      "slug": "pediatric-thoracic-surgery",
+      "title": "Pediatric Thoracic Surgery",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Pediatric_Thoracic_Surgery.pdf",
+          "id": "1nqWwrk8QgQLX313lkDCchDI-qXCLStx8",
+          "size": 12778708
+        }
+      ]
+    },
+    {
+      "slug": "tsra-review-cardiothoracic-3e",
+      "title": "TSRA Review of Cardiothoracic Surgery",
+      "edition": "",
+      "parts": [
+        {
+          "name": "TSRA_Review_Cardiothoracic_Surgery_3e.pdf",
+          "id": "1WY-lVLZq2KtlKq90aNAbYWSRgkt1IWGo",
+          "size": 7290402
+        }
+      ]
+    },
+    {
+      "slug": "thoracic-surgery-secrets",
+      "title": "Thoracic Surgery Secrets",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Thoracic_Surgery_Secrets.pdf",
+          "id": "156fUpt1lCzoUHdyvLmHAX-nDQQWsFq2q",
+          "size": 82650151
+        }
+      ]
+    },
+    {
+      "slug": "visceral-vessels-aortic-repair",
+      "title": "Visceral Vessels in Aortic Repair (Yamume/Tshomba)",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Yamume_Tshomba_Visceral_Vessels_Aortic_Repair.pdf",
+          "id": "1Kh0HOIm61q2sHj7gxPFA-i2MPksvb8F6",
+          "size": 32478610
+        }
+      ]
+    },
+    {
+      "slug": "minimally-invasive-cardiac-2e",
+      "title": "Minimally Invasive Cardiac Surgery",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Minimally_Invasive_Cardiac_Surgery_2nd_ed.pdf",
+          "id": "1t0wSO3ilk1kiVqCrJO4POs2Oud6JPQd8",
+          "size": 12055450
+        }
+      ]
+    },
+    {
+      "slug": "kern-interventional-cardiology",
+      "title": "Morton Kern's Interventional Cardiology",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Morton_Kern_Interventional_Cardiology.pdf",
+          "id": "1C4OD-bNYb09jv4MVCBmlHDPnXoSGwXtf",
+          "size": 86469489
+        }
+      ]
+    },
+    {
+      "slug": "thoracic-trauma-critical-care",
+      "title": "Thoracic Trauma and Critical Care",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Thoracic_Trauma_Critical_Care.pdf",
+          "id": "1GdK9cPzXQpggshBbN5UDDlRE9rYqSGrp",
+          "size": 13265138
         }
       ]
     }
