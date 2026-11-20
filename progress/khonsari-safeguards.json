@@ -1,0 +1,20 @@
+{
+  "book": "khonsari-safeguards",
+  "status": "done",
+  "total_pages": 600,
+  "next_page": 601,
+  "figures_expected": 584,
+  "images_cataloged": 584,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        600
+      ],
+      "added": 584
+    }
+  ],
+  "audit_missing": []
+}
