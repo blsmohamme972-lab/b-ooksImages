@@ -5,7 +5,7 @@ Usage:
   python3 tools/search.py <words...> [--book SLUG] [--limit N] [--json]
 
 Ranks every catalog entry by how many of the words appear in its caption,
-Arabic caption, tags, chapter and figure number (all words must match unless
+tags, chapter and figure number (all words must match unless
 none do; then partial matches are shown). Prints id, file path, caption and
 citation, so the result can be used directly.
 
@@ -22,7 +22,7 @@ from common import all_slugs, read_catalog
 
 
 def haystack(e):
-    parts = [e.get("caption", ""), e.get("caption_ar", ""), " ".join(e.get("tags", [])),
+    parts = [e.get("caption", ""), " ".join(e.get("tags", [])),
              e.get("chapter") or "", e.get("figure") or "", e["source"].get("book", "")]
     return " ".join(parts).lower()
 
@@ -53,8 +53,6 @@ def main():
         print(f"[{score}/{len(terms)}] {e['id']}  ({e['status']})")
         print(f"   file:    {e['file']}")
         print(f"   caption: {e['caption'][:300]}")
-        if e.get("caption_ar"):
-            print(f"   عربي:    {e['caption_ar'][:300]}")
         print(f"   source:  {e['source']['citation']}\n")
 
 

@@ -1,0 +1,441 @@
+{
+  "book": "feigenbaum-echo-6e",
+  "status": "in_progress",
+  "total_pages": 1723,
+  "next_page": 263,
+  "figures_expected": 110,
+  "images_cataloged": 110,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        185
+      ],
+      "added": 55
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        186,
+        250
+      ],
+      "added": 45
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        251,
+        262
+      ],
+      "added": 13
+    }
+  ],
+  "excluded": {
+    "feigenbaum-echo-6e:fig-1.1": {
+      "figure": "1.1",
+      "pdf_page": 12,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 1.1. Ultrasonoscope initially used by Edler and Hertz for recording their early echocardiograms. (From Edler I, Ultrasoundcardiography. Acta Med Scand Suppl 370 1961;170:39, with permission.)"
+    },
+    "feigenbaum-echo-6e:fig-1.2": {
+      "figure": "1.2",
+      "pdf_page": 16,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 1.2. Relatively early system using a mechanical sector scanner and a water bath to obtain cross-sectional echograms of the heart. (From Ebina T, Oka S, Tanaka N, et al. The ultrasono- tomograph"
+    },
+    "feigenbaum-echo-6e:fig-1.3": {
+      "figure": "1.3",
+      "pdf_page": 17,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 1.3. Frames from a movie film using a spatially oriented reconstruction of the M-mode echogram to produce a pseudo real- time, cross-sectional examination of the mitral valve motion. The two en"
+    },
+    "feigenbaum-echo-6e:fig-1.4": {
+      "figure": "1.4",
+      "pdf_page": 18,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 1.4. Compound, electrocardiograph-gated cross-sectional examination of the heart. RVO, right ventricular outflow tract; AW, anterior wall of the aorta; AV, aortic valve; PW, posterior wall of t"
+    },
+    "feigenbaum-echo-6e:fig-1.5": {
+      "figure": "1.5",
+      "pdf_page": 19,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 1.5. Photograph of a multielement transducer that provides an electronic linear scan of the heart. This probe consists of 20 individual piezoelectric elements. (From Bom N, Lancee CT, Van Zwien"
+    },
+    "feigenbaum-echo-6e:fig-1.6": {
+      "figure": "1.6",
+      "pdf_page": 20,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 1.6. Photograph of a hand-held mechanical sector scanner. (From Eggleton RC, Feigenbaum H, Johnston KW, et al. Visualization of cardiac dynamics with real-time B-mode ultrasonic scanner. In: Wh"
+    },
+    "feigenbaum-echo-6e:fig-1.7": {
+      "figure": "1.7",
+      "pdf_page": 20,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 1.7. Combined M-mode and Doppler recording whereby the Doppler signal is superimposed on the M-mode tracing. The direction and velocity of the Doppler signal are displayed in varying colors. Th"
+    },
+    "feigenbaum-echo-6e:fig-1.8": {
+      "figure": "1.8",
+      "pdf_page": 23,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 1.8. Early M-mode echocardiograph using a Polaroid camera to record an echocardiogram."
+    },
+    "feigenbaum-echo-6e:fig-1.9": {
+      "figure": "1.9",
+      "pdf_page": 24,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 1.9. Early Polaroid recordings of M-mode echocardiogram. A: Mitral stenosis, B: normal mitral valve, C: pericardial effusion, D: dilated nonmoving left ventricle."
+    },
+    "feigenbaum-echo-6e:fig-1.10": {
+      "figure": "1.10",
+      "pdf_page": 26,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 1.10. The program for the first course devoted to diagnostic ultrasound and cardiovascular disease held in Indianapolis in January 1968."
+    },
+    "feigenbaum-echo-6e:fig-1.11": {
+      "figure": "1.11",
+      "pdf_page": 27,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 1.11. Photograph of Drs. Edler and Feigenbaum demonstrating an M-mode echocardiograph at the 1968 meeting of cardiac ultrasound in Indianapolis."
+    },
+    "feigenbaum-echo-6e:fig-2.1": {
+      "figure": "2.1",
+      "pdf_page": 36,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.1. This schematic illustrates how sound can be depicted as a sine wave whose peaks and troughs correspond to areas of compression and rarefaction, respectively. As sound energy propagates thr"
+    },
+    "feigenbaum-echo-6e:fig-2.2": {
+      "figure": "2.2",
+      "pdf_page": 42,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.2. A: A transmitted wave interacts with an acoustic interface in a predictable way. Some of the ultrasound energy is reflected at the interface and some is transmitted through the interface. "
+    },
+    "feigenbaum-echo-6e:fig-2.3": {
+      "figure": "2.3",
+      "pdf_page": 44,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.3. The principles of piezoelectricity are illustrated in this schematic. A piezoelectric crystal will vibrate when an electric current is applied, resulting in the generation and transmission"
+    },
+    "feigenbaum-echo-6e:fig-2.4": {
+      "figure": "2.4",
+      "pdf_page": 46,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.4. A schematic diagram of a transducer is provided. See text for details."
+    },
+    "feigenbaum-echo-6e:fig-2.5": {
+      "figure": "2.5",
+      "pdf_page": 47,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.5. When ultrasound is emitted from a transducer, the shape of the beam obeys particular physical principles. If the transducer face is round, the transmitted beam will remain cylindrical for "
+    },
+    "feigenbaum-echo-6e:fig-2.6": {
+      "figure": "2.6",
+      "pdf_page": 48,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.6. The length of the near field depends on transducer frequency and transducer size, as illustrated in these four examples. On the left, a transducer with a 10 mm diameter emits ultrasound at"
+    },
+    "feigenbaum-echo-6e:fig-2.7": {
+      "figure": "2.7",
+      "pdf_page": 49,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.7. The ultrasound beam emitted by a transducer can be either unfocused (top) or can be focused by use of an acoustic lens (bottom) . Focusing results in a narrower beam but does not change th"
+    },
+    "feigenbaum-echo-6e:fig-2.8": {
+      "figure": "2.8",
+      "pdf_page": 50,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.8. The effects of different transducer frequencies on image quality and appearance are demonstrated. A: A 3.0-MHz transducer is used to record a short-axis view. B: The same image is recorded"
+    },
+    "feigenbaum-echo-6e:fig-2.9": {
+      "figure": "2.9",
+      "pdf_page": 51,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.9. A phased-array ultrasound transducer is shown."
+    },
+    "feigenbaum-echo-6e:fig-2.10": {
+      "figure": "2.10",
+      "pdf_page": 52,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.10. A: Phased-array technology permits steering of the ultrasound beam. By adjusting the timing of excitation of the individual piezoelectric crystals, the wave front of ultrasound energy can"
+    },
+    "feigenbaum-echo-6e:fig-2.11": {
+      "figure": "2.11",
+      "pdf_page": 53,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.11. The ultrasound beam can be represented as a three-dimensional structure. A single-crystal transducer (top) will emit a cylindrically shaped beam. If the transducer face is rectangular sha"
+    },
+    "feigenbaum-echo-6e:fig-2.12": {
+      "figure": "2.12",
+      "pdf_page": 54,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.12. A transaxial beam plot is demonstrated. The beam width or lateral resolution is a function of the intensity of the ultrasonic beam. The beam width is commonly measured at the half-intensi"
+    },
+    "feigenbaum-echo-6e:fig-2.13": {
+      "figure": "2.13",
+      "pdf_page": 55,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.13. The different types of resolution are demonstrated in this schematic. See text for details."
+    },
+    "feigenbaum-echo-6e:fig-2.14": {
+      "figure": "2.14",
+      "pdf_page": 56,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.14. This schematic illustrates the interrelationship between beam intensity and acoustic impedance. The center of the beam has higher intensity compared with the edges. A: Whether an echo is "
+    },
+    "feigenbaum-echo-6e:fig-2.15": {
+      "figure": "2.15",
+      "pdf_page": 57,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.15. These diagrams demonstrate how beam width distorts the image in a two-dimensional sector scan (A) and how a focused beam can reduce this distortion (B) . The true image should be a series"
+    },
+    "feigenbaum-echo-6e:fig-2.16": {
+      "figure": "2.16",
+      "pdf_page": 58,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.16. Parasternal long-axis images demonstrate the effect of gain on the appearance on the echocardiographic image. A: Gain is adjusted appropriately to allow recording of all relevant informat"
+    },
+    "feigenbaum-echo-6e:fig-2.18": {
+      "figure": "2.18",
+      "pdf_page": 60,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.18. Some of the key steps in image creation are illustrated graphically. See text for details."
+    },
+    "feigenbaum-echo-6e:fig-2.17": {
+      "figure": "2.17",
+      "pdf_page": 59,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.17. A block diagram shows the components of an echograph. The various steps needed to create an image, beginning at the transducer and continuing to the display, are included. See text for de"
+    },
+    "feigenbaum-echo-6e:fig-2.19": {
+      "figure": "2.19",
+      "pdf_page": 61,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.19. Ultrasound energy is usually emitted from the transducer in a series of pulses, each one representing a collection of cycles. Each pulse has a duration and is separated from the next puls"
+    },
+    "feigenbaum-echo-6e:fig-2.20": {
+      "figure": "2.20",
+      "pdf_page": 62,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.20. The diagram demonstrates the relationship between pulse duration, or length, and bandwidth. With increasing pulse length, the bandwidth becomes narrower, thereby reducing resolution. Ther"
+    },
+    "feigenbaum-echo-6e:fig-2.21": {
+      "figure": "2.21",
+      "pdf_page": 64,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.21. The basic principles of pulsed ultrasound are demonstrated in this schematic. See text for details. T, transducers; B, beaker; R, rod. (From Feigenbaum H, Zaky A. Use of diagnostic ultras"
+    },
+    "feigenbaum-echo-6e:fig-2.22": {
+      "figure": "2.22",
+      "pdf_page": 65,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.22. Echocardiography provides several display options. Left: A transducer is applied to the chest wall, and an ultrasound beam is directed through the heart at the level of the mitral valve. "
+    },
+    "feigenbaum-echo-6e:fig-2.23": {
+      "figure": "2.23",
+      "pdf_page": 67,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.23. M-mode echocardiography is often described as an â€œice-pickâ€• view of the heart. The diagram shows the relationship of the transducer to the structures of the chest wall and heart. The "
+    },
+    "feigenbaum-echo-6e:fig-2.24": {
+      "figure": "2.24",
+      "pdf_page": 68,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.24. The relationship between M-mode and two- dimensional echocardiography is demonstrated. A: A black circular object swings through a beaker of water on a string. The motion of the ball can "
+    },
+    "feigenbaum-echo-6e:fig-2.25": {
+      "figure": "2.25",
+      "pdf_page": 71,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.25. The amplitude of returning signals is plotted against distance, or depth, from the transducer. Time gain compensation can be used to enhance the amplitude of the weaker signals returning "
+    },
+    "feigenbaum-echo-6e:fig-2.26": {
+      "figure": "2.26",
+      "pdf_page": 72,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.26. The schematic illustrates the concept of dynamic range. See text for details."
+    },
+    "feigenbaum-echo-6e:fig-2.27": {
+      "figure": "2.27",
+      "pdf_page": 72,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.27. Gray scale is a key concept in the creation of a two- dimensional image. The gray scale refers to the number of shades that can possibly be displayed between the two extremes of white and"
+    },
+    "feigenbaum-echo-6e:fig-2.28": {
+      "figure": "2.28",
+      "pdf_page": 74,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.28. A: Unlike fundamental frequencies, harmonic frequencies increase in strength as the wave penetrates the body. At the chest wall, where many artifacts are generated, very little harmonic s"
+    },
+    "feigenbaum-echo-6e:fig-2.29": {
+      "figure": "2.29",
+      "pdf_page": 76,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.29. Two examples of side lobes are shown. A: The strong echoes produced by the posterior mitral anulus and atrioventricular groove produce a side lobe artifact that appears as a mass within t"
+    },
+    "feigenbaum-echo-6e:fig-2.30": {
+      "figure": "2.30",
+      "pdf_page": 77,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.30. Reverberation artifacts are demonstrated. A: The source of the artifact is the posterior pericardium, which is a very strong reflector. This creates the illusion of a second structure beh"
+    },
+    "feigenbaum-echo-6e:fig-2.31": {
+      "figure": "2.31",
+      "pdf_page": 78,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.31. The concept of shadowing is demonstrated and compared with reverberations. A: A St. Jude mitral prosthesis (MV) is present. The echo-free space beyond the sewing ring (*) represents shado"
+    },
+    "feigenbaum-echo-6e:fig-2.32": {
+      "figure": "2.32",
+      "pdf_page": 79,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.32. This apical two-chamber view demonstrates an artifact called near field clutter (arrows). This is the result of high- amplitude oscillations emitted by the transducer and is a common sour"
+    },
+    "feigenbaum-echo-6e:fig-2.33": {
+      "figure": "2.33",
+      "pdf_page": 81,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.33. The basic principles of the Doppler phenomenon are illustrated. Top: A stationary source of sound produces a given pitch or frequency. If the sound is moving toward a recorder, the pitch "
+    },
+    "feigenbaum-echo-6e:fig-2.34": {
+      "figure": "2.34",
+      "pdf_page": 82,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.34. Calculation of the Doppler shift requires knowledge of the transmitted frequency (f 0 ), the reflected frequency (f r ), the angle of incidence (Î¸ ), and the speed of sound. See text for"
+    },
+    "feigenbaum-echo-6e:fig-2.35": {
+      "figure": "2.35",
+      "pdf_page": 83,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.35. A: The effect of intercept angle on the Doppler equation is shown. See text for details. B: The intercept angle has an important effect on the accuracy of velocity measurement. This effec"
+    },
+    "feigenbaum-echo-6e:fig-2.36": {
+      "figure": "2.36",
+      "pdf_page": 84,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.36. The relationship between the Doppler shift and blood flow velocity for four different transducers is shown. The graph demonstrates that lower frequency transducers are capable of resolvin"
+    },
+    "feigenbaum-echo-6e:fig-2.37": {
+      "figure": "2.37",
+      "pdf_page": 85,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.37. The differences between pulsed and continuous wave Doppler imaging are illustrated. See text for details."
+    },
+    "feigenbaum-echo-6e:fig-2.38": {
+      "figure": "2.38",
+      "pdf_page": 86,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.38. The concept of aliasing is demonstrated graphically in this schematic. See text for details."
+    },
+    "feigenbaum-echo-6e:fig-2.39": {
+      "figure": "2.39",
+      "pdf_page": 87,
+      "reason": "chapter out of scope",
+      "caption": "Figure 2.39 shows a sample volume at the level of the mitral valve in a patient with mitral regurgitation. High velocity flow occurs in systole and is directed away from the transducer. Because this v"
+    },
+    "feigenbaum-echo-6e:fig-2.39-p87": {
+      "figure": "2.39",
+      "pdf_page": 87,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.39. An example of aliasing is provided. Using pulsed wave Doppler imaging, the sample volume is placed in the left atrium, just beyond the mitral valve. In systole, mitral regurgitation produ"
+    },
+    "feigenbaum-echo-6e:fig-2.40": {
+      "figure": "2.40",
+      "pdf_page": 88,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.40. This graph demonstrates the relationship between range, or depth, and the maximal velocity that can be resolved, using two different transducer frequencies. The relationship is given by t"
+    },
+    "feigenbaum-echo-6e:fig-2.41": {
+      "figure": "2.41",
+      "pdf_page": 89,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.41. A nonimaging, or Pedoff, continuous wave Doppler transducer is shown. The transducer contains two elements: one for transmitting and one for receiving."
+    },
+    "feigenbaum-echo-6e:fig-2.42": {
+      "figure": "2.42",
+      "pdf_page": 91,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.42. Laminar, pulsatile flow in the abdominal aorta is recorded with pulsed wave Doppler imaging. The signal demonstrates a narrow envelope during systole. The maximal velocity of the flow is "
+    },
+    "feigenbaum-echo-6e:fig-2.43": {
+      "figure": "2.43",
+      "pdf_page": 92,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.43. Various types of flow patterns are shown. See text for details."
+    },
+    "feigenbaum-echo-6e:fig-2.44": {
+      "figure": "2.44",
+      "pdf_page": 93,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.44. Top: A laminar flow profile occurs when most of the red blood cells are traveling in approximately the same direction at approximately the same velocity. In a pulsatile system, this resul"
+    },
+    "feigenbaum-echo-6e:fig-2.45": {
+      "figure": "2.45",
+      "pdf_page": 94,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.45. The basic principles of color flow imaging are illustrated. See text for details."
+    },
+    "feigenbaum-echo-6e:fig-2.46": {
+      "figure": "2.46",
+      "pdf_page": 96,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.46. Top: This is a schematic depiction of mitral regurgitation, with the triangles representing blood within the left ventricle, and the circles indicating left atrial blood. Bottom: Mitral r"
+    },
+    "feigenbaum-echo-6e:fig-2.47": {
+      "figure": "2.47",
+      "pdf_page": 97,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.47. This diagram demonstrates how turbulent flow through a regurgitant orifice relates to color Doppler signal. See text for details. ROA, regurgitant orifice area."
+    },
+    "feigenbaum-echo-6e:fig-2.48": {
+      "figure": "2.48",
+      "pdf_page": 98,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.48. Two examples of mirror image artifact are demonstrated. A: descending aortic flow appears to occur both above and below the baseline. B: A stenotic porcine mitral valve is recorded with p"
+    },
+    "feigenbaum-echo-6e:fig-2.49": {
+      "figure": "2.49",
+      "pdf_page": 99,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.49. Beam width artifacts in Doppler imaging can be clinically useful. In this case, the thickness of the Doppler beam allow simultaneous recording of both aortic outflow and mitral inflow. Th"
+    },
+    "feigenbaum-echo-6e:fig-2.50": {
+      "figure": "2.50",
+      "pdf_page": 101,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.50. Ghosting occurs when brief displays of color are painted over regions of tissue, as shown in the illustration. See text for details. Ao, aorta; LA, left atrium; LV, left ventricle."
+    },
+    "feigenbaum-echo-6e:fig-2.51": {
+      "figure": "2.51",
+      "pdf_page": 102,
+      "reason": "chapter out of scope",
+      "caption": "FIGURE 2.51. An example of tissue Doppler imaging is provided. See text for details. LA, left atrium; LV, left ventricle."
+    },
+    "feigenbaum-echo-6e:fig-3.17": {
+      "figure": "3.17",
+      "pdf_page": 132,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 3.17. Schematic demonstrates the mechanism for determining an endocardial-epicardial gradient. For the interrogation line with an angle of incidence (Î¸) of 0 degrees, no correction would be ne"
+    },
+    "feigenbaum-echo-6e:fig-4.40": {
+      "figure": "4.40",
+      "pdf_page": 229,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 4.40. Graphic representation of the impact of collateral flow in the setting of acute myocardial infarction. The graph on the left depicts the wall motion score at baseline and at 1 month in pa"
+    }
+  },
+  "excluded_count": 65,
+  "dropped": [
+    "feigenbaum-echo-6e:p0001-u1",
+    "feigenbaum-echo-6e:p0004-u1",
+    "feigenbaum-echo-6e:fig-3.16"
+  ],
+  "drop_reasons": {
+    "feigenbaum-echo-6e:p0001-u1": "cover/front-matter art, not a figure",
+    "feigenbaum-echo-6e:p0004-u1": "front-matter decoration, no caption",
+    "feigenbaum-echo-6e:fig-3.16": "false caption: body-text sentence 'Figure 3.16 outlines...'; page shows Fig 3.13 which is cataloged separately"
+  },
+  "audit_missing": [
+    "5.14"
+  ]
+}

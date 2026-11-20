@@ -34,11 +34,12 @@ def main():
             for lab in ONE.findall(m.group(1)):
                 mentioned.setdefault(norm_label(lab), pno)
     have = {e["figure"] for e in read_catalog(a.slug) if e.get("figure")}
-    ok = set(prog.get("audit_ok", []))
+    ok = set(prog.get("audit_ok", [])) | {v["figure"] for v in prog.get("excluded", {}).values() if v.get("figure")}
     missing = sorted((l for l in mentioned if l not in have and l not in ok),
                      key=lambda l: [int(x) if x.isdigit() else 0 for x in l.split(".")])
     print(f"{a.slug}: pages 1-{last}: {len(mentioned)} figure numbers mentioned, "
-          f"{len(have)} cataloged, {len(missing)} missing")
+          f"{len(have)} cataloged, {len(prog.get('excluded', {}))} excluded as out of scope, "
+          f"{len(missing)} missing")
     for l in missing:
         print(f"  MISSING Figure {l}  (first mentioned on PDF page {mentioned[l]})")
     prog["audit_missing"] = missing
