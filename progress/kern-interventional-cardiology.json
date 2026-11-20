@@ -1,0 +1,912 @@
+{
+  "book": "kern-interventional-cardiology",
+  "status": "done",
+  "total_pages": 546,
+  "next_page": 547,
+  "figures_expected": 250,
+  "images_cataloged": 252,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        546
+      ],
+      "added": 255
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        546
+      ],
+      "added": 5
+    }
+  ],
+  "excluded": {
+    "kern-interventional-cardiology:p0002-u1": {
+      "figure": null,
+      "pdf_page": 2,
+      "reason": "no caption",
+      "caption": "e."
+    },
+    "kern-interventional-cardiology:p0006-u1": {
+      "figure": null,
+      "pdf_page": 6,
+      "reason": "no caption",
+      "caption": "Last digit is the print number: 9 8 7 6 5 4 3 2 1"
+    },
+    "kern-interventional-cardiology:p0018-u1": {
+      "figure": null,
+      "pdf_page": 18,
+      "reason": "no caption",
+      "caption": "Procedures That May Accompany Coronary Angiography*"
+    },
+    "kern-interventional-cardiology:p0020-u1": {
+      "figure": null,
+      "pdf_page": 20,
+      "reason": "no caption",
+      "caption": "Indications for Cardiac Catheterization"
+    },
+    "kern-interventional-cardiology:p0022-u1": {
+      "figure": null,
+      "pdf_page": 22,
+      "reason": "no caption",
+      "caption": "From Dehmer GJ, Weaver D, Matthew T, et al: A contemporary view of diagnostic cardiac catheterization and percutaneous coronary intervention in the United States. A report from the CathPCI Registry of"
+    },
+    "kern-interventional-cardiology:p0025-u1": {
+      "figure": null,
+      "pdf_page": 25,
+      "reason": "no caption",
+      "caption": "Safety Hazards"
+    },
+    "kern-interventional-cardiology:p0031-u1": {
+      "figure": null,
+      "pdf_page": 31,
+      "reason": "no caption",
+      "caption": "American Society of Anesthesiologists Physical Status Classification"
+    },
+    "kern-interventional-cardiology:p0033-u1": {
+      "figure": null,
+      "pdf_page": 33,
+      "reason": "no caption",
+      "caption": "1 — The Catheterization Laboratory 17"
+    },
+    "kern-interventional-cardiology:p0034-u1": {
+      "figure": null,
+      "pdf_page": 34,
+      "reason": "no caption",
+      "caption": "First-Line Drugs for Conscious Sedation"
+    },
+    "kern-interventional-cardiology:p0036-u1": {
+      "figure": null,
+      "pdf_page": 36,
+      "reason": "no caption",
+      "caption": "Modified from Klein LW, Sheldon MW, Brinker J, et al: The use of radiographic contrast media during PCI: a focused review. A position statement of the Society of Cardiovascular Angiography and Interve"
+    },
+    "kern-interventional-cardiology:p0059-u1": {
+      "figure": null,
+      "pdf_page": 59,
+      "reason": "no caption",
+      "caption": "Catheterization Laboratory Blood Exposure Hazards"
+    },
+    "kern-interventional-cardiology:p0066-u1": {
+      "figure": null,
+      "pdf_page": 66,
+      "reason": "no caption",
+      "caption": "From Jacobs AK, Babb JD, Hirshfeld JW, et al: Task Force 3: training in diagnostic and interventional cardiac catheterization. Endorsed by the Society for Cardiovascular Angiography and Interventions."
+    },
+    "kern-interventional-cardiology:p0067-u1": {
+      "figure": null,
+      "pdf_page": 67,
+      "reason": "no caption",
+      "caption": "*From Sizemore WG 2nd: U.S. Naval air training and operational excellence. Tex Heart Inst J 40(5):562-563, 2013."
+    },
+    "kern-interventional-cardiology:p0073-u1": {
+      "figure": null,
+      "pdf_page": 73,
+      "reason": "no caption",
+      "caption": "Modified from Kern MJ, editor: Editor’s corner: radial artery catheterization: the way to go, Cath Lab Digest 17:4–5, 2009. AV, Arteriovenous; CABG, coronary artery bypass graft; F, French; LIMA, left"
+    },
+    "kern-interventional-cardiology:p0092-u1": {
+      "figure": null,
+      "pdf_page": 92,
+      "reason": "no caption",
+      "caption": "Figure 2-14, cont’d C, Ultrasound image of profunda femoral artery (PFA), superficial femoral artery (SFA), and FV. D, Doppler color flow images of deep femoral artery (DFA) and SFA (blue) and vein fl"
+    },
+    "kern-interventional-cardiology:p0097-u1": {
+      "figure": null,
+      "pdf_page": 97,
+      "reason": "no caption",
+      "caption": "Table 2-2"
+    },
+    "kern-interventional-cardiology:p0097-u2": {
+      "figure": null,
+      "pdf_page": 97,
+      "reason": "no caption",
+      "caption": "Table 2-2"
+    },
+    "kern-interventional-cardiology:p0098-u1": {
+      "figure": null,
+      "pdf_page": 98,
+      "reason": "no caption",
+      "caption": "CA) 2005 to present Nitinol clip No intraarterial"
+    },
+    "kern-interventional-cardiology:p0098-u2": {
+      "figure": null,
+      "pdf_page": 98,
+      "reason": "no caption",
+      "caption": "CA) 2005 to present Nitinol clip No intraarterial"
+    },
+    "kern-interventional-cardiology:p0112-u1": {
+      "figure": null,
+      "pdf_page": 112,
+      "reason": "no caption",
+      "caption": "C and D, Two-component needle and sheath for radial artery access. Figure 2-22, cont’d"
+    },
+    "kern-interventional-cardiology:p0137-u1": {
+      "figure": null,
+      "pdf_page": 137,
+      "reason": "no caption",
+      "caption": "LCA RCA Lateral"
+    },
+    "kern-interventional-cardiology:p0137-u2": {
+      "figure": null,
+      "pdf_page": 137,
+      "reason": "no caption",
+      "caption": "Setup Key Locations for Angiographic Views"
+    },
+    "kern-interventional-cardiology:p0147-u1": {
+      "figure": null,
+      "pdf_page": 147,
+      "reason": "no caption",
+      "caption": "Figure 3-22, cont’d"
+    },
+    "kern-interventional-cardiology:p0148-u1": {
+      "figure": null,
+      "pdf_page": 148,
+      "reason": "no caption",
+      "caption": "Figure 3-22, cont’d"
+    },
+    "kern-interventional-cardiology:p0167-u1": {
+      "figure": null,
+      "pdf_page": 167,
+      "reason": "no caption",
+      "caption": "AP, Anterior-posterior; ASD, atrial septal defect; LAO, left anterior oblique; LV, left ventricle; PA, pulmonary artery; PDA, patent ductus arteriosus; RAO, right anterior oblique; RV, right ventricle"
+    },
+    "kern-interventional-cardiology:p0167-u2": {
+      "figure": null,
+      "pdf_page": 167,
+      "reason": "no caption",
+      "caption": "+, 1; ++, 2+; +++, 3+; ++++, 4+; LA, left atrium; LV, left ventricle. *Chronic regurgitation."
+    },
+    "kern-interventional-cardiology:p0169-u1": {
+      "figure": null,
+      "pdf_page": 169,
+      "reason": "no caption",
+      "caption": "Figure 3-36, cont’d"
+    },
+    "kern-interventional-cardiology:p0182-u1": {
+      "figure": null,
+      "pdf_page": 182,
+      "reason": "no caption",
+      "caption": "B, The farther the hand moves from this surface, the larger and “fuzzier” the image becomes. Figure 3-48, cont’d"
+    },
+    "kern-interventional-cardiology:p0183-u1": {
+      "figure": null,
+      "pdf_page": 183,
+      "reason": "no caption",
+      "caption": "Figure 3-48, cont’d"
+    },
+    "kern-interventional-cardiology:p0186-u1": {
+      "figure": null,
+      "pdf_page": 186,
+      "reason": "no caption",
+      "caption": "Figure 3-51, cont’d"
+    },
+    "kern-interventional-cardiology:p0189-u1": {
+      "figure": null,
+      "pdf_page": 189,
+      "reason": "no caption",
+      "caption": "From Klein L, Sheldon MW, Brinker J, et al: The use of radiographic contrast media during PCI: a focused review: a position statement of the Society of Cardiovascular Angiography and Interventions. Ca"
+    },
+    "kern-interventional-cardiology:p0189-u2": {
+      "figure": null,
+      "pdf_page": 189,
+      "reason": "no caption",
+      "caption": "Contrast Agents in the Catheterization Laboratory"
+    },
+    "kern-interventional-cardiology:p0190-u1": {
+      "figure": null,
+      "pdf_page": 190,
+      "reason": "no caption",
+      "caption": "Risk Factors for Contrast-Induced Nephropathy*"
+    },
+    "kern-interventional-cardiology:fig-4.1": {
+      "figure": "4.1",
+      "pdf_page": 195,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-1 A, Normal left ventricular (LV) and aortic (Ao) pressure with electrocardiogram (ECG). Scale mark indicates 100 mm Hg. B, LV and pulmonary capillary wedge (PCW) pressures on a 0- to 40-mm H"
+    },
+    "kern-interventional-cardiology:fig-4.2": {
+      "figure": "4.2",
+      "pdf_page": 196,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-2 Normal oxygen saturation, oxygen volume percentage, and pressure ranges (mm Hg) in heart chambers and great vessels with pressure tracings in relation to an electrocardiogram (ECG). Ao, Aor"
+    },
+    "kern-interventional-cardiology:fig-4.7": {
+      "figure": "4.7",
+      "pdf_page": 211,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-7 Hemodynamic tracing used to calculate mitral valve area (MVA). Shaded area, Diastolic mean valvular gradient (MVG) surrounded by the diastolic filling period (DFP). CF, Correction factor or"
+    },
+    "kern-interventional-cardiology:p0211-u1": {
+      "figure": null,
+      "pdf_page": 211,
+      "reason": "no caption",
+      "caption": "DFP"
+    },
+    "kern-interventional-cardiology:p0213-u1": {
+      "figure": null,
+      "pdf_page": 213,
+      "reason": "no caption",
+      "caption": "Cardiac Shunt Locations"
+    },
+    "kern-interventional-cardiology:fig-4.11": {
+      "figure": "4.11",
+      "pdf_page": 219,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-11 Hemodynamic tracing showing the effect of an air bubble in a pressure line. Note the change in hemodynamic waveform after the bubble is flushed: The ringing artifact (sharp points at arrow"
+    },
+    "kern-interventional-cardiology:p0221-u1": {
+      "figure": null,
+      "pdf_page": 221,
+      "reason": "no caption",
+      "caption": "C"
+    },
+    "kern-interventional-cardiology:p0221-u2": {
+      "figure": null,
+      "pdf_page": 221,
+      "reason": "no caption",
+      "caption": "Figure 4-12, cont’d"
+    },
+    "kern-interventional-cardiology:p0223-u1": {
+      "figure": null,
+      "pdf_page": 223,
+      "reason": "no caption",
+      "caption": "Common Hemodynamic Recording Problems"
+    },
+    "kern-interventional-cardiology:fig-4.13": {
+      "figure": "4.13",
+      "pdf_page": 224,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-13 Right atrial (RA) pressure tracing showing marked under- damped ringing artifact. Instillation of viscous contrast media damps the system, producing excellent waveforms. ECG, Electrocardio"
+    },
+    "kern-interventional-cardiology:fig-4.14": {
+      "figure": "4.14",
+      "pdf_page": 224,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-14 Left ventricular (LV) pressure and electrocardiogram (ECG) show an artifact of amplifier miscalibration regarding timing between the two signals. Note that the ECG occurs in the middle of "
+    },
+    "kern-interventional-cardiology:fig-4.15": {
+      "figure": "4.15",
+      "pdf_page": 225,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-15 A, True gradient is seen when the pigtail catheter is advanced fully across the aortic (Ao) valve. B, Falsely low aortic stenosis (AS) gradient caused by pigtail catheter side holes in the"
+    },
+    "kern-interventional-cardiology:fig-4.16": {
+      "figure": "4.16",
+      "pdf_page": 226,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-16 A falsely wide aortic (Ao) pulse pressure (*) with the use of a pigtail catheter is caused by incomplete withdrawal of all side holes outside the left ventricle (LV). On final catheter pos"
+    },
+    "kern-interventional-cardiology:fig-4.19": {
+      "figure": "4.19",
+      "pdf_page": 227,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-19 Abnormal response of right atrial (RA) pressure to inspiration in a patient with constrictive physiology or heart failure. Although “y” descent is exaggerated, no corresponding fall in a o"
+    },
+    "kern-interventional-cardiology:fig-4.21": {
+      "figure": "4.21",
+      "pdf_page": 227,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-21 Hemodynamic tracing of the left atrium (LA) with catheter pull back to the right atrium (RA) across the intraatrial septum. See text for details of waveform analysis. ECG, Electrocardiogra"
+    },
+    "kern-interventional-cardiology:fig-4.23": {
+      "figure": "4.23",
+      "pdf_page": 228,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-23 Right atrial (RA) pressure during atrial-ventricular dissocia- tion. a, Small a wave during synchrony of atrial and ventricular activity; C, cannon wave; ECG, electrocardiogram. See text f"
+    },
+    "kern-interventional-cardiology:fig-4.24": {
+      "figure": "4.24",
+      "pdf_page": 229,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-24 Right atrial (RA) pressure during and after temporary right ventricular (RV) pacing. Electrocardiogram (ECG) shows large pacer spikes associated with giant a waves on RA pressure. Fusion b"
+    },
+    "kern-interventional-cardiology:fig-4.26": {
+      "figure": "4.26",
+      "pdf_page": 230,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-26 Simultaneous left atrial (LA) and pulmonary capillary wedge (PCW) tracings. (The patient has aortic stenosis [AS] with high ventricular filling pressure.) ECG, Electrocardiogram."
+    },
+    "kern-interventional-cardiology:fig-4.28": {
+      "figure": "4.28",
+      "pdf_page": 231,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-28 Simultaneous hemodynamic tracings of aortic (Ao) and left ventricular (LV) pressures in a patient with a pacemaker. Loss of atrial contraction (paced beats between arrows) decreases ventri"
+    },
+    "kern-interventional-cardiology:fig-4.29": {
+      "figure": "4.29",
+      "pdf_page": 231,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-29 Simultaneous pulmonary capillary wedge (PCW) and left ven- tricular (LV) pressures in a patient who has loss of atrial activity (beat 2). On beat 1, the a wave is evident on LV (a) and pul"
+    },
+    "kern-interventional-cardiology:fig-4.30": {
+      "figure": "4.30",
+      "pdf_page": 232,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-30 Giant v waves on the pulmonary capillary wedge (PCW) tracing can be transmitted to pulmonary artery (PA) pressure, producing a notch (*) on the PA downslope. ECG, Electrocardiogram."
+    },
+    "kern-interventional-cardiology:fig-4.35": {
+      "figure": "4.35",
+      "pdf_page": 236,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-35 Hemodynamic tracing in a patient with aortic (Ao) insufficiency (and minimal aortic stenosis [AS]), showing the Ao-left ventricular (LV) dia- stolic gradient (arrows) that are important fo"
+    },
+    "kern-interventional-cardiology:fig-4.36": {
+      "figure": "4.36",
+      "pdf_page": 236,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-36 Simultaneous aortic (Ao) and left ventricular (LV) pressures in a patient with Ao insufficiency. Note the absence of a systolic pressure gradient. The time delay in the Ao pressure upstrok"
+    },
+    "kern-interventional-cardiology:fig-4.37": {
+      "figure": "4.37",
+      "pdf_page": 236,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-37 Severe aortic (Ao) regurgitation shown by rapidly increasing left ventricular (LV) diastolic pressure (lowest closed arrow) and end-diastolic equilibration of Ao and LV pressure (three sma"
+    },
+    "kern-interventional-cardiology:fig-4.38": {
+      "figure": "4.38",
+      "pdf_page": 237,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-38 Hemodynamic tracings in a patient with mitral regurgitation, characterized by a giant v wave in left atrial (LA) pressure. This v wave cor- responds to marked increase in flow and volume i"
+    },
+    "kern-interventional-cardiology:fig-4.40": {
+      "figure": "4.40",
+      "pdf_page": 239,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-40 Influence of heart rate (HR; diastolic period) on mitral valve gradient. The mitral stenosis gradient changes with heart rate (R–R interval). A, A short R–R interval is associated with a g"
+    },
+    "kern-interventional-cardiology:fig-4.41": {
+      "figure": "4.41",
+      "pdf_page": 239,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-41 Right atrial (RA) pressure showing pattern of constrictive physiology with large “y” descent and smaller “x” descent. Mean RA pres- sure is 20 mm Hg. ECG, Electrocardiogram."
+    },
+    "kern-interventional-cardiology:fig-4.42": {
+      "figure": "4.42",
+      "pdf_page": 240,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-42 Simultaneous left ventricular (LV) and right ventricular (RV) pressure tracing in a patient with constrictive pericarditis. Matching of dia- stolic pressures is one of the hallmarks of thi"
+    },
+    "kern-interventional-cardiology:fig-4.44": {
+      "figure": "4.44",
+      "pdf_page": 240,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-44 Right atrial (RA) pressure in a patient with constrictive peri- carditis showing abnormally elevated pressure with a classic M configura- tion. The elevated pressure with exaggerated “y” d"
+    },
+    "kern-interventional-cardiology:fig-4.52": {
+      "figure": "4.52",
+      "pdf_page": 250,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-52 Genesis of electrocardiogram (ECG) and pathways through the heart. AV, Atrioventricular; SA, sinoatrial. (Modified from the CIBA Col- lection of Medical Illustrations, Vol. 5.)"
+    },
+    "kern-interventional-cardiology:fig-4.55": {
+      "figure": "4.55",
+      "pdf_page": 252,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-55 Components of the electrocardiogram (ECG) demonstrating normal intervals. (Modified from the CIBA Collection of Medical Illustrations, Vol. 5.)"
+    },
+    "kern-interventional-cardiology:p0254-u1": {
+      "figure": null,
+      "pdf_page": 254,
+      "reason": "no caption",
+      "caption": "A"
+    },
+    "kern-interventional-cardiology:fig-4.58": {
+      "figure": "4.58",
+      "pdf_page": 255,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-58 Electrocardiogram (ECG) changes indicative of ischemia, injury, and infarction (necrosis) of the myocardium. A, Normal ECG. B, Isch- emia indicated by inversion of the T wave. C, Ischemia "
+    },
+    "kern-interventional-cardiology:fig-4.59": {
+      "figure": "4.59",
+      "pdf_page": 256,
+      "reason": "ECG tracing",
+      "caption": "Figure 4-59 Fifteen-lead electrocardiogram (ECG) with inferior, lateral, posterior, and right ventricular acute myocardial infarction (AMI). The stan- dard 12-lead ECG reveals the typical ST segment e"
+    },
+    "kern-interventional-cardiology:p0259-u1": {
+      "figure": null,
+      "pdf_page": 259,
+      "reason": "no caption",
+      "caption": "Clinical Presentation of Patients with Peripheral Arterial Disease"
+    },
+    "kern-interventional-cardiology:p0261-u1": {
+      "figure": null,
+      "pdf_page": 261,
+      "reason": "no caption",
+      "caption": "Rutherford Classification Scheme of Peripheral Arterial Disease"
+    },
+    "kern-interventional-cardiology:p0265-u1": {
+      "figure": null,
+      "pdf_page": 265,
+      "reason": "no caption",
+      "caption": "Type-B lesions • Short (≤3 cm) stenosis of infrarenal aorta • Unilateral CIA occlusion • Single or multiple stenosis totaling 3 to 10 cm involving the EIA, not extending into the CFA • Unilateral EIA "
+    },
+    "kern-interventional-cardiology:p0266-u1": {
+      "figure": null,
+      "pdf_page": 266,
+      "reason": "no caption",
+      "caption": "AP, Anteroposterior; CFA, common femoral artery; LAO, left anterior oblique; PFA, profunda femoral artery; RAO, right anterior oblique; SFA, superficial femoral artery."
+    },
+    "kern-interventional-cardiology:p0274-u1": {
+      "figure": null,
+      "pdf_page": 274,
+      "reason": "no caption",
+      "caption": "Arterial Access for Different Vascular Territories"
+    },
+    "kern-interventional-cardiology:p0278-u1": {
+      "figure": null,
+      "pdf_page": 278,
+      "reason": "no caption",
+      "caption": "5 — Peripheral Arterial Disease and Angiography 259"
+    },
+    "kern-interventional-cardiology:p0279-u1": {
+      "figure": null,
+      "pdf_page": 279,
+      "reason": "no caption",
+      "caption": "Screening Tests for Renal Artery Stenosis"
+    },
+    "kern-interventional-cardiology:fig-6.9": {
+      "figure": "6.9",
+      "pdf_page": 299,
+      "reason": "ECG tracing",
+      "caption": "Figure 6-9 Effect of filtering frequency on the His bundle electrogram. Pacing from the proximal coronary sinus is performed at a basic cycle length of 60 msec. In each of the four panels, surface lea"
+    },
+    "kern-interventional-cardiology:p0305-u1": {
+      "figure": null,
+      "pdf_page": 305,
+      "reason": "no caption",
+      "caption": "Indications for Pacemaker and Implantable Cardiac Defibrillator Implantation (Cont.)"
+    },
+    "kern-interventional-cardiology:p0318-u1": {
+      "figure": null,
+      "pdf_page": 318,
+      "reason": "no caption",
+      "caption": "ECG, Electrocardiogram; LV, left ventricular; Q–T, interval from start of Q wave to end of T wave; RV, right ventricular. *Selected procedures may vary depending on clinical presentation."
+    },
+    "kern-interventional-cardiology:p0325-u1": {
+      "figure": null,
+      "pdf_page": 325,
+      "reason": "no caption",
+      "caption": "Normal Intervals and Refractory Periods"
+    },
+    "kern-interventional-cardiology:fig-6.24": {
+      "figure": "6.24",
+      "pdf_page": 326,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 6-24 A, Normal atrioventricular (AV) nodal function curve in a patient without functional dual AV nodal pathways. In this graph, the conduc- tion intervals (A1A2) are displayed on the x axis an"
+    },
+    "kern-interventional-cardiology:fig-6.30": {
+      "figure": "6.30",
+      "pdf_page": 336,
+      "reason": "ECG tracing",
+      "caption": "Figure 6-30 Loss of preexcitation (delta wave) during application of radio- frequency current. Surface leads I, aVF, and V1 are displayed. Note the loss of the delta wave and lengthening of the P–R in"
+    },
+    "kern-interventional-cardiology:fig-6.33": {
+      "figure": "6.33",
+      "pdf_page": 339,
+      "reason": "ECG tracing",
+      "caption": "Figure 6-33 Typical atrial flutter panel. A, Typical 12-lead electrocardio- gram (ECG). Seen are broad negative P waves with a terminal positivity in leads II, III, and aVF. In addition, the P wave is"
+    },
+    "kern-interventional-cardiology:p0339-u1": {
+      "figure": null,
+      "pdf_page": 339,
+      "reason": "no caption",
+      "caption": "Figure 6-32, cont’d"
+    },
+    "kern-interventional-cardiology:p0340-u1": {
+      "figure": null,
+      "pdf_page": 340,
+      "reason": "no caption",
+      "caption": "Figure 6-33, cont’d"
+    },
+    "kern-interventional-cardiology:fig-6.34": {
+      "figure": "6.34",
+      "pdf_page": 341,
+      "reason": "ECG tracing",
+      "caption": "Figure 6-34 A, Demonstrated is the 12-lead electrocardiogram (ECG) of clockwise atrial flutter. P waves are upright in leads II, III, aVF, and V6 and are negative in lead V1 (the opposite of that seen"
+    },
+    "kern-interventional-cardiology:fig-6.36": {
+      "figure": "6.36",
+      "pdf_page": 343,
+      "reason": "ECG tracing",
+      "caption": "Figure 6-36 Sequence of antegrade ventricular activation before and after radiofrequency ablation of a left-sided accessory pathway. Displayed are surface leads I, aVF, and V1. The earliest ventricula"
+    },
+    "kern-interventional-cardiology:p0366-u1": {
+      "figure": null,
+      "pdf_page": 366,
+      "reason": "no caption",
+      "caption": "From Holzmann M, Nicko A, Kuhl U, et al: Complication rate of right ventricular endomyocardial biopsy via the femoral approach: a retrospective and prospective study analyzing 3048 diagnostic procedur"
+    },
+    "kern-interventional-cardiology:fig-7.23": {
+      "figure": "7.23",
+      "pdf_page": 372,
+      "reason": "ECG tracing",
+      "caption": "Figure 7-23 Electrocardiogram (ECG) method during pericardiocentesis. Left, The ECG shows normal tracing; the ECG clip is attached to the peri- cardial needle. Right, On advancement of the needle thro"
+    },
+    "kern-interventional-cardiology:p0376-u1": {
+      "figure": null,
+      "pdf_page": 376,
+      "reason": "no caption",
+      "caption": "Figure 7-27, cont’d"
+    },
+    "kern-interventional-cardiology:p0379-u1": {
+      "figure": null,
+      "pdf_page": 379,
+      "reason": "no caption",
+      "caption": "Adapted from Scanlon PJ, Faxon DP, Audet AM, et al: ACC/AHA guidelines for coronary angiography: a report of the American College of Cardiology/American Heart Association Task Force on practice guidel"
+    },
+    "kern-interventional-cardiology:p0379-u2": {
+      "figure": null,
+      "pdf_page": 379,
+      "reason": "no caption",
+      "caption": "COPD, Chronic obstructive pulmonary disease; EF, ejection fraction; GI, gastrointestinal; INR, international normalized ratio; IV, intravenous; NYHA, New York Heart Association; OSA, obstructive sleep"
+    },
+    "kern-interventional-cardiology:p0381-u1": {
+      "figure": null,
+      "pdf_page": 381,
+      "reason": "no caption",
+      "caption": "Modified from Klein LW, Sheldon MW, Brinker J, et al: The use of radiographic contrast media during PCI: a focused review. Catheter Cardiovasc Interv 74:728, 2009. ACE-I, Angiotensin-converting enzyme"
+    },
+    "kern-interventional-cardiology:p0381-u2": {
+      "figure": null,
+      "pdf_page": 381,
+      "reason": "no caption",
+      "caption": "Types and Characteristics of Contrast Media"
+    },
+    "kern-interventional-cardiology:p0386-u1": {
+      "figure": null,
+      "pdf_page": 386,
+      "reason": "no caption",
+      "caption": "ACLS, Advanced cardiovascular life support; BP, blood pressure; CAD, coronary artery disease; CPR, cardiopulmonary resuscitation; CT, computed tomography; ECG, electrocardiogram; IEA, inferior epigast"
+    },
+    "kern-interventional-cardiology:fig-8.5-p391": {
+      "figure": "8.5",
+      "pdf_page": 391,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 8-5 A, Advanced cardiac life support algorithm for pulseless ven- tricular tachycardia or ventricular fibrillation. B, Cautionary illustration for cardiopulmonary resuscitation (CPR) of patient"
+    },
+    "kern-interventional-cardiology:p0396-u1": {
+      "figure": null,
+      "pdf_page": 396,
+      "reason": "no caption",
+      "caption": "Inflation A"
+    },
+    "kern-interventional-cardiology:p0401-u1": {
+      "figure": null,
+      "pdf_page": 401,
+      "reason": "no caption",
+      "caption": "382 8 — High-Risk Cardiac Catheterization"
+    },
+    "kern-interventional-cardiology:p0405-u1": {
+      "figure": null,
+      "pdf_page": 405,
+      "reason": "no caption",
+      "caption": "Research Techniques"
+    },
+    "kern-interventional-cardiology:fig-9.2": {
+      "figure": "9.2",
+      "pdf_page": 407,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 9-2 Quantitative left ventriculographic wall motion analysis. Normal left ventricular (LV) wall motion shows concentric inward motion of all LV wall segments. Bottom, Chords and deviation from "
+    },
+    "kern-interventional-cardiology:fig-9.12": {
+      "figure": "9.12",
+      "pdf_page": 417,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 9-12 Scatter plots show the relationship between instanta- neous wave-free ratio (iFR) and fractional flow reserve (FFR) and distal coronary pressure (Pd)/aortic pressure (Pa) ratio and FFR. Da"
+    },
+    "kern-interventional-cardiology:fig-9.24": {
+      "figure": "9.24",
+      "pdf_page": 432,
+      "reason": "ECG tracing",
+      "caption": "Figure 9-24 Valsalva maneuver showing the effects on aortic (Ao) pres- sure, mean coronary velocity (MV), phasic coronary velocity (PV), and right atrial (RA) pressure. The four phases of the Valsalva"
+    },
+    "kern-interventional-cardiology:p0439-u1": {
+      "figure": null,
+      "pdf_page": 439,
+      "reason": "no caption",
+      "caption": "ASD, Atrial septal defect; PCI, percutaneous coronary intervention; PDA, patent ductus arteriosus; PFO, patent foramen ovale; TAVR, transcatheter aortic valve replacement; VSD, ventricular septal defe"
+    },
+    "kern-interventional-cardiology:p0439-u2": {
+      "figure": null,
+      "pdf_page": 439,
+      "reason": "no caption",
+      "caption": "+++, Highly applicable; ++, somewhat helpful; +, applicable; ±, marginally applicable depending on status; –, not applicable; @, covered stent; SVG, saphenous vein graft."
+    },
+    "kern-interventional-cardiology:p0445-u1": {
+      "figure": null,
+      "pdf_page": 445,
+      "reason": "no caption",
+      "caption": "Advantages and Limitations of Angioplasty Balloon Catheter Types"
+    },
+    "kern-interventional-cardiology:p0483-u1": {
+      "figure": null,
+      "pdf_page": 483,
+      "reason": "no caption",
+      "caption": "Data Quality Event Review Form"
+    },
+    "kern-interventional-cardiology:p0493-u1": {
+      "figure": null,
+      "pdf_page": 493,
+      "reason": "no caption",
+      "caption": "Note: 1.0 F = 0.33 mm; 2.0 F = 0.67 mm; 3.0 F = 1.00 mm."
+    },
+    "kern-interventional-cardiology:p0494-u1": {
+      "figure": null,
+      "pdf_page": 494,
+      "reason": "no caption",
+      "caption": "Figure B-1 Diagram of heart and its branches which can be used for the patient and family to indicate location of stenoses and state of the LV wall motion. AC, acute circumflex; Ant., anterior; Br., b"
+    },
+    "kern-interventional-cardiology:p0495-u1": {
+      "figure": null,
+      "pdf_page": 495,
+      "reason": "no caption",
+      "caption": "Figure B-2 Ao, Aorta; BSA, body surface area; CI, cardiac index; CO, cardiac output; HT, height; LA, left atrium; LV, left ventricle; PA, pulmonary artery; PVR, pulse-volume recording; RA, right atriu"
+    },
+    "kern-interventional-cardiology:p0496-u1": {
+      "figure": null,
+      "pdf_page": 496,
+      "reason": "no caption",
+      "caption": "Figure C-1 Blood flow through the heart and peripheral circulatory system. AA, Aortic arch; IVC, inferior vena cava; LA, left atrium; LV, left ventricle; RA, right atrium; RV, right ventricle; SVC, su"
+    },
+    "kern-interventional-cardiology:p0497-u1": {
+      "figure": null,
+      "pdf_page": 497,
+      "reason": "no caption",
+      "caption": "Figure C-2 Anterior view of the heart and major vessels. A, Aortic; IVC, inferior vena cava; M, mitral; P, pulmonic; SVC, superior vena cava; T, tricuspid."
+    },
+    "kern-interventional-cardiology:p0497-u2": {
+      "figure": null,
+      "pdf_page": 497,
+      "reason": "no caption",
+      "caption": "Figure C-3 Posterior view of the heart and major vessels. SVC, Superior vena cava."
+    },
+    "kern-interventional-cardiology:p0498-u1": {
+      "figure": null,
+      "pdf_page": 498,
+      "reason": "no caption",
+      "caption": "Figure C-4 Distribution and configuration of coronary stenoses. (From Santamore WP, Corin WJ: New concepts regarding constriction within a stenosis Influence of intraluminal pressure changes. Trends C"
+    },
+    "kern-interventional-cardiology:p0498-u2": {
+      "figure": null,
+      "pdf_page": 498,
+      "reason": "no caption",
+      "caption": "Figure C-5 Coronary anatomy. (From Langley LL, et al: Dynamic anatomy and physiology, ed 5, New York, 1980, McGraw-Hill.)"
+    },
+    "kern-interventional-cardiology:p0499-u1": {
+      "figure": null,
+      "pdf_page": 499,
+      "reason": "no caption",
+      "caption": "Figure C-6 Evolution of an atherosclerotic coronary plaque. (From Lewis SM, Collier IC: Medical-surgical nursing: assessment and management of clinical problems, St Louis, 1996, Mosby.)"
+    },
+    "kern-interventional-cardiology:p0500-u1": {
+      "figure": null,
+      "pdf_page": 500,
+      "reason": "no caption",
+      "caption": "RA"
+    },
+    "kern-interventional-cardiology:p0500-u2": {
+      "figure": null,
+      "pdf_page": 500,
+      "reason": "no caption",
+      "caption": "Guidelines for Location of Catheter Tip for Zero Leveling"
+    },
+    "kern-interventional-cardiology:p0501-u1": {
+      "figure": null,
+      "pdf_page": 501,
+      "reason": "no caption",
+      "caption": "Normal Left Ventriculogram Ejection Phase Indices"
+    },
+    "kern-interventional-cardiology:p0501-u2": {
+      "figure": null,
+      "pdf_page": 501,
+      "reason": "no caption",
+      "caption": "From LaFarge CG, Meittinen OS: The estimation of oxygen consumption, Cardiovasc Res 4:23–30, 1970."
+    },
+    "kern-interventional-cardiology:p0502-u1": {
+      "figure": null,
+      "pdf_page": 502,
+      "reason": "no caption",
+      "caption": "From Yan SS: From cardiac catheterization data to hemodynamic parameters, ed 3, Philadelphia, 1987, FA Davis."
+    },
+    "kern-interventional-cardiology:p0502-u2": {
+      "figure": null,
+      "pdf_page": 502,
+      "reason": "no caption",
+      "caption": "Conversion Factors and Constants (Decimal Factors)"
+    },
+    "kern-interventional-cardiology:p0503-u1": {
+      "figure": null,
+      "pdf_page": 503,
+      "reason": "no caption",
+      "caption": "*Reference level = 10 cm above the spine of a recumbent subject."
+    },
+    "kern-interventional-cardiology:p0504-u1": {
+      "figure": null,
+      "pdf_page": 504,
+      "reason": "no caption",
+      "caption": "Appendix D — Tables of Units, Calculations, and Conversions e13"
+    },
+    "kern-interventional-cardiology:p0505-u1": {
+      "figure": null,
+      "pdf_page": 505,
+      "reason": "no caption",
+      "caption": "Figure E-1 Carpentier-Edwards supraannular bioprosthesis, aortic posi- tion. A, Posteroanterior radiograph; B and C, left lateral view radiograph and photograph. One continuous narrow wireform outline"
+    },
+    "kern-interventional-cardiology:p0505-u2": {
+      "figure": null,
+      "pdf_page": 505,
+      "reason": "no caption",
+      "caption": "Figure E-2 Carpentier-Edwards pericardial valve prosthesis, mitral posi- tion. A, Posteroanterior radiograph; B and C, left lateral radiograph and photograph. The base ring is marked by a flattened ci"
+    },
+    "kern-interventional-cardiology:p0506-u1": {
+      "figure": null,
+      "pdf_page": 506,
+      "reason": "no caption",
+      "caption": "Figure E-4 Hancock II porcine xenograft, mitral position. A, Posteroante- rior radiograph; B and C, left lateral radiograph and photograph. The base ring and stents are radiolucent. Three tiny circula"
+    },
+    "kern-interventional-cardiology:p0506-u2": {
+      "figure": null,
+      "pdf_page": 506,
+      "reason": "no caption",
+      "caption": "Figure E-3 Hancock pericardial heart valve, mitral position. A, Posteroan- terior radiograph; B and C, left lateral radiograph and photograph. The base ring is a narrow, circular, wirelike form. The r"
+    },
+    "kern-interventional-cardiology:p0507-u1": {
+      "figure": null,
+      "pdf_page": 507,
+      "reason": "no caption",
+      "caption": "Figure E-5 Omniscience prosthetic heart valve, mitral position. A, Pos- teroanterior radiograph; B and C, left lateral radiograph and photograph; D, oblique radiograph demonstrating disc on edge. Emer"
+    },
+    "kern-interventional-cardiology:p0507-u2": {
+      "figure": null,
+      "pdf_page": 507,
+      "reason": "no caption",
+      "caption": "Figure E-6 St. Jude Medical valve, mitral position. A, Oblique radiograph demonstrating both discs on edge in the open position; B, oblique radio- graph demonstrating both discs on edge in the closed "
+    },
+    "kern-interventional-cardiology:p0508-u1": {
+      "figure": null,
+      "pdf_page": 508,
+      "reason": "no caption",
+      "caption": "Figure E-8 Medtronic Hall (formerly called Hall-Kaster) prosthetic heart valve, mitral position. A, Posteroanterior radiograph; B and C, left lateral radiograph and photograph; D, oblique radiograph d"
+    },
+    "kern-interventional-cardiology:p0508-u2": {
+      "figure": null,
+      "pdf_page": 508,
+      "reason": "no caption",
+      "caption": "Figure E-7 Bjork-Shiley cardiac valve prosthesis with convexoconcave disc, mitral position: A, Posteroanterior radiograph; B and C, radiograph and photograph. The radiographic silhouette is essentiall"
+    },
+    "kern-interventional-cardiology:p0509-u1": {
+      "figure": null,
+      "pdf_page": 509,
+      "reason": "no caption",
+      "caption": "Figure E-9 Bjork-Shiley integral monostrut cardiac valve prosthesis, mitral position. A, Posteroanterior radiograph; B and C, left lateral radiograph and photograph. The radiographic silhouette is sim"
+    },
+    "kern-interventional-cardiology:p0509-u2": {
+      "figure": null,
+      "pdf_page": 509,
+      "reason": "no caption",
+      "caption": "Figure E-10 Ionescu-Shiley low-profile pericardial xenograft, mitral posi- tion. A, Posteroanterior radiograph; B and C, left lateral radiograph and photograph. The base ring consists of three narrow "
+    },
+    "kern-interventional-cardiology:p0510-u1": {
+      "figure": null,
+      "pdf_page": 510,
+      "reason": "no caption",
+      "caption": "Figure F-1 Genesis of electrocardiogram and pathways through the heart. AV, Atrioventricular; SA, sinoatrial. (Modified from the CIBA Collection of Medical Illustrations, Vol. 5.)"
+    },
+    "kern-interventional-cardiology:p0511-u1": {
+      "figure": null,
+      "pdf_page": 511,
+      "reason": "no caption",
+      "caption": "Figure F-3 Precordial points for chest leads. AAL, anterior axillary line; MAL, mid axillary line; MCL, mid clavicular line; PAL, posterioir axillary line. (From Marriott HLJ: Practical electrocardiog"
+    },
+    "kern-interventional-cardiology:p0511-u2": {
+      "figure": null,
+      "pdf_page": 511,
+      "reason": "no caption",
+      "caption": "Figure F-2 Standard limb leads and one precordial lead. (From Marriott HLJ: Practical electrocardiography, ed 7, Baltimore, 1983, Williams and Wilkins.)"
+    },
+    "kern-interventional-cardiology:p0512-u1": {
+      "figure": null,
+      "pdf_page": 512,
+      "reason": "no caption",
+      "caption": "R"
+    },
+    "kern-interventional-cardiology:p0513-u1": {
+      "figure": null,
+      "pdf_page": 513,
+      "reason": "no caption",
+      "caption": "I II"
+    },
+    "kern-interventional-cardiology:p0514-u1": {
+      "figure": null,
+      "pdf_page": 514,
+      "reason": "no caption",
+      "caption": "A"
+    },
+    "kern-interventional-cardiology:p0514-u2": {
+      "figure": null,
+      "pdf_page": 514,
+      "reason": "no caption",
+      "caption": "Rate >120: ventricular tachycardia"
+    },
+    "kern-interventional-cardiology:p0515-u1": {
+      "figure": null,
+      "pdf_page": 515,
+      "reason": "no caption",
+      "caption": "V1 V2 V3 V4"
+    },
+    "kern-interventional-cardiology:p0516-u1": {
+      "figure": null,
+      "pdf_page": 516,
+      "reason": "no caption",
+      "caption": "Inferior infarction"
+    },
+    "kern-interventional-cardiology:p0546-u1": {
+      "figure": null,
+      "pdf_page": 546,
+      "reason": "no caption",
+      "caption": "Smarter, Faster Search for Better Patient Care"
+    },
+    "kern-interventional-cardiology:p0546-u2": {
+      "figure": null,
+      "pdf_page": 546,
+      "reason": "no caption",
+      "caption": "Comprehensive Content 1"
+    },
+    "kern-interventional-cardiology:p0546-u3": {
+      "figure": null,
+      "pdf_page": 546,
+      "reason": "no caption",
+      "caption": "Start searching with ClinicalKey today! Visit ClinicalKey.com for more information and subscription options."
+    },
+    "kern-interventional-cardiology:fig-8.5": {
+      "figure": "8.5",
+      "pdf_page": 391,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 8-5 A, Advanced cardiac life support algorithm for pulseless ven- tricular tachycardia or ventricular fibrillation. B, Cautionary illustration for cardiopulmonary resuscitation (CPR) of patient"
+    },
+    "kern-interventional-cardiology:fig-9.15": {
+      "figure": "9.15",
+      "pdf_page": 420,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 9-15 Images of virtual histology (VH) by intravascular ultrasound (IVUS) for five atherosclerotic pathologies."
+    }
+  },
+  "excluded_count": 145,
+  "dropped": [
+    "kern-interventional-cardiology:fig-4.25",
+    "kern-interventional-cardiology:fig-7.14-p364",
+    "kern-interventional-cardiology:fig-9.15",
+    "kern-interventional-cardiology:fig-10.15"
+  ],
+  "drop_reasons": {
+    "kern-interventional-cardiology:fig-4.25": "pressure tracing (out of scope)",
+    "kern-interventional-cardiology:fig-7.14-p364": "false caption: running-text reference",
+    "kern-interventional-cardiology:fig-9.15": "false caption: legend under a text-only page region",
+    "kern-interventional-cardiology:fig-10.15": "line schematic of vessels, no imaging (out of scope)"
+  }
+}

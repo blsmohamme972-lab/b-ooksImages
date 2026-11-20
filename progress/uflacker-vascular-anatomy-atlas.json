@@ -1,0 +1,192 @@
+{
+  "book": "uflacker-vascular-anatomy-atlas",
+  "status": "done",
+  "total_pages": 918,
+  "next_page": 919,
+  "figures_expected": 743,
+  "images_cataloged": 962,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        918
+      ],
+      "added": 864
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        918
+      ],
+      "added": 95
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        918
+      ],
+      "added": 3
+    }
+  ],
+  "excluded": {
+    "uflacker-vascular-anatomy-atlas:p0018-u1": {
+      "figure": null,
+      "pdf_page": 18,
+      "reason": "no caption",
+      "caption": "T"
+    },
+    "uflacker-vascular-anatomy-atlas:p0082-u1": {
+      "figure": null,
+      "pdf_page": 82,
+      "reason": "no caption",
+      "caption": "he superficial veins of the head and neck vary in number and position. The most common pattern of venous distribution is the following (Fig. 3.1). T"
+    },
+    "uflacker-vascular-anatomy-atlas:p0146-u1": {
+      "figure": null,
+      "pdf_page": 146,
+      "reason": "no caption",
+      "caption": "he thoracic aorta is conven- tionally divided into three seg- ments: the ascending aorta, the aortic arch, and the descending aorta, which is subsequently divided into thoracic and abdominal segments "
+    },
+    "uflacker-vascular-anatomy-atlas:p0208-u1": {
+      "figure": null,
+      "pdf_page": 208,
+      "reason": "no caption",
+      "caption": "The left brachiocephalic vein is 6 cm long, following an oblique path to the right direction to join the right brachio- cephalic vein to form the superior vena cava. It is positioned anteriorly to the"
+    },
+    "uflacker-vascular-anatomy-atlas:p0244-u1": {
+      "figure": null,
+      "pdf_page": 244,
+      "reason": "no caption",
+      "caption": "natomically, the pulmonary arteries are elastic, with little mural musculature down to their fifth or sixth divisions. Peripherally, the amount of smooth muscle in the walls of intrapulmonary arteries"
+    },
+    "uflacker-vascular-anatomy-atlas:p0282-u1": {
+      "figure": null,
+      "pdf_page": 282,
+      "reason": "no caption",
+      "caption": "he pulmonary veins arise from the capillaries of the alveolar mesh- work and from the capillary network of the pleura. The larger branches run within the interlobular septa and are, therefore, separat"
+    },
+    "uflacker-vascular-anatomy-atlas:p0300-u1": {
+      "figure": null,
+      "pdf_page": 300,
+      "reason": "no caption",
+      "caption": "he pleural lymphatics are vari- able in size, number, and distribu- tion. They distribute in a plexus with broad channels. There are abundant anastomoses with the pulmonary lymphatics. The lymphatic n"
+    },
+    "uflacker-vascular-anatomy-atlas:p0306-u1": {
+      "figure": null,
+      "pdf_page": 306,
+      "reason": "no caption",
+      "caption": "he heart is an organ that is asymmetrically situated in the mediastinum. It is protected by a mesodermal derived structure, the peri- cardial sac, consisting of two sheets: the external or parietal, w"
+    },
+    "uflacker-vascular-anatomy-atlas:p0394-u1": {
+      "figure": null,
+      "pdf_page": 394,
+      "reason": "no caption",
+      "caption": "he human heart has three sys- tems of veins: the left ventricular, the right ventricular, and the thebe- sian veins. These are separate but inter- communicating systems. The left ventricular system dr"
+    },
+    "uflacker-vascular-anatomy-atlas:p0402-u1": {
+      "figure": null,
+      "pdf_page": 402,
+      "reason": "no caption",
+      "caption": "his artery arises from the bra- chiocephalic trunk at the right side, from the division of the bra- chiocephalic trunk (part I), behind the right sternoclavicular joint passing upward behind the scale"
+    },
+    "uflacker-vascular-anatomy-atlas:p0452-u1": {
+      "figure": null,
+      "pdf_page": 452,
+      "reason": "no caption",
+      "caption": "here are two groups of veins in the upper limb, the superficial and deep venous systems, with free anasto- moses between them. The superficial veins are in the superficial fascia, immediately"
+    },
+    "uflacker-vascular-anatomy-atlas:p0466-u1": {
+      "figure": null,
+      "pdf_page": 466,
+      "reason": "no caption",
+      "caption": "he lymphatic drainage of the deep tissues of the upper limb fol- lows the main neurovascular bun- dles ending in the lateral axillary lymph nodes. Lymphatic vessels draining the deep tissues are inter"
+    },
+    "uflacker-vascular-anatomy-atlas:p0470-u1": {
+      "figure": null,
+      "pdf_page": 470,
+      "reason": "no caption",
+      "caption": "of the aorta. Below the pancreas is the horizontal part of the duodenum; farther distally, it is covered by the posterior pari- etal peritoneum and crossed by the oblique parietal attach- ment of the "
+    },
+    "uflacker-vascular-anatomy-atlas:fig-18.143": {
+      "figure": "18.143",
+      "pdf_page": 622,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 18.143. Types and incidence of renal arterial supply. A, One hilar artery, 55.3% (147 of 266 pedi- cles).B, One hilar artery with one superior pole extrahilar branch,14.3% (38 of 266 pedicles)."
+    },
+    "uflacker-vascular-anatomy-atlas:fig-18.144": {
+      "figure": "18.144",
+      "pdf_page": 623,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 18.144. Types and incidence of renal arterial supply. A, One hilar artery with one inferior polar artery, 5.3% (14 of 266 pedicles). B, Two hilar arteries with one superior pole extrahilar bran"
+    },
+    "uflacker-vascular-anatomy-atlas:fig-18.145": {
+      "figure": "18.145",
+      "pdf_page": 624,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 18.145. Types and incidence of renal arterial supply. A,Two hilar arteries with one superior polar artery, 1.1% (3 of 266 pedicles). B, Two hilar arteries with one inferior polar artery, 0.7% ("
+    },
+    "uflacker-vascular-anatomy-atlas:p0668-u1": {
+      "figure": null,
+      "pdf_page": 668,
+      "reason": "no caption",
+      "caption": "Arteries of the Pelvis"
+    },
+    "uflacker-vascular-anatomy-atlas:p0712-u1": {
+      "figure": null,
+      "pdf_page": 712,
+      "reason": "no caption",
+      "caption": "he external iliac vein is the continuation of the femoral vein; it begins at the inguinal ligament, and joins the internal iliac vein, thereby forming the common iliac vein. The external iliac vein is"
+    },
+    "uflacker-vascular-anatomy-atlas:p0768-u1": {
+      "figure": null,
+      "pdf_page": 768,
+      "reason": "no caption",
+      "caption": "Left Hepatic"
+    },
+    "uflacker-vascular-anatomy-atlas:p0816-u1": {
+      "figure": null,
+      "pdf_page": 816,
+      "reason": "no caption",
+      "caption": "here are three main groups of lumbar lymph nodes: the preaortic, lateral aortic (right and left), and retroaortic. The preaortic receives drainage from the ventral splanchnic; the lateral aortic drain"
+    },
+    "uflacker-vascular-anatomy-atlas:p0830-u1": {
+      "figure": null,
+      "pdf_page": 830,
+      "reason": "no caption",
+      "caption": "he common femoral artery is the continuation of the external iliac artery. It begins at the level of the inguinal ligament and ends when it originates the arteria profunda femoris. The continuation of"
+    },
+    "uflacker-vascular-anatomy-atlas:p0876-u1": {
+      "figure": null,
+      "pdf_page": 876,
+      "reason": "no caption",
+      "caption": "he veins of the lower extremi- ties may be divided in two main groups: deep and superficial. The superficial veins are found under the skin in the superficial fascia. The deep venous system accompanie"
+    },
+    "uflacker-vascular-anatomy-atlas:p0890-u1": {
+      "figure": null,
+      "pdf_page": 890,
+      "reason": "no caption",
+      "caption": "he superficial lymphatic vessels drain the superficial tissues, begin- ning in lymphatic plexuses beneath the skin. The foot is drained by a group of larger medial vessels following the path of the gr"
+    },
+    "uflacker-vascular-anatomy-atlas:p0898-u1": {
+      "figure": null,
+      "pdf_page": 898,
+      "reason": "no caption",
+      "caption": "1. FETAL CIRCULATION"
+    }
+  },
+  "excluded_count": 24,
+  "audit_missing": [],
+  "audit_unfound": [
+    "18.152"
+  ],
+  "audit_ok": [
+    "18.152"
+  ],
+  "audit_notes": {
+    "18.152": "reference-number artifact"
+  }
+}

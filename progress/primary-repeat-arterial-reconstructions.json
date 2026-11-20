@@ -1,0 +1,1436 @@
+{
+  "book": "primary-repeat-arterial-reconstructions",
+  "status": "done",
+  "total_pages": 424,
+  "next_page": 425,
+  "figures_expected": 31,
+  "images_cataloged": 38,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        424
+      ],
+      "added": 38
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        424
+      ],
+      "added": 3
+    }
+  ],
+  "excluded": {
+    "primary-repeat-arterial-reconstructions:p0001-u1": {
+      "figure": null,
+      "pdf_page": 1,
+      "reason": "no caption",
+      "caption": "Primary and Repeat Arterial Reconstructions"
+    },
+    "primary-repeat-arterial-reconstructions:p0014-u1": {
+      "figure": null,
+      "pdf_page": 14,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0014-u2": {
+      "figure": null,
+      "pdf_page": 14,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0014-u3": {
+      "figure": null,
+      "pdf_page": 14,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0015-u1": {
+      "figure": null,
+      "pdf_page": 15,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0016-u1": {
+      "figure": null,
+      "pdf_page": 16,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0017-u1": {
+      "figure": null,
+      "pdf_page": 17,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0018-u1": {
+      "figure": null,
+      "pdf_page": 18,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0019-u1": {
+      "figure": null,
+      "pdf_page": 19,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0020-u1": {
+      "figure": null,
+      "pdf_page": 20,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0020-u2": {
+      "figure": null,
+      "pdf_page": 20,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0021-u1": {
+      "figure": null,
+      "pdf_page": 21,
+      "reason": "no caption",
+      "caption": "9"
+    },
+    "primary-repeat-arterial-reconstructions:p0023-u1": {
+      "figure": null,
+      "pdf_page": 23,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0023-u2": {
+      "figure": null,
+      "pdf_page": 23,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0023-u3": {
+      "figure": null,
+      "pdf_page": 23,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0024-u1": {
+      "figure": null,
+      "pdf_page": 24,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0025-u1": {
+      "figure": null,
+      "pdf_page": 25,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0026-u1": {
+      "figure": null,
+      "pdf_page": 26,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0027-u1": {
+      "figure": null,
+      "pdf_page": 27,
+      "reason": "no caption",
+      "caption": "Fig. 1.18"
+    },
+    "primary-repeat-arterial-reconstructions:p0027-u2": {
+      "figure": null,
+      "pdf_page": 27,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0028-u1": {
+      "figure": null,
+      "pdf_page": 28,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0030-u1": {
+      "figure": null,
+      "pdf_page": 30,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0032-u1": {
+      "figure": null,
+      "pdf_page": 32,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0038-u1": {
+      "figure": null,
+      "pdf_page": 38,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0039-u1": {
+      "figure": null,
+      "pdf_page": 39,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0043-u1": {
+      "figure": null,
+      "pdf_page": 43,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0045-u1": {
+      "figure": null,
+      "pdf_page": 45,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0046-u1": {
+      "figure": null,
+      "pdf_page": 46,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0047-u1": {
+      "figure": null,
+      "pdf_page": 47,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0049-u1": {
+      "figure": null,
+      "pdf_page": 49,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0050-u1": {
+      "figure": null,
+      "pdf_page": 50,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0051-u1": {
+      "figure": null,
+      "pdf_page": 51,
+      "reason": "no caption",
+      "caption": "In patients with weakened aortic wall near the neck, it is preferable to divide the posterior wall aortic neck completely (transection). One may encounter adherent lumbar veins at this juncture. In su"
+    },
+    "primary-repeat-arterial-reconstructions:p0052-u1": {
+      "figure": null,
+      "pdf_page": 52,
+      "reason": "no caption",
+      "caption": "41"
+    },
+    "primary-repeat-arterial-reconstructions:p0053-u1": {
+      "figure": null,
+      "pdf_page": 53,
+      "reason": "no caption",
+      "caption": "S. S. Hans"
+    },
+    "primary-repeat-arterial-reconstructions:p0054-u1": {
+      "figure": null,
+      "pdf_page": 54,
+      "reason": "no caption",
+      "caption": "43"
+    },
+    "primary-repeat-arterial-reconstructions:p0055-u1": {
+      "figure": null,
+      "pdf_page": 55,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0056-u1": {
+      "figure": null,
+      "pdf_page": 56,
+      "reason": "no caption",
+      "caption": "45"
+    },
+    "primary-repeat-arterial-reconstructions:p0056-u2": {
+      "figure": null,
+      "pdf_page": 56,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0057-u1": {
+      "figure": null,
+      "pdf_page": 57,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0058-u1": {
+      "figure": null,
+      "pdf_page": 58,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0060-u1": {
+      "figure": null,
+      "pdf_page": 60,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0065-u1": {
+      "figure": null,
+      "pdf_page": 65,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0067-u1": {
+      "figure": null,
+      "pdf_page": 67,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0067-u2": {
+      "figure": null,
+      "pdf_page": 67,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0068-u1": {
+      "figure": null,
+      "pdf_page": 68,
+      "reason": "no caption",
+      "caption": "4.3"
+    },
+    "primary-repeat-arterial-reconstructions:p0068-u2": {
+      "figure": null,
+      "pdf_page": 68,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0069-u1": {
+      "figure": null,
+      "pdf_page": 69,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0070-u1": {
+      "figure": null,
+      "pdf_page": 70,
+      "reason": "no caption",
+      "caption": "59"
+    },
+    "primary-repeat-arterial-reconstructions:p0073-u1": {
+      "figure": null,
+      "pdf_page": 73,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0078-u1": {
+      "figure": null,
+      "pdf_page": 78,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0079-u1": {
+      "figure": null,
+      "pdf_page": 79,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0080-u1": {
+      "figure": null,
+      "pdf_page": 80,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0081-u1": {
+      "figure": null,
+      "pdf_page": 81,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0082-u1": {
+      "figure": null,
+      "pdf_page": 82,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0086-u1": {
+      "figure": null,
+      "pdf_page": 86,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0092-u1": {
+      "figure": null,
+      "pdf_page": 92,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0093-u1": {
+      "figure": null,
+      "pdf_page": 93,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0094-u1": {
+      "figure": null,
+      "pdf_page": 94,
+      "reason": "no caption",
+      "caption": "S. S. Hans"
+    },
+    "primary-repeat-arterial-reconstructions:p0096-u1": {
+      "figure": null,
+      "pdf_page": 96,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0097-u1": {
+      "figure": null,
+      "pdf_page": 97,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0098-u1": {
+      "figure": null,
+      "pdf_page": 98,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0098-u2": {
+      "figure": null,
+      "pdf_page": 98,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0099-u1": {
+      "figure": null,
+      "pdf_page": 99,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0100-u1": {
+      "figure": null,
+      "pdf_page": 100,
+      "reason": "no caption",
+      "caption": "90"
+    },
+    "primary-repeat-arterial-reconstructions:p0102-u1": {
+      "figure": null,
+      "pdf_page": 102,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0103-u1": {
+      "figure": null,
+      "pdf_page": 103,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0104-u1": {
+      "figure": null,
+      "pdf_page": 104,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0105-u1": {
+      "figure": null,
+      "pdf_page": 105,
+      "reason": "no caption",
+      "caption": "7.10"
+    },
+    "primary-repeat-arterial-reconstructions:p0105-u2": {
+      "figure": null,
+      "pdf_page": 105,
+      "reason": "no caption",
+      "caption": "7.10"
+    },
+    "primary-repeat-arterial-reconstructions:p0105-u3": {
+      "figure": null,
+      "pdf_page": 105,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0109-u1": {
+      "figure": null,
+      "pdf_page": 109,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0110-u1": {
+      "figure": null,
+      "pdf_page": 110,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0111-u1": {
+      "figure": null,
+      "pdf_page": 111,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0111-u2": {
+      "figure": null,
+      "pdf_page": 111,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0112-u1": {
+      "figure": null,
+      "pdf_page": 112,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0113-u1": {
+      "figure": null,
+      "pdf_page": 113,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0113-u2": {
+      "figure": null,
+      "pdf_page": 113,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0120-u1": {
+      "figure": null,
+      "pdf_page": 120,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0121-u1": {
+      "figure": null,
+      "pdf_page": 121,
+      "reason": "no caption",
+      "caption": "9.2"
+    },
+    "primary-repeat-arterial-reconstructions:p0122-u1": {
+      "figure": null,
+      "pdf_page": 122,
+      "reason": "no caption",
+      "caption": "9.3"
+    },
+    "primary-repeat-arterial-reconstructions:p0124-u1": {
+      "figure": null,
+      "pdf_page": 124,
+      "reason": "no caption",
+      "caption": "115"
+    },
+    "primary-repeat-arterial-reconstructions:p0128-u1": {
+      "figure": null,
+      "pdf_page": 128,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0129-u1": {
+      "figure": null,
+      "pdf_page": 129,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0131-u1": {
+      "figure": null,
+      "pdf_page": 131,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0139-u1": {
+      "figure": null,
+      "pdf_page": 139,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0140-u1": {
+      "figure": null,
+      "pdf_page": 140,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0141-u1": {
+      "figure": null,
+      "pdf_page": 141,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0143-u1": {
+      "figure": null,
+      "pdf_page": 143,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0145-u1": {
+      "figure": null,
+      "pdf_page": 145,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0150-u1": {
+      "figure": null,
+      "pdf_page": 150,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0151-u1": {
+      "figure": null,
+      "pdf_page": 151,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0152-u1": {
+      "figure": null,
+      "pdf_page": 152,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0153-u1": {
+      "figure": null,
+      "pdf_page": 153,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0154-u1": {
+      "figure": null,
+      "pdf_page": 154,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0155-u1": {
+      "figure": null,
+      "pdf_page": 155,
+      "reason": "no caption",
+      "caption": "In patients with chronic occlusion of the SFA, interposition graft to the DFA should be performed."
+    },
+    "primary-repeat-arterial-reconstructions:p0156-u1": {
+      "figure": null,
+      "pdf_page": 156,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0166-u1": {
+      "figure": null,
+      "pdf_page": 166,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0166-u2": {
+      "figure": null,
+      "pdf_page": 166,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0172-u1": {
+      "figure": null,
+      "pdf_page": 172,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0172-u2": {
+      "figure": null,
+      "pdf_page": 172,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0173-u1": {
+      "figure": null,
+      "pdf_page": 173,
+      "reason": "no caption",
+      "caption": "165"
+    },
+    "primary-repeat-arterial-reconstructions:p0174-u1": {
+      "figure": null,
+      "pdf_page": 174,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0174-u2": {
+      "figure": null,
+      "pdf_page": 174,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0179-u1": {
+      "figure": null,
+      "pdf_page": 179,
+      "reason": "no caption",
+      "caption": "M. R. Weaver"
+    },
+    "primary-repeat-arterial-reconstructions:p0181-u1": {
+      "figure": null,
+      "pdf_page": 181,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0181-u2": {
+      "figure": null,
+      "pdf_page": 181,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0182-u1": {
+      "figure": null,
+      "pdf_page": 182,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0182-u2": {
+      "figure": null,
+      "pdf_page": 182,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0185-u1": {
+      "figure": null,
+      "pdf_page": 185,
+      "reason": "no caption",
+      "caption": "179"
+    },
+    "primary-repeat-arterial-reconstructions:p0185-u2": {
+      "figure": null,
+      "pdf_page": 185,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0186-u1": {
+      "figure": null,
+      "pdf_page": 186,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0187-u1": {
+      "figure": null,
+      "pdf_page": 187,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0191-u1": {
+      "figure": null,
+      "pdf_page": 191,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0196-u1": {
+      "figure": null,
+      "pdf_page": 196,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0197-u1": {
+      "figure": null,
+      "pdf_page": 197,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0198-u1": {
+      "figure": null,
+      "pdf_page": 198,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0199-u1": {
+      "figure": null,
+      "pdf_page": 199,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0199-u2": {
+      "figure": null,
+      "pdf_page": 199,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0200-u1": {
+      "figure": null,
+      "pdf_page": 200,
+      "reason": "no caption",
+      "caption": "195"
+    },
+    "primary-repeat-arterial-reconstructions:p0201-u1": {
+      "figure": null,
+      "pdf_page": 201,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0202-u1": {
+      "figure": null,
+      "pdf_page": 202,
+      "reason": "no caption",
+      "caption": "197"
+    },
+    "primary-repeat-arterial-reconstructions:p0203-u1": {
+      "figure": null,
+      "pdf_page": 203,
+      "reason": "no caption",
+      "caption": "S. S. Hans"
+    },
+    "primary-repeat-arterial-reconstructions:p0204-u1": {
+      "figure": null,
+      "pdf_page": 204,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0209-u1": {
+      "figure": null,
+      "pdf_page": 209,
+      "reason": "no caption",
+      "caption": "18.2"
+    },
+    "primary-repeat-arterial-reconstructions:p0210-u1": {
+      "figure": null,
+      "pdf_page": 210,
+      "reason": "no caption",
+      "caption": "®"
+    },
+    "primary-repeat-arterial-reconstructions:p0211-u1": {
+      "figure": null,
+      "pdf_page": 211,
+      "reason": "no caption",
+      "caption": "18.4"
+    },
+    "primary-repeat-arterial-reconstructions:p0212-u1": {
+      "figure": null,
+      "pdf_page": 212,
+      "reason": "no caption",
+      "caption": "207"
+    },
+    "primary-repeat-arterial-reconstructions:p0216-u1": {
+      "figure": null,
+      "pdf_page": 216,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0217-u1": {
+      "figure": null,
+      "pdf_page": 217,
+      "reason": "no caption",
+      "caption": "212"
+    },
+    "primary-repeat-arterial-reconstructions:p0219-u1": {
+      "figure": null,
+      "pdf_page": 219,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0223-u1": {
+      "figure": null,
+      "pdf_page": 223,
+      "reason": "no caption",
+      "caption": "219"
+    },
+    "primary-repeat-arterial-reconstructions:p0224-u1": {
+      "figure": null,
+      "pdf_page": 224,
+      "reason": "no caption",
+      "caption": "220"
+    },
+    "primary-repeat-arterial-reconstructions:p0227-u1": {
+      "figure": null,
+      "pdf_page": 227,
+      "reason": "no caption",
+      "caption": "223"
+    },
+    "primary-repeat-arterial-reconstructions:p0228-u1": {
+      "figure": null,
+      "pdf_page": 228,
+      "reason": "no caption",
+      "caption": "S. S. Hans"
+    },
+    "primary-repeat-arterial-reconstructions:p0229-u1": {
+      "figure": null,
+      "pdf_page": 229,
+      "reason": "no caption",
+      "caption": "225"
+    },
+    "primary-repeat-arterial-reconstructions:p0232-u1": {
+      "figure": null,
+      "pdf_page": 232,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0233-u1": {
+      "figure": null,
+      "pdf_page": 233,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0233-u2": {
+      "figure": null,
+      "pdf_page": 233,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0234-u1": {
+      "figure": null,
+      "pdf_page": 234,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0235-u1": {
+      "figure": null,
+      "pdf_page": 235,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0235-u2": {
+      "figure": null,
+      "pdf_page": 235,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0236-u1": {
+      "figure": null,
+      "pdf_page": 236,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0237-u1": {
+      "figure": null,
+      "pdf_page": 237,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0255-u1": {
+      "figure": null,
+      "pdf_page": 255,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0256-u1": {
+      "figure": null,
+      "pdf_page": 256,
+      "reason": "no caption",
+      "caption": "M. R. Weaver"
+    },
+    "primary-repeat-arterial-reconstructions:p0257-u1": {
+      "figure": null,
+      "pdf_page": 257,
+      "reason": "no caption",
+      "caption": "255"
+    },
+    "primary-repeat-arterial-reconstructions:p0258-u1": {
+      "figure": null,
+      "pdf_page": 258,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0259-u1": {
+      "figure": null,
+      "pdf_page": 259,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0259-u2": {
+      "figure": null,
+      "pdf_page": 259,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0264-u1": {
+      "figure": null,
+      "pdf_page": 264,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0264-u2": {
+      "figure": null,
+      "pdf_page": 264,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0265-u1": {
+      "figure": null,
+      "pdf_page": 265,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0266-u1": {
+      "figure": null,
+      "pdf_page": 266,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0267-u1": {
+      "figure": null,
+      "pdf_page": 267,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0268-u1": {
+      "figure": null,
+      "pdf_page": 268,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0269-u1": {
+      "figure": null,
+      "pdf_page": 269,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0270-u1": {
+      "figure": null,
+      "pdf_page": 270,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0274-u1": {
+      "figure": null,
+      "pdf_page": 274,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0275-u1": {
+      "figure": null,
+      "pdf_page": 275,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0276-u1": {
+      "figure": null,
+      "pdf_page": 276,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0278-u1": {
+      "figure": null,
+      "pdf_page": 278,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0282-u1": {
+      "figure": null,
+      "pdf_page": 282,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0283-u1": {
+      "figure": null,
+      "pdf_page": 283,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0283-u2": {
+      "figure": null,
+      "pdf_page": 283,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0284-u1": {
+      "figure": null,
+      "pdf_page": 284,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0284-u2": {
+      "figure": null,
+      "pdf_page": 284,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0285-u1": {
+      "figure": null,
+      "pdf_page": 285,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0286-u1": {
+      "figure": null,
+      "pdf_page": 286,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0287-u1": {
+      "figure": null,
+      "pdf_page": 287,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0288-u1": {
+      "figure": null,
+      "pdf_page": 288,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0289-u1": {
+      "figure": null,
+      "pdf_page": 289,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0294-u1": {
+      "figure": null,
+      "pdf_page": 294,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0295-u1": {
+      "figure": null,
+      "pdf_page": 295,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0295-u2": {
+      "figure": null,
+      "pdf_page": 295,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0296-u1": {
+      "figure": null,
+      "pdf_page": 296,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0296-u2": {
+      "figure": null,
+      "pdf_page": 296,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0297-u1": {
+      "figure": null,
+      "pdf_page": 297,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0298-u1": {
+      "figure": null,
+      "pdf_page": 298,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0302-u1": {
+      "figure": null,
+      "pdf_page": 302,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0302-u2": {
+      "figure": null,
+      "pdf_page": 302,
+      "reason": "no caption",
+      "caption": "4. If patient is high risk for general anesthesia, local anesthesia or epidural is"
+    },
+    "primary-repeat-arterial-reconstructions:p0304-u1": {
+      "figure": null,
+      "pdf_page": 304,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0308-u1": {
+      "figure": null,
+      "pdf_page": 308,
+      "reason": "no caption",
+      "caption": "30˚ bevel Cobrahead bevel"
+    },
+    "primary-repeat-arterial-reconstructions:p0309-u1": {
+      "figure": null,
+      "pdf_page": 309,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0312-u1": {
+      "figure": null,
+      "pdf_page": 312,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0314-u1": {
+      "figure": null,
+      "pdf_page": 314,
+      "reason": "no caption",
+      "caption": "F. H. A. Mohammad"
+    },
+    "primary-repeat-arterial-reconstructions:p0315-u1": {
+      "figure": null,
+      "pdf_page": 315,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0319-u1": {
+      "figure": null,
+      "pdf_page": 319,
+      "reason": "no caption",
+      "caption": "32.2 32.3 32.4"
+    },
+    "primary-repeat-arterial-reconstructions:p0320-u1": {
+      "figure": null,
+      "pdf_page": 320,
+      "reason": "no caption",
+      "caption": "A. K. Natour and L. Kabbani"
+    },
+    "primary-repeat-arterial-reconstructions:p0322-u1": {
+      "figure": null,
+      "pdf_page": 322,
+      "reason": "no caption",
+      "caption": "324"
+    },
+    "primary-repeat-arterial-reconstructions:p0324-u1": {
+      "figure": null,
+      "pdf_page": 324,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0325-u1": {
+      "figure": null,
+      "pdf_page": 325,
+      "reason": "no caption",
+      "caption": "327"
+    },
+    "primary-repeat-arterial-reconstructions:p0327-u1": {
+      "figure": null,
+      "pdf_page": 327,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0333-u1": {
+      "figure": null,
+      "pdf_page": 333,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0334-u1": {
+      "figure": null,
+      "pdf_page": 334,
+      "reason": "no caption",
+      "caption": "337"
+    },
+    "primary-repeat-arterial-reconstructions:p0334-u2": {
+      "figure": null,
+      "pdf_page": 334,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0334-u3": {
+      "figure": null,
+      "pdf_page": 334,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0336-u1": {
+      "figure": null,
+      "pdf_page": 336,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0337-u1": {
+      "figure": null,
+      "pdf_page": 337,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0337-u2": {
+      "figure": null,
+      "pdf_page": 337,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0338-u1": {
+      "figure": null,
+      "pdf_page": 338,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0338-u2": {
+      "figure": null,
+      "pdf_page": 338,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0339-u1": {
+      "figure": null,
+      "pdf_page": 339,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0340-u1": {
+      "figure": null,
+      "pdf_page": 340,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0340-u2": {
+      "figure": null,
+      "pdf_page": 340,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0341-u1": {
+      "figure": null,
+      "pdf_page": 341,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0342-u1": {
+      "figure": null,
+      "pdf_page": 342,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0342-u2": {
+      "figure": null,
+      "pdf_page": 342,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0342-u3": {
+      "figure": null,
+      "pdf_page": 342,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0343-u1": {
+      "figure": null,
+      "pdf_page": 343,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0345-u1": {
+      "figure": null,
+      "pdf_page": 345,
+      "reason": "no caption",
+      "caption": "348"
+    },
+    "primary-repeat-arterial-reconstructions:p0346-u1": {
+      "figure": null,
+      "pdf_page": 346,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0352-u1": {
+      "figure": null,
+      "pdf_page": 352,
+      "reason": "no caption",
+      "caption": "S. S. Hans"
+    },
+    "primary-repeat-arterial-reconstructions:p0353-u1": {
+      "figure": null,
+      "pdf_page": 353,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0354-u1": {
+      "figure": null,
+      "pdf_page": 354,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0355-u1": {
+      "figure": null,
+      "pdf_page": 355,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0361-u1": {
+      "figure": null,
+      "pdf_page": 361,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0362-u1": {
+      "figure": null,
+      "pdf_page": 362,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0362-u2": {
+      "figure": null,
+      "pdf_page": 362,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0364-u1": {
+      "figure": null,
+      "pdf_page": 364,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0366-u1": {
+      "figure": null,
+      "pdf_page": 366,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0368-u1": {
+      "figure": null,
+      "pdf_page": 368,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0369-u1": {
+      "figure": null,
+      "pdf_page": 369,
+      "reason": "no caption",
+      "caption": "375"
+    },
+    "primary-repeat-arterial-reconstructions:p0369-u2": {
+      "figure": null,
+      "pdf_page": 369,
+      "reason": "no caption",
+      "caption": "36.9"
+    },
+    "primary-repeat-arterial-reconstructions:p0371-u1": {
+      "figure": null,
+      "pdf_page": 371,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0372-u1": {
+      "figure": null,
+      "pdf_page": 372,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0373-u1": {
+      "figure": null,
+      "pdf_page": 373,
+      "reason": "no caption",
+      "caption": "Hip disarticulations are extremely invasive and mutilating procedures. Optimizing nutritional status and preparing for transfusions are vital to reduce morbidity. In addition to thromboembolism, debil"
+    },
+    "primary-repeat-arterial-reconstructions:p0377-u1": {
+      "figure": null,
+      "pdf_page": 377,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0379-u1": {
+      "figure": null,
+      "pdf_page": 379,
+      "reason": "no caption",
+      "caption": "386"
+    },
+    "primary-repeat-arterial-reconstructions:p0380-u1": {
+      "figure": null,
+      "pdf_page": 380,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0380-u2": {
+      "figure": null,
+      "pdf_page": 380,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0381-u1": {
+      "figure": null,
+      "pdf_page": 381,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0381-u2": {
+      "figure": null,
+      "pdf_page": 381,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "primary-repeat-arterial-reconstructions:p0382-u1": {
+      "figure": null,
+      "pdf_page": 382,
+      "reason": "no caption",
+      "caption": "389"
+    }
+  },
+  "excluded_count": 233,
+  "dropped": [
+    "primary-repeat-arterial-reconstructions:fig-10-p136",
+    "primary-repeat-arterial-reconstructions:fig-13.2-p165"
+  ],
+  "drop_reasons": {
+    "primary-repeat-arterial-reconstructions:fig-10-p136": "continuation of Fig 10.7 legend (a/b panels); picture kept under 10.7",
+    "primary-repeat-arterial-reconstructions:fig-13.2-p165": "continuation marker; picture kept under Fig 13.2"
+  }
+}

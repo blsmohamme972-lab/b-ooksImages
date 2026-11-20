@@ -1,0 +1,116 @@
+{
+  "book": "atlas-catheterization-chd",
+  "status": "done",
+  "total_pages": 370,
+  "next_page": 371,
+  "figures_expected": 491,
+  "images_cataloged": 521,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        370
+      ],
+      "added": 506
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        370
+      ],
+      "added": 17
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        370
+      ],
+      "added": 1
+    }
+  ],
+  "excluded": {
+    "atlas-catheterization-chd:p0001-u1": {
+      "figure": null,
+      "pdf_page": 1,
+      "reason": "no caption",
+      "caption": "Atlas of Cardiac Catheterization for Congenital Heart Disease"
+    },
+    "atlas-catheterization-chd:p0010-u1": {
+      "figure": null,
+      "pdf_page": 10,
+      "reason": "no caption",
+      "caption": "About the Editors"
+    },
+    "atlas-catheterization-chd:p0010-u2": {
+      "figure": null,
+      "pdf_page": 10,
+      "reason": "no caption",
+      "caption": "Gianfranco Butera, MD, PhD, FSCAI Consultant Pediatric Cardiology of the Evelina Hospital in London. Lead of Congenital Interventional Cardiology of St Thomas’-Evelina Hospital in London (UK). He has "
+    },
+    "atlas-catheterization-chd:p0011-u1": {
+      "figure": null,
+      "pdf_page": 11,
+      "reason": "no caption",
+      "caption": "Andreas Eicken, MD, PhD, FESC is a consultant for patients with congenital heart disease (from infant to adult age) at the German Heart Centre, Munich, Germany. He studied medicine in Münster and Lübe"
+    },
+    "atlas-catheterization-chd:p0011-u2": {
+      "figure": null,
+      "pdf_page": 11,
+      "reason": "no caption",
+      "caption": "John D. Thomson, MD, FRCP, FSCAI is a consultant cardi- ologist specializing in the interventional treatment of children and adults with congenital heart disease. He studied in the UK and Australia an"
+    },
+    "atlas-catheterization-chd:p0031-u1": {
+      "figure": null,
+      "pdf_page": 31,
+      "reason": "no caption",
+      "caption": "Four categories exist according to the maximal pressure that the balloons can sustain: low, medium, high and ultra-high pressure. The limit between medium- and high-pressure balloons is however not ve"
+    },
+    "atlas-catheterization-chd:p0256-u1": {
+      "figure": null,
+      "pdf_page": 256,
+      "reason": "no caption",
+      "caption": "271"
+    },
+    "atlas-catheterization-chd:p0277-u1": {
+      "figure": null,
+      "pdf_page": 277,
+      "reason": "no caption",
+      "caption": "Table 34.1 Class of recommendation and level of evidence in 14 clinical scenarios"
+    },
+    "atlas-catheterization-chd:p0319-u1": {
+      "figure": null,
+      "pdf_page": 319,
+      "reason": "no caption",
+      "caption": "+ may be used in the assessment of this lesion, but better alternatives available or does not provide additional information over other techniques; ++ useful technique, commonly applied in the assessm"
+    },
+    "atlas-catheterization-chd:p0367-u1": {
+      "figure": null,
+      "pdf_page": 367,
+      "reason": "no caption",
+      "caption": "probe. (d) The C-arm view where relevant TEE images are fused with live fluoroscopy. Echo-fluoroscopy fusion helps in controlling the posi- tion of the delivery system into LV through the VSD. The VSD"
+    }
+  },
+  "excluded_count": 10,
+  "dropped": [
+    "atlas-catheterization-chd:fig-25.7",
+    "atlas-catheterization-chd:fig-44.3c",
+    "atlas-catheterization-chd:fig-25.7-p207"
+  ],
+  "drop_reasons": {
+    "atlas-catheterization-chd:fig-25.7": "false caption: running-text sentence, not a legend",
+    "atlas-catheterization-chd:fig-44.3c": "false caption: running-text sentence, not a legend",
+    "atlas-catheterization-chd:fig-25.7-p207": "false caption: running-text reference"
+  },
+  "audit_missing": [],
+  "audit_unfound": [],
+  "audit_ok": [
+    "13.6"
+  ],
+  "audit_notes": {
+    "13.6": "legend merged with 13.5 (\"Fig. 13.5 and 13.6\")"
+  }
+}

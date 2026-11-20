@@ -1,0 +1,1242 @@
+{
+  "book": "ts-clerkship",
+  "status": "done",
+  "total_pages": 494,
+  "next_page": 495,
+  "figures_expected": 21,
+  "images_cataloged": 21,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        494
+      ],
+      "added": 21
+    }
+  ],
+  "excluded": {
+    "ts-clerkship:p0001-u1": {
+      "figure": null,
+      "pdf_page": 1,
+      "reason": "no caption",
+      "caption": "Contemporary Surgical Clerkships Series Editor: Adam E. M. Eltorai"
+    },
+    "ts-clerkship:p0015-u1": {
+      "figure": null,
+      "pdf_page": 15,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0016-u1": {
+      "figure": null,
+      "pdf_page": 16,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0016-u2": {
+      "figure": null,
+      "pdf_page": 16,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0017-u1": {
+      "figure": null,
+      "pdf_page": 17,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0018-u1": {
+      "figure": null,
+      "pdf_page": 18,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0019-u1": {
+      "figure": null,
+      "pdf_page": 19,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0020-u1": {
+      "figure": null,
+      "pdf_page": 20,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0021-u1": {
+      "figure": null,
+      "pdf_page": 21,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0022-u1": {
+      "figure": null,
+      "pdf_page": 22,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0024-u1": {
+      "figure": null,
+      "pdf_page": 24,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0026-u1": {
+      "figure": null,
+      "pdf_page": 26,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0027-u1": {
+      "figure": null,
+      "pdf_page": 27,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0027-u2": {
+      "figure": null,
+      "pdf_page": 27,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0030-u1": {
+      "figure": null,
+      "pdf_page": 30,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0032-u1": {
+      "figure": null,
+      "pdf_page": 32,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0032-u2": {
+      "figure": null,
+      "pdf_page": 32,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0034-u1": {
+      "figure": null,
+      "pdf_page": 34,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0035-u1": {
+      "figure": null,
+      "pdf_page": 35,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0035-u2": {
+      "figure": null,
+      "pdf_page": 35,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0036-u1": {
+      "figure": null,
+      "pdf_page": 36,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0039-u1": {
+      "figure": null,
+      "pdf_page": 39,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0042-u1": {
+      "figure": null,
+      "pdf_page": 42,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0044-u1": {
+      "figure": null,
+      "pdf_page": 44,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0047-u1": {
+      "figure": null,
+      "pdf_page": 47,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0049-u1": {
+      "figure": null,
+      "pdf_page": 49,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0050-u1": {
+      "figure": null,
+      "pdf_page": 50,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0059-u1": {
+      "figure": null,
+      "pdf_page": 59,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0070-u1": {
+      "figure": null,
+      "pdf_page": 70,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0074-u1": {
+      "figure": null,
+      "pdf_page": 74,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0077-u1": {
+      "figure": null,
+      "pdf_page": 77,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0082-u1": {
+      "figure": null,
+      "pdf_page": 82,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0083-u1": {
+      "figure": null,
+      "pdf_page": 83,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0089-u1": {
+      "figure": null,
+      "pdf_page": 89,
+      "reason": "no caption",
+      "caption": "N1 lymph nodes: ipsilateral pulmonary or hilar nodes, stations 10, 11, 12, 13, 14 N2 lymph nodes: ipsilateral mediastinal or subcarinal nodes"
+    },
+    "ts-clerkship:p0095-u1": {
+      "figure": null,
+      "pdf_page": 95,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0099-u1": {
+      "figure": null,
+      "pdf_page": 99,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0100-u1": {
+      "figure": null,
+      "pdf_page": 100,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0102-u1": {
+      "figure": null,
+      "pdf_page": 102,
+      "reason": "no caption",
+      "caption": "within the thoracic inlet while adhering to the goals of surgical resection. –– 8.4a 8.4b"
+    },
+    "ts-clerkship:p0103-u1": {
+      "figure": null,
+      "pdf_page": 103,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0104-u1": {
+      "figure": null,
+      "pdf_page": 104,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0105-u1": {
+      "figure": null,
+      "pdf_page": 105,
+      "reason": "no caption",
+      "caption": "B. P. Sheridan and T. Ng"
+    },
+    "ts-clerkship:p0109-u1": {
+      "figure": null,
+      "pdf_page": 109,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0117-u1": {
+      "figure": null,
+      "pdf_page": 117,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0118-u1": {
+      "figure": null,
+      "pdf_page": 118,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0119-u1": {
+      "figure": null,
+      "pdf_page": 119,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0120-u1": {
+      "figure": null,
+      "pdf_page": 120,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0124-u1": {
+      "figure": null,
+      "pdf_page": 124,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0127-u1": {
+      "figure": null,
+      "pdf_page": 127,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0128-u1": {
+      "figure": null,
+      "pdf_page": 128,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0128-u2": {
+      "figure": null,
+      "pdf_page": 128,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0129-u1": {
+      "figure": null,
+      "pdf_page": 129,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0132-u1": {
+      "figure": null,
+      "pdf_page": 132,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0134-u1": {
+      "figure": null,
+      "pdf_page": 134,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0139-u1": {
+      "figure": null,
+      "pdf_page": 139,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0147-u1": {
+      "figure": null,
+      "pdf_page": 147,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0149-u1": {
+      "figure": null,
+      "pdf_page": 149,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0152-u1": {
+      "figure": null,
+      "pdf_page": 152,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0159-u1": {
+      "figure": null,
+      "pdf_page": 159,
+      "reason": "no caption",
+      "caption": "155"
+    },
+    "ts-clerkship:p0159-u2": {
+      "figure": null,
+      "pdf_page": 159,
+      "reason": "no caption",
+      "caption": "155"
+    },
+    "ts-clerkship:p0159-u3": {
+      "figure": null,
+      "pdf_page": 159,
+      "reason": "no caption",
+      "caption": "155"
+    },
+    "ts-clerkship:p0159-u4": {
+      "figure": null,
+      "pdf_page": 159,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0164-u1": {
+      "figure": null,
+      "pdf_page": 164,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0171-u1": {
+      "figure": null,
+      "pdf_page": 171,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0172-u1": {
+      "figure": null,
+      "pdf_page": 172,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0173-u1": {
+      "figure": null,
+      "pdf_page": 173,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0181-u1": {
+      "figure": null,
+      "pdf_page": 181,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0182-u1": {
+      "figure": null,
+      "pdf_page": 182,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0183-u1": {
+      "figure": null,
+      "pdf_page": 183,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0184-u1": {
+      "figure": null,
+      "pdf_page": 184,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0185-u1": {
+      "figure": null,
+      "pdf_page": 185,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0186-u1": {
+      "figure": null,
+      "pdf_page": 186,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0190-u1": {
+      "figure": null,
+      "pdf_page": 190,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0195-u1": {
+      "figure": null,
+      "pdf_page": 195,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0197-u1": {
+      "figure": null,
+      "pdf_page": 197,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0198-u1": {
+      "figure": null,
+      "pdf_page": 198,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0199-u1": {
+      "figure": null,
+      "pdf_page": 199,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0204-u1": {
+      "figure": null,
+      "pdf_page": 204,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0205-u1": {
+      "figure": null,
+      "pdf_page": 205,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0206-u1": {
+      "figure": null,
+      "pdf_page": 206,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0210-u1": {
+      "figure": null,
+      "pdf_page": 210,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0212-u1": {
+      "figure": null,
+      "pdf_page": 212,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0214-u1": {
+      "figure": null,
+      "pdf_page": 214,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0216-u1": {
+      "figure": null,
+      "pdf_page": 216,
+      "reason": "no caption",
+      "caption": "\u0007Diagnosis"
+    },
+    "ts-clerkship:p0221-u1": {
+      "figure": null,
+      "pdf_page": 221,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0226-u1": {
+      "figure": null,
+      "pdf_page": 226,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0228-u1": {
+      "figure": null,
+      "pdf_page": 228,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0232-u1": {
+      "figure": null,
+      "pdf_page": 232,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0233-u1": {
+      "figure": null,
+      "pdf_page": 233,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0235-u1": {
+      "figure": null,
+      "pdf_page": 235,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0240-u1": {
+      "figure": null,
+      "pdf_page": 240,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0243-u1": {
+      "figure": null,
+      "pdf_page": 243,
+      "reason": "no caption",
+      "caption": "21.1 21.1a 21.1b"
+    },
+    "ts-clerkship:p0244-u1": {
+      "figure": null,
+      "pdf_page": 244,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0244-u2": {
+      "figure": null,
+      "pdf_page": 244,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0245-u1": {
+      "figure": null,
+      "pdf_page": 245,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0246-u1": {
+      "figure": null,
+      "pdf_page": 246,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0246-u2": {
+      "figure": null,
+      "pdf_page": 246,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0248-u1": {
+      "figure": null,
+      "pdf_page": 248,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0248-u2": {
+      "figure": null,
+      "pdf_page": 248,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0251-u1": {
+      "figure": null,
+      "pdf_page": 251,
+      "reason": "no caption",
+      "caption": "• Thoracic duct anatomy is highly variable, both in number of branches and their exact location, with the most consistent anatomy being entry into the chest close to the diaphragmatic hiatus. • Disrup"
+    },
+    "ts-clerkship:p0252-u1": {
+      "figure": null,
+      "pdf_page": 252,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0254-u1": {
+      "figure": null,
+      "pdf_page": 254,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0254-u2": {
+      "figure": null,
+      "pdf_page": 254,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0257-u1": {
+      "figure": null,
+      "pdf_page": 257,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0267-u1": {
+      "figure": null,
+      "pdf_page": 267,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0271-u1": {
+      "figure": null,
+      "pdf_page": 271,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0274-u1": {
+      "figure": null,
+      "pdf_page": 274,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0274-u2": {
+      "figure": null,
+      "pdf_page": 274,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0275-u1": {
+      "figure": null,
+      "pdf_page": 275,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0278-u1": {
+      "figure": null,
+      "pdf_page": 278,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0279-u1": {
+      "figure": null,
+      "pdf_page": 279,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0284-u1": {
+      "figure": null,
+      "pdf_page": 284,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0292-u1": {
+      "figure": null,
+      "pdf_page": 292,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0297-u1": {
+      "figure": null,
+      "pdf_page": 297,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0297-u2": {
+      "figure": null,
+      "pdf_page": 297,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0298-u1": {
+      "figure": null,
+      "pdf_page": 298,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0301-u1": {
+      "figure": null,
+      "pdf_page": 301,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0302-u1": {
+      "figure": null,
+      "pdf_page": 302,
+      "reason": "no caption",
+      "caption": "2007"
+    },
+    "ts-clerkship:p0303-u1": {
+      "figure": null,
+      "pdf_page": 303,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0304-u1": {
+      "figure": null,
+      "pdf_page": 304,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0306-u1": {
+      "figure": null,
+      "pdf_page": 306,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0307-u1": {
+      "figure": null,
+      "pdf_page": 307,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0311-u1": {
+      "figure": null,
+      "pdf_page": 311,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0312-u1": {
+      "figure": null,
+      "pdf_page": 312,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0317-u1": {
+      "figure": null,
+      "pdf_page": 317,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0318-u1": {
+      "figure": null,
+      "pdf_page": 318,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0324-u1": {
+      "figure": null,
+      "pdf_page": 324,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0328-u1": {
+      "figure": null,
+      "pdf_page": 328,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0329-u1": {
+      "figure": null,
+      "pdf_page": 329,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0330-u1": {
+      "figure": null,
+      "pdf_page": 330,
+      "reason": "no caption",
+      "caption": "29.5 • The borders of Kilian’s triangle consist of the two parts of the inferior pharyn geal constrictor muscles above and the cricopharyngeal muscle below. • As with any false or pulsion diverticulum"
+    },
+    "ts-clerkship:p0331-u1": {
+      "figure": null,
+      "pdf_page": 331,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0340-u1": {
+      "figure": null,
+      "pdf_page": 340,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0341-u1": {
+      "figure": null,
+      "pdf_page": 341,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0342-u1": {
+      "figure": null,
+      "pdf_page": 342,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0345-u1": {
+      "figure": null,
+      "pdf_page": 345,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0348-u1": {
+      "figure": null,
+      "pdf_page": 348,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0349-u1": {
+      "figure": null,
+      "pdf_page": 349,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0350-u1": {
+      "figure": null,
+      "pdf_page": 350,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0358-u1": {
+      "figure": null,
+      "pdf_page": 358,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0359-u1": {
+      "figure": null,
+      "pdf_page": 359,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0359-u2": {
+      "figure": null,
+      "pdf_page": 359,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0360-u1": {
+      "figure": null,
+      "pdf_page": 360,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0361-u1": {
+      "figure": null,
+      "pdf_page": 361,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0361-u2": {
+      "figure": null,
+      "pdf_page": 361,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0363-u1": {
+      "figure": null,
+      "pdf_page": 363,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0367-u1": {
+      "figure": null,
+      "pdf_page": 367,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0373-u1": {
+      "figure": null,
+      "pdf_page": 373,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0374-u1": {
+      "figure": null,
+      "pdf_page": 374,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0378-u1": {
+      "figure": null,
+      "pdf_page": 378,
+      "reason": "no caption",
+      "caption": "33.3"
+    },
+    "ts-clerkship:p0379-u1": {
+      "figure": null,
+      "pdf_page": 379,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0382-u1": {
+      "figure": null,
+      "pdf_page": 382,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0382-u2": {
+      "figure": null,
+      "pdf_page": 382,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0385-u1": {
+      "figure": null,
+      "pdf_page": 385,
+      "reason": "no caption",
+      "caption": "M. El Zaeedi and T. Geraci"
+    },
+    "ts-clerkship:p0386-u1": {
+      "figure": null,
+      "pdf_page": 386,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0387-u1": {
+      "figure": null,
+      "pdf_page": 387,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0388-u1": {
+      "figure": null,
+      "pdf_page": 388,
+      "reason": "no caption",
+      "caption": "• Silk sutures are used as stay sutures to align the esophagus and conduit. • Two layers of sutures are placed: the first, a full-thickness absorbable suture layer, and the second, a row of nonabsorba"
+    },
+    "ts-clerkship:p0389-u1": {
+      "figure": null,
+      "pdf_page": 389,
+      "reason": "no caption",
+      "caption": "M. El Zaeedi and T. Geraci"
+    },
+    "ts-clerkship:p0390-u1": {
+      "figure": null,
+      "pdf_page": 390,
+      "reason": "no caption",
+      "caption": "391"
+    },
+    "ts-clerkship:p0391-u1": {
+      "figure": null,
+      "pdf_page": 391,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0392-u1": {
+      "figure": null,
+      "pdf_page": 392,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0399-u1": {
+      "figure": null,
+      "pdf_page": 399,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0401-u1": {
+      "figure": null,
+      "pdf_page": 401,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0401-u2": {
+      "figure": null,
+      "pdf_page": 401,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0402-u1": {
+      "figure": null,
+      "pdf_page": 402,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0403-u1": {
+      "figure": null,
+      "pdf_page": 403,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0403-u2": {
+      "figure": null,
+      "pdf_page": 403,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0406-u1": {
+      "figure": null,
+      "pdf_page": 406,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0407-u1": {
+      "figure": null,
+      "pdf_page": 407,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0414-u1": {
+      "figure": null,
+      "pdf_page": 414,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0415-u1": {
+      "figure": null,
+      "pdf_page": 415,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0415-u2": {
+      "figure": null,
+      "pdf_page": 415,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0416-u1": {
+      "figure": null,
+      "pdf_page": 416,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0429-u1": {
+      "figure": null,
+      "pdf_page": 429,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0430-u1": {
+      "figure": null,
+      "pdf_page": 430,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0431-u1": {
+      "figure": null,
+      "pdf_page": 431,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0432-u1": {
+      "figure": null,
+      "pdf_page": 432,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0435-u1": {
+      "figure": null,
+      "pdf_page": 435,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0436-u1": {
+      "figure": null,
+      "pdf_page": 436,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0437-u1": {
+      "figure": null,
+      "pdf_page": 437,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0439-u1": {
+      "figure": null,
+      "pdf_page": 439,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0443-u1": {
+      "figure": null,
+      "pdf_page": 443,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0445-u1": {
+      "figure": null,
+      "pdf_page": 445,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0447-u1": {
+      "figure": null,
+      "pdf_page": 447,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0449-u1": {
+      "figure": null,
+      "pdf_page": 449,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0452-u1": {
+      "figure": null,
+      "pdf_page": 452,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0456-u1": {
+      "figure": null,
+      "pdf_page": 456,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0457-u1": {
+      "figure": null,
+      "pdf_page": 457,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0458-u1": {
+      "figure": null,
+      "pdf_page": 458,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0458-u2": {
+      "figure": null,
+      "pdf_page": 458,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0461-u1": {
+      "figure": null,
+      "pdf_page": 461,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0461-u2": {
+      "figure": null,
+      "pdf_page": 461,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0462-u1": {
+      "figure": null,
+      "pdf_page": 462,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0464-u1": {
+      "figure": null,
+      "pdf_page": 464,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0467-u1": {
+      "figure": null,
+      "pdf_page": 467,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0467-u2": {
+      "figure": null,
+      "pdf_page": 467,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0469-u1": {
+      "figure": null,
+      "pdf_page": 469,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0472-u1": {
+      "figure": null,
+      "pdf_page": 472,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0475-u1": {
+      "figure": null,
+      "pdf_page": 475,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0477-u1": {
+      "figure": null,
+      "pdf_page": 477,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0478-u1": {
+      "figure": null,
+      "pdf_page": 478,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0480-u1": {
+      "figure": null,
+      "pdf_page": 480,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0482-u1": {
+      "figure": null,
+      "pdf_page": 482,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0483-u1": {
+      "figure": null,
+      "pdf_page": 483,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "ts-clerkship:p0484-u1": {
+      "figure": null,
+      "pdf_page": 484,
+      "reason": "no caption",
+      "caption": ""
+    }
+  },
+  "excluded_count": 203,
+  "audit_missing": [],
+  "audit_unfound": []
+}

@@ -1,0 +1,144 @@
+{
+  "book": "bergan-vein-book",
+  "status": "done",
+  "total_pages": 568,
+  "next_page": 569,
+  "figures_expected": 271,
+  "images_cataloged": 272,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        568
+      ],
+      "added": 280
+    }
+  ],
+  "excluded": {
+    "bergan-vein-book:p0046-u1": {
+      "figure": null,
+      "pdf_page": 46,
+      "reason": "no caption",
+      "caption": "Normal ref 1.44* 2.36* 1.13"
+    },
+    "bergan-vein-book:fig-6.5": {
+      "figure": "6.5",
+      "pdf_page": 66,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 6.5 Th is graph shows the results of analysis of the number of convolutions per capillary loop in images such as those shown in"
+    },
+    "bergan-vein-book:p0181-u1": {
+      "figure": null,
+      "pdf_page": 181,
+      "reason": "no caption",
+      "caption": "Figure 20.2A and 20.2B Involution of superfi cial tributary varicosities around 15 days aft er closure of only the proximal segment."
+    },
+    "bergan-vein-book:p0181-u2": {
+      "figure": null,
+      "pdf_page": 181,
+      "reason": "no caption",
+      "caption": "Figure 20.3A and 20.3B Involution of superfi cial tributary varicosities 13 days aft er closure of only the proximal segment."
+    },
+    "bergan-vein-book:p0184-u1": {
+      "figure": null,
+      "pdf_page": 184,
+      "reason": "no caption",
+      "caption": "Figure 20.9A and 20.9B Color duplex ultrasonography is used to confi rm that active dorsal fl exion of the foot closes the intramuscular venous segment."
+    },
+    "bergan-vein-book:p0184-u2": {
+      "figure": null,
+      "pdf_page": 184,
+      "reason": "no caption",
+      "caption": "Figure 20.9A and 20.9B Color duplex ultrasonography is used to confi rm that active dorsal fl exion of the foot closes the intramuscular venous segment."
+    },
+    "bergan-vein-book:p0185-u1": {
+      "figure": null,
+      "pdf_page": 185,
+      "reason": "no caption",
+      "caption": "Figure 20.11A and 20.11B Extremely voluminous and tortuous varicose veins before and aft er treatment (7 months)."
+    },
+    "bergan-vein-book:p0185-u2": {
+      "figure": null,
+      "pdf_page": 185,
+      "reason": "no caption",
+      "caption": "Figure 20.11A and 20.11B Extremely voluminous and tortuous varicose veins before and aft er treatment (7 months)."
+    },
+    "bergan-vein-book:p0252-u1": {
+      "figure": null,
+      "pdf_page": 252,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "bergan-vein-book:fig-33.1": {
+      "figure": "33.1",
+      "pdf_page": 275,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 33.1 Age- and sex-adjusted annual incidence of all venous thromboembolism, deep vein thrombosis (DVT) alone, and pulmonary embolism with or without deep vein thrombosis (PE ± DVT). (From Refere"
+    },
+    "bergan-vein-book:fig-33.2": {
+      "figure": "33.2",
+      "pdf_page": 275,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 33.2 Annual incidence of venous thromboembolism by age and gender. (From Reference 1)"
+    },
+    "bergan-vein-book:fig-33.3": {
+      "figure": "33.3",
+      "pdf_page": 275,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 33.3 Annual incidence of all venous thromboembolism, deep vein thrombosis (DVT) alone, and pulmonary embolism with or without deep vein thrombosis (PE ± DVT) by age. (From Reference 1)"
+    },
+    "bergan-vein-book:fig-33.4": {
+      "figure": "33.4",
+      "pdf_page": 276,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 33.4 Cumulative incidence of fi rst venous thromboembolism recurrence (—), and the hazard of fi rst recurrence per 1000 person-days (- - -). (From Reference 20)"
+    },
+    "bergan-vein-book:fig-42.10": {
+      "figure": "42.10",
+      "pdf_page": 362,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 42. 10 Algorithm: Recommended treatment for iliofemoral venous thrombosis. From: Comerota AJ, Gale SS. Contemporary venous thrombectomy. In: Fischer JE, Bland KI, eds. Mastery of surgery , 5e. "
+    },
+    "bergan-vein-book:p0543-u1": {
+      "figure": null,
+      "pdf_page": 543,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "bergan-vein-book:fig-63.1": {
+      "figure": "63.1",
+      "pdf_page": 555,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 63.1 Left Column: Top photo depicts a clinical appearance of neonatal hemangioma in its proliferative stage. Due to the alarming rate of the growth, the neonatologist included a tissue biopsy t"
+    },
+    "bergan-vein-book:fig-63.2": {
+      "figure": "63.2",
+      "pdf_page": 556,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 63.2 Th ree photos display “extratruncular” VM lesions in various locations; they are an embryonic tissue remnant, so they maintain unique embryological characteristics of the mesenchymal cell "
+    }
+  },
+  "excluded_count": 17,
+  "dropped": [
+    "bergan-vein-book:fig-6.2",
+    "bergan-vein-book:fig-6.3",
+    "bergan-vein-book:fig-39.1",
+    "bergan-vein-book:fig-39.2",
+    "bergan-vein-book:fig-6.4-p66",
+    "bergan-vein-book:fig-8.5",
+    "bergan-vein-book:fig-15.3",
+    "bergan-vein-book:fig-39.4"
+  ],
+  "drop_reasons": {
+    "bergan-vein-book:fig-6.2": "statistical chart / table / algorithm / tracing (out of scope)",
+    "bergan-vein-book:fig-6.3": "statistical chart / table / algorithm / tracing (out of scope)",
+    "bergan-vein-book:fig-39.1": "statistical chart / table / algorithm / tracing (out of scope)",
+    "bergan-vein-book:fig-39.2": "statistical chart / table / algorithm / tracing (out of scope)",
+    "bergan-vein-book:fig-6.4-p66": "statistical chart / algorithm / table (out of scope)",
+    "bergan-vein-book:fig-8.5": "statistical chart / algorithm / table (out of scope)",
+    "bergan-vein-book:fig-15.3": "statistical chart / algorithm / table (out of scope)",
+    "bergan-vein-book:fig-39.4": "statistical chart / algorithm / table (out of scope)"
+  }
+}

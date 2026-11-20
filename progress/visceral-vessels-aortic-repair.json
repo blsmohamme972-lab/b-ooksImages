@@ -1,0 +1,104 @@
+{
+  "book": "visceral-vessels-aortic-repair",
+  "status": "done",
+  "total_pages": 409,
+  "next_page": 410,
+  "figures_expected": 208,
+  "images_cataloged": 217,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        409
+      ],
+      "added": 216
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        409
+      ],
+      "added": 6
+    }
+  ],
+  "excluded": {
+    "visceral-vessels-aortic-repair:p0001-u1": {
+      "figure": null,
+      "pdf_page": 1,
+      "reason": "no caption",
+      "caption": "Visceral Vessels and Aortic Repair"
+    },
+    "visceral-vessels-aortic-repair:fig-6.5": {
+      "figure": "6.5",
+      "pdf_page": 79,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 6.5 Freedom from secondary procedure after open surgical repair (OSR) and endovascular aneurysm repair (EVAR)"
+    },
+    "visceral-vessels-aortic-repair:p0153-u1": {
+      "figure": null,
+      "pdf_page": 153,
+      "reason": "no caption",
+      "caption": "152"
+    },
+    "visceral-vessels-aortic-repair:fig-20.2": {
+      "figure": "20.2",
+      "pdf_page": 225,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 20.2 Kaplan-Meier curve of overall survival in 338 patients"
+    },
+    "visceral-vessels-aortic-repair:fig-20.3": {
+      "figure": "20.3",
+      "pdf_page": 226,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 20.3 Kaplan-Meier curve of freedom from reinterventions on VVs in 338 patients"
+    },
+    "visceral-vessels-aortic-repair:fig-20.4": {
+      "figure": "20.4",
+      "pdf_page": 226,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 20.4 Kaplan-Meier curves of (a) VV patency and (b) VV freedom from restenosis/occlusion in 247 patients"
+    },
+    "visceral-vessels-aortic-repair:fig-20.5": {
+      "figure": "20.5",
+      "pdf_page": 227,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 20.5 Kaplan-Meier curves of freedom from any VV occlusion based on reconstructive techniques in 247 patients"
+    },
+    "visceral-vessels-aortic-repair:fig-27.5": {
+      "figure": "27.5",
+      "pdf_page": 306,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 27.5 Kaplan- Meier showing how the two-stage procedure affects patient survival"
+    },
+    "visceral-vessels-aortic-repair:fig-28.1": {
+      "figure": "28.1",
+      "pdf_page": 313,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 28.1 Treatment algorithm for complex aortic aneurysms at our center"
+    },
+    "visceral-vessels-aortic-repair:fig-34.2": {
+      "figure": "34.2",
+      "pdf_page": 385,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 34.2 Aortic infection initial management algorithm"
+    },
+    "visceral-vessels-aortic-repair:fig-34.1": {
+      "figure": "34.1",
+      "pdf_page": 384,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Fig. 34.1 Diagnostic criteria for aortic graft infection. Aortic graft infection (AGI) is suspected in a patient with any isolated major criterion or minor criteria from two of the three categories: c"
+    }
+  },
+  "excluded_count": 11,
+  "dropped": [
+    "visceral-vessels-aortic-repair:fig-31.11",
+    "visceral-vessels-aortic-repair:fig-34.1"
+  ],
+  "drop_reasons": {
+    "visceral-vessels-aortic-repair:fig-31.11": "false caption: running-text fragment, not a legend",
+    "visceral-vessels-aortic-repair:fig-34.1": "statistical chart / table / algorithm / tracing (out of scope)"
+  }
+}

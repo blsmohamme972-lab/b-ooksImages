@@ -1,0 +1,128 @@
+{
+  "book": "thoracic-trauma-critical-care",
+  "status": "done",
+  "total_pages": 549,
+  "next_page": 550,
+  "figures_expected": 16,
+  "images_cataloged": 97,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        549
+      ],
+      "added": 99
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        549
+      ],
+      "added": 7
+    }
+  ],
+  "excluded": {
+    "thoracic-trauma-critical-care:p0058-u1": {
+      "figure": null,
+      "pdf_page": 58,
+      "reason": "no caption",
+      "caption": "Chest tubes can be inadvertently placed extra-thoracically. Risk factors for this include patients with large body habitus, thick parietal pleura, if tunnelling as resulted in being unable to palpate "
+    },
+    "thoracic-trauma-critical-care:p0058-u2": {
+      "figure": null,
+      "pdf_page": 58,
+      "reason": "no caption",
+      "caption": "Figure IB: CT scan demonstarting extra-pleural tube"
+    },
+    "thoracic-trauma-critical-care:p0090-u1": {
+      "figure": null,
+      "pdf_page": 90,
+      "reason": "no caption",
+      "caption": "not be adequately visualized by CT angiography, unless cutting edge multidetector CT scanning with multiplaner reformations and 3-D imaging are rapidly and routinely available."
+    },
+    "thoracic-trauma-critical-care:p0090-u2": {
+      "figure": null,
+      "pdf_page": 90,
+      "reason": "no caption",
+      "caption": "Although less invasive diagnostic methods such as cr and magnetic resonance angiography are receiving wide acceptance, conventional angiography is still considered the gold standard for the evaluation"
+    },
+    "thoracic-trauma-critical-care:p0108-u1": {
+      "figure": null,
+      "pdf_page": 108,
+      "reason": "no caption",
+      "caption": "Figure lA: Left hemothorax 3 days post blunt trauma and non-operative management of splenic laceration"
+    },
+    "thoracic-trauma-critical-care:p0108-u2": {
+      "figure": null,
+      "pdf_page": 108,
+      "reason": "no caption",
+      "caption": "Figure lA: Left hemothorax 3 days post blunt trauma and non-operative management of splenic laceration"
+    },
+    "thoracic-trauma-critical-care:p0120-u1": {
+      "figure": null,
+      "pdf_page": 120,
+      "reason": "no caption",
+      "caption": "Figure I: View of the left main stenrn bronchus from left postero-Iateral thoracotomy. The proximal left main stem can be better exposed by mobilizing the aortic arch. (From Wood DE, Karmy-Jones, R. I"
+    },
+    "thoracic-trauma-critical-care:p0234-u1": {
+      "figure": null,
+      "pdf_page": 234,
+      "reason": "no caption",
+      "caption": "Figure l.:Normal Lung (StilI Image) The linear array transducer is aligned with the intercostal space to produce this transverse image. The bright linear echo is produced by the interface between the "
+    },
+    "thoracic-trauma-critical-care:p0297-u1": {
+      "figure": null,
+      "pdf_page": 297,
+      "reason": "no caption",
+      "caption": "Magnetic resonance angiography (MRA) is a capable new noninvasive technique that correlates well with conventional angiographic findings. Levy and colleagues reported a sensitivity of 95% and specific"
+    },
+    "thoracic-trauma-critical-care:p0309-u1": {
+      "figure": null,
+      "pdf_page": 309,
+      "reason": "no caption",
+      "caption": "Figure IB: CT scan demonstrating clavicle displaced behind sternum"
+    },
+    "thoracic-trauma-critical-care:p0310-u1": {
+      "figure": null,
+      "pdf_page": 310,
+      "reason": "no caption",
+      "caption": "Zone 1 is the base of the neck extending from the sternal notch to the lower border of the cricoid cartilage or the upper limits of the clavicles). Injuries in Zone 1 carry the highest mortality rates"
+    },
+    "thoracic-trauma-critical-care:p0361-u1": {
+      "figure": null,
+      "pdf_page": 361,
+      "reason": "no caption",
+      "caption": "359"
+    },
+    "thoracic-trauma-critical-care:p0421-u1": {
+      "figure": null,
+      "pdf_page": 421,
+      "reason": "no caption",
+      "caption": "The downward migration of the cervico- pharyngeal infection into the mediastinum is promoted by the presence of anatomical fascial planes and spaces which communicate directly in between the cervical "
+    }
+  },
+  "excluded_count": 13,
+  "dropped": [
+    "thoracic-trauma-critical-care:fig-2-p443",
+    "thoracic-trauma-critical-care:fig-1-p453",
+    "thoracic-trauma-critical-care:fig-1",
+    "thoracic-trauma-critical-care:fig-1-p53",
+    "thoracic-trauma-critical-care:fig-1-p139",
+    "thoracic-trauma-critical-care:fig-5-p195",
+    "thoracic-trauma-critical-care:fig-4-p426",
+    "thoracic-trauma-critical-care:fig-1-p440"
+  ],
+  "drop_reasons": {
+    "thoracic-trauma-critical-care:fig-2-p443": "statistical chart / table / algorithm / tracing (out of scope)",
+    "thoracic-trauma-critical-care:fig-1-p453": "statistical chart / table / algorithm / tracing (out of scope)",
+    "thoracic-trauma-critical-care:fig-1": "biochemical cascade flow diagram (out of scope)",
+    "thoracic-trauma-critical-care:fig-1-p53": "biochemical cascade flow diagram (out of scope)",
+    "thoracic-trauma-critical-care:fig-1-p139": "pressure-time plot (out of scope)",
+    "thoracic-trauma-critical-care:fig-5-p195": "management algorithm flow-chart (out of scope)",
+    "thoracic-trauma-critical-care:fig-4-p426": "management algorithm flow-chart (out of scope)",
+    "thoracic-trauma-critical-care:fig-1-p440": "pathophysiology flow diagram (out of scope)"
+  }
+}

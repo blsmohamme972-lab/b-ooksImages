@@ -1,0 +1,280 @@
+{
+  "book": "gs-vascular-arterial-procedures",
+  "status": "done",
+  "total_pages": 498,
+  "next_page": 499,
+  "figures_expected": 293,
+  "images_cataloged": 302,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        498
+      ],
+      "added": 293
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        498
+      ],
+      "added": 9
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        498
+      ],
+      "added": 0
+    }
+  ],
+  "excluded": {
+    "gs-vascular-arterial-procedures:p0018-u1": {
+      "figure": null,
+      "pdf_page": 18,
+      "reason": "no caption",
+      "caption": "P.2"
+    },
+    "gs-vascular-arterial-procedures:p0020-u1": {
+      "figure": null,
+      "pdf_page": 20,
+      "reason": "no caption",
+      "caption": "P.4"
+    },
+    "gs-vascular-arterial-procedures:p0073-u1": {
+      "figure": null,
+      "pdf_page": 73,
+      "reason": "no caption",
+      "caption": "3 strokes, and 9 transient ischemic attacks (5.7% major stroke-mortality rate) with an excellent 10-year secondary patency rate of 96%. They also noted an annual stroke rate on follow-up of 1.3%, show"
+    },
+    "gs-vascular-arterial-procedures:p0074-u1": {
+      "figure": null,
+      "pdf_page": 74,
+      "reason": "no caption",
+      "caption": "Table 5.2 Results of Carotid–Carotid Crossover Bypass"
+    },
+    "gs-vascular-arterial-procedures:p0074-u2": {
+      "figure": null,
+      "pdf_page": 74,
+      "reason": "no caption",
+      "caption": "Table 5.2 Results of Carotid–Carotid Crossover Bypass"
+    },
+    "gs-vascular-arterial-procedures:p0102-u1": {
+      "figure": null,
+      "pdf_page": 102,
+      "reason": "no caption",
+      "caption": "adjunctive strategies. Large European centers report similar outcomes. Schepens and associates from Belgium reported their outcomes of 571 patients. Thirty-day mortality was 8.9%, acute renal failure "
+    },
+    "gs-vascular-arterial-procedures:p0103-u1": {
+      "figure": null,
+      "pdf_page": 103,
+      "reason": "no caption",
+      "caption": "Conclusions Open TAAA repair is one of the most complex and morbid operations in the field of surgery. Careful preoperative planning based on the extent of the aneurysm is of paramount importance. Dif"
+    },
+    "gs-vascular-arterial-procedures:p0186-u1": {
+      "figure": null,
+      "pdf_page": 186,
+      "reason": "no caption",
+      "caption": "We found late survival in our patients was identical to that from a population-based study of patients who underwent elective AAA repair from the Mayo Clinic. These data indicate that the substantial "
+    },
+    "gs-vascular-arterial-procedures:p0197-u1": {
+      "figure": null,
+      "pdf_page": 197,
+      "reason": "no caption",
+      "caption": "Jiminez et al. found that celiac decompression with laparoscopic or retroperitoneal endoscopic technique is just as effective as surgical decompression, employing postoperative stenting when necessary"
+    },
+    "gs-vascular-arterial-procedures:p0233-u1": {
+      "figure": null,
+      "pdf_page": 233,
+      "reason": "no caption",
+      "caption": "The nasogastric tube is placed on low suction. If nasogastric tube output is low, it is typically removed on the first or second postoperative day. Although a certain proportion of patients will suffe"
+    },
+    "gs-vascular-arterial-procedures:p0233-u2": {
+      "figure": null,
+      "pdf_page": 233,
+      "reason": "no caption",
+      "caption": "carries a significantly higher rate of late complications, such as graft infection, aorto- or graft-enteric fistula, and anastomotic aneurysm (typically of the degenerative pseudoaneurysm type in pati"
+    },
+    "gs-vascular-arterial-procedures:p0272-u1": {
+      "figure": null,
+      "pdf_page": 272,
+      "reason": "no caption",
+      "caption": "P.246"
+    },
+    "gs-vascular-arterial-procedures:p0315-u1": {
+      "figure": null,
+      "pdf_page": 315,
+      "reason": "no caption",
+      "caption": "P.286"
+    },
+    "gs-vascular-arterial-procedures:p0316-u1": {
+      "figure": null,
+      "pdf_page": 316,
+      "reason": "no caption",
+      "caption": "Contraindications The experience emerging from randomized clinical trials and large registries conducted in the last decade, supports the notion that some patients have a higher risk of complications "
+    },
+    "gs-vascular-arterial-procedures:p0324-u1": {
+      "figure": null,
+      "pdf_page": 324,
+      "reason": "no caption",
+      "caption": "pulled back but it cannot be advanced. Therefore, it is reasonable to start the deployment slightly distal to the intended location. Any excessive manipulation is to be avoided to reduce the risk of v"
+    },
+    "gs-vascular-arterial-procedures:p0325-u1": {
+      "figure": null,
+      "pdf_page": 325,
+      "reason": "no caption",
+      "caption": "Reflex bradyarrhythmia and hypotension will most likely occur during stent deployment and postdilation. Adenosine can be administered either in response to these hemodynamic changes or prophylacticall"
+    },
+    "gs-vascular-arterial-procedures:p0331-u1": {
+      "figure": null,
+      "pdf_page": 331,
+      "reason": "no caption",
+      "caption": "Aortic coarctation in the adult has also been treated with stent grafts in patients who have claudication, difficult to control hypertension, or evidence of end-organ damage, such as left heart strain"
+    },
+    "gs-vascular-arterial-procedures:p0334-u1": {
+      "figure": null,
+      "pdf_page": 334,
+      "reason": "no caption",
+      "caption": "nonrandomized regulatory trial. Devices include WL Gore (Flagstaff, AZ) TAG and C-TAG, Cook (Bloomington, IN) TX2, Medtronic (Santa Rosa, CA) Talent and Valiant and Bolton (Sunrise, FL) Relay. The rec"
+    },
+    "gs-vascular-arterial-procedures:p0335-u1": {
+      "figure": null,
+      "pdf_page": 335,
+      "reason": "no caption",
+      "caption": "Thoracoabdominal Aneurysms"
+    },
+    "gs-vascular-arterial-procedures:p0339-u1": {
+      "figure": null,
+      "pdf_page": 339,
+      "reason": "no caption",
+      "caption": "P.310"
+    },
+    "gs-vascular-arterial-procedures:p0341-u1": {
+      "figure": null,
+      "pdf_page": 341,
+      "reason": "no caption",
+      "caption": "Perioperative Measures"
+    },
+    "gs-vascular-arterial-procedures:p0345-u1": {
+      "figure": null,
+      "pdf_page": 345,
+      "reason": "no caption",
+      "caption": "Bilateral femoral and left brachial arterial access is obtained (Fig. 29.8A). A proximal thoracic stent graft is deployed if needed depending on aneurysm extension. Precatheterization of the renal art"
+    },
+    "gs-vascular-arterial-procedures:p0349-u1": {
+      "figure": null,
+      "pdf_page": 349,
+      "reason": "no caption",
+      "caption": "multibranched stent grafts in a broader study population of 201 potential candidates for repair of TAAAs. In that study, anatomic suitability was accessed using CTA measurements according to the recom"
+    },
+    "gs-vascular-arterial-procedures:p0350-u1": {
+      "figure": null,
+      "pdf_page": 350,
+      "reason": "no caption",
+      "caption": "One of the main limitations of the universal use of an off-the-shelf device is vessel configuration, particularly with respect to the renal arteries. Conway et al. evaluated the angles of implantation"
+    },
+    "gs-vascular-arterial-procedures:p0356-u1": {
+      "figure": null,
+      "pdf_page": 356,
+      "reason": "no caption",
+      "caption": "medical management has been the hallmark of treatment for uncomplicated Type B dissections, thoracic endovascular aortic repair (TEVAR) has been quickly adopted as the treatment of choice for cTBADs."
+    },
+    "gs-vascular-arterial-procedures:p0357-u1": {
+      "figure": null,
+      "pdf_page": 357,
+      "reason": "no caption",
+      "caption": "Since the introduction of the modern endovascular devices, there has been a change from an open approach to a minimally invasive endovascular one. The goal of TEVAR in this setting is to cover the pri"
+    },
+    "gs-vascular-arterial-procedures:p0389-u1": {
+      "figure": null,
+      "pdf_page": 389,
+      "reason": "no caption",
+      "caption": "Figure 33.6 t-Branch is positioned in the proximal landing zone such that the each of the branches are at least 10 to 15 mm proximal to their respective arteries. Cel, celiac branch; SMA, SMA branch; "
+    },
+    "gs-vascular-arterial-procedures:p0406-u1": {
+      "figure": null,
+      "pdf_page": 406,
+      "reason": "no caption",
+      "caption": "30-day mortality of 2.1% (95% CI 1.2% to 3.7%). With a follow-up of 15 to 25 months, the secondary reintervention rate was 17.8% (13.5% to 22.6%) and branch vessel patency was 93.2% (90.4% to 95.3%). "
+    },
+    "gs-vascular-arterial-procedures:p0407-u1": {
+      "figure": null,
+      "pdf_page": 407,
+      "reason": "no caption",
+      "caption": "As mentioned above, renal failure appears to be a pitfall of endovascular techniques for juxtarenal AAA repair. Haddad et al. in 2005 reported a case series of 72 patients treated with fenestrated end"
+    },
+    "gs-vascular-arterial-procedures:p0416-u1": {
+      "figure": null,
+      "pdf_page": 416,
+      "reason": "no caption",
+      "caption": "the procedure, with a perinephric hematoma on computed tomography. Hematuria may sometimes be observed. Unless active extravasation is noted on CT, most can be managed with observation, resuscitation,"
+    },
+    "gs-vascular-arterial-procedures:p0450-u1": {
+      "figure": null,
+      "pdf_page": 450,
+      "reason": "no caption",
+      "caption": "Preoperative Planning All interventions done through the arterial lumen as is the case with endovascular treatment require intra- arterial access. These accesses are not trivial and multiple accesses "
+    },
+    "gs-vascular-arterial-procedures:fig-39.2": {
+      "figure": "39.2",
+      "pdf_page": 468,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 39.2 Management pathway for peripheral arterial disease (PAD)."
+    },
+    "gs-vascular-arterial-procedures:fig-39.3": {
+      "figure": "39.3",
+      "pdf_page": 468,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 39.3 Management pathway for patients with critical limb ischemia (CLI)."
+    },
+    "gs-vascular-arterial-procedures:p0470-u1": {
+      "figure": null,
+      "pdf_page": 470,
+      "reason": "no caption",
+      "caption": "characterize patients and their lesions and provide guidance about open versus endovascular alternatives, the Trans-Atlantic Inter-Society Document on Management of Peripheral Arterial Disease (TASC) "
+    },
+    "gs-vascular-arterial-procedures:p0471-u1": {
+      "figure": null,
+      "pdf_page": 471,
+      "reason": "no caption",
+      "caption": "intervention can be attempted for even complex lesions. We routinely treat TASC A through D lesions with endovascular techniques as our initial management strategy."
+    },
+    "gs-vascular-arterial-procedures:p0472-u1": {
+      "figure": null,
+      "pdf_page": 472,
+      "reason": "no caption",
+      "caption": "pain, or tissue loss there may be compelling reasons to intervene. For the claudicants it is to enhance quality of life while allowing for more effective exercise activity; for those with critical lim"
+    },
+    "gs-vascular-arterial-procedures:p0474-u1": {
+      "figure": null,
+      "pdf_page": 474,
+      "reason": "no caption",
+      "caption": "urgently in all diabetic patients with lower extremity PAD"
+    },
+    "gs-vascular-arterial-procedures:p0475-u1": {
+      "figure": null,
+      "pdf_page": 475,
+      "reason": "no caption",
+      "caption": "While long-term results may be less durable, endovascular intervention for patients with lower extremity arterial disease continue to grow in popularity. Recent improvements in guidewire, catheter, st"
+    },
+    "gs-vascular-arterial-procedures:p0485-u1": {
+      "figure": null,
+      "pdf_page": 485,
+      "reason": "no caption",
+      "caption": "Pseudoaneurysm is suspected in patients with tender, pulsatile mass in the groin or when a bruit is heard. Asymptomatic pseudoaneurysms less than 3 cm in size can thrombose spontaneously in patients n"
+    }
+  },
+  "excluded_count": 39,
+  "audit_missing": [],
+  "audit_unfound": [],
+  "audit_ok": [
+    "33.6"
+  ],
+  "audit_notes": {
+    "33.6": "legend text exists (t-Branch) but the page carries no separate picture for it; checked in audit"
+  }
+}

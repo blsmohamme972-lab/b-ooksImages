@@ -1,0 +1,542 @@
+{
+  "book": "endovascular-aortic-repair",
+  "status": "done",
+  "total_pages": 747,
+  "next_page": 748,
+  "figures_expected": 594,
+  "images_cataloged": 646,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        747
+      ],
+      "added": 628
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        747
+      ],
+      "added": 23
+    }
+  ],
+  "excluded": {
+    "endovascular-aortic-repair:p0001-u1": {
+      "figure": null,
+      "pdf_page": 1,
+      "reason": "no caption",
+      "caption": "Endovascular Aortic Repair"
+    },
+    "endovascular-aortic-repair:p0007-u1": {
+      "figure": null,
+      "pdf_page": 7,
+      "reason": "no caption",
+      "caption": "Open surgical repair has remained the gold standard for treatment of complex aortic aneurysms for over 6 decades. This has been recently challenged by novel endovascular techniques that use fenestrati"
+    },
+    "endovascular-aortic-repair:p0009-u1": {
+      "figure": null,
+      "pdf_page": 9,
+      "reason": "no caption",
+      "caption": "Fig. P.1 The editor and illustrator collaborated during 2 years to help create over 600 figures to depict tech- niques of fenestrated, branched, and parallel stent grafts. Note that the many sketches "
+    },
+    "endovascular-aortic-repair:p0010-u1": {
+      "figure": null,
+      "pdf_page": 10,
+      "reason": "no caption",
+      "caption": "David Factor"
+    },
+    "endovascular-aortic-repair:fig-2.10": {
+      "figure": "2.10",
+      "pdf_page": 45,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 2.10 Graph depicting matrix metalloproteinase (MMP) and tissue inhibitor of metalloproteinase (TIMP) expression scores in aneurysms and controls (asterisk indicates statistical significance). Ada"
+    },
+    "endovascular-aortic-repair:fig-2.23": {
+      "figure": "2.23",
+      "pdf_page": 54,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 2.23 Size algorithm for intervention for asymptomatic thoracic aortic aneurysm. Adapted with permission from [87]. By permission of Mayo Foundation for Medical Education and Research. All rights "
+    },
+    "endovascular-aortic-repair:fig-2.31": {
+      "figure": "2.31",
+      "pdf_page": 59,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 2.31 The graph illustrates that the relative risk of aortic dissection is >6000-fold higher for large aortas than for small ones (calculated based on published data from IRAD and MESA databases)."
+    },
+    "endovascular-aortic-repair:p0074-u1": {
+      "figure": null,
+      "pdf_page": 74,
+      "reason": "no caption",
+      "caption": "MFS Marfan syndrome, LDS Loeys-Dietz syndrome, AOS aneurysms-osteoarthritis syndrome, ATS arterial tortuosity syndrome, VEDS vascular Ehlers-Danlos syndrome"
+    },
+    "endovascular-aortic-repair:fig-7.9": {
+      "figure": "7.9",
+      "pdf_page": 126,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 7.9 As opposed to the pattern of spinal cord necrosis after simu- lated TAAA repair (blue bars), the extent of ischemic cell damage is marginal in the T9-T13 region after coiling of two or more S"
+    },
+    "endovascular-aortic-repair:p0147-u1": {
+      "figure": null,
+      "pdf_page": 147,
+      "reason": "no caption",
+      "caption": "Table 10.2 Estimated energy required for various activities (func- tional capacity)a"
+    },
+    "endovascular-aortic-repair:p0148-u1": {
+      "figure": null,
+      "pdf_page": 148,
+      "reason": "no caption",
+      "caption": "The addition of “E” denotes emergency surgery ARD acute respiratory distress, BMI body mass index, CAD coronary artery disease, COPD chronic obstructive pulmonary disease, CVA cerebro- vascular accide"
+    },
+    "endovascular-aortic-repair:p0148-u2": {
+      "figure": null,
+      "pdf_page": 148,
+      "reason": "no caption",
+      "caption": "SVS/AAVS Society for Vascular Surgery/American Association for Vascular Surgery aReprinted from Journal of Vascular Surgery, 35(5), Chaikof EL, Fillinger MF, Matsumura JS, Rutherford RB, White GH, Bla"
+    },
+    "endovascular-aortic-repair:p0149-u1": {
+      "figure": null,
+      "pdf_page": 149,
+      "reason": "no caption",
+      "caption": "aAdapted from Fleisher et al., ACCF/AHA [30] and Nishimura et al., AHA/ACC [31] practice guidelines"
+    },
+    "endovascular-aortic-repair:p0150-u1": {
+      "figure": null,
+      "pdf_page": 150,
+      "reason": "no caption",
+      "caption": "Class I recommendations suggest that procedures/treatments should be performed/administered; Class IIa recommendations suggest that it is reasonable to perform the procedure/treatment; Class IIb recom"
+    },
+    "endovascular-aortic-repair:p0150-u2": {
+      "figure": null,
+      "pdf_page": 150,
+      "reason": "no caption",
+      "caption": "BMS bare-metal stent, DAPT dual-antiplatelet therapy, DES drug-eluting stent, PCI percutaneous coronary intervention aAdapted from Fleisher et al., ACC/AHA practice guidelines [15] and Kristensen et a"
+    },
+    "endovascular-aortic-repair:p0151-u1": {
+      "figure": null,
+      "pdf_page": 151,
+      "reason": "no caption",
+      "caption": "Class I recommendations suggest that procedures/treatments should be performed/administered; Class IIa recommendations suggest that it is reasonable to perform the procedure/treatment; Class IIb recom"
+    },
+    "endovascular-aortic-repair:p0151-u2": {
+      "figure": null,
+      "pdf_page": 151,
+      "reason": "no caption",
+      "caption": "aAdapted from Fleisher et al., ACC/AHA practice guidelines [15]"
+    },
+    "endovascular-aortic-repair:p0152-u1": {
+      "figure": null,
+      "pdf_page": 152,
+      "reason": "no caption",
+      "caption": "Rates of major cardiac complication: Class I (0 point): 0.4 %; Class II (1 point): 1 %; Class III (2 points): 7 % Class IV (≥3 points): 11 % aAdapted from [33]"
+    },
+    "endovascular-aortic-repair:p0152-u2": {
+      "figure": null,
+      "pdf_page": 152,
+      "reason": "no caption",
+      "caption": "ASA American Society of Anesthesiologists aAdapted from [34]"
+    },
+    "endovascular-aortic-repair:p0153-u1": {
+      "figure": null,
+      "pdf_page": 153,
+      "reason": "no caption",
+      "caption": "ASA American Society of Anesthesiologists, ACS NSQIP the American College of Surgeons National Surgical Quality Improvement Program, BMI body mass index, COPD chronic obstructive pulmonary disease, CP"
+    },
+    "endovascular-aortic-repair:p0154-u1": {
+      "figure": null,
+      "pdf_page": 154,
+      "reason": "no caption",
+      "caption": "GRF glomerular filtration rate a Reprinted from American Journal of Kidney Diseases, 41, I. Introduction, S11–S21. Copyright 2003, with permission from Elsevier"
+    },
+    "endovascular-aortic-repair:p0155-u1": {
+      "figure": null,
+      "pdf_page": 155,
+      "reason": "no caption",
+      "caption": "AKI acute kidney injury; AKIN Acute Kidney Injury Network; ESRD end-stage renal disease; GFR glomerular filtration rate; KDIGO Kidney Disease: Improving Global Outcomes; RIFLE risk, injury, failure, l"
+    },
+    "endovascular-aortic-repair:p0155-u2": {
+      "figure": null,
+      "pdf_page": 155,
+      "reason": "no caption",
+      "caption": "ESRD end-stage renal disease; GRF glomerular filtration rate; RIFLE risk of renal dysfunction, injury to the kidney, failure of kidney func- tion, loss of kidney function and end-stage kidney disease "
+    },
+    "endovascular-aortic-repair:p0155-u3": {
+      "figure": null,
+      "pdf_page": 155,
+      "reason": "no caption",
+      "caption": "aAdapted from [46] and [47]"
+    },
+    "endovascular-aortic-repair:p0156-u1": {
+      "figure": null,
+      "pdf_page": 156,
+      "reason": "no caption",
+      "caption": "CI-AKI contrast-induced acute kidney injury, CKD chronic kidney disease, GFR glomerular filtration rate, IOMC iso-osmolar contrast medium, LOCM low-osmolar contrast medium aAdapted from Kristensen et "
+    },
+    "endovascular-aortic-repair:p0157-u1": {
+      "figure": null,
+      "pdf_page": 157,
+      "reason": "no caption",
+      "caption": "COPD chronic obstructive pulmonary disease, PAH pulmonary artery hypertension, OHS obesity hypoventilation syndrome aAdapted from Fleisher et al., ACC/AHA practice guidelines [15] and Kristensen et al"
+    },
+    "endovascular-aortic-repair:p0158-u1": {
+      "figure": null,
+      "pdf_page": 158,
+      "reason": "no caption",
+      "caption": "(continued)"
+    },
+    "endovascular-aortic-repair:p0159-u1": {
+      "figure": null,
+      "pdf_page": 159,
+      "reason": "no caption",
+      "caption": "ACE indicates angiotensin-converting enzyme, ARB angiotensin-receptor blocker, BMS bare-metal stent, CAD coronary artery disease, DAPT dual-antiplatelet therapy, DES drug-eluting stent, HF heart failu"
+    },
+    "endovascular-aortic-repair:p0160-u1": {
+      "figure": null,
+      "pdf_page": 160,
+      "reason": "no caption",
+      "caption": "ACE indicates angiotensin-converting enzyme, ARB angiotensin-receptor blocker, BMS bare-metal stent, CAD coronary artery disease, DAPT dual-antiplatelet therapy, DES drug-eluting stent, HF heart failu"
+    },
+    "endovascular-aortic-repair:p0164-u1": {
+      "figure": null,
+      "pdf_page": 164,
+      "reason": "no caption",
+      "caption": "Table 11.1 Abdominal aortic computed tomography angiogram example of acquisition parameters"
+    },
+    "endovascular-aortic-repair:p0168-u1": {
+      "figure": null,
+      "pdf_page": 168,
+      "reason": "no caption",
+      "caption": "aAdapted from Yu L, Fletcher JG, Grant KL, Carter RE, Hough DM, Barlow JM, Vrtiska TJ, et al. Automatic selection of tube potential for radia- tion dose reduction in vascular and contrast-enhanced abd"
+    },
+    "endovascular-aortic-repair:p0209-u1": {
+      "figure": null,
+      "pdf_page": 209,
+      "reason": "no caption",
+      "caption": "Sb sensibility, St specificity, PPV positive predictive value, NPV negative predictive value, Ac accuracy, PSV peak systolic velocity, EDV end- diastolic velocity"
+    },
+    "endovascular-aortic-repair:p0209-u2": {
+      "figure": null,
+      "pdf_page": 209,
+      "reason": "no caption",
+      "caption": "Sb sensibility, St specificity, PPV positive predictive value, NPV negative predictive value, Ac accuracy, PSV peak systolic velocity, EDV end- diastolic velocity, MAR mesenteric/aortic velocity ratio"
+    },
+    "endovascular-aortic-repair:p0216-u1": {
+      "figure": null,
+      "pdf_page": 216,
+      "reason": "no caption",
+      "caption": "Sequences are listed in order of acquisition SSFP steady state free precession, TSE turbo spin echo, FGE fast gradient echo, MRA magnetic resonance angiography aExcept myocardial delayed enhancement i"
+    },
+    "endovascular-aortic-repair:p0241-u1": {
+      "figure": null,
+      "pdf_page": 241,
+      "reason": "no caption",
+      "caption": "Table 14.7 FDA-approved AAA devices"
+    },
+    "endovascular-aortic-repair:p0241-u2": {
+      "figure": null,
+      "pdf_page": 241,
+      "reason": "no caption",
+      "caption": "Table 14.8 FDA-approved thoracic aortic devices"
+    },
+    "endovascular-aortic-repair:p0247-u1": {
+      "figure": null,
+      "pdf_page": 247,
+      "reason": "no caption",
+      "caption": "AAA abdominal aortic aneurysm, EVAR endovascular aneurysm repair, DICOM Digital Imaging and Communications in Medicine, IFU instruc- tions for use, TAAA thoracoabdominal aortic aneurysm, CT computed t"
+    },
+    "endovascular-aortic-repair:fig-15.4": {
+      "figure": "15.4",
+      "pdf_page": 248,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 15.4 Kaplan–Meier estimates of survival free of any branch-related complications or reinterventions including a composite of disconnec- tion, endoleak, kink, stenosis, or occlusion. Reproduced wi"
+    },
+    "endovascular-aortic-repair:p0271-u1": {
+      "figure": null,
+      "pdf_page": 271,
+      "reason": "no caption",
+      "caption": "aSee the following link for a copy of the form: http://www.fda.gov/downloads/AboutFDA/ReportsManualsForms/Forms/UCM080872.pdf"
+    },
+    "endovascular-aortic-repair:p0274-u1": {
+      "figure": null,
+      "pdf_page": 274,
+      "reason": "no caption",
+      "caption": "Table 17.2 Summary of GCP principles as per ICH E6"
+    },
+    "endovascular-aortic-repair:p0278-u1": {
+      "figure": null,
+      "pdf_page": 278,
+      "reason": "no caption",
+      "caption": "Source: U.S. Food and Drug Administration—Case Study (2014). http://www.fda.gov/downloads/Training/CourseMaterialsforEducators/ NationalMedicalDeviceCurriculum/UCM404249.pdf"
+    },
+    "endovascular-aortic-repair:p0282-u1": {
+      "figure": null,
+      "pdf_page": 282,
+      "reason": "no caption",
+      "caption": "CRF Case report form, FDA Food and Drug Administration, IDE investigational device exemption, IRB institutional review board. Investigators should check the FDA website, their individual IRB requireme"
+    },
+    "endovascular-aortic-repair:fig-20.9": {
+      "figure": "20.9",
+      "pdf_page": 312,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 20.9 Graph demonstration of correlation between decline in lower extremity (LE) trans-cutaneous oxygen saturation (StO2) with placement of large diameter sheaths in the ilio-femoral arteries duri"
+    },
+    "endovascular-aortic-repair:p0317-u1": {
+      "figure": null,
+      "pdf_page": 317,
+      "reason": "no caption",
+      "caption": "TIA transient ischemic attack, TEVAR thoracic endovascular aortic repair aAdapted from [17]"
+    },
+    "endovascular-aortic-repair:p0318-u1": {
+      "figure": null,
+      "pdf_page": 318,
+      "reason": "no caption",
+      "caption": "EBL estimated blood loss aAdapted from [17] bRequired >24 h of ventilation support that is not anticipated cIncluding patients in below dRequiring intensification of medical therapy or surgical therap"
+    },
+    "endovascular-aortic-repair:fig-21.2": {
+      "figure": "21.2",
+      "pdf_page": 323,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 21.2 Kaplan–Meier survival estimates of freedom from renal function deterioration in patients enrolled in the prospective US Zenith fenes- trated (blue line) and in the Zenith infrarenal (red lin"
+    },
+    "endovascular-aortic-repair:fig-21.4": {
+      "figure": "21.4",
+      "pdf_page": 324,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 21.4 Kaplan-Meier survival estimates of freedom from renal reinterventions in patients enrolled in the prospective US Zenith Fenestrated (blue line) and in the Zenith infrarenal (red line) Pivota"
+    },
+    "endovascular-aortic-repair:p0327-u1": {
+      "figure": null,
+      "pdf_page": 327,
+      "reason": "no caption",
+      "caption": "Table 21.1 Characteristics of commonly used contrast agents"
+    },
+    "endovascular-aortic-repair:p0344-u1": {
+      "figure": null,
+      "pdf_page": 344,
+      "reason": "no caption",
+      "caption": "Table 23.1 Advantages and disadvantages to open and endovascular conduits"
+    },
+    "endovascular-aortic-repair:p0356-u1": {
+      "figure": null,
+      "pdf_page": 356,
+      "reason": "no caption",
+      "caption": "aCurrently unavailable"
+    },
+    "endovascular-aortic-repair:p0367-u1": {
+      "figure": null,
+      "pdf_page": 367,
+      "reason": "no caption",
+      "caption": "362"
+    },
+    "endovascular-aortic-repair:p0421-u1": {
+      "figure": null,
+      "pdf_page": 421,
+      "reason": "no caption",
+      "caption": "Table 28.1 (continued)"
+    },
+    "endovascular-aortic-repair:fig-28.11": {
+      "figure": "28.11",
+      "pdf_page": 428,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 28.11 The stitches are deployed at opposite angles creating a fig- ure of eight configuration (a). Several failure mechanisms can occur in a small number of patients including stitches placed in "
+    },
+    "endovascular-aortic-repair:p0454-u1": {
+      "figure": null,
+      "pdf_page": 454,
+      "reason": "no caption",
+      "caption": "Table 29.2 Results of open surgical reports dealing with types I–IV thoracoabdominal aortic aneurysms"
+    },
+    "endovascular-aortic-repair:p0456-u1": {
+      "figure": null,
+      "pdf_page": 456,
+      "reason": "no caption",
+      "caption": "Table 29.3 Results of clinical reports of endovascular repair of complex abdominal aortic aneurysms with fenestrated and branched endografts"
+    },
+    "endovascular-aortic-repair:p0459-u1": {
+      "figure": null,
+      "pdf_page": 459,
+      "reason": "no caption",
+      "caption": "Table 29.4 Clinical results of endovascular repair of TAAAs using fenestrated and branched stent grafts"
+    },
+    "endovascular-aortic-repair:fig-29.1": {
+      "figure": "29.1",
+      "pdf_page": 460,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 29.1 Kaplan–Meier estimates of patient survival in 606 patients treated by fenestrated and branched endografts at the Cleveland Clinic. Courtesy of Matt Eagleton"
+    },
+    "endovascular-aortic-repair:fig-29.2": {
+      "figure": "29.2",
+      "pdf_page": 460,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 29.2 Kaplan–Meier estimates of patient survival in patients treated for Type II and III TAAAs by fenestrated and branched endografts at the Cleveland Clinic. Courtesy of Matt Eagleton"
+    },
+    "endovascular-aortic-repair:fig-29.3": {
+      "figure": "29.3",
+      "pdf_page": 460,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 29.3 Kaplan–Meier estimates of survival free of branch related events. Adapted from [56]. By permission of Mayo Foundation for Medical Education and Research. All rights reserved"
+    },
+    "endovascular-aortic-repair:fig-29.6": {
+      "figure": "29.6",
+      "pdf_page": 462,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 29.6 Cumulative incidence of type Ia endoleak after fenestrated and branched repair. Adapted from [76]. By permission of Mayo Foundation for Medical Education and Research. All rights reserved"
+    },
+    "endovascular-aortic-repair:p0463-u1": {
+      "figure": null,
+      "pdf_page": 463,
+      "reason": "no caption",
+      "caption": "Table 29.5 Results of a prospective, non-randomized study to evaluate endovascular repair of pararenal and thoracoabdominal aortic aneurysms using 4-vessel fenestrated and branched endografts"
+    },
+    "endovascular-aortic-repair:fig-31.21": {
+      "figure": "31.21",
+      "pdf_page": 499,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 31.21 Kaplan-Meier survival estimates of patient survival in the North American Abdominal Debranching Registry study. By permission of Mayo Foundation for Medical Education and Research. All righ"
+    },
+    "endovascular-aortic-repair:fig-31.22": {
+      "figure": "31.22",
+      "pdf_page": 499,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 31.22 Kaplan-Meier survival estimates of graft patency in the North American Abdominal Debranching Registry study. By permission of Mayo Foundation for Medical Education and Research. All rights "
+    },
+    "endovascular-aortic-repair:fig-31.23": {
+      "figure": "31.23",
+      "pdf_page": 500,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 31.23 Kaplan-Meier survival estimates of freedom from re-interventions in the North American Abdominal Debranching Registry study. By permission of Mayo Foundation for Medical Education and Resea"
+    },
+    "endovascular-aortic-repair:p0513-u1": {
+      "figure": null,
+      "pdf_page": 513,
+      "reason": "no caption",
+      "caption": "aExceptions to some physiologic criteria may occur based on surgeon discretion and anesthetic review"
+    },
+    "endovascular-aortic-repair:p0583-u1": {
+      "figure": null,
+      "pdf_page": 583,
+      "reason": "no caption",
+      "caption": "Table 39.3 Sizing guidelines for WL Gore iliac branch endoprosthesis"
+    },
+    "endovascular-aortic-repair:p0584-u1": {
+      "figure": null,
+      "pdf_page": 584,
+      "reason": "no caption",
+      "caption": "Table 39.4 Sizing guidelines for Jotec E-liac branch device"
+    },
+    "endovascular-aortic-repair:p0623-u1": {
+      "figure": null,
+      "pdf_page": 623,
+      "reason": "no caption",
+      "caption": "626"
+    },
+    "endovascular-aortic-repair:p0625-u1": {
+      "figure": null,
+      "pdf_page": 625,
+      "reason": "no caption",
+      "caption": "628"
+    },
+    "endovascular-aortic-repair:fig-41.9": {
+      "figure": "41.9",
+      "pdf_page": 634,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 41.9 Freedom from reintervention at 60 months after iliac branch grafts. By permission of Mayo Foundation for Medical Education and Research. All rights reserved"
+    },
+    "endovascular-aortic-repair:p0635-u1": {
+      "figure": null,
+      "pdf_page": 635,
+      "reason": "no caption",
+      "caption": "IBD iliac bifurcation device, EVAR endovascular aortic aneurysm repair, CIA common iliac aneurysm"
+    },
+    "endovascular-aortic-repair:fig-42.10": {
+      "figure": "42.10",
+      "pdf_page": 646,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 42.10 Incidence of ischemic complications, claudication, and postoperative complications with standard EVAR, embolization, or bypass. Created based on [3]. By permission of Mayo Foundation for Me"
+    },
+    "endovascular-aortic-repair:fig-42.9": {
+      "figure": "42.9",
+      "pdf_page": 646,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 42.9 Incidence of buttock claudication and sexual dysfunction with unilateral and bilateral internal iliac embolization in a large systematic review of 605 patients. Created based on [2]. By perm"
+    },
+    "endovascular-aortic-repair:p0666-u1": {
+      "figure": null,
+      "pdf_page": 666,
+      "reason": "no caption",
+      "caption": "Table 45.1 List of ancillary tools recommended for physicians performing fenestrated stent graft procedures"
+    },
+    "endovascular-aortic-repair:p0686-u1": {
+      "figure": null,
+      "pdf_page": 686,
+      "reason": "no caption",
+      "caption": "n number of patients, V/P number of fenestrations or branches per patient, AKI acute kidney injury, Pancreat pancreatitis, TIA transient ischemic attack, SCI spinal cord injury, m, mean ± standard dev"
+    },
+    "endovascular-aortic-repair:p0689-u1": {
+      "figure": null,
+      "pdf_page": 689,
+      "reason": "no caption",
+      "caption": "Table 46.2 Clinical postoperative events in 212 patients treated by fenestrated and branched endovascular aortic repair (F-BEVAR) for pararenal and type IV thoracoabdominal aortic aneurysms (TAAA) acc"
+    },
+    "endovascular-aortic-repair:p0691-u1": {
+      "figure": null,
+      "pdf_page": 691,
+      "reason": "no caption",
+      "caption": "Table 46.4 Correlation of atherosclerotic aortic wall thrombus (AWT) index values (% ± SD) and clinical events in 212 patients treated by fenestrated-branched endovascular aortic repair (F-BEVAR)"
+    },
+    "endovascular-aortic-repair:fig-46.4": {
+      "figure": "46.4",
+      "pdf_page": 692,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 46.4 Linear regression analysis curve showing the association between AWT index and postoperative diet resumption. All segments were analyzed as a whole. As higher is the AWT index depicted in th"
+    },
+    "endovascular-aortic-repair:fig-46.5": {
+      "figure": "46.5",
+      "pdf_page": 693,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 46.5 Linear regression analysis curve showing the association between AWT index and early postoperative decline in eGFR. All segments were analyzed as a whole. To evaluate the changes in the rena"
+    },
+    "endovascular-aortic-repair:p0714-u1": {
+      "figure": null,
+      "pdf_page": 714,
+      "reason": "no caption",
+      "caption": "Marzelle and Michel"
+    },
+    "endovascular-aortic-repair:p0715-u1": {
+      "figure": null,
+      "pdf_page": 715,
+      "reason": "no caption",
+      "caption": "First author, year n"
+    },
+    "endovascular-aortic-repair:fig-48.4": {
+      "figure": "48.4",
+      "pdf_page": 721,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 48.4 Kaplan Meier survival curves of freedom of renal-related reinterventions in the prospective Zenith AAA stent graft (red) and in the Zenith Fenestrated stent graft trials (blue). By permissio"
+    },
+    "endovascular-aortic-repair:fig-49.1": {
+      "figure": "49.1",
+      "pdf_page": 725,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 49.1 Kaplan-Meier curve for secondary interventions in patients treated by four-vessel fenestrated-branched stent grafts over the follow-up period. By permission of Mayo Foundation for Medical Ed"
+    }
+  },
+  "excluded_count": 83,
+  "dropped": [
+    "endovascular-aortic-repair:fig-27.12",
+    "endovascular-aortic-repair:fig-27.12-p407",
+    "endovascular-aortic-repair:fig-28.20-p439",
+    "endovascular-aortic-repair:fig-40.18",
+    "endovascular-aortic-repair:fig-40.18-p609"
+  ],
+  "drop_reasons": {
+    "endovascular-aortic-repair:fig-27.12": "false caption: running-text fragment, not a legend",
+    "endovascular-aortic-repair:fig-27.12-p407": "false caption: running-text fragment, not a legend",
+    "endovascular-aortic-repair:fig-28.20-p439": "legend continuation of previous figure, no picture of its own",
+    "endovascular-aortic-repair:fig-40.18": "false caption: running-text sentence, not a legend",
+    "endovascular-aortic-repair:fig-40.18-p609": "false caption: running-text sentence, not a legend"
+  }
+}

@@ -1,0 +1,606 @@
+{
+  "book": "vascular-surgery-review-book",
+  "status": "done",
+  "total_pages": 256,
+  "next_page": 257,
+  "figures_expected": 0,
+  "images_cataloged": 0,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        256
+      ],
+      "added": 0
+    }
+  ],
+  "excluded": {
+    "vascular-surgery-review-book:p0025-u1": {
+      "figure": null,
+      "pdf_page": 25,
+      "reason": "no caption",
+      "caption": "● Heparin Induced Thrombotic Thrombocytopenia (HITT) :"
+    },
+    "vascular-surgery-review-book:p0060-u1": {
+      "figure": null,
+      "pdf_page": 60,
+      "reason": "no caption",
+      "caption": "adequate neck"
+    },
+    "vascular-surgery-review-book:p0060-u2": {
+      "figure": null,
+      "pdf_page": 60,
+      "reason": "no caption",
+      "caption": "adequate neck"
+    },
+    "vascular-surgery-review-book:p0060-u3": {
+      "figure": null,
+      "pdf_page": 60,
+      "reason": "no caption",
+      "caption": "adequate neck"
+    },
+    "vascular-surgery-review-book:p0060-u4": {
+      "figure": null,
+      "pdf_page": 60,
+      "reason": "no caption",
+      "caption": "adequate neck"
+    },
+    "vascular-surgery-review-book:p0060-u5": {
+      "figure": null,
+      "pdf_page": 60,
+      "reason": "no caption",
+      "caption": "Description of Zone"
+    },
+    "vascular-surgery-review-book:p0066-u1": {
+      "figure": null,
+      "pdf_page": 66,
+      "reason": "no caption",
+      "caption": "● Type I Endoleak:"
+    },
+    "vascular-surgery-review-book:p0066-u2": {
+      "figure": null,
+      "pdf_page": 66,
+      "reason": "no caption",
+      "caption": "● Type II Endoleak ( Most common type of endoleak ) :"
+    },
+    "vascular-surgery-review-book:p0067-u1": {
+      "figure": null,
+      "pdf_page": 67,
+      "reason": "no caption",
+      "caption": "● Type III endoleak:"
+    },
+    "vascular-surgery-review-book:p0067-u2": {
+      "figure": null,
+      "pdf_page": 67,
+      "reason": "no caption",
+      "caption": "● Type IV & Type V Endoleak:"
+    },
+    "vascular-surgery-review-book:p0072-u1": {
+      "figure": null,
+      "pdf_page": 72,
+      "reason": "no caption",
+      "caption": "arteries"
+    },
+    "vascular-surgery-review-book:p0072-u2": {
+      "figure": null,
+      "pdf_page": 72,
+      "reason": "no caption",
+      "caption": "arteries"
+    },
+    "vascular-surgery-review-book:p0072-u3": {
+      "figure": null,
+      "pdf_page": 72,
+      "reason": "no caption",
+      "caption": "arteries"
+    },
+    "vascular-surgery-review-book:p0072-u4": {
+      "figure": null,
+      "pdf_page": 72,
+      "reason": "no caption",
+      "caption": "arteries"
+    },
+    "vascular-surgery-review-book:p0072-u5": {
+      "figure": null,
+      "pdf_page": 72,
+      "reason": "no caption",
+      "caption": "arteries"
+    },
+    "vascular-surgery-review-book:p0073-u1": {
+      "figure": null,
+      "pdf_page": 73,
+      "reason": "no caption",
+      "caption": "○ Patient positioned right lateral decubitus position (left side up), chest & pelvis are rotated left to allow for both right & left groin prep. ○ Level of intercostal incision determined by proximal "
+    },
+    "vascular-surgery-review-book:p0074-u1": {
+      "figure": null,
+      "pdf_page": 74,
+      "reason": "no caption",
+      "caption": "Stage & Description Image"
+    },
+    "vascular-surgery-review-book:p0074-u2": {
+      "figure": null,
+      "pdf_page": 74,
+      "reason": "no caption",
+      "caption": "Stage III: Proximal clamp is moved distal beyond intercostal patch to allow for antegrade spinal cord perfusion. Celiac, SMA & right renal reconstructed using carrel patch. Left renal artery reconstru"
+    },
+    "vascular-surgery-review-book:p0074-u3": {
+      "figure": null,
+      "pdf_page": 74,
+      "reason": "no caption",
+      "caption": "Stage IV: Proximal clamp moved distal beyond visceral segment. Aortic bifurcation reconstructed & distal anastomosis completed."
+    },
+    "vascular-surgery-review-book:p0074-u4": {
+      "figure": null,
+      "pdf_page": 74,
+      "reason": "no caption",
+      "caption": "Stage IV: Proximal clamp moved distal beyond visceral segment. Aortic bifurcation reconstructed & distal anastomosis completed."
+    },
+    "vascular-surgery-review-book:p0081-u1": {
+      "figure": null,
+      "pdf_page": 81,
+      "reason": "no caption",
+      "caption": "Management (PAU & IMH): ● Primary goal: prevent aortic rupture and/or progression of disease."
+    },
+    "vascular-surgery-review-book:p0081-u2": {
+      "figure": null,
+      "pdf_page": 81,
+      "reason": "no caption",
+      "caption": "Management (PAU & IMH): ● Primary goal: prevent aortic rupture and/or progression of disease."
+    },
+    "vascular-surgery-review-book:p0082-u1": {
+      "figure": null,
+      "pdf_page": 82,
+      "reason": "no caption",
+      "caption": "Debakey Type I Debakey Type II Debakey Type IIIa Debakey Type IIIb"
+    },
+    "vascular-surgery-review-book:p0082-u2": {
+      "figure": null,
+      "pdf_page": 82,
+      "reason": "no caption",
+      "caption": "Debakey Type I Debakey Type II Debakey Type IIIa Debakey Type IIIb"
+    },
+    "vascular-surgery-review-book:p0082-u3": {
+      "figure": null,
+      "pdf_page": 82,
+      "reason": "no caption",
+      "caption": "Debakey Type I Debakey Type II Debakey Type IIIa Debakey Type IIIb"
+    },
+    "vascular-surgery-review-book:p0083-u1": {
+      "figure": null,
+      "pdf_page": 83,
+      "reason": "no caption",
+      "caption": "● SVS aortic dissection nomenclature:"
+    },
+    "vascular-surgery-review-book:p0084-u1": {
+      "figure": null,
+      "pdf_page": 84,
+      "reason": "no caption",
+      "caption": "Symptoms might “come & go”"
+    },
+    "vascular-surgery-review-book:p0084-u2": {
+      "figure": null,
+      "pdf_page": 84,
+      "reason": "no caption",
+      "caption": "Symptoms might “come & go”"
+    },
+    "vascular-surgery-review-book:p0101-u1": {
+      "figure": null,
+      "pdf_page": 101,
+      "reason": "no caption",
+      "caption": "● In general, young patients are expected to have type I arch, but this often progresses to type II/III throughout life"
+    },
+    "vascular-surgery-review-book:p0101-u2": {
+      "figure": null,
+      "pdf_page": 101,
+      "reason": "no caption",
+      "caption": "● In general, young patients are expected to have type I arch, but this often progresses to type II/III throughout life"
+    },
+    "vascular-surgery-review-book:p0101-u3": {
+      "figure": null,
+      "pdf_page": 101,
+      "reason": "no caption",
+      "caption": "● In general, young patients are expected to have type I arch, but this often progresses to type II/III throughout life"
+    },
+    "vascular-surgery-review-book:p0104-u1": {
+      "figure": null,
+      "pdf_page": 104,
+      "reason": "no caption",
+      "caption": "Type Anatomy & Notes Image"
+    },
+    "vascular-surgery-review-book:p0104-u2": {
+      "figure": null,
+      "pdf_page": 104,
+      "reason": "no caption",
+      "caption": "Type II (Bovine Arch) Shared origin of L CCA & innominate artery"
+    },
+    "vascular-surgery-review-book:p0104-u3": {
+      "figure": null,
+      "pdf_page": 104,
+      "reason": "no caption",
+      "caption": "Type IV (Bovine & Left"
+    },
+    "vascular-surgery-review-book:p0104-u4": {
+      "figure": null,
+      "pdf_page": 104,
+      "reason": "no caption",
+      "caption": "Bovine & Left vertebral arch anatomy"
+    },
+    "vascular-surgery-review-book:p0104-u5": {
+      "figure": null,
+      "pdf_page": 104,
+      "reason": "no caption",
+      "caption": "Shared origin of right & left common carotid artery"
+    },
+    "vascular-surgery-review-book:p0105-u1": {
+      "figure": null,
+      "pdf_page": 105,
+      "reason": "no caption",
+      "caption": "○ Arch variants have been associated with increased incidence of thoracic aortic pathology ."
+    },
+    "vascular-surgery-review-book:p0105-u2": {
+      "figure": null,
+      "pdf_page": 105,
+      "reason": "no caption",
+      "caption": "Conduit: Dacron graft (12-14 mm)"
+    },
+    "vascular-surgery-review-book:p0105-u3": {
+      "figure": null,
+      "pdf_page": 105,
+      "reason": "no caption",
+      "caption": "Transverse supraclavicular incision overlying two heads of SCM"
+    },
+    "vascular-surgery-review-book:p0106-u1": {
+      "figure": null,
+      "pdf_page": 106,
+      "reason": "no caption",
+      "caption": "Dissection of scalene fat pad & anterior scalene will expose 2nd part SCA."
+    },
+    "vascular-surgery-review-book:p0106-u2": {
+      "figure": null,
+      "pdf_page": 106,
+      "reason": "no caption",
+      "caption": "Synthetic conduit preferred"
+    },
+    "vascular-surgery-review-book:p0107-u1": {
+      "figure": null,
+      "pdf_page": 107,
+      "reason": "no caption",
+      "caption": "● Vertebral artery anatomy & segments :"
+    },
+    "vascular-surgery-review-book:p0109-u1": {
+      "figure": null,
+      "pdf_page": 109,
+      "reason": "no caption",
+      "caption": "● Presentation :"
+    },
+    "vascular-surgery-review-book:p0118-u1": {
+      "figure": null,
+      "pdf_page": 118,
+      "reason": "no caption",
+      "caption": "● Axillofemoral bypass :"
+    },
+    "vascular-surgery-review-book:p0118-u2": {
+      "figure": null,
+      "pdf_page": 118,
+      "reason": "no caption",
+      "caption": "○ Which side (R/L) to place axillary anastomosis?"
+    },
+    "vascular-surgery-review-book:p0118-u3": {
+      "figure": null,
+      "pdf_page": 118,
+      "reason": "no caption",
+      "caption": "○ Which side (R/L) to place axillary anastomosis?"
+    },
+    "vascular-surgery-review-book:p0119-u1": {
+      "figure": null,
+      "pdf_page": 119,
+      "reason": "no caption",
+      "caption": "● Obturator bypass :"
+    },
+    "vascular-surgery-review-book:p0121-u1": {
+      "figure": null,
+      "pdf_page": 121,
+      "reason": "no caption",
+      "caption": "Linton Patch Taylor Patch Miller Cuff St. Mary’s Boot"
+    },
+    "vascular-surgery-review-book:p0121-u2": {
+      "figure": null,
+      "pdf_page": 121,
+      "reason": "no caption",
+      "caption": "Linton Patch Taylor Patch Miller Cuff St. Mary’s Boot"
+    },
+    "vascular-surgery-review-book:p0121-u3": {
+      "figure": null,
+      "pdf_page": 121,
+      "reason": "no caption",
+      "caption": "Linton Patch Taylor Patch Miller Cuff St. Mary’s Boot"
+    },
+    "vascular-surgery-review-book:p0121-u4": {
+      "figure": null,
+      "pdf_page": 121,
+      "reason": "no caption",
+      "caption": "Linton Patch Taylor Patch Miller Cuff St. Mary’s Boot"
+    },
+    "vascular-surgery-review-book:p0140-u1": {
+      "figure": null,
+      "pdf_page": 140,
+      "reason": "no caption",
+      "caption": "● Aberrant Right Subclavian Artery :"
+    },
+    "vascular-surgery-review-book:p0142-u1": {
+      "figure": null,
+      "pdf_page": 142,
+      "reason": "no caption",
+      "caption": "Same area where a cervical rib would cause compression."
+    },
+    "vascular-surgery-review-book:p0142-u2": {
+      "figure": null,
+      "pdf_page": 142,
+      "reason": "no caption",
+      "caption": "● Orientation of structures ( Medial → Lateral ) traversing 1st rib:"
+    },
+    "vascular-surgery-review-book:p0156-u1": {
+      "figure": null,
+      "pdf_page": 156,
+      "reason": "no caption",
+      "caption": "patent true lumen"
+    },
+    "vascular-surgery-review-book:p0156-u2": {
+      "figure": null,
+      "pdf_page": 156,
+      "reason": "no caption",
+      "caption": "patent true lumen"
+    },
+    "vascular-surgery-review-book:p0156-u3": {
+      "figure": null,
+      "pdf_page": 156,
+      "reason": "no caption",
+      "caption": "patent true lumen"
+    },
+    "vascular-surgery-review-book:p0156-u4": {
+      "figure": null,
+      "pdf_page": 156,
+      "reason": "no caption",
+      "caption": "patent true lumen"
+    },
+    "vascular-surgery-review-book:p0160-u1": {
+      "figure": null,
+      "pdf_page": 160,
+      "reason": "no caption",
+      "caption": "● Anatomic compression & anatomy:"
+    },
+    "vascular-surgery-review-book:p0171-u1": {
+      "figure": null,
+      "pdf_page": 171,
+      "reason": "no caption",
+      "caption": "● Abdominal Aortic Coarctation (“Middle Aortic Syndrome”) :"
+    },
+    "vascular-surgery-review-book:p0172-u1": {
+      "figure": null,
+      "pdf_page": 172,
+      "reason": "no caption",
+      "caption": "Reconstruction Notes Imaging"
+    },
+    "vascular-surgery-review-book:p0172-u2": {
+      "figure": null,
+      "pdf_page": 172,
+      "reason": "no caption",
+      "caption": "Large PTFE or dacron graft preferred conduit"
+    },
+    "vascular-surgery-review-book:p0179-u1": {
+      "figure": null,
+      "pdf_page": 179,
+      "reason": "no caption",
+      "caption": "Technique Notes Anatomy"
+    },
+    "vascular-surgery-review-book:p0179-u2": {
+      "figure": null,
+      "pdf_page": 179,
+      "reason": "no caption",
+      "caption": "Increases resistance in system by lengthening AVF"
+    },
+    "vascular-surgery-review-book:p0180-u1": {
+      "figure": null,
+      "pdf_page": 180,
+      "reason": "no caption",
+      "caption": "Revision Using Distal"
+    },
+    "vascular-surgery-review-book:p0180-u2": {
+      "figure": null,
+      "pdf_page": 180,
+      "reason": "no caption",
+      "caption": "Increases resistance in system by lengthening AVF"
+    },
+    "vascular-surgery-review-book:p0185-u1": {
+      "figure": null,
+      "pdf_page": 185,
+      "reason": "no caption",
+      "caption": "abnormality"
+    },
+    "vascular-surgery-review-book:p0185-u2": {
+      "figure": null,
+      "pdf_page": 185,
+      "reason": "no caption",
+      "caption": "abnormality"
+    },
+    "vascular-surgery-review-book:p0185-u3": {
+      "figure": null,
+      "pdf_page": 185,
+      "reason": "no caption",
+      "caption": "abnormality"
+    },
+    "vascular-surgery-review-book:p0187-u1": {
+      "figure": null,
+      "pdf_page": 187,
+      "reason": "no caption",
+      "caption": "Most accessible area (proximal & distal control obtained in neck)"
+    },
+    "vascular-surgery-review-book:p0189-u1": {
+      "figure": null,
+      "pdf_page": 189,
+      "reason": "no caption",
+      "caption": "○ V2/V3 segments most commonly involved with traumatic injury ○ Presentation: Asymptomatic (most common), posterior head/neck pain, vertebrobasilar symptoms"
+    },
+    "vascular-surgery-review-book:p0190-u1": {
+      "figure": null,
+      "pdf_page": 190,
+      "reason": "no caption",
+      "caption": "○ Key: zone of hematoma is determined during intraoperative exploration, not by CT imaging."
+    },
+    "vascular-surgery-review-book:p0203-u1": {
+      "figure": null,
+      "pdf_page": 203,
+      "reason": "no caption",
+      "caption": "Vein graft tunneled suprapubic & subcutaneous"
+    },
+    "vascular-surgery-review-book:p0203-u2": {
+      "figure": null,
+      "pdf_page": 203,
+      "reason": "no caption",
+      "caption": "Vein graft tunneled suprapubic & subcutaneous"
+    },
+    "vascular-surgery-review-book:p0214-u1": {
+      "figure": null,
+      "pdf_page": 214,
+      "reason": "no caption",
+      "caption": "Circumaortic left renal vein Most common renal vein anomaly (2-10% population)"
+    },
+    "vascular-surgery-review-book:p0214-u2": {
+      "figure": null,
+      "pdf_page": 214,
+      "reason": "no caption",
+      "caption": "Retroaortic left renal vein Renal vein runs posterior to aorta"
+    },
+    "vascular-surgery-review-book:p0215-u1": {
+      "figure": null,
+      "pdf_page": 215,
+      "reason": "no caption",
+      "caption": "Duplicate IVC Persistence of both right & left supracardinal veins"
+    },
+    "vascular-surgery-review-book:p0215-u2": {
+      "figure": null,
+      "pdf_page": 215,
+      "reason": "no caption",
+      "caption": "Left sided IVC Persistence of left supracardinal vein & abnormal regression of right supracardinal vein"
+    },
+    "vascular-surgery-review-book:p0223-u1": {
+      "figure": null,
+      "pdf_page": 223,
+      "reason": "no caption",
+      "caption": "● Mechanism of IVC filters :"
+    },
+    "vascular-surgery-review-book:p0230-u1": {
+      "figure": null,
+      "pdf_page": 230,
+      "reason": "no caption",
+      "caption": "■ (A): RBC moving towards probe. Detected frequency = shorter wavelength, R = increased frequency ■ (B): RBC moving away from probe. Detected frequency = longer wavelength, R = decreased frequency."
+    },
+    "vascular-surgery-review-book:p0231-u1": {
+      "figure": null,
+      "pdf_page": 231,
+      "reason": "no caption",
+      "caption": "Color Doppler"
+    },
+    "vascular-surgery-review-book:p0231-u2": {
+      "figure": null,
+      "pdf_page": 231,
+      "reason": "no caption",
+      "caption": "Detection of blood flow in low flow, tortuous vessels (kidney"
+    },
+    "vascular-surgery-review-book:p0231-u3": {
+      "figure": null,
+      "pdf_page": 231,
+      "reason": "no caption",
+      "caption": "● Primary Modes of Duplex Ultrasound: Spectral (Pulsed) Doppler"
+    },
+    "vascular-surgery-review-book:p0232-u1": {
+      "figure": null,
+      "pdf_page": 232,
+      "reason": "no caption",
+      "caption": "Peak systolic velocity 100 cm/sec Early diastolic flow reversal velocity - 35 cm/sec"
+    },
+    "vascular-surgery-review-book:p0232-u2": {
+      "figure": null,
+      "pdf_page": 232,
+      "reason": "no caption",
+      "caption": "**Notice the scale is inverted, therefore flow above the baseline represents"
+    },
+    "vascular-surgery-review-book:p0232-u3": {
+      "figure": null,
+      "pdf_page": 232,
+      "reason": "no caption",
+      "caption": "High resistance, triphasic waveform"
+    },
+    "vascular-surgery-review-book:p0232-u4": {
+      "figure": null,
+      "pdf_page": 232,
+      "reason": "no caption",
+      "caption": "Low resistance, biphasic waveform"
+    },
+    "vascular-surgery-review-book:p0233-u1": {
+      "figure": null,
+      "pdf_page": 233,
+      "reason": "no caption",
+      "caption": "Spectral Broadening: Shadowing under waveform represents multiple velocities detected"
+    },
+    "vascular-surgery-review-book:p0233-u2": {
+      "figure": null,
+      "pdf_page": 233,
+      "reason": "no caption",
+      "caption": "Laminar Flow: Absence of shadowing under waveform (appears dark)"
+    },
+    "vascular-surgery-review-book:p0233-u3": {
+      "figure": null,
+      "pdf_page": 233,
+      "reason": "no caption",
+      "caption": "Blood flow velocity detected in vessel is much higher than current scale"
+    },
+    "vascular-surgery-review-book:p0233-u4": {
+      "figure": null,
+      "pdf_page": 233,
+      "reason": "no caption",
+      "caption": "Mirror image of spectral waveform. True waveform is above the baseline"
+    },
+    "vascular-surgery-review-book:p0234-u1": {
+      "figure": null,
+      "pdf_page": 234,
+      "reason": "no caption",
+      "caption": "○ “Critical stenosis”: defined as > 50% diameter reduction = > 75% cross sectional area reduction ."
+    },
+    "vascular-surgery-review-book:p0234-u2": {
+      "figure": null,
+      "pdf_page": 234,
+      "reason": "no caption",
+      "caption": "○ The earliest detected change at site of stenosis: widening of waveform (spectral broadening) in early diastole."
+    },
+    "vascular-surgery-review-book:p0235-u1": {
+      "figure": null,
+      "pdf_page": 235,
+      "reason": "no caption",
+      "caption": "PVR is less affected by arterial calcification than pressure measurements, therefore PVR in combination with segmental pressure is more effective than either modality alone ."
+    },
+    "vascular-surgery-review-book:p0238-u1": {
+      "figure": null,
+      "pdf_page": 238,
+      "reason": "no caption",
+      "caption": "Common femoral vein shows no respiratory variation, indicating femoral vein &/or more proximal obstruction"
+    },
+    "vascular-surgery-review-book:p0238-u2": {
+      "figure": null,
+      "pdf_page": 238,
+      "reason": "no caption",
+      "caption": "Interpretation of image from left to right: Augmentation results in venous reflux, causing the flow direction to reverse (moves from below baseline to above baseline). The flow"
+    },
+    "vascular-surgery-review-book:p0252-u1": {
+      "figure": null,
+      "pdf_page": 252,
+      "reason": "no caption",
+      "caption": "■ Only time this occurs is when you place your own body part within the image (ex. hand) ○ Scatter radiation"
+    }
+  },
+  "excluded_count": 97,
+  "audit_missing": [],
+  "audit_unfound": []
+}

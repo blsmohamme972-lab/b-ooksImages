@@ -1,0 +1,326 @@
+{
+  "book": "medical-management-thoracic-surgery",
+  "status": "done",
+  "total_pages": 544,
+  "next_page": 545,
+  "figures_expected": 483,
+  "images_cataloged": 489,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        544
+      ],
+      "added": 496
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        544
+      ],
+      "added": 5
+    }
+  ],
+  "excluded": {
+    "medical-management-thoracic-surgery:p0002-u1": {
+      "figure": null,
+      "pdf_page": 2,
+      "reason": "no caption",
+      "caption": "Last digit is the print number: 9 8 7 6 5 4 3 2 1"
+    },
+    "medical-management-thoracic-surgery:p0011-u1": {
+      "figure": null,
+      "pdf_page": 11,
+      "reason": "no caption",
+      "caption": "DIAGNOSTIC WORKUP OF THE THORACIC SURGERY PATIENT"
+    },
+    "medical-management-thoracic-surgery:p0013-u1": {
+      "figure": null,
+      "pdf_page": 13,
+      "reason": "no caption",
+      "caption": "Figure 1-1—cont’d."
+    },
+    "medical-management-thoracic-surgery:p0014-u1": {
+      "figure": null,
+      "pdf_page": 14,
+      "reason": "no caption",
+      "caption": "B"
+    },
+    "medical-management-thoracic-surgery:p0014-u2": {
+      "figure": null,
+      "pdf_page": 14,
+      "reason": "no caption",
+      "caption": "Figure 1-2—cont’d: B, At the level of the aortic arch (AA), the azygos vein can be seen lateral to the trachea (T) as it ascends in the posterior mediastinum and arches forward to join the superior ve"
+    },
+    "medical-management-thoracic-surgery:p0029-u1": {
+      "figure": null,
+      "pdf_page": 29,
+      "reason": "no caption",
+      "caption": "Figure 1-23—cont’d: C, Coned-down image of a posteroanterior chest radiograph in a patient with a posteriorly located neurogenic tumor as confirmed by magnetic resonance imaging (D). The margin is ver"
+    },
+    "medical-management-thoracic-surgery:p0055-u1": {
+      "figure": null,
+      "pdf_page": 55,
+      "reason": "no caption",
+      "caption": "Figure 2-18—cont’d: C, Perfusion lung scans in a 61-year-old patient with emphysema. Note the bilateral reduction of upper lobe perfusion. D, Quantitative perfusion analysis of same patient demonstrat"
+    },
+    "medical-management-thoracic-surgery:p0059-u1": {
+      "figure": null,
+      "pdf_page": 59,
+      "reason": "no caption",
+      "caption": "Figure 2-22—cont’d: C, CT scan of same patient demonstrating mediastinal tumor involvement."
+    },
+    "medical-management-thoracic-surgery:p0064-u1": {
+      "figure": null,
+      "pdf_page": 64,
+      "reason": "no caption",
+      "caption": "Figure 2-28—cont’d: The pulmonary nodule was resected and found to be a primary lung cancer."
+    },
+    "medical-management-thoracic-surgery:fig-3.1": {
+      "figure": "3.1",
+      "pdf_page": 72,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 3-1: Algorithm for assessing pulmonary function prior to major lung resection."
+    },
+    "medical-management-thoracic-surgery:p0072-u1": {
+      "figure": null,
+      "pdf_page": 72,
+      "reason": "no caption",
+      "caption": "m Acute or recent MI (MI within prior 30 days) with evi-"
+    },
+    "medical-management-thoracic-surgery:fig-3.2": {
+      "figure": "3.2",
+      "pdf_page": 73,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 3-2: American College of Cardiology/American Heart Association Algorithm for evaluation and management of possible coronary artery disease. A, Major predictors or Recent Revascularization. B, I"
+    },
+    "medical-management-thoracic-surgery:p0097-u1": {
+      "figure": null,
+      "pdf_page": 97,
+      "reason": "no caption",
+      "caption": "THORACIC SURGICAL PROCEDURES AND MANAGEMENT"
+    },
+    "medical-management-thoracic-surgery:p0126-u1": {
+      "figure": null,
+      "pdf_page": 126,
+      "reason": "no caption",
+      "caption": "UPPER AIRWAY"
+    },
+    "medical-management-thoracic-surgery:p0147-u1": {
+      "figure": null,
+      "pdf_page": 147,
+      "reason": "no caption",
+      "caption": "DISORDERS OF THE LUNG"
+    },
+    "medical-management-thoracic-surgery:fig-14.11": {
+      "figure": "14.11",
+      "pdf_page": 154,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 14-11: A proposed algorithm for the manage- ment of a prenatally diagnosed pulmonary lesion."
+    },
+    "medical-management-thoracic-surgery:fig-17.1": {
+      "figure": "17.1",
+      "pdf_page": 187,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 17-1: Algorithm for treatment of massive hemoptysis with diffuse bleeding or large vessel disease."
+    },
+    "medical-management-thoracic-surgery:fig-17.2": {
+      "figure": "17.2",
+      "pdf_page": 188,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 17-2: Algorithm for Treat- ment of Massive Hemoptysis from small vessel disease."
+    },
+    "medical-management-thoracic-surgery:p0188-u1": {
+      "figure": null,
+      "pdf_page": 188,
+      "reason": "no caption",
+      "caption": "Good reserve"
+    },
+    "medical-management-thoracic-surgery:fig-21.7": {
+      "figure": "21.7",
+      "pdf_page": 214,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 21-7: Cumulative proportion of patients with non–small cell carcinoma expected to survive 5 years according to clinical stage. Number of patients cIA, n ¼ 675; cIB, n ¼ 1130; cIIA, n ¼ 26; cIIB"
+    },
+    "medical-management-thoracic-surgery:fig-21.8": {
+      "figure": "21.8",
+      "pdf_page": 214,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 21-8: Cumulative proportion of patients with non–small cell lung cancer expected to survive 5 years according to surgical-pathologic stage. pStage IA, n ¼ 511; pIB, n ¼ 549; pIIa, n ¼ 76; pIIB,"
+    },
+    "medical-management-thoracic-surgery:fig-21.9": {
+      "figure": "21.9",
+      "pdf_page": 214,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 21-9: Cumulative proportion of patients with small cell carcinoma expected to survive 5 years according to clinical stage. Number of patients: cIA, n ¼ 12; cIB, n ¼ 59; cIIA, n ¼ 3; cIIB, n ¼ 2"
+    },
+    "medical-management-thoracic-surgery:p0219-u1": {
+      "figure": null,
+      "pdf_page": 219,
+      "reason": "no caption",
+      "caption": "0%"
+    },
+    "medical-management-thoracic-surgery:p0320-u1": {
+      "figure": null,
+      "pdf_page": 320,
+      "reason": "no caption",
+      "caption": "LUNG TRANSPLANTATION"
+    },
+    "medical-management-thoracic-surgery:p0373-u1": {
+      "figure": null,
+      "pdf_page": 373,
+      "reason": "no caption",
+      "caption": "THE MEDIASTINUM"
+    },
+    "medical-management-thoracic-surgery:p0422-u1": {
+      "figure": null,
+      "pdf_page": 422,
+      "reason": "no caption",
+      "caption": "DISEASES OF THE PLEURA"
+    },
+    "medical-management-thoracic-surgery:fig-49.5": {
+      "figure": "49.5",
+      "pdf_page": 448,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 49-5: Treatment algorithm for primary spontaneous pneumo- thorax."
+    },
+    "medical-management-thoracic-surgery:fig-49.6": {
+      "figure": "49.6",
+      "pdf_page": 450,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 49-6: Treatment algorithm for secondary spontaneous pneumo- thorax."
+    },
+    "medical-management-thoracic-surgery:p0455-u1": {
+      "figure": null,
+      "pdf_page": 455,
+      "reason": "no caption",
+      "caption": "DISEASES OF THE CHEST WALL AND DIAPHRAGM"
+    },
+    "medical-management-thoracic-surgery:fig-50.6": {
+      "figure": "50.6",
+      "pdf_page": 460,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 50-6: Survival of 72 patients with chondrosarcoma classified by the extent of resection. Zero time on the abscissa represents the day of resection. The numbers in parentheses are the number of "
+    },
+    "medical-management-thoracic-surgery:p0464-u1": {
+      "figure": null,
+      "pdf_page": 464,
+      "reason": "no caption",
+      "caption": "Figure 50-11—cont’d: E, The pectoralis major muscles have been overlapped and sutured in place obliterating the mediastinal dead space. Also, drains are placed above and below the muscle flaps. F, Ski"
+    },
+    "medical-management-thoracic-surgery:p0468-u1": {
+      "figure": null,
+      "pdf_page": 468,
+      "reason": "no caption",
+      "caption": "Figure 50-13—cont’d: D, Following resection of all irradiated anterior chest wall bone, cartilage, and soft tissue and serial intraoperative wound de´bridements and pack changes, a left latissimus dor"
+    },
+    "medical-management-thoracic-surgery:p0472-u1": {
+      "figure": null,
+      "pdf_page": 472,
+      "reason": "no caption",
+      "caption": "Figure 50-17—cont’d: C, The bronchopleural fistula was identified and the remaining right mainstem bronchus dissected out. D, The bronchial stump was closed with interrupted 3-0 polypropylene suture, "
+    },
+    "medical-management-thoracic-surgery:p0473-u1": {
+      "figure": null,
+      "pdf_page": 473,
+      "reason": "no caption",
+      "caption": "Figure 50-17—cont’d: I, The wound is closed in layers, and the skin is closed with a watertight closure using polypropylene suture. Before placing the last stitch, the chest cavity is filled with anti"
+    },
+    "medical-management-thoracic-surgery:p0483-u1": {
+      "figure": null,
+      "pdf_page": 483,
+      "reason": "no caption",
+      "caption": "PULMONARY VASCULAR CONDITIONS"
+    },
+    "medical-management-thoracic-surgery:p0496-u1": {
+      "figure": null,
+      "pdf_page": 496,
+      "reason": "no caption",
+      "caption": "THORACIC TRAUMA"
+    },
+    "medical-management-thoracic-surgery:p0508-u1": {
+      "figure": null,
+      "pdf_page": 508,
+      "reason": "no caption",
+      "caption": "DISORDERS OF THE ESOPHAGUS"
+    },
+    "medical-management-thoracic-surgery:p0513-u1": {
+      "figure": null,
+      "pdf_page": 513,
+      "reason": "no caption",
+      "caption": "B"
+    },
+    "medical-management-thoracic-surgery:p0513-u2": {
+      "figure": null,
+      "pdf_page": 513,
+      "reason": "no caption",
+      "caption": "Figure 56-4—cont’d: B, Figure demonstrating completed neck dissection and mediastinal mobilization. C, Completion of cervical esophagogastric anastomosis. (Adapted from Orringer MB. General thoracic s"
+    },
+    "medical-management-thoracic-surgery:fig-15.2": {
+      "figure": "15.2",
+      "pdf_page": 158,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 15-2: Major outcomes in the National Emphysema Treatment Trial in patients undergoing lung volume reduction surgery stratified by baseline exercise capacity and pattern of emphysema."
+    },
+    "medical-management-thoracic-surgery:fig-15.3": {
+      "figure": "15.3",
+      "pdf_page": 158,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 15-3: Proposed approach for patient consideration for lung volume reduction surgery. (Reproduced with permission from Criner GJ, Sternberg AL, National Emphysema Treatment Trial Research Group."
+    },
+    "medical-management-thoracic-surgery:fig-31.2": {
+      "figure": "31.2",
+      "pdf_page": 299,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 31-2: Calculation of predicted postoperative pulmo- nary functions. Formula used is determined by degree of impairment and degree of resection required (see text)."
+    },
+    "medical-management-thoracic-surgery:fig-36.6": {
+      "figure": "36.6",
+      "pdf_page": 326,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 36-6: Use of “extended” donors. Common conclusion: No effect on short- or long-term survival."
+    },
+    "medical-management-thoracic-surgery:fig-43.4": {
+      "figure": "43.4",
+      "pdf_page": 399,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 43-4: Figure depicting pos- sible mechanisms whereby Human herpesvirus 8 results in disease pro- cesses. (Adapted from Filly R, Blank N, Castellino RA. Radiographic distribution of intrathoraci"
+    },
+    "medical-management-thoracic-surgery:fig-47.6": {
+      "figure": "47.6",
+      "pdf_page": 436,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 47-6: Decision schema for the treatment of malignant pleural effusions."
+    }
+  },
+  "excluded_count": 45,
+  "dropped": [
+    "medical-management-thoracic-surgery:fig-15.2",
+    "medical-management-thoracic-surgery:fig-15.3",
+    "medical-management-thoracic-surgery:fig-31.2",
+    "medical-management-thoracic-surgery:fig-36.6",
+    "medical-management-thoracic-surgery:fig-47.6",
+    "medical-management-thoracic-surgery:fig-52.4",
+    "medical-management-thoracic-surgery:fig-22.41-p237",
+    "medical-management-thoracic-surgery:fig-40.1",
+    "medical-management-thoracic-surgery:fig-40.2",
+    "medical-management-thoracic-surgery:fig-41.4-p367",
+    "medical-management-thoracic-surgery:fig-43.4"
+  ],
+  "drop_reasons": {
+    "medical-management-thoracic-surgery:fig-15.2": "statistical chart / table / algorithm / tracing (out of scope)",
+    "medical-management-thoracic-surgery:fig-15.3": "statistical chart / table / algorithm / tracing (out of scope)",
+    "medical-management-thoracic-surgery:fig-31.2": "statistical chart / table / algorithm / tracing (out of scope)",
+    "medical-management-thoracic-surgery:fig-36.6": "statistical chart / table / algorithm / tracing (out of scope)",
+    "medical-management-thoracic-surgery:fig-47.6": "statistical chart / table / algorithm / tracing (out of scope)",
+    "medical-management-thoracic-surgery:fig-52.4": "false caption: running-text fragment, not a legend",
+    "medical-management-thoracic-surgery:fig-22.41-p237": "x",
+    "medical-management-thoracic-surgery:fig-40.1": "x",
+    "medical-management-thoracic-surgery:fig-40.2": "immunology mechanism diagram (out of scope)",
+    "medical-management-thoracic-surgery:fig-41.4-p367": "protein schematic (out of scope)",
+    "medical-management-thoracic-surgery:fig-43.4": "pathogenesis flow-chart (out of scope)"
+  }
+}

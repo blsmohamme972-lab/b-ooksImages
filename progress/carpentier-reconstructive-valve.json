@@ -1,0 +1,270 @@
+{
+  "book": "carpentier-reconstructive-valve",
+  "status": "done",
+  "total_pages": 363,
+  "next_page": 364,
+  "figures_expected": 289,
+  "images_cataloged": 298,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        363
+      ],
+      "added": 298
+    }
+  ],
+  "excluded": {
+    "carpentier-reconstructive-valve:p0004-u1": {
+      "figure": null,
+      "pdf_page": 4,
+      "reason": "no caption",
+      "caption": "Illustrations by Alain Carpentier and Marcia Williams"
+    },
+    "carpentier-reconstructive-valve:fig-1.1": {
+      "figure": "1.1",
+      "pdf_page": 12,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 1-1 Actuarial comparative evaluation of 4 concomitant series of 100 patients undergoing surgery for mitral valve regurgitation using either valve reconstruction or valve replacement. (From Peri"
+    },
+    "carpentier-reconstructive-valve:p0015-u1": {
+      "figure": null,
+      "pdf_page": 15,
+      "reason": "no caption",
+      "caption": "Application of the Pathophysiological Triad in Degenerative Mitral Valve Diseases"
+    },
+    "carpentier-reconstructive-valve:p0015-u2": {
+      "figure": null,
+      "pdf_page": 15,
+      "reason": "no caption",
+      "caption": "Pathophysiological Triad2"
+    },
+    "carpentier-reconstructive-valve:p0015-u3": {
+      "figure": null,
+      "pdf_page": 15,
+      "reason": "no caption",
+      "caption": "Valvular Lesions"
+    },
+    "carpentier-reconstructive-valve:p0016-u1": {
+      "figure": null,
+      "pdf_page": 16,
+      "reason": "no caption",
+      "caption": "• Type I: Valve dysfunction with normal leaﬂ et motion. In type I valve dysfunction, the course of the leaﬂ ets between systole and diastole has normal amplitude. The valve is regurgitant because of e"
+    },
+    "carpentier-reconstructive-valve:p0016-u2": {
+      "figure": null,
+      "pdf_page": 16,
+      "reason": "no caption",
+      "caption": "Valve Dysfunctions and Corresponding Lesions"
+    },
+    "carpentier-reconstructive-valve:p0029-u1": {
+      "figure": null,
+      "pdf_page": 29,
+      "reason": "no caption",
+      "caption": "De-airing Procedures"
+    },
+    "carpentier-reconstructive-valve:p0037-u1": {
+      "figure": null,
+      "pdf_page": 37,
+      "reason": "no caption",
+      "caption": "Dimensions of Mitral Valve Oriﬁ ce (from Ormiston3)"
+    },
+    "carpentier-reconstructive-valve:p0052-u1": {
+      "figure": null,
+      "pdf_page": 52,
+      "reason": "no caption",
+      "caption": "Etiology of Valvular Diseases"
+    },
+    "carpentier-reconstructive-valve:p0054-u1": {
+      "figure": null,
+      "pdf_page": 54,
+      "reason": "no caption",
+      "caption": "Carpentier’s Functional Classiﬁ cation1,2"
+    },
+    "carpentier-reconstructive-valve:p0059-u1": {
+      "figure": null,
+      "pdf_page": 59,
+      "reason": "no caption",
+      "caption": "Symptomatic Patients"
+    },
+    "carpentier-reconstructive-valve:p0059-u2": {
+      "figure": null,
+      "pdf_page": 59,
+      "reason": "no caption",
+      "caption": "Grading of Mitral Valve Regurgitation"
+    },
+    "carpentier-reconstructive-valve:p0124-u1": {
+      "figure": null,
+      "pdf_page": 124,
+      "reason": "no caption",
+      "caption": "This technique evolved from the historical McGoon’s pli- cation technique4,5 (inset), which was efﬁ cient but had the single disadvantage of leaving a segment of pathologi- cal tissue, which could lat"
+    },
+    "carpentier-reconstructive-valve:p0124-u2": {
+      "figure": null,
+      "pdf_page": 124,
+      "reason": "no caption",
+      "caption": "Reconstructive Techniques in Posterior Leaﬂ et Prolapse"
+    },
+    "carpentier-reconstructive-valve:p0130-u1": {
+      "figure": null,
+      "pdf_page": 130,
+      "reason": "no caption",
+      "caption": "more than 20 mm (inset a), a limited horizontal triangu- lar resection is carried out at the base to adjust their height to avoid systolic anterior motion.5,8,9 The height of each remnant may not be i"
+    },
+    "carpentier-reconstructive-valve:p0130-u2": {
+      "figure": null,
+      "pdf_page": 130,
+      "reason": "no caption",
+      "caption": "more than 20 mm (inset a), a limited horizontal triangu- lar resection is carried out at the base to adjust their height to avoid systolic anterior motion.5,8,9 The height of each remnant may not be i"
+    },
+    "carpentier-reconstructive-valve:p0194-u1": {
+      "figure": null,
+      "pdf_page": 194,
+      "reason": "no caption",
+      "caption": "*Bacterial endocarditis may be a primary valve disease or may complicate the course of a pre-existing valve disease."
+    },
+    "carpentier-reconstructive-valve:p0194-u2": {
+      "figure": null,
+      "pdf_page": 194,
+      "reason": "no caption",
+      "caption": "Tricuspid Valve Lesions"
+    },
+    "carpentier-reconstructive-valve:p0195-u1": {
+      "figure": null,
+      "pdf_page": 195,
+      "reason": "no caption",
+      "caption": "Carpentier’s Functional Classiﬁ cation"
+    },
+    "carpentier-reconstructive-valve:p0197-u1": {
+      "figure": null,
+      "pdf_page": 197,
+      "reason": "no caption",
+      "caption": "Feasibility of Valve Reconstruction in Tricuspid Stenosis"
+    },
+    "carpentier-reconstructive-valve:p0197-u2": {
+      "figure": null,
+      "pdf_page": 197,
+      "reason": "no caption",
+      "caption": "Valve Dysfunctions and Corresponding Lesions"
+    },
+    "carpentier-reconstructive-valve:p0198-u1": {
+      "figure": null,
+      "pdf_page": 198,
+      "reason": "no caption",
+      "caption": "Decision-Making Process by Intraoperative Inspection1"
+    },
+    "carpentier-reconstructive-valve:p0227-u1": {
+      "figure": null,
+      "pdf_page": 227,
+      "reason": "no caption",
+      "caption": "Aortic Valve Lesions"
+    },
+    "carpentier-reconstructive-valve:p0227-u2": {
+      "figure": null,
+      "pdf_page": 227,
+      "reason": "no caption",
+      "caption": "Aortic Valve Lesions"
+    },
+    "carpentier-reconstructive-valve:p0228-u1": {
+      "figure": null,
+      "pdf_page": 228,
+      "reason": "no caption",
+      "caption": "Valve Dysfunctions and Corresponding Lesions"
+    },
+    "carpentier-reconstructive-valve:p0228-u2": {
+      "figure": null,
+      "pdf_page": 228,
+      "reason": "no caption",
+      "caption": "Modiﬁ ed from Douglas et al.2"
+    },
+    "carpentier-reconstructive-valve:fig-22.9": {
+      "figure": "22.9",
+      "pdf_page": 234,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 22-9 Freedom from death (solid line) and valve- related complications (dashed line) in patients undergoing aortic cusp extension for rheumatic aortic valve insufﬁ ciency. (From Grinda JM, et al"
+    },
+    "carpentier-reconstructive-valve:p0238-u1": {
+      "figure": null,
+      "pdf_page": 238,
+      "reason": "no caption",
+      "caption": "Modiﬁ ed from Rowlatt UF, et al.5"
+    },
+    "carpentier-reconstructive-valve:p0252-u1": {
+      "figure": null,
+      "pdf_page": 252,
+      "reason": "no caption",
+      "caption": "From Chauvaud et al.12"
+    },
+    "carpentier-reconstructive-valve:p0253-u1": {
+      "figure": null,
+      "pdf_page": 253,
+      "reason": "no caption",
+      "caption": "From Chauvaud et al12."
+    },
+    "carpentier-reconstructive-valve:p0257-u1": {
+      "figure": null,
+      "pdf_page": 257,
+      "reason": "no caption",
+      "caption": "Carpentier’s Classiﬁ cation of Ebstein’s Anomaly"
+    },
+    "carpentier-reconstructive-valve:p0262-u1": {
+      "figure": null,
+      "pdf_page": 262,
+      "reason": "no caption",
+      "caption": "Modiﬁ ed from Rowlatt UF, et al.13 The approximate standard deviations are 1.7 mm (body surface area <1.0 m2) and 1.5 (body surface area >1.0 m2) for tricuspid valve."
+    },
+    "carpentier-reconstructive-valve:p0276-u1": {
+      "figure": null,
+      "pdf_page": 276,
+      "reason": "no caption",
+      "caption": "From Carpentier A et al.2"
+    },
+    "carpentier-reconstructive-valve:p0289-u1": {
+      "figure": null,
+      "pdf_page": 289,
+      "reason": "no caption",
+      "caption": "From Carpentier et al.4"
+    },
+    "carpentier-reconstructive-valve:p0294-u1": {
+      "figure": null,
+      "pdf_page": 294,
+      "reason": "no caption",
+      "caption": "Diagnostic Criteria of Infective Endocarditis"
+    },
+    "carpentier-reconstructive-valve:p0295-u1": {
+      "figure": null,
+      "pdf_page": 295,
+      "reason": "no caption",
+      "caption": "Valvular Dysfunctions and Lesions in Endocarditis"
+    },
+    "carpentier-reconstructive-valve:p0296-u1": {
+      "figure": null,
+      "pdf_page": 296,
+      "reason": "no caption",
+      "caption": "Surgical Indications in Infective Endocarditis"
+    },
+    "carpentier-reconstructive-valve:p0340-u1": {
+      "figure": null,
+      "pdf_page": 340,
+      "reason": "no caption",
+      "caption": "* Techniques are extensively described in Section II."
+    },
+    "carpentier-reconstructive-valve:p0341-u1": {
+      "figure": null,
+      "pdf_page": 341,
+      "reason": "no caption",
+      "caption": "* Techniques are extensively described in Section II."
+    },
+    "carpentier-reconstructive-valve:p0342-u1": {
+      "figure": null,
+      "pdf_page": 342,
+      "reason": "no caption",
+      "caption": "* Techniques are extensively described in Section II."
+    }
+  },
+  "excluded_count": 41,
+  "audit_missing": [],
+  "audit_unfound": []
+}

@@ -1,0 +1,156 @@
+{
+  "book": "medical-thoracoscopy-atlas",
+  "status": "done",
+  "total_pages": 191,
+  "next_page": 192,
+  "figures_expected": 199,
+  "images_cataloged": 202,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        191
+      ],
+      "added": 195
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        191
+      ],
+      "added": 77
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        191
+      ],
+      "added": 9
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        191
+      ],
+      "added": 2
+    }
+  ],
+  "excluded": {
+    "medical-thoracoscopy-atlas:p0002-u1": {
+      "figure": null,
+      "pdf_page": 2,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "medical-thoracoscopy-atlas:p0020-u1": {
+      "figure": null,
+      "pdf_page": 20,
+      "reason": "no caption",
+      "caption": "Fig. 1.4a,b Original drawings of thoracoscopic situations by Jacobaeus. (Courtesy of Gunnar Hillerdal.)"
+    },
+    "medical-thoracoscopy-atlas:p0020-u2": {
+      "figure": null,
+      "pdf_page": 20,
+      "reason": "no caption",
+      "caption": "Fig. 1.4a,b Original drawings of thoracoscopic situations by Jacobaeus. (Courtesy of Gunnar Hillerdal.)"
+    },
+    "medical-thoracoscopy-atlas:p0022-u1": {
+      "figure": null,
+      "pdf_page": 22,
+      "reason": "no caption",
+      "caption": "1 Introduction 9"
+    },
+    "medical-thoracoscopy-atlas:p0022-u2": {
+      "figure": null,
+      "pdf_page": 22,
+      "reason": "no caption",
+      "caption": "1 Introduction 9"
+    },
+    "medical-thoracoscopy-atlas:p0022-u3": {
+      "figure": null,
+      "pdf_page": 22,
+      "reason": "no caption",
+      "caption": "Fig. 1.8a–d Drawings demonstrating the cauterization of different adhesions. (From Cova 1927.)"
+    },
+    "medical-thoracoscopy-atlas:p0022-u4": {
+      "figure": null,
+      "pdf_page": 22,
+      "reason": "no caption",
+      "caption": "Fig. 1.8a–d Drawings demonstrating the cauterization of different adhesions. (From Cova 1927.)"
+    },
+    "medical-thoracoscopy-atlas:p0024-u1": {
+      "figure": null,
+      "pdf_page": 24,
+      "reason": "no caption",
+      "caption": "In the years between 1950 and 1960, with the advent of antibiotic therapy for tuberculosis, the era of pneumo- thorax therapy of pulmonary tuberculosis came to an end. Figure 1.11 illustrates this dec"
+    },
+    "medical-thoracoscopy-atlas:fig-3.4": {
+      "figure": "3.4",
+      "pdf_page": 37,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 3.4 Algorithm for the diag- nostic approach to pleural effusions."
+    },
+    "medical-thoracoscopy-atlas:fig-3.14": {
+      "figure": "3.14",
+      "pdf_page": 46,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 3.14 Algorithm for the management of parapneumonic effusions/empyema. (From Loddenkemper et al. 2004, reprinted with permission from ERS Journals Ltd.)"
+    },
+    "medical-thoracoscopy-atlas:fig-3.15": {
+      "figure": "3.15",
+      "pdf_page": 48,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 3.15 Algorithm of options for the treatment of malignant pleu- ral effusions, depending upon the performance score of the patient."
+    },
+    "medical-thoracoscopy-atlas:fig-3.22": {
+      "figure": "3.22",
+      "pdf_page": 56,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 3.22 Algorithm for the ap- proach to the treatment of primary spontaneous pneumothorax. * After informed consent or in certain pa- tient groups (aircraft personnel, div- ers); ** Staple blebectom"
+    },
+    "medical-thoracoscopy-atlas:p0058-u1": {
+      "figure": null,
+      "pdf_page": 58,
+      "reason": "no caption",
+      "caption": "Table 3.10 Frequent and/or typical causes of secondary spontane- ous pneumothorax"
+    },
+    "medical-thoracoscopy-atlas:fig-3.24": {
+      "figure": "3.24",
+      "pdf_page": 61,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 3.24 Relationship between preexisting total lung capacity (TLC) (% normal) and duration of drainage in the 17 patients in whom drainage lasted at least 1 day. A significant correlation was found "
+    },
+    "medical-thoracoscopy-atlas:p0065-u1": {
+      "figure": null,
+      "pdf_page": 65,
+      "reason": "no caption",
+      "caption": "52 Section A: Manual"
+    },
+    "medical-thoracoscopy-atlas:fig-14.9": {
+      "figure": "14.9",
+      "pdf_page": 120,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 14.9 a Malignant pleural effusion due to adenocarcinoma. After drainage of 1200 mL of serous effusion: larger tumor nodules on the chest wall pleura. Here, an area with chronic inflammatory chang"
+    }
+  },
+  "excluded_count": 16,
+  "dropped": [
+    "medical-thoracoscopy-atlas:fig-3.2-p35",
+    "medical-thoracoscopy-atlas:fig-1.3a",
+    "medical-thoracoscopy-atlas:fig-8.1-p50",
+    "medical-thoracoscopy-atlas:fig-11.3f"
+  ],
+  "drop_reasons": {
+    "medical-thoracoscopy-atlas:fig-3.2-p35": "false caption: running-text sentence, not a legend",
+    "medical-thoracoscopy-atlas:fig-1.3a": "false caption: running-text sentence, not a legend",
+    "medical-thoracoscopy-atlas:fig-8.1-p50": "false caption: running-text sentence, not a legend",
+    "medical-thoracoscopy-atlas:fig-11.3f": "false caption: running-text sentence, not a legend"
+  },
+  "audit_missing": [],
+  "audit_unfound": []
+}

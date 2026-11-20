@@ -1,0 +1,498 @@
+{
+  "book": "state-of-art-coronary-revascularization",
+  "status": "done",
+  "total_pages": 521,
+  "next_page": 522,
+  "figures_expected": 169,
+  "images_cataloged": 169,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        521
+      ],
+      "added": 171
+    }
+  ],
+  "excluded": {
+    "state-of-art-coronary-revascularization:p0024-u1": {
+      "figure": null,
+      "pdf_page": 24,
+      "reason": "no caption",
+      "caption": "Nick Townsend"
+    },
+    "state-of-art-coronary-revascularization:p0041-u1": {
+      "figure": null,
+      "pdf_page": 41,
+      "reason": "no caption",
+      "caption": "Table 3.4.1 Coronary microvascular dysfunction classification"
+    },
+    "state-of-art-coronary-revascularization:fig-3.6.8": {
+      "figure": "3.6.8",
+      "pdf_page": 51,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 3.6.8 Effects of pulsatile stretch on vascular smooth muscle cells obtained from the internal mammary artery or saphenous vein. Proliferation of smooth muscle cells (left) is quantified by 3H-​th"
+    },
+    "state-of-art-coronary-revascularization:p0066-u1": {
+      "figure": null,
+      "pdf_page": 66,
+      "reason": "no caption",
+      "caption": "Table 5.2.1 Characteristics of the most common cardiac PET tracers"
+    },
+    "state-of-art-coronary-revascularization:p0094-u1": {
+      "figure": null,
+      "pdf_page": 94,
+      "reason": "no caption",
+      "caption": "revascularization: present reality and future opportunities 73 Stuart J. Head, Michael J. Mack, David R. Holmes, and David P. Taggart"
+    },
+    "state-of-art-coronary-revascularization:fig-9.6": {
+      "figure": "9.6",
+      "pdf_page": 108,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 9.6 Predictor effects for CABG and PCI in the SYNTAX score II for long-​term mortality in the SYNTAX trial. These are represented visually as a log hazard ratio (HR) for CABG and PCI on the y-​ax"
+    },
+    "state-of-art-coronary-revascularization:fig-9.7": {
+      "figure": "9.7",
+      "pdf_page": 109,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 9.7 The SYNTAX score II nomogram for bedside application. Total number of points for eight factors can be used to accurately predict long-​term (4-​year) mortality for the individual patient prop"
+    },
+    "state-of-art-coronary-revascularization:fig-9.8": {
+      "figure": "9.8",
+      "pdf_page": 110,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 9.8 Time-​to-​event curves for the primary composite endpoint (death, MI, stroke) and its components from the EXCEL Trial investigating patients with ULMCA disease at a median follow-​up of 3 yea"
+    },
+    "state-of-art-coronary-revascularization:p0116-u1": {
+      "figure": null,
+      "pdf_page": 116,
+      "reason": "no caption",
+      "caption": "(a) Recommendations on criteria for the choice between coronary artery bypass grafting and percutaneous coronary intervention"
+    },
+    "state-of-art-coronary-revascularization:p0116-u2": {
+      "figure": null,
+      "pdf_page": 116,
+      "reason": "no caption",
+      "caption": "SYNTAX score calculation information is available at http://​www.syntaxscore.com. CABG, coronary artery bypass grafting; CAD, coronary artery disease; LAD, left anterior descending coronary artery; PC"
+    },
+    "state-of-art-coronary-revascularization:fig-11.1": {
+      "figure": "11.1",
+      "pdf_page": 127,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 11.1 Relationship between numbers of cigarettes smoked per day and odds of myocardial infarction. Yusuf S, Hawken S, Ounpuu S, et al. Effect of potentially modifiable risk factors associated with"
+    },
+    "state-of-art-coronary-revascularization:fig-11.2": {
+      "figure": "11.2",
+      "pdf_page": 128,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 11.2 Incidence of acute myocardial infarction (MI) and sudden cardiac death (SCD) during implementation of smoke-​free environment ordinances implemented from 2002 onwards. Source data from Hurt "
+    },
+    "state-of-art-coronary-revascularization:p0130-u1": {
+      "figure": null,
+      "pdf_page": 130,
+      "reason": "no caption",
+      "caption": "Table 11.1 Treatment of hyperlipidaemia: statins are the mainstay of therapy. Newer combined approaches including PCSK9 inhibitors are valuable adjuncts"
+    },
+    "state-of-art-coronary-revascularization:p0147-u1": {
+      "figure": null,
+      "pdf_page": 147,
+      "reason": "no caption",
+      "caption": "Table 13.2 AHA risk classification for exercise training"
+    },
+    "state-of-art-coronary-revascularization:p0152-u1": {
+      "figure": null,
+      "pdf_page": 152,
+      "reason": "no caption",
+      "caption": "15. Quality metrics in coronary artery bypass"
+    },
+    "state-of-art-coronary-revascularization:p0164-u1": {
+      "figure": null,
+      "pdf_page": 164,
+      "reason": "no caption",
+      "caption": "cause, stroke,"
+    },
+    "state-of-art-coronary-revascularization:p0176-u1": {
+      "figure": null,
+      "pdf_page": 176,
+      "reason": "no caption",
+      "caption": "18. Preoperative assessment in coronary bypass"
+    },
+    "state-of-art-coronary-revascularization:p0179-u1": {
+      "figure": null,
+      "pdf_page": 179,
+      "reason": "no caption",
+      "caption": "Table 18.1 Guidelines for carotid screening and performance of carotid endarterectomy"
+    },
+    "state-of-art-coronary-revascularization:p0180-u1": {
+      "figure": null,
+      "pdf_page": 180,
+      "reason": "no caption",
+      "caption": "Table 18.2 TRUST score for predicting red cell transfusion"
+    },
+    "state-of-art-coronary-revascularization:p0181-u1": {
+      "figure": null,
+      "pdf_page": 181,
+      "reason": "no caption",
+      "caption": "Table 18.3 Template for a preoperative enhanced recovery service"
+    },
+    "state-of-art-coronary-revascularization:p0193-u1": {
+      "figure": null,
+      "pdf_page": 193,
+      "reason": "no caption",
+      "caption": "Table 20.1 Pharmacological properties of commonly used inotropes and vasopressors"
+    },
+    "state-of-art-coronary-revascularization:p0194-u1": {
+      "figure": null,
+      "pdf_page": 194,
+      "reason": "no caption",
+      "caption": "Table 20.2 Commonly used pulmonary vasodilators in post-​cardiotomy patients with right heart failure"
+    },
+    "state-of-art-coronary-revascularization:p0199-u1": {
+      "figure": null,
+      "pdf_page": 199,
+      "reason": "no caption",
+      "caption": "Table 21.1 Meta-​analysis of reduced-​dose opioid anaesthesia"
+    },
+    "state-of-art-coronary-revascularization:p0199-u2": {
+      "figure": null,
+      "pdf_page": 199,
+      "reason": "no caption",
+      "caption": "Table 21.2 Meta-​analysis of time-​based weaning protocol"
+    },
+    "state-of-art-coronary-revascularization:p0200-u1": {
+      "figure": null,
+      "pdf_page": 200,
+      "reason": "no caption",
+      "caption": "Table 21.3 Fast-​track cardiac anaesthesia regimens"
+    },
+    "state-of-art-coronary-revascularization:p0207-u1": {
+      "figure": null,
+      "pdf_page": 207,
+      "reason": "no caption",
+      "caption": "Table 22.1 Hereditary versus acquired defects after cardiac surgery"
+    },
+    "state-of-art-coronary-revascularization:p0208-u1": {
+      "figure": null,
+      "pdf_page": 208,
+      "reason": "no caption",
+      "caption": "Table 22.2 Selected pharmacological agents that affect coagulation"
+    },
+    "state-of-art-coronary-revascularization:p0209-u1": {
+      "figure": null,
+      "pdf_page": 209,
+      "reason": "no caption",
+      "caption": "Table 22.3 A summary of haemostatic abnormalities that may precipitate or aggravate excessive bleeding associated with cardiac surgery involving extracorporeal circulation"
+    },
+    "state-of-art-coronary-revascularization:p0212-u1": {
+      "figure": null,
+      "pdf_page": 212,
+      "reason": "no caption",
+      "caption": "24. Minimal invasive extracorporeal circulation for"
+    },
+    "state-of-art-coronary-revascularization:p0219-u1": {
+      "figure": null,
+      "pdf_page": 219,
+      "reason": "no caption",
+      "caption": "Table 23.1 Common haemodynamic problems during bypass"
+    },
+    "state-of-art-coronary-revascularization:p0222-u1": {
+      "figure": null,
+      "pdf_page": 222,
+      "reason": "no caption",
+      "caption": "Table 23.2 Continued"
+    },
+    "state-of-art-coronary-revascularization:p0225-u1": {
+      "figure": null,
+      "pdf_page": 225,
+      "reason": "no caption",
+      "caption": "Table 23.4 Class IIb recommendations from EACTS/​EACTA/​EBCP compared to similar statements from referenced documents"
+    },
+    "state-of-art-coronary-revascularization:p0225-u2": {
+      "figure": null,
+      "pdf_page": 225,
+      "reason": "no caption",
+      "caption": "Table 23.5 Class III recommendations from EACTS/​EACTA/​EBCP compared to similar statements from referenced documents"
+    },
+    "state-of-art-coronary-revascularization:p0226-u1": {
+      "figure": null,
+      "pdf_page": 226,
+      "reason": "no caption",
+      "caption": "Table 23.5 Continued"
+    },
+    "state-of-art-coronary-revascularization:p0229-u1": {
+      "figure": null,
+      "pdf_page": 229,
+      "reason": "no caption",
+      "caption": "Table 24.1 Components of a CPB circuit in order to be characterized as MiECC system"
+    },
+    "state-of-art-coronary-revascularization:p0231-u1": {
+      "figure": null,
+      "pdf_page": 231,
+      "reason": "no caption",
+      "caption": "Table 24.2 Summary of evidence-​based practice guidelines"
+    },
+    "state-of-art-coronary-revascularization:p0235-u1": {
+      "figure": null,
+      "pdf_page": 235,
+      "reason": "no caption",
+      "caption": "Table 25.1 Cardioplegia solutions"
+    },
+    "state-of-art-coronary-revascularization:p0242-u1": {
+      "figure": null,
+      "pdf_page": 242,
+      "reason": "no caption",
+      "caption": "Table 26.1 Transfusion guidelines for surgical patients"
+    },
+    "state-of-art-coronary-revascularization:fig-26.2": {
+      "figure": "26.2",
+      "pdf_page": 243,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 26.2 Proposed algorithm for detection, diagnosis, and treatment of anaemia in surgical patients. ACI, anaemia of inflammation; ESA, erythropoiesis-​stimulating agent; GFR, glomerular filtration r"
+    },
+    "state-of-art-coronary-revascularization:p0248-u1": {
+      "figure": null,
+      "pdf_page": 248,
+      "reason": "no caption",
+      "caption": "of the 10-​year outcomes of the Arterial Revascularisation Trial (ART) 269 David P. Taggart"
+    },
+    "state-of-art-coronary-revascularization:fig-27.5": {
+      "figure": "27.5",
+      "pdf_page": 253,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 27.5 Published studies and reported rates of early saphenous vein graft (SVG) occlusion. The figure shows the rates of early SVG occlusion ≤12 months after coronary artery bypass grafting (CABG) "
+    },
+    "state-of-art-coronary-revascularization:p0257-u1": {
+      "figure": null,
+      "pdf_page": 257,
+      "reason": "no caption",
+      "caption": "availability of fractional flow reserve or other functional data is ideal to inform decision-​making in this setting)."
+    },
+    "state-of-art-coronary-revascularization:p0261-u1": {
+      "figure": null,
+      "pdf_page": 261,
+      "reason": "no caption",
+      "caption": "Table 29.1 Compositions of storage solutions in use"
+    },
+    "state-of-art-coronary-revascularization:p0263-u1": {
+      "figure": null,
+      "pdf_page": 263,
+      "reason": "no caption",
+      "caption": "Table 29.2 Summary of studies comparing standard and buffered preservation solutions"
+    },
+    "state-of-art-coronary-revascularization:fig-34.1": {
+      "figure": "34.1",
+      "pdf_page": 293,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 34.1 Primary outcome of death from any cause and composite outcome of death from any cause, myocardial infarction, or stroke at 10 years. Hazard ratios use the single-​graft group as the referenc"
+    },
+    "state-of-art-coronary-revascularization:p0300-u1": {
+      "figure": null,
+      "pdf_page": 300,
+      "reason": "no caption",
+      "caption": "Table 35.1 Overview of the main RA angiographic series"
+    },
+    "state-of-art-coronary-revascularization:fig-37.2": {
+      "figure": "37.2",
+      "pdf_page": 310,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 37.2 Kaplan–​Meier survival estimates for 9 years of follow-​up among subgroups show a survival benefit with bilateral internal thoracic artery (BITA) grafting in diabetic and non-​diabetic patie"
+    },
+    "state-of-art-coronary-revascularization:p0326-u1": {
+      "figure": null,
+      "pdf_page": 326,
+      "reason": "no caption",
+      "caption": "Table 40.1 Summary of the antispastic protocols used in arterial grafting in CABG"
+    },
+    "state-of-art-coronary-revascularization:p0330-u1": {
+      "figure": null,
+      "pdf_page": 330,
+      "reason": "no caption",
+      "caption": "42. Incisions for coronary revascularization 315"
+    },
+    "state-of-art-coronary-revascularization:p0367-u1": {
+      "figure": null,
+      "pdf_page": 367,
+      "reason": "no caption",
+      "caption": "Table 48.1 TTFM parameters and acceptable graft values"
+    },
+    "state-of-art-coronary-revascularization:fig-48.4": {
+      "figure": "48.4",
+      "pdf_page": 370,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 48.4 Diagram of a troubleshooting algorithm if the PI is greater than 5."
+    },
+    "state-of-art-coronary-revascularization:p0385-u1": {
+      "figure": null,
+      "pdf_page": 385,
+      "reason": "no caption",
+      "caption": "Table 51.1 Sequence of procedures in HCR"
+    },
+    "state-of-art-coronary-revascularization:p0404-u1": {
+      "figure": null,
+      "pdf_page": 404,
+      "reason": "no caption",
+      "caption": "Table 55.1 Recent European Society of Cardiology/​European Association for Cardio-​Thoracic Surgery procedural recommendations for anaortic methods during OPCAB"
+    },
+    "state-of-art-coronary-revascularization:p0410-u1": {
+      "figure": null,
+      "pdf_page": 410,
+      "reason": "no caption",
+      "caption": "(Reference) Year Patients"
+    },
+    "state-of-art-coronary-revascularization:p0411-u1": {
+      "figure": null,
+      "pdf_page": 411,
+      "reason": "no caption",
+      "caption": "(Reference) Year Patients"
+    },
+    "state-of-art-coronary-revascularization:p0413-u1": {
+      "figure": null,
+      "pdf_page": 413,
+      "reason": "no caption",
+      "caption": "Table 56.2 Summary of currently available short-​term mechanical circulatory supports"
+    },
+    "state-of-art-coronary-revascularization:p0416-u1": {
+      "figure": null,
+      "pdf_page": 416,
+      "reason": "no caption",
+      "caption": "Table 56.3 The REMEMBER Score variables to predict outcome of patients undergoing ECMO after CABG"
+    },
+    "state-of-art-coronary-revascularization:p0426-u1": {
+      "figure": null,
+      "pdf_page": 426,
+      "reason": "no caption",
+      "caption": "63. Coronary artery bypass grafting with surgical"
+    },
+    "state-of-art-coronary-revascularization:fig-58.1": {
+      "figure": "58.1",
+      "pdf_page": 429,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 58.1 Bar graph showing cardiovascular disease and other major causes of death for all males and females in the United States: 2016. CLRD, chronic lower respiratory disease; CVD, cardiovascular di"
+    },
+    "state-of-art-coronary-revascularization:fig-60.1": {
+      "figure": "60.1",
+      "pdf_page": 439,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 60.1 Temporal trends in therapies administered within 24 hours of admission in patients in the National Registry of Myocardial Infarction. (a) Patients presenting with STEMI. (b) Patients present"
+    },
+    "state-of-art-coronary-revascularization:fig-60.2": {
+      "figure": "60.2",
+      "pdf_page": 439,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 60.2 Procedural interventions in patients in the National Registry of Myocardial Infarction. (a) Patients presenting with STEMI. (b) Patients presenting with NSTEMI. ACE-I, angiotensin-converting"
+    },
+    "state-of-art-coronary-revascularization:fig-61.1": {
+      "figure": "61.1",
+      "pdf_page": 443,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 61.1 Kaplan–​Meier estimates of the rates of death from any cause, death from cardiovascular causes, and death from any cause or hospitalization for cardiovascular causes. Reproduced from Velazqu"
+    },
+    "state-of-art-coronary-revascularization:fig-62.1": {
+      "figure": "62.1",
+      "pdf_page": 447,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 62.1 Kaplan–​Meier analyses of primary outcome (composite of all-​cause mortality, non-​fatal myocardial infarction, or non-​fatal stroke) (a) and mortality (b) in the FREEDOM trial."
+    },
+    "state-of-art-coronary-revascularization:p0448-u1": {
+      "figure": null,
+      "pdf_page": 448,
+      "reason": "no caption",
+      "caption": "Table 62.1 Trials of PCI with stents versus CABG"
+    },
+    "state-of-art-coronary-revascularization:p0449-u1": {
+      "figure": null,
+      "pdf_page": 449,
+      "reason": "no caption",
+      "caption": "Table 62.2 CKD versus no CKD in FREEDOM: rates of adverse events by renal function and adjusted hazard ratios (95% CI)"
+    },
+    "state-of-art-coronary-revascularization:fig-62.3": {
+      "figure": "62.3",
+      "pdf_page": 450,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 62.3 Kaplan–​Meier curves showing long-​term survival of the propensity score-​matched patients given a single arterial graft (AG) versus those given multiple AGs. The numbers at risk at each tim"
+    },
+    "state-of-art-coronary-revascularization:p0464-u1": {
+      "figure": null,
+      "pdf_page": 464,
+      "reason": "no caption",
+      "caption": "66. Combined coronary artery bypass grafting and"
+    },
+    "state-of-art-coronary-revascularization:p0478-u1": {
+      "figure": null,
+      "pdf_page": 478,
+      "reason": "no caption",
+      "caption": "Table 67.1 Definition of atrial fibrillation"
+    },
+    "state-of-art-coronary-revascularization:p0495-u1": {
+      "figure": null,
+      "pdf_page": 495,
+      "reason": "no caption",
+      "caption": "Table 69.1 Baseline demographics of TMR plus CABG and CABG- only patients enrolled in the STS National Adult Cardiac Database"
+    },
+    "state-of-art-coronary-revascularization:p0498-u1": {
+      "figure": null,
+      "pdf_page": 498,
+      "reason": "no caption",
+      "caption": "Suvitesh Luthra, Sunil K. Ohri, and David P. Taggart"
+    },
+    "state-of-art-coronary-revascularization:p0502-u1": {
+      "figure": null,
+      "pdf_page": 502,
+      "reason": "no caption",
+      "caption": "in LAD and Cx patency rates in"
+    },
+    "state-of-art-coronary-revascularization:fig-70.1": {
+      "figure": "70.1",
+      "pdf_page": 503,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 70.1 Overall in-hospital and 30-day mortality forest plot."
+    },
+    "state-of-art-coronary-revascularization:fig-70.2": {
+      "figure": "70.2",
+      "pdf_page": 504,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 70.2 Overall mortality at 5 years (a) and after 5 years (b) forest plots."
+    },
+    "state-of-art-coronary-revascularization:p0504-u1": {
+      "figure": null,
+      "pdf_page": 504,
+      "reason": "no caption",
+      "caption": "PCI Total"
+    },
+    "state-of-art-coronary-revascularization:fig-70.3": {
+      "figure": "70.3",
+      "pdf_page": 505,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 70.3 (a) Log odds ratio mortality rate (PCI/no PCI) by year of study. Unmatched: r2 = 0.066, P = 0.187, matched: r2 = 0.344, P = 0.058. (b) Log odds ratio mortality rate (PCI/no PCI) by percentag"
+    },
+    "state-of-art-coronary-revascularization:p0510-u1": {
+      "figure": null,
+      "pdf_page": 510,
+      "reason": "no caption",
+      "caption": "Ana-Catarina Pinho-Gomes and David P. Taggart"
+    },
+    "state-of-art-coronary-revascularization:fig-71.1": {
+      "figure": "71.1",
+      "pdf_page": 511,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 71.1 Effect of optimal medical treatment (OMT) on clinical outcomes in the Synergy Between Percutaneous Coronary Intervention with TAXUS and Cardiac Surgery (SYNTAX) patients. OMT significant low"
+    },
+    "state-of-art-coronary-revascularization:fig-71.3": {
+      "figure": "71.3",
+      "pdf_page": 513,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 71.3 Meta-regression relating compliance with GDMT1 (any antiplatelet agent plus beta blocker plus statin) at 5 years and clinical trial outcomes at 5 years. (a) Mortality, (b) myocardial infarct"
+    }
+  },
+  "excluded_count": 78,
+  "dropped": [
+    "state-of-art-coronary-revascularization:fig-58.3",
+    "state-of-art-coronary-revascularization:fig-7.3.1"
+  ],
+  "drop_reasons": {
+    "state-of-art-coronary-revascularization:fig-58.3": "statistical chart / table / algorithm / tracing (out of scope)",
+    "state-of-art-coronary-revascularization:fig-7.3.1": "pressure/flow tracing screenshot (out of scope)"
+  }
+}

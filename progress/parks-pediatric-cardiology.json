@@ -1,0 +1,752 @@
+{
+  "book": "parks-pediatric-cardiology",
+  "status": "done",
+  "total_pages": 487,
+  "next_page": 488,
+  "figures_expected": 252,
+  "images_cataloged": 260,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        487
+      ],
+      "added": 267
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        487
+      ],
+      "added": 11
+    }
+  ],
+  "excluded": {
+    "parks-pediatric-cardiology:p0003-u1": {
+      "figure": null,
+      "pdf_page": 3,
+      "reason": "no caption",
+      "caption": "Last digit is the print number: 9 8 7 6 5 4 3 2 1"
+    },
+    "parks-pediatric-cardiology:p0016-u1": {
+      "figure": null,
+      "pdf_page": 16,
+      "reason": "no caption",
+      "caption": "TABLE 2.1 Major Syndromes Associated with Cardiovascular Abnormalities—cont’d"
+    },
+    "parks-pediatric-cardiology:p0028-u1": {
+      "figure": null,
+      "pdf_page": 28,
+      "reason": "no caption",
+      "caption": "TABLE 2.5 Differential Diagnosis of Systolic Murmurs at the Upper Left Sternal Border (Pulmonary Area)"
+    },
+    "parks-pediatric-cardiology:p0029-u1": {
+      "figure": null,
+      "pdf_page": 29,
+      "reason": "no caption",
+      "caption": "TABLE 2.6 Differential Diagnosis of Systolic Murmurs at the Upper Right Sternal Border (Aortic Area)"
+    },
+    "parks-pediatric-cardiology:p0029-u2": {
+      "figure": null,
+      "pdf_page": 29,
+      "reason": "no caption",
+      "caption": "TABLE 2.7 Differential Diagnosis of Systolic Murmurs at the Lower Left Sternal Border"
+    },
+    "parks-pediatric-cardiology:fig-3.1": {
+      "figure": "3.1",
+      "pdf_page": 37,
+      "reason": "ECG tracing",
+      "caption": "Fig. 3.1 Hexaxial reference system (A) shows the frontal projection of a vector loop, and horizontal reference system (B) shows the horizontal projection. The combination of (A) and (B) constitutes th"
+    },
+    "parks-pediatric-cardiology:fig-3.3": {
+      "figure": "3.3",
+      "pdf_page": 38,
+      "reason": "ECG tracing",
+      "caption": "Fig. 3.3 A common form of routine 12-lead scalar electrocardiogram. There are three groups of information available on the recording. Frontal and horizontal plane information is given in the upper par"
+    },
+    "parks-pediatric-cardiology:fig-3.4": {
+      "figure": "3.4",
+      "pdf_page": 39,
+      "reason": "ECG tracing",
+      "caption": "Fig. 3.4 Electrocardiogram from a normal 1-week-old infant."
+    },
+    "parks-pediatric-cardiology:fig-3.5": {
+      "figure": "3.5",
+      "pdf_page": 39,
+      "reason": "ECG tracing",
+      "caption": "Fig. 3.5 Electrocardiogram from a normal young adult."
+    },
+    "parks-pediatric-cardiology:fig-3.6": {
+      "figure": "3.6",
+      "pdf_page": 40,
+      "reason": "ECG tracing",
+      "caption": "Fig. 3.6 Comparison of P axis in sinus rhythm (A) and low atrial rhythm (B). In sinus rhythm, the P axis is between 0 and +90 degrees, and P waves are upright in leads I and aVF. In low atrial rhythm,"
+    },
+    "parks-pediatric-cardiology:fig-3.11": {
+      "figure": "3.11",
+      "pdf_page": 42,
+      "reason": "ECG tracing",
+      "caption": "Fig. 3.11 Locating quadrants of mean QRS axis from leads I and aVF. (From Park MK, Guntheroth WG: How to Read Pediatric ECGs, ed 4, Philadelphia, 2006, Mosby Elsevier.)"
+    },
+    "parks-pediatric-cardiology:fig-3.12": {
+      "figure": "3.12",
+      "pdf_page": 42,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 3.12 A, Set of six limb leads. B, Plotted QRS axis (+60 degrees)."
+    },
+    "parks-pediatric-cardiology:p0045-u1": {
+      "figure": null,
+      "pdf_page": 45,
+      "reason": "no caption",
+      "caption": "TABLE 3.5 R/S Ratio: Mean and Upper and Lower Limits of Normal According to Age"
+    },
+    "parks-pediatric-cardiology:p0045-u2": {
+      "figure": null,
+      "pdf_page": 45,
+      "reason": "no caption",
+      "caption": "TABLE 3.4 R Voltages According to Lead and Age: Mean (and Upper Limita) (in mm)"
+    },
+    "parks-pediatric-cardiology:fig-3.22": {
+      "figure": "3.22",
+      "pdf_page": 51,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 3.22 Algorithm for differentiating between ventricular hypertrophy (VH) and ventricular conduction dis turbances (VCDs). LV, Left ventricle; RV, right ventricle."
+    },
+    "parks-pediatric-cardiology:fig-5.10": {
+      "figure": "5.10",
+      "pdf_page": 69,
+      "reason": "ECG tracing",
+      "caption": "Fig. 5.10 Examples of M-mode measurement of cardiac dimensions. The dimension of the aorta (AO) and left atrium (LA) is measured along line 1. Line 2 passes through the mitral valve. Measurement of ch"
+    },
+    "parks-pediatric-cardiology:p0070-u1": {
+      "figure": null,
+      "pdf_page": 70,
+      "reason": "no caption",
+      "caption": "TABLE 5.1 Normal Doppler Velocities in Children and Adults"
+    },
+    "parks-pediatric-cardiology:p0079-u1": {
+      "figure": null,
+      "pdf_page": 79,
+      "reason": "no caption",
+      "caption": "TABLE 6.1 Percentiles of Endurance Time (min) by Bruce Treadmill Protocol"
+    },
+    "parks-pediatric-cardiology:p0079-u2": {
+      "figure": null,
+      "pdf_page": 79,
+      "reason": "no caption",
+      "caption": "TABLE 6.2 Systolic Blood Pressure Response to Bruce Treadmill Protocol"
+    },
+    "parks-pediatric-cardiology:p0085-u1": {
+      "figure": null,
+      "pdf_page": 85,
+      "reason": "no caption",
+      "caption": "TABLE 6.3 Suggested Revised Schema of Ambulatory Blood Pressure Levels in Children"
+    },
+    "parks-pediatric-cardiology:fig-9.9": {
+      "figure": "9.9",
+      "pdf_page": 101,
+      "reason": "ECG tracing",
+      "caption": "Fig. 9.9 Hemodynamic changes in different types of endocardial cushion defect (ECD). Hemodynamics of each type of the defects are described in the text. BAH, Biatrial hypertrophy; LAHB, left anterior "
+    },
+    "parks-pediatric-cardiology:fig-11.13": {
+      "figure": "11.13",
+      "pdf_page": 118,
+      "reason": "ECG tracing",
+      "caption": "Fig. 11.13 Hemodynamics of pulmonary atresia. The chambers that enlarge are similar to those in tricuspid atresia; therefore, chest radio graphic findings are similar in tricuspid atresia and pulmonar"
+    },
+    "parks-pediatric-cardiology:fig-14.1": {
+      "figure": "14.1",
+      "pdf_page": 162,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 14.1 The US Neonatal Pulse Oximetry Screen algorithm endorsed by the American Academy of Pedi atrics. RH, Right hand."
+    },
+    "parks-pediatric-cardiology:p0162-u1": {
+      "figure": null,
+      "pdf_page": 162,
+      "reason": "no caption",
+      "caption": "Measurement #2 Pulse oximetry on RH and one foot 1 hr after measurement #1"
+    },
+    "parks-pediatric-cardiology:p0163-u1": {
+      "figure": null,
+      "pdf_page": 163,
+      "reason": "no caption",
+      "caption": "TABLE 14.1 Causes and Clinical Findings of Central Cyanosis"
+    },
+    "parks-pediatric-cardiology:fig-14.14": {
+      "figure": "14.14",
+      "pdf_page": 173,
+      "reason": "ECG tracing",
+      "caption": "Fig. 14.14 Tracing from an 8-year-old girl with congenitally corrected transposition of the great arteries, ven tricular septal defect, and pulmonary stenosis. Note that no Q waves are seen in leads V"
+    },
+    "parks-pediatric-cardiology:fig-14.35": {
+      "figure": "14.35",
+      "pdf_page": 190,
+      "reason": "ECG tracing",
+      "caption": "Fig. 14.35 Cardiac findings of tricuspid atresia associated with pat ent ductus arteriosus and ventricular septal defect. “Superior” QRS axis on the electrocardiogram and cyanosis are characteristic o"
+    },
+    "parks-pediatric-cardiology:fig-17.3": {
+      "figure": "17.3",
+      "pdf_page": 245,
+      "reason": "ECG tracing",
+      "caption": "Fig. 17.3 Locating the ventricles from the electrocardiogram (ECG). The left ventricle (LV) is usually located on the same side as the precordial leads that show Q waves. If V6 shows a Q wave, the LV "
+    },
+    "parks-pediatric-cardiology:p0264-u1": {
+      "figure": null,
+      "pdf_page": 264,
+      "reason": "no caption",
+      "caption": "TABLE 19.1 Prophylactic Regimens for Dental Procedures"
+    },
+    "parks-pediatric-cardiology:p0279-u1": {
+      "figure": null,
+      "pdf_page": 279,
+      "reason": "no caption",
+      "caption": "TABLE 19.2 Follow-up Recommendations According to the Degree of Coronary Artery Involvement"
+    },
+    "parks-pediatric-cardiology:p0285-u1": {
+      "figure": null,
+      "pdf_page": 285,
+      "reason": "no caption",
+      "caption": "ment at the first attack may disappear in 10% to 25% of patients 10 years after the initial attack. Valvular disease resolves more frequently when prophylaxis is followed."
+    },
+    "parks-pediatric-cardiology:p0286-u1": {
+      "figure": null,
+      "pdf_page": 286,
+      "reason": "no caption",
+      "caption": "TABLE 20.2 Recommended Duration of Secondary Rheumatic Fever Prophylaxis"
+    },
+    "parks-pediatric-cardiology:p0297-u1": {
+      "figure": null,
+      "pdf_page": 297,
+      "reason": "no caption",
+      "caption": "TABLE 22.1 Relative Incidence of Cardiac Tumors in Infants and Childrena"
+    },
+    "parks-pediatric-cardiology:fig-24.3": {
+      "figure": "24.3",
+      "pdf_page": 316,
+      "reason": "ECG tracing",
+      "caption": "Fig. 24.3 Diagram showing the mechanism of reentry type of supraventricular tachycardia (SVT) in relation to electrocardiographic (ECG) findings. A, Orthodromic atrioventricular reentry tachycardia (A"
+    },
+    "parks-pediatric-cardiology:p0326-u1": {
+      "figure": null,
+      "pdf_page": 326,
+      "reason": "no caption",
+      "caption": "TABLE 24.2 Congenital Causes of Long QT Syndrome"
+    },
+    "parks-pediatric-cardiology:fig-24.10": {
+      "figure": "24.10",
+      "pdf_page": 327,
+      "reason": "ECG tracing",
+      "caption": "Fig. 24.10 Electrocardiogram from a patient with Romano-Ward syndrome at age 6 years demonstrates the longest QTc interval (0.56 sec). The precordial leads are not shown. Two negative P waves in aVF s"
+    },
+    "parks-pediatric-cardiology:p0328-u1": {
+      "figure": null,
+      "pdf_page": 328,
+      "reason": "no caption",
+      "caption": "TABLE 24.3 Schwartz’s Updated Diagnostic Criteria for Long QT Syndrome"
+    },
+    "parks-pediatric-cardiology:p0330-u1": {
+      "figure": null,
+      "pdf_page": 330,
+      "reason": "no caption",
+      "caption": "TABLE 24.4 Short QT Syndrome Diagnostic Criteria"
+    },
+    "parks-pediatric-cardiology:fig-26.1": {
+      "figure": "26.1",
+      "pdf_page": 336,
+      "reason": "ECG tracing",
+      "caption": "Fig. 26.1 Examples of some artificial pacemakers. A, Fixed-rate ventricular pacemaker. The tall spikes (∼20 mm) are pacemaker firings and they are followed by low-voltage, wide QRS complexes with pred"
+    },
+    "parks-pediatric-cardiology:p0343-u1": {
+      "figure": null,
+      "pdf_page": 343,
+      "reason": "no caption",
+      "caption": "TABLE 27.1 Causes of Congestive Heart Failure Resulting from Congenital Heart Disease"
+    },
+    "parks-pediatric-cardiology:p0349-u1": {
+      "figure": null,
+      "pdf_page": 349,
+      "reason": "no caption",
+      "caption": "TABLE 27.4 Suggested Starting Dosages of Catecholamines"
+    },
+    "parks-pediatric-cardiology:p0350-u1": {
+      "figure": null,
+      "pdf_page": 350,
+      "reason": "no caption",
+      "caption": "BOX 27.2 Factors That May Predispose to Digitalis Toxicity"
+    },
+    "parks-pediatric-cardiology:p0351-u1": {
+      "figure": null,
+      "pdf_page": 351,
+      "reason": "no caption",
+      "caption": "TABLE 27.6 Dosages of Vasodilators"
+    },
+    "parks-pediatric-cardiology:p0355-u1": {
+      "figure": null,
+      "pdf_page": 355,
+      "reason": "no caption",
+      "caption": "TABLE 28.2 90th Percentiles of Blood Pressure by Auscultatory and Oscillometric Methods from the San Antonio Study"
+    },
+    "parks-pediatric-cardiology:p0357-u1": {
+      "figure": null,
+      "pdf_page": 357,
+      "reason": "no caption",
+      "caption": "TABLE 28.4 Screening Tests and Relevant Populations"
+    },
+    "parks-pediatric-cardiology:p0360-u1": {
+      "figure": null,
+      "pdf_page": 360,
+      "reason": "no caption",
+      "caption": "TABLE 28.5 Classes of Antihypertensive Agents: Preferences, Contraindications, and Side Effects"
+    },
+    "parks-pediatric-cardiology:p0361-u1": {
+      "figure": null,
+      "pdf_page": 361,
+      "reason": "no caption",
+      "caption": "TABLE 28.6 Oral Dosages of Selected Antihypertensive Drugs for Children"
+    },
+    "parks-pediatric-cardiology:p0365-u1": {
+      "figure": null,
+      "pdf_page": 365,
+      "reason": "no caption",
+      "caption": "TABLE 28.7 Curable Forms of Systemic Hypertension"
+    },
+    "parks-pediatric-cardiology:p0375-u1": {
+      "figure": null,
+      "pdf_page": 375,
+      "reason": "no caption",
+      "caption": "TABLE 30.1 Frequency of Causes of Chest Pain In Children"
+    },
+    "parks-pediatric-cardiology:p0377-u1": {
+      "figure": null,
+      "pdf_page": 377,
+      "reason": "no caption",
+      "caption": "TABLE 30.2 Important Clinical Findings of Cardiac Causes of Chest Pain"
+    },
+    "parks-pediatric-cardiology:p0386-u1": {
+      "figure": null,
+      "pdf_page": 386,
+      "reason": "no caption",
+      "caption": "TABLE 31.1 Differential Diagnosis of Syncope in Children"
+    },
+    "parks-pediatric-cardiology:p0396-u1": {
+      "figure": null,
+      "pdf_page": 396,
+      "reason": "no caption",
+      "caption": "TABLE 33.1 Concentrations of Plasma Lipid, Lipoprotein, and Apolipoprotein in Children and Adolescents (mg/dL): Acceptable, Borderline, and High"
+    },
+    "parks-pediatric-cardiology:p0398-u1": {
+      "figure": null,
+      "pdf_page": 398,
+      "reason": "no caption",
+      "caption": "TABLE 33.3 Lipid Profile in Major Lipid Disorders in Children and Adolescents"
+    },
+    "parks-pediatric-cardiology:fig-33.2": {
+      "figure": "33.2",
+      "pdf_page": 400,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 33.2 Dyslipidemia algorithm: target low-density lipoprotein cholesterol (LDL-C). Note that the units of milligrams per deciliter (mg/dL) have been omitted. ALT, Alanine aminotransferase; AST, asp"
+    },
+    "parks-pediatric-cardiology:fig-33.3-p404": {
+      "figure": "33.3",
+      "pdf_page": 404,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 33.3 Dyslipidemia algorithm: target triglycerides (TGs). Note that the units of milligrams per deciliter (mg/dL) have been omitted. CHILD, Cardiovascular Health Integrated Lifestyle Diet; FLP, fa"
+    },
+    "parks-pediatric-cardiology:p0408-u1": {
+      "figure": null,
+      "pdf_page": 408,
+      "reason": "no caption",
+      "caption": "TABLE 34.1 Definitions of the Metabolic Syndrome in Adults and in Children and Adolescents"
+    },
+    "parks-pediatric-cardiology:p0410-u1": {
+      "figure": null,
+      "pdf_page": 410,
+      "reason": "no caption",
+      "caption": "TABLE 34.2 Recommendations for Lipid Assessment According to Age Group"
+    },
+    "parks-pediatric-cardiology:p0413-u1": {
+      "figure": null,
+      "pdf_page": 413,
+      "reason": "no caption",
+      "caption": "TABLE 34.4 Glycemic Index and Glycemic Load for Selected Foodsa"
+    },
+    "parks-pediatric-cardiology:p0421-u1": {
+      "figure": null,
+      "pdf_page": 421,
+      "reason": "no caption",
+      "caption": "TABLE 35.1 Cardiovascular Causes of Sudden Death in Young Athletes (n = 690)"
+    },
+    "parks-pediatric-cardiology:p0426-u1": {
+      "figure": null,
+      "pdf_page": 426,
+      "reason": "no caption",
+      "caption": "TABLE 35.3 Participation Recommendations for Acyanotic Congenital Heart Defects"
+    },
+    "parks-pediatric-cardiology:p0427-u1": {
+      "figure": null,
+      "pdf_page": 427,
+      "reason": "no caption",
+      "caption": "TABLE 35.4 Participation Recommendations for Cyanotic Congenital Heart Defects"
+    },
+    "parks-pediatric-cardiology:p0429-u1": {
+      "figure": null,
+      "pdf_page": 429,
+      "reason": "no caption",
+      "caption": "TABLE 35.5 Participation Recommendations for Miscellaneous Conditions"
+    },
+    "parks-pediatric-cardiology:p0430-u1": {
+      "figure": null,
+      "pdf_page": 430,
+      "reason": "no caption",
+      "caption": "TABLE 35.6 Participation Recommendations for Cardiomyopathy, Myocarditis, Pericarditis, and Other Selected Cardiovascular Diseases"
+    },
+    "parks-pediatric-cardiology:p0438-u1": {
+      "figure": null,
+      "pdf_page": 438,
+      "reason": "no caption",
+      "caption": "TABLE 36.2 International Society for Heart and Lung Transplantation Cardiac Biopsy Grading Scheme for the Diagnosis of Acute Cellular Rejection"
+    },
+    "parks-pediatric-cardiology:p0440-u1": {
+      "figure": null,
+      "pdf_page": 440,
+      "reason": "no caption",
+      "caption": "Fig. A.1 Body surface area nomogram."
+    },
+    "parks-pediatric-cardiology:p0441-u1": {
+      "figure": null,
+      "pdf_page": 441,
+      "reason": "no caption",
+      "caption": "850"
+    },
+    "parks-pediatric-cardiology:p0442-u1": {
+      "figure": null,
+      "pdf_page": 442,
+      "reason": "no caption",
+      "caption": "1 0 20 40 60 Hours from onset of infarction"
+    },
+    "parks-pediatric-cardiology:p0442-u2": {
+      "figure": null,
+      "pdf_page": 442,
+      "reason": "no caption",
+      "caption": "Fig. A.4 Action potential of human ventricular myocyte of subepicardial origin. • \u0007Phase 0 (rapid depolarization) is the result of sudden increase in membrane conductance to Na+ iron. • \u0007Phase 1 (earl"
+    },
+    "parks-pediatric-cardiology:p0443-u1": {
+      "figure": null,
+      "pdf_page": 443,
+      "reason": "no caption",
+      "caption": "TABLE A.1 Recurrence Risks Given One Sibling Who Has a Cardiovascular Anomaly"
+    },
+    "parks-pediatric-cardiology:p0443-u2": {
+      "figure": null,
+      "pdf_page": 443,
+      "reason": "no caption",
+      "caption": "TABLE A.2 Affected Offspring Given One Parent With a Congenital Heart Defect"
+    },
+    "parks-pediatric-cardiology:p0444-u1": {
+      "figure": null,
+      "pdf_page": 444,
+      "reason": "no caption",
+      "caption": "TABLE A.4 Summary of Antiarrhythmic Agents"
+    },
+    "parks-pediatric-cardiology:p0444-u2": {
+      "figure": null,
+      "pdf_page": 444,
+      "reason": "no caption",
+      "caption": "TABLE A.5 Effects Of Antiarrhythmic Agents on the Electrocardiogram"
+    },
+    "parks-pediatric-cardiology:p0445-u1": {
+      "figure": null,
+      "pdf_page": 445,
+      "reason": "no caption",
+      "caption": "TABLE A.6 Oxygen Consumption Per Body Surface Areaa"
+    },
+    "parks-pediatric-cardiology:p0445-u2": {
+      "figure": null,
+      "pdf_page": 445,
+      "reason": "no caption",
+      "caption": "FEMALE PATIENTS"
+    },
+    "parks-pediatric-cardiology:p0446-u1": {
+      "figure": null,
+      "pdf_page": 446,
+      "reason": "no caption",
+      "caption": "TABLE B.1 Blood Pressure Levels for Boys by Age and Height Percentile (NHBPEP)"
+    },
+    "parks-pediatric-cardiology:p0447-u1": {
+      "figure": null,
+      "pdf_page": 447,
+      "reason": "no caption",
+      "caption": "TABLE B.1 Blood Pressure Levels for Boys by Age and Height Percentile (NHBPEP)—cont’d"
+    },
+    "parks-pediatric-cardiology:p0447-u2": {
+      "figure": null,
+      "pdf_page": 447,
+      "reason": "no caption",
+      "caption": "TABLE B.2 Blood Pressure Levels for Girls by Age and Height Percentile (NHBPEP)"
+    },
+    "parks-pediatric-cardiology:p0448-u1": {
+      "figure": null,
+      "pdf_page": 448,
+      "reason": "no caption",
+      "caption": "TABLE B.2 Blood Pressure Levels for Girls by Age and Height Percentile (NHBPEP)—cont’d"
+    },
+    "parks-pediatric-cardiology:p0449-u1": {
+      "figure": null,
+      "pdf_page": 449,
+      "reason": "no caption",
+      "caption": "TABLE B.3 Auscultatory Blood Pressure Values for Boys 5 to 17 Years Old (San Antonio Children’s Blood Pressure Study)"
+    },
+    "parks-pediatric-cardiology:p0449-u2": {
+      "figure": null,
+      "pdf_page": 449,
+      "reason": "no caption",
+      "caption": "DIASTOLIC BLOOD PRESSURE (K5)"
+    },
+    "parks-pediatric-cardiology:p0450-u1": {
+      "figure": null,
+      "pdf_page": 450,
+      "reason": "no caption",
+      "caption": "TABLE B.4 Auscultatory Blood Pressure Values for Girls 5 to 17 Years Old (San Antonio Children’s Blood Pressure Study)"
+    },
+    "parks-pediatric-cardiology:p0450-u2": {
+      "figure": null,
+      "pdf_page": 450,
+      "reason": "no caption",
+      "caption": "DIASTOLIC BLOOD PRESSURE (K5)"
+    },
+    "parks-pediatric-cardiology:p0451-u1": {
+      "figure": null,
+      "pdf_page": 451,
+      "reason": "no caption",
+      "caption": "TABLE B.5 DINAMAP (Model 1846) Blood Pressure Percentiles for Neonates to 5-Year-Old Children"
+    },
+    "parks-pediatric-cardiology:p0451-u2": {
+      "figure": null,
+      "pdf_page": 451,
+      "reason": "no caption",
+      "caption": "DIASTOLIC BLOOD PRESSURE"
+    },
+    "parks-pediatric-cardiology:p0452-u1": {
+      "figure": null,
+      "pdf_page": 452,
+      "reason": "no caption",
+      "caption": "TABLE B.6 DINAMAP (Model 8100) Blood Pressure Percentile for Boys 5 to 17 Years Old (San Antonio Children’s Blood Pressure Study)"
+    },
+    "parks-pediatric-cardiology:p0452-u2": {
+      "figure": null,
+      "pdf_page": 452,
+      "reason": "no caption",
+      "caption": "DIASTOLIC BLOOD PRESSURE"
+    },
+    "parks-pediatric-cardiology:p0453-u1": {
+      "figure": null,
+      "pdf_page": 453,
+      "reason": "no caption",
+      "caption": "TABLE B.7 DINAMAP (Model 8100) Blood Pressure Percentile for Girls 5 to 17 Years Old (San Antonio Children’s 5 To 17 Years Old Study)"
+    },
+    "parks-pediatric-cardiology:p0453-u2": {
+      "figure": null,
+      "pdf_page": 453,
+      "reason": "no caption",
+      "caption": "DIASTOLIC BLOOD PRESSURE"
+    },
+    "parks-pediatric-cardiology:p0454-u1": {
+      "figure": null,
+      "pdf_page": 454,
+      "reason": "no caption",
+      "caption": "TABLE B.8 Normal Values for Ambulatory Blood Pressure for Healthy Boys by Age"
+    },
+    "parks-pediatric-cardiology:p0455-u1": {
+      "figure": null,
+      "pdf_page": 455,
+      "reason": "no caption",
+      "caption": "TABLE B.8 Normal Values for Ambulatory Blood Pressure for Healthy Boys by Age—cont’d"
+    },
+    "parks-pediatric-cardiology:p0455-u2": {
+      "figure": null,
+      "pdf_page": 455,
+      "reason": "no caption",
+      "caption": "TABLE B.9 Normal Values for Ambulatory Blood Pressure for Healthy Girls by Agea"
+    },
+    "parks-pediatric-cardiology:p0457-u1": {
+      "figure": null,
+      "pdf_page": 457,
+      "reason": "no caption",
+      "caption": "TABLE C.1 Estimated Value for Percentile Regression of Waist Circumferencea for European American Children and Adolescents According to Sex"
+    },
+    "parks-pediatric-cardiology:p0457-u2": {
+      "figure": null,
+      "pdf_page": 457,
+      "reason": "no caption",
+      "caption": "TABLE C.2 Estimated Value for Percentile Regression of Waist Circumferencea for African American Children and Adolescents According to Sex"
+    },
+    "parks-pediatric-cardiology:p0458-u1": {
+      "figure": null,
+      "pdf_page": 458,
+      "reason": "no caption",
+      "caption": "TABLE C.3 Estimated Value for Percentile Regression of Waist Circumferencea for Mexican American Children and Adolescents According to Sex"
+    },
+    "parks-pediatric-cardiology:p0458-u2": {
+      "figure": null,
+      "pdf_page": 458,
+      "reason": "no caption",
+      "caption": "TABLE C.4 Foods to Choose and Decrease for the Step-Onea and Step-Two Diets"
+    },
+    "parks-pediatric-cardiology:p0458-u3": {
+      "figure": null,
+      "pdf_page": 458,
+      "reason": "no caption",
+      "caption": "DAIRY PRODUCTS"
+    },
+    "parks-pediatric-cardiology:p0459-u1": {
+      "figure": null,
+      "pdf_page": 459,
+      "reason": "no caption",
+      "caption": "BREADS AND CEREALS"
+    },
+    "parks-pediatric-cardiology:p0459-u2": {
+      "figure": null,
+      "pdf_page": 459,
+      "reason": "no caption",
+      "caption": "VEGETABLES"
+    },
+    "parks-pediatric-cardiology:p0461-u1": {
+      "figure": null,
+      "pdf_page": 461,
+      "reason": "no caption",
+      "caption": "Fig. C.1 Centers for Disease Control and Prevention (CDC) body mass index percentile curves for boys 2 to 20 years old."
+    },
+    "parks-pediatric-cardiology:p0462-u1": {
+      "figure": null,
+      "pdf_page": 462,
+      "reason": "no caption",
+      "caption": "Fig. C.2 Centers for Disease Control and Prevention (CDC) body mass index percentile curves for girls 2 to 20 years old."
+    },
+    "parks-pediatric-cardiology:p0464-u1": {
+      "figure": null,
+      "pdf_page": 464,
+      "reason": "no caption",
+      "caption": "aValues are rounded off to the nearest 0.5 mm."
+    },
+    "parks-pediatric-cardiology:p0465-u1": {
+      "figure": null,
+      "pdf_page": 465,
+      "reason": "no caption",
+      "caption": "469 APPENDIX D Normal Echocardiographic Values"
+    },
+    "parks-pediatric-cardiology:p0466-u1": {
+      "figure": null,
+      "pdf_page": 466,
+      "reason": "no caption",
+      "caption": "Sinotubular"
+    },
+    "parks-pediatric-cardiology:p0467-u1": {
+      "figure": null,
+      "pdf_page": 467,
+      "reason": "no caption",
+      "caption": "Pulmonary"
+    },
+    "parks-pediatric-cardiology:p0468-u1": {
+      "figure": null,
+      "pdf_page": 468,
+      "reason": "no caption",
+      "caption": "(apical-four"
+    },
+    "parks-pediatric-cardiology:p0469-u1": {
+      "figure": null,
+      "pdf_page": 469,
+      "reason": "no caption",
+      "caption": "473 APPENDIX D Normal Echocardiographic Values"
+    },
+    "parks-pediatric-cardiology:p0470-u1": {
+      "figure": null,
+      "pdf_page": 470,
+      "reason": "no caption",
+      "caption": "APPENDIX D Normal Echocardiographic Values 474"
+    },
+    "parks-pediatric-cardiology:p0471-u1": {
+      "figure": null,
+      "pdf_page": 471,
+      "reason": "no caption",
+      "caption": "Fig. D.1 A, Biplane transesophageal echocardiographic (TEE) views from transgastric position III. B, Biplane TEE views at midesophageal position II."
+    },
+    "parks-pediatric-cardiology:p0472-u1": {
+      "figure": null,
+      "pdf_page": 472,
+      "reason": "no caption",
+      "caption": "LONGITUDINAL"
+    },
+    "parks-pediatric-cardiology:p0473-u1": {
+      "figure": null,
+      "pdf_page": 473,
+      "reason": "no caption",
+      "caption": "TABLE E.1 Dosages of Drugs Used in Pediatric Cardiology"
+    },
+    "parks-pediatric-cardiology:p0487-u1": {
+      "figure": null,
+      "pdf_page": 487,
+      "reason": "no caption",
+      "caption": "TABLE E.1 Dosages of Drugs Used in Pediatric Cardiology—cont’d"
+    },
+    "parks-pediatric-cardiology:fig-14.28": {
+      "figure": "14.28",
+      "pdf_page": 185,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Fig. 14.28 Surgical approaches for tetralogy of Fallot with pulmonary atresia (or pulmonary atresia and ven tricular septal defect [VSD]). MAPCAs, Multiple aortopulmonary artery collaterals; PA, pulmo"
+    },
+    "parks-pediatric-cardiology:fig-14.42-p196": {
+      "figure": "14.42",
+      "pdf_page": 196,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Fig. 14.42."
+    },
+    "parks-pediatric-cardiology:fig-25.2": {
+      "figure": "25.2",
+      "pdf_page": 334,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Fig. 25.2 Diagram of atrioventricular (AV) dissociation owing to either marked slowing of the sinus node or acceleration of the AV node. The fourth complex is conducted, changing the rhythm (called “i"
+    },
+    "parks-pediatric-cardiology:fig-35.1": {
+      "figure": "35.1",
+      "pdf_page": 424,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Fig. 35.1 Classification of sports. Sports in each category are listed in alphabetical order to make them easier to find. Asterisks indicate danger of bodily collision. Daggers indicate increased risk"
+    }
+  },
+  "excluded_count": 115,
+  "dropped": [
+    "parks-pediatric-cardiology:fig-2.8",
+    "parks-pediatric-cardiology:fig-3.23",
+    "parks-pediatric-cardiology:fig-12.12",
+    "parks-pediatric-cardiology:fig-25.2",
+    "parks-pediatric-cardiology:fig-35.1",
+    "parks-pediatric-cardiology:fig-6.1",
+    "parks-pediatric-cardiology:fig-6.1-p23",
+    "parks-pediatric-cardiology:fig-9.3-p101",
+    "parks-pediatric-cardiology:fig-11.4-p119",
+    "parks-pediatric-cardiology:fig-14.12",
+    "parks-pediatric-cardiology:fig-14.16",
+    "parks-pediatric-cardiology:fig-14.24",
+    "parks-pediatric-cardiology:fig-14.28",
+    "parks-pediatric-cardiology:fig-14.57-p208"
+  ],
+  "drop_reasons": {
+    "parks-pediatric-cardiology:fig-2.8": "statistical chart / table / algorithm / tracing (out of scope)",
+    "parks-pediatric-cardiology:fig-3.23": "statistical chart / table / algorithm / tracing (out of scope)",
+    "parks-pediatric-cardiology:fig-12.12": "statistical chart / table / algorithm / tracing (out of scope)",
+    "parks-pediatric-cardiology:fig-25.2": "statistical chart / table / algorithm / tracing (out of scope)",
+    "parks-pediatric-cardiology:fig-35.1": "statistical chart / table / algorithm / tracing (out of scope)",
+    "parks-pediatric-cardiology:fig-6.1": "false caption: running-text reference, not a legend",
+    "parks-pediatric-cardiology:fig-6.1-p23": "false caption: running-text reference, not a legend",
+    "parks-pediatric-cardiology:fig-9.3-p101": "false caption: running-text reference, not a legend",
+    "parks-pediatric-cardiology:fig-11.4-p119": "false caption: running-text reference, not a legend",
+    "parks-pediatric-cardiology:fig-14.12": "surgical-approach flow-chart (out of scope)",
+    "parks-pediatric-cardiology:fig-14.16": "surgical-approach flow-chart (out of scope)",
+    "parks-pediatric-cardiology:fig-14.24": "surgical-approach flow-chart (out of scope)",
+    "parks-pediatric-cardiology:fig-14.28": "surgical-approach flow-chart (out of scope)",
+    "parks-pediatric-cardiology:fig-14.57-p208": "false caption: running-text reference"
+  }
+}
