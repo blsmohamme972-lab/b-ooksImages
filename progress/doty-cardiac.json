@@ -1,0 +1,263 @@
+{
+  "book": "doty-cardiac",
+  "status": "done",
+  "total_pages": 640,
+  "next_page": 641,
+  "figures_expected": 207,
+  "images_cataloged": 267,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        640
+      ],
+      "added": 274
+    }
+  ],
+  "excluded": {
+    "doty-cardiac:p0002": {
+      "figure": null,
+      "pdf_page": 2,
+      "reason": "no legend page found",
+      "caption": "CHAPTER TITLE 1 Activation Code For technical assistance: email online.help@elsevier.com call 800-401-9962 (inside the U"
+    },
+    "doty-cardiac:p0006": {
+      "figure": null,
+      "pdf_page": 6,
+      "reason": "no legend page found",
+      "caption": "1600 John F. Kennedy Blvd. Ste 1800 Philadelphia, PA 19103-2899 CARDIAC SURGERY: OPERATIVE TECHNIQUE, 2ND EDITION\b ISBN:"
+    },
+    "doty-cardiac:p0009": {
+      "figure": null,
+      "pdf_page": 9,
+      "reason": "no legend page found",
+      "caption": "CONTENTS part I Basic Considerations 1 chapter 1 Cardiac Anatomy 2 chapter 2 \u0007Set-Up for Cardiac Surgery 16 chapter 3 Ci"
+    },
+    "doty-cardiac:p0059": {
+      "figure": null,
+      "pdf_page": 59,
+      "reason": "no legend page found",
+      "caption": "CIRCULATORY SUPPORT 49 Artificial left ventricle Artificial right ventricle Pneumatic drive lines Pulmonary artery conne"
+    },
+    "doty-cardiac:p0075": {
+      "figure": null,
+      "pdf_page": 75,
+      "reason": "no legend page found",
+      "caption": "ATRIAL AND ATRIOVENTRICULAR SEPTAL DEFECTS 65 E F G H Dacron patch Crest of septal defect"
+    },
+    "doty-cardiac:p0121": {
+      "figure": null,
+      "pdf_page": 121,
+      "reason": "no legend page found",
+      "caption": "COR TRIATRIATUM 111 Mitral valve Incision of atrial septum Obstructing diaphragm Pulmonary vein G H I J Foramen ovale Ob"
+    },
+    "doty-cardiac:p0135": {
+      "figure": null,
+      "pdf_page": 135,
+      "reason": "no legend page found",
+      "caption": "TETRALOGY OF FALLOT 125 Completed repair Dacron patch Rim of ventricular septal defect Papillary muscle of conus Coronar"
+    },
+    "doty-cardiac:p0205": {
+      "figure": null,
+      "pdf_page": 205,
+      "reason": "no legend page found",
+      "caption": "HYPOPLASTIC LEFT HEART SYNDROME 195 Left subclavian artery Anastomosis of left subclavian artery to pulmonary artery Pul"
+    },
+    "doty-cardiac:p0207": {
+      "figure": null,
+      "pdf_page": 207,
+      "reason": "no legend page found",
+      "caption": "HYPOPLASTIC LEFT HEART SYNDROME 197 PTFE graft PTFE patch Modified Blalock-Taussig shunt Sano procedure Incision Right v"
+    },
+    "doty-cardiac:p0215": {
+      "figure": null,
+      "pdf_page": 215,
+      "reason": "no legend page found",
+      "caption": "TRANSPOSITION OF THE GREAT ARTERIES 205 Pulmonary artery bifurcation Anastomose coronary arteries to pulmonary artery Ao"
+    },
+    "doty-cardiac:p0239": {
+      "figure": null,
+      "pdf_page": 239,
+      "reason": "no legend page found",
+      "caption": "DOUBLE-OUTLET RIGHT VENTRICLE 229 Pulmonary artery Pulmonary valve Aortic valve Aorta Dacron conduit Abe operation Inter"
+    },
+    "doty-cardiac:p0241": {
+      "figure": null,
+      "pdf_page": 241,
+      "reason": "no legend page found",
+      "caption": "DOUBLE-OUTLET RIGHT VENTRICLE 231 Closing ventriculotomy to conduit Completed repair Aorta J K L M Pulmonary outflow tra"
+    },
+    "doty-cardiac:p0285": {
+      "figure": null,
+      "pdf_page": 285,
+      "reason": "no legend page found",
+      "caption": "PALLIATIVE OPERATIONS 275 Incise subclavian artery Vagus nerve Carotid artery Vagus nerve Right pulmonary artery C D E S"
+    },
+    "doty-cardiac:p0287": {
+      "figure": null,
+      "pdf_page": 287,
+      "reason": "no legend page found",
+      "caption": "PALLIATIVE OPERATIONS 277 Incise pulmonary artery Place stitches in back row; then shorten and bevel artery Pull up sutu"
+    },
+    "doty-cardiac:p0303": {
+      "figure": null,
+      "pdf_page": 303,
+      "reason": "no legend page found",
+      "caption": "PALLIATIVE OPERATIONS 293 Prosthetic patch Incision Incision Right pulmonary artery Prosthetic patch Left pulmonary arte"
+    },
+    "doty-cardiac:p0333": {
+      "figure": null,
+      "pdf_page": 333,
+      "reason": "no legend page found",
+      "caption": "AORTIC VALVE REPLACEMENT 323 Left coronary artery Attach graft to sinus aorta Alternative noncoronary sinus repair Divid"
+    },
+    "doty-cardiac:p0343": {
+      "figure": null,
+      "pdf_page": 343,
+      "reason": "no legend page found",
+      "caption": "AORTIC VALVE REPLACEMENT 333 First septal branch Incise infundibular septum Attach graft to annulus Secure proximal sutu"
+    },
+    "doty-cardiac:p0413": {
+      "figure": null,
+      "pdf_page": 413,
+      "reason": "no legend page found",
+      "caption": "CORONARY ARTERY BYPASS GRAFT 403 Five stitches at toe Five stitches at toe I Left-side grafts Right-side grafts Five sti"
+    },
+    "doty-cardiac:p0429": {
+      "figure": null,
+      "pdf_page": 429,
+      "reason": "no legend page found",
+      "caption": "CORONARY ARTERY BYPASS GRAFT 419 Palmar carpal ligament Tourniquet Balloon Endoscopic port Endoloop Venae comitantes Lig"
+    },
+    "doty-cardiac:p0431": {
+      "figure": null,
+      "pdf_page": 431,
+      "reason": "no legend page found",
+      "caption": "CORONARY ARTERY BYPASS GRAFT 421 Pulmonary artery Left internal mammary artery Incision of left internal mammary artery "
+    },
+    "doty-cardiac:p0455": {
+      "figure": null,
+      "pdf_page": 455,
+      "reason": "no legend page found",
+      "caption": "VENTRICULAR ANEURYSM 445 Attach ventricular septal defect patch to right ventricle Left ventricular free wall stitches C"
+    },
+    "doty-cardiac:p0467": {
+      "figure": null,
+      "pdf_page": 467,
+      "reason": "no legend page found",
+      "caption": "AORTIC ANEURYSM 457 Incisions BioGlue Prosthetic graft De-airing Hemiarch configuration Proximal anastomosis Cannula in "
+    },
+    "doty-cardiac:p0473": {
+      "figure": null,
+      "pdf_page": 473,
+      "reason": "no legend page found",
+      "caption": "AORTIC ANEURYSM 463 Collar RCA Right coronary artery anastomosis LCA Completed anastomosis Anastomosis of graft to aorta"
+    },
+    "doty-cardiac:p0475": {
+      "figure": null,
+      "pdf_page": 475,
+      "reason": "no legend page found",
+      "caption": "AORTIC ANEURYSM 465 Freestyle sizer Creation of coronary buttons BioGlue Graft beveled and anastomosed to aorta K L M In"
+    },
+    "doty-cardiac:p0505": {
+      "figure": null,
+      "pdf_page": 505,
+      "reason": "no legend page found",
+      "caption": "AORTIC ANEURYSM 495 Lumbar arteries ligated Celiac trunk Celiac trunk Thrombus Intercostal arteries preserved D E F Supe"
+    },
+    "doty-cardiac:p0507": {
+      "figure": null,
+      "pdf_page": 507,
+      "reason": "no legend page found",
+      "caption": "AORTIC ANEURYSM 497 Left renal artery anastomosis Completed distal anastomosis Reimplant intercostal arteries Collar G H"
+    },
+    "doty-cardiac:p0509": {
+      "figure": null,
+      "pdf_page": 509,
+      "reason": "no legend page found",
+      "caption": "AORTIC ANEURYSM 499 Right renal artery Celiac artery Superior mesenteric artery Anastomosis of visceral and renal arteri"
+    },
+    "doty-cardiac:p0531": {
+      "figure": null,
+      "pdf_page": 531,
+      "reason": "no legend page found",
+      "caption": "BYPASS OF SUPERIOR VENA CAVA 521 Obstructed superior vena cava Spiral vein graft Spiral vein graft Right atrium Ligature"
+    },
+    "doty-cardiac:p0543": {
+      "figure": null,
+      "pdf_page": 543,
+      "reason": "no legend page found",
+      "caption": "CARDIAC TRANSPLANTATION 533 Septum Completion of left atrial anastomosis Completion of right atrial anastomosis Anastomo"
+    },
+    "doty-cardiac:p0559": {
+      "figure": null,
+      "pdf_page": 559,
+      "reason": "no legend page found",
+      "caption": "SPECIAL PROCEDURES IN CARDIAC TRANSPLANTATION 549 Inferior vena cava Diaphragm Left atrium Left atrium Divert inferior v"
+    },
+    "doty-cardiac:p0569": {
+      "figure": null,
+      "pdf_page": 569,
+      "reason": "no legend page found",
+      "caption": "HEART-LUNG TRANSPLANTATION 559 Inferior vena cava Pulmonary artery Inferior pulmonary ligament Pleura Aorta Esophagus Es"
+    },
+    "doty-cardiac:p0575": {
+      "figure": null,
+      "pdf_page": 575,
+      "reason": "no legend page found",
+      "caption": "HEART-LUNG TRANSPLANTATION 565 Right atrium Right pulmonary artery Pulmonary artery Remnant of pulmonary artery Excise l"
+    },
+    "doty-cardiac:p0599": {
+      "figure": null,
+      "pdf_page": 599,
+      "reason": "no legend page found",
+      "caption": "CARDIAC ARRHYTHMIA 589 Second cryolesion Medial incision of right atrium G F H J I Fat pad of atrioventricular groove At"
+    },
+    "doty-cardiac:p0601": {
+      "figure": null,
+      "pdf_page": 601,
+      "reason": "no legend page found",
+      "caption": "CARDIAC ARRHYTHMIA 591 Pulmonary vein Coronary sinus Limbus Extend left atrial incision Tendon of Todaro Left atrial app"
+    },
+    "doty-cardiac:p0603": {
+      "figure": null,
+      "pdf_page": 603,
+      "reason": "no legend page found",
+      "caption": "CARDIAC ARRHYTHMIA 593 Mitral valve annulus Closure of left atrial appendage Mitral valve annulus Cryoprobe (3 mm) Q R S"
+    },
+    "doty-cardiac:p0617": {
+      "figure": null,
+      "pdf_page": 617,
+      "reason": "no legend page found",
+      "caption": "CARDIAC ARRHYTHMIA 607 Mapping probe verifies pulmonary vein isolation Removal of left atrial appendage Attachment of gu"
+    },
+    "doty-cardiac:p0625": {
+      "figure": null,
+      "pdf_page": 625,
+      "reason": "no legend page found",
+      "caption": "CARDIAC TUMORS 615 E F G H Pericardial patch Pulmonary artery Completed left atrial reconstruction Pericardial patch Rig"
+    }
+  },
+  "excluded_count": 37,
+  "extractor": "extract_doty.py",
+  "dropped": [
+    "doty-cardiac:fig-7.1",
+    "doty-cardiac:fig-14.1",
+    "doty-cardiac:fig-19.1",
+    "doty-cardiac:fig-22.1",
+    "doty-cardiac:fig-25.1",
+    "doty-cardiac:fig-31.1",
+    "doty-cardiac:fig-38.1"
+  ],
+  "drop_reasons": {
+    "doty-cardiac:fig-7.1": "decorative part-title page (roman numeral on blue gradient)",
+    "doty-cardiac:fig-14.1": "decorative part-title page (roman numeral on blue gradient)",
+    "doty-cardiac:fig-19.1": "decorative part-title page (roman numeral on blue gradient)",
+    "doty-cardiac:fig-22.1": "decorative part-title page (roman numeral on blue gradient)",
+    "doty-cardiac:fig-25.1": "decorative part-title page (roman numeral on blue gradient)",
+    "doty-cardiac:fig-31.1": "decorative part-title page (roman numeral on blue gradient)",
+    "doty-cardiac:fig-38.1": "decorative part-title page (roman numeral on blue gradient)"
+  }
+}

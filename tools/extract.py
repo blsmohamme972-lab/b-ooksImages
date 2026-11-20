@@ -65,7 +65,7 @@ def chapter_map(doc):
     return lookup
 
 
-def page_visuals(page):
+def page_visuals(page, tight=False):
     area = page.rect.width * page.rect.height
     rects, scanned = [], False
     for info in page.get_image_info():
@@ -97,7 +97,7 @@ def page_visuals(page):
         while merged:
             merged = False
             for c in clusters:
-                if (c[0] + (-12, -12, 12, 12)).intersects(r):
+                if (c[0] + ((-2, -2, 2, 2) if tight else (-12, -12, 12, 12))).intersects(r):
                     clusters.remove(c)
                     r |= c[0]
                     k += c[1]
@@ -115,7 +115,7 @@ def page_visuals(page):
         while merged:
             merged = False
             for g in groups:
-                if (pymupdf.Rect(g) + (-8, -8, 8, 8)).intersects(r):
+                if (pymupdf.Rect(g) + ((0, 0, 0, 0) if tight else (-8, -8, 8, 8))).intersects(r):
                     groups.remove(g)
                     r |= g
                     merged = True
@@ -161,9 +161,17 @@ def captions_on(page):
         if b["type"] != 0:
             continue
         cur = None
+        pend = None                                   # a lone "FIG." line joins the next line
         for ln in b["lines"]:
             txt = "".join(sp["text"] for sp in ln["spans"])
             if not txt.strip():
+                continue
+            if pend is not None:
+                txt, ln = pend[0] + " " + txt, {"bbox": tuple(pymupdf.Rect(pend[1]["bbox"]) | pymupdf.Rect(ln["bbox"])),
+                                                "spans": ln["spans"]}
+                pend = None
+            elif re.match(r"^\s*(?:FIGURE|Figure|FIG\.?|Fig\.?)\s*$", txt):
+                pend = (txt, ln)
                 continue
             m = CAPTION_RE.match(txt)
             ok = False
@@ -201,6 +209,9 @@ def cost(g, c, panels=()):
             return 5000
     cr = c["rect"]
     overlap = min(g.x1, cr.x1) - max(g.x0, cr.x0)
+    # legend beside its picture, starting at about the picture's top (two-column layouts)
+    if overlap <= 0 and g.y0 - 40 <= cr.y0 <= g.y0 + 0.35 * g.height:
+        return max(cr.x0 - g.x1, g.x0 - cr.x1, 0) + 30
     # captions sit under/over their own figure: penalise horizontal misalignment
     h = 0 if overlap > 0.3 * min(g.width, cr.width) else 120 + max(-overlap, 0)
     h += abs((g.x0 + g.x1) / 2 - (cr.x0 + cr.x1) / 2) * 0.2
@@ -242,6 +253,8 @@ def main():
     ap.add_argument("--start", type=int)
     ap.add_argument("--end", type=int)
     ap.add_argument("--pages-per-run", type=int)
+    ap.add_argument("--redo-review", action="store_true",
+                    help="drop the needs_review entries of this book and re-extract just those pages with tighter grouping")
     a = ap.parse_args()
 
     book = get_book(a.slug)
@@ -257,11 +270,23 @@ def main():
     start = a.start or prog.get("next_page", 1)
     end = a.end or (min(n, start + a.pages_per_run - 1) if a.pages_per_run else n)
     end = min(end, n)
-    if start > n:
+    if start > n and not a.redo_review:
         print(f"{a.slug}: all {n} pages already extracted.")
         return
 
     entries = {e["id"]: e for e in read_catalog(a.slug)}
+    redo = a.redo_review
+    pages_todo = None
+    if redo:
+        bad = [e for e in entries.values() if e["status"] == "needs_review"]
+        pages_todo = set()
+        for e in bad:
+            pg = e["source"]["pdf_page"]
+            pages_todo |= {pg - 1, pg, pg + 1}
+            (ROOT / e["file"]).unlink(missing_ok=True)
+            del entries[e["id"]]
+        pages_todo = {q for q in pages_todo if 1 <= q <= n}
+        start, end = 1, n
     dropped = set(prog.get("dropped", []))
     chapter = chapter_map(doc)
     added = 0
@@ -309,6 +334,8 @@ def main():
                 if nb and clean(nb[0][4])[:1].islower():
                     c["text"] += " " + clean(nb[0][4])
         groups, scanned = page_visuals(page)
+        if len(caps) > 1 and len(groups) < len(caps) and redo:
+            groups, scanned = page_visuals(page, tight=True)       # neighbouring figures were merged
         assigned = {i: [] for i in range(len(caps))}
         loose = []
         body = [pymupdf.Rect(b[:4]) for b in page.get_text("blocks")
@@ -384,7 +411,12 @@ def main():
 
     prev = None
     for pno in range(start, end + 1):
+        if pages_todo is not None and pno not in pages_todo:
+            continue
         cur = analyse(pno)
+        if prev and prev["pno"] != pno - 1:        # not adjacent: nothing to share between pages
+            emit(prev)
+            prev = None
         for i, c in enumerate(cur["caps"]):
             if not cur["assigned"][i]:
                 got = steal_from(prev)
@@ -410,8 +442,8 @@ def main():
     write_catalog(a.slug, list(entries.values()))
     allv = list(entries.values())
     prog.update({
-        "next_page": end + 1,
-        "status": "extracted" if end >= n else "in_progress",
+        "next_page": prog.get("next_page", 1) if redo else end + 1,
+        "status": prog["status"] if redo else ("extracted" if end >= n else "in_progress"),
         "images_cataloged": len(allv),
         "needs_review": sum(1 for e in allv if e["status"] == "needs_review"),
         "excluded_count": len(excluded),

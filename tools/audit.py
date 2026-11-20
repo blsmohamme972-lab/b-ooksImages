@@ -15,7 +15,9 @@ import re
 
 import pymupdf
 
-from common import CACHE_DIR, norm_label, read_catalog, read_progress, write_progress
+from common import CACHE_DIR, get_book, norm_label, read_catalog, read_progress, write_progress
+from extract import chapter_map
+from scope import chapter_exclusion
 
 REF = re.compile(r"\b(?:FIGURES?|Figures?|FIGS?\.?|Figs?\.?)\s*((?:\d+[\.\-–]\d+[A-Za-z]?(?:\s*(?:,|and|&|to|–|-)\s*)?)+)")
 ONE = re.compile(r"\d+[\.\-–]\d+")
@@ -28,9 +30,20 @@ def main():
     prog = read_progress(a.slug)
     doc = pymupdf.open(a.pdf or str(CACHE_DIR / a.slug / f"{a.slug}.pdf"))
     last = min(doc.page_count, prog.get("next_page", 1) - 1)
+    texts = {}
+
+    def text(pno):
+        if pno not in texts:
+            texts[pno] = doc[pno - 1].get_text()
+        return texts[pno]
+
     mentioned = {}
+    book, chapter = get_book(a.slug), chapter_map(doc)
+    scoped = bool(book.get("include_chapters") or book.get("exclude_chapters"))
     for pno in range(1, last + 1):
-        for m in REF.finditer(doc[pno - 1].get_text()):
+        if scoped and chapter_exclusion(book, chapter(pno)):
+            continue                      # figures of out-of-scope chapters are not expected
+        for m in REF.finditer(text(pno)):
             for lab in ONE.findall(m.group(1)):
                 mentioned.setdefault(norm_label(lab), pno)
     have = {e["figure"] for e in read_catalog(a.slug) if e.get("figure")}
@@ -43,7 +56,16 @@ def main():
           f"{len(have)} cataloged, {len(prog.get('excluded', {}))} excluded as out of scope, "
           f"{len(missing)} missing")
     for l in missing:
-        print(f"  MISSING Figure {l}  (first mentioned on PDF page {mentioned[l]})")
+        num = re.escape(l).replace(r"\.", r"[.\-–]")
+        pat = re.compile(r"(?m)^\s*(?:FIGURE|Figure|FIG\.?|Fig\.?)\s*" + num + r"(?!\d)")
+        hits = []
+        for pno in range(1, doc.page_count + 1):
+            m = pat.search(text(pno))
+            if m:
+                hits.append(f"p{pno}: {text(pno)[m.start():m.start() + 70]!r}")
+                if len(hits) == 2:
+                    break
+        print(f"  MISSING Figure {l}  (first mentioned on PDF page {mentioned[l]}); legend-like lines: {hits or 'none'}")
     prog["audit_missing"] = missing
     write_progress(a.slug, prog)
 

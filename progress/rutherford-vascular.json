@@ -1,0 +1,3256 @@
+{
+  "book": "rutherford-vascular",
+  "status": "extracted",
+  "total_pages": 3169,
+  "next_page": 3170,
+  "figures_expected": 1582,
+  "images_cataloged": 1590,
+  "needs_review": 33,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        3169
+      ],
+      "added": 1590
+    }
+  ],
+  "excluded": {
+    "rutherford-vascular:p0004-u1": {
+      "figure": null,
+      "pdf_page": 4,
+      "reason": "no caption",
+      "caption": "Last digit is the print number: 9 8 7 6 5 4 3 2 1"
+    },
+    "rutherford-vascular:p0028-u1": {
+      "figure": null,
+      "pdf_page": 28,
+      "reason": "no caption",
+      "caption": "This year with the publication of the tenth edition of this text, we commemorate the 45th anniversary of the"
+    },
+    "rutherford-vascular:p0029-u1": {
+      "figure": null,
+      "pdf_page": 29,
+      "reason": "no caption",
+      "caption": "The transformation of the content of the programs of the annual meetings over the last 75 years chronicles the advance- ments and evolution in the diagnosis and management of vascular disease; an evol"
+    },
+    "rutherford-vascular:fig-1.1": {
+      "figure": "1.1",
+      "pdf_page": 35,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 1.1 (A) Kaplan–Meier plot of cumulative mortality probability over 14 years. (B) This panel shows a Ka- plan–Meier plot of cumulative risk of reintervention among the study cohort over 10 years"
+    },
+    "rutherford-vascular:p0034-u1": {
+      "figure": null,
+      "pdf_page": 34,
+      "reason": "no caption",
+      "caption": "14 13 12 11 10 9 8 7 6 5 4 3 2 1 0"
+    },
+    "rutherford-vascular:p0035-u1": {
+      "figure": null,
+      "pdf_page": 35,
+      "reason": "no caption",
+      "caption": "Risk factor combinations for open repair"
+    },
+    "rutherford-vascular:fig-1.2": {
+      "figure": "1.2",
+      "pdf_page": 37,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 1.2 Example of a forest plot from a meta-analysis of carotid artery stenting (CAS) versus carotid endarterec- tomy (CEA) to determine 30-day risk for stroke and death. CI, confidence interval. "
+    },
+    "rutherford-vascular:fig-1.4": {
+      "figure": "1.4",
+      "pdf_page": 40,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 1.4 Example of Kaplan–Meier analysis of survival after carotid endarterectomy (CEA) and carotid artery stenting (CAS). (From Columbo JA, Martinez-Camblor P, MacKenzie TA, et al. Comparing long-"
+    },
+    "rutherford-vascular:p0042-u1": {
+      "figure": null,
+      "pdf_page": 42,
+      "reason": "no caption",
+      "caption": "5 Expert opinion without critical appraisal or based on"
+    },
+    "rutherford-vascular:p0042-u2": {
+      "figure": null,
+      "pdf_page": 42,
+      "reason": "no caption",
+      "caption": "D Evidence insufficient or"
+    },
+    "rutherford-vascular:p0071-u1": {
+      "figure": null,
+      "pdf_page": 71,
+      "reason": "no caption",
+      "caption": "identity"
+    },
+    "rutherford-vascular:fig-4.4": {
+      "figure": "4.4",
+      "pdf_page": 83,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 4.4 Life Cycle of Human Atherosclerotic Plaque. Rather than relentless progressive enlargement, human atherosclerotic plaque may undergo periods of progression, regression, and growth spurts. A"
+    },
+    "rutherford-vascular:p0109-u1": {
+      "figure": null,
+      "pdf_page": 109,
+      "reason": "no caption",
+      "caption": "TABLE 6.1 \u0007Relevant Clinical Trials for IRI"
+    },
+    "rutherford-vascular:p0122-u1": {
+      "figure": null,
+      "pdf_page": 122,
+      "reason": "no caption",
+      "caption": "FGF88,90–95,103–105 Perivascular macrophages"
+    },
+    "rutherford-vascular:p0124-u1": {
+      "figure": null,
+      "pdf_page": 124,
+      "reason": "no caption",
+      "caption": "Immune Cells"
+    },
+    "rutherford-vascular:p0131-u1": {
+      "figure": null,
+      "pdf_page": 131,
+      "reason": "no caption",
+      "caption": "FZD4, frizzled class receptor 4; IM, intramuscular; IP, intraperitoneal; ITGA-5, integrin subunit alpha 5; IV, intravenous; LRP6, LDL-receptor related protein 6; mTOR, mammalian target of rapamycin; P"
+    },
+    "rutherford-vascular:p0132-u1": {
+      "figure": null,
+      "pdf_page": 132,
+      "reason": "no caption",
+      "caption": "Henry (2011)115 (I)"
+    },
+    "rutherford-vascular:p0133-u1": {
+      "figure": null,
+      "pdf_page": 133,
+      "reason": "no caption",
+      "caption": "(CD34+ EPCs vs PB-MNCs) Primary outcome: major amputation"
+    },
+    "rutherford-vascular:fig-8.9": {
+      "figure": "8.9",
+      "pdf_page": 149,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 8.9 Pulse wave velocity (PWV) vs. age in a study involving 11,092 subjects. Regression lines denote the results of regression on age for different blood pressure (BP) categories. (From Mattace-"
+    },
+    "rutherford-vascular:p0177-u1": {
+      "figure": null,
+      "pdf_page": 177,
+      "reason": "no caption",
+      "caption": "The mesenteric collecting lymphatic vessels of Ang2−/− mice lack complete coverage with smooth muscle cells, and the lymphatic capillaries in the digestive organs are associated with pericytes. Ang-1 "
+    },
+    "rutherford-vascular:p0178-u1": {
+      "figure": null,
+      "pdf_page": 178,
+      "reason": "no caption",
+      "caption": "VEGF family members"
+    },
+    "rutherford-vascular:p0192-u1": {
+      "figure": null,
+      "pdf_page": 192,
+      "reason": "no caption",
+      "caption": "Continued"
+    },
+    "rutherford-vascular:p0193-u1": {
+      "figure": null,
+      "pdf_page": 193,
+      "reason": "no caption",
+      "caption": "Non-nicotine Therapy for Smoking Cessation17,19"
+    },
+    "rutherford-vascular:p0194-u1": {
+      "figure": null,
+      "pdf_page": 194,
+      "reason": "no caption",
+      "caption": "TABLE 11.3 \u0007Outcomes of Selected Smoking Cessation Interventions18"
+    },
+    "rutherford-vascular:p0201-u1": {
+      "figure": null,
+      "pdf_page": 201,
+      "reason": "no caption",
+      "caption": "Nutrient Load"
+    },
+    "rutherford-vascular:p0203-u1": {
+      "figure": null,
+      "pdf_page": 203,
+      "reason": "no caption",
+      "caption": "REDUCE-IT89 RCT Icosopent ethyl + statin vs"
+    },
+    "rutherford-vascular:p0205-u1": {
+      "figure": null,
+      "pdf_page": 205,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p0213-u1": {
+      "figure": null,
+      "pdf_page": 213,
+      "reason": "no caption",
+      "caption": "Very high >500 >5.65"
+    },
+    "rutherford-vascular:p0218-u1": {
+      "figure": null,
+      "pdf_page": 218,
+      "reason": "no caption",
+      "caption": "CHD, coronary heart disease; LDL, low-density lipoprotein; non-HDL, non- high-density lipoprotein."
+    },
+    "rutherford-vascular:p0219-u1": {
+      "figure": null,
+      "pdf_page": 219,
+      "reason": "no caption",
+      "caption": "CHD, coronary heart disease; LDL, low-density lipoprotein; non-HDL, non- high-density lipoprotein. Modified from National Cholesterol Education Program (NCEP) Expert Panel on Detection, Evaluation, an"
+    },
+    "rutherford-vascular:p0220-u1": {
+      "figure": null,
+      "pdf_page": 220,
+      "reason": "no caption",
+      "caption": "Lower risk: 0–1 risk factork <160 mg/dL (4.14 mmol/L) ≥160 mg/dL (4.14 mmol/L) ≥190 mg/dL (4.92 mmol/L) (if 160–190"
+    },
+    "rutherford-vascular:p0221-u1": {
+      "figure": null,
+      "pdf_page": 221,
+      "reason": "no caption",
+      "caption": "Saturated fatsa <7% of total calories"
+    },
+    "rutherford-vascular:p0222-u1": {
+      "figure": null,
+      "pdf_page": 222,
+      "reason": "no caption",
+      "caption": "worsening intermittent claudication symptoms were reduced by 38% in patients who received statin therapy versus those given placebo in 4S.61"
+    },
+    "rutherford-vascular:p0222-u2": {
+      "figure": null,
+      "pdf_page": 222,
+      "reason": "no caption",
+      "caption": "Usual Starting Dose Maximum FDA-Approved Dose"
+    },
+    "rutherford-vascular:p0225-u1": {
+      "figure": null,
+      "pdf_page": 225,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHMS"
+    },
+    "rutherford-vascular:p0226-u1": {
+      "figure": null,
+      "pdf_page": 226,
+      "reason": "no caption",
+      "caption": "CAC = 1–99 favors statin (especially after age 55) CAC = 100+ and/or ≥75th percentile, initiate statin therapy"
+    },
+    "rutherford-vascular:p0232-u1": {
+      "figure": null,
+      "pdf_page": 232,
+      "reason": "no caption",
+      "caption": "bCategory defined as prehypertension in JNC 7"
+    },
+    "rutherford-vascular:p0234-u1": {
+      "figure": null,
+      "pdf_page": 234,
+      "reason": "no caption",
+      "caption": "Step 6: Provide blood pressure"
+    },
+    "rutherford-vascular:p0235-u1": {
+      "figure": null,
+      "pdf_page": 235,
+      "reason": "no caption",
+      "caption": "aOne drink contains approximately 14 g of pure alcohol and represents 12 oz of regular beer (5% alcohol), 5 oz of wine (12% alcohol), and 1.5 oz of spirits (40% alcohol). Table data content recapitula"
+    },
+    "rutherford-vascular:p0235-u2": {
+      "figure": null,
+      "pdf_page": 235,
+      "reason": "no caption",
+      "caption": "Others: Primary hyperparathyroidism, congenital adrenal hyperplasia, mineralocorticoid excess syndromes, acromegaly."
+    },
+    "rutherford-vascular:p0236-u1": {
+      "figure": null,
+      "pdf_page": 236,
+      "reason": "no caption",
+      "caption": "4 Blood pressure elevations are not secondary to"
+    },
+    "rutherford-vascular:p0237-u1": {
+      "figure": null,
+      "pdf_page": 237,
+      "reason": "no caption",
+      "caption": "‐4 mm Hg ‐3 mm Hg"
+    },
+    "rutherford-vascular:p0239-u1": {
+      "figure": null,
+      "pdf_page": 239,
+      "reason": "no caption",
+      "caption": "Dihydropyridine calcium"
+    },
+    "rutherford-vascular:p0240-u1": {
+      "figure": null,
+      "pdf_page": 240,
+      "reason": "no caption",
+      "caption": "Vasodilators Hydralazine Minoxidil"
+    },
+    "rutherford-vascular:p0243-u1": {
+      "figure": null,
+      "pdf_page": 243,
+      "reason": "no caption",
+      "caption": "Management of blood pressure measurements in accordance with the 2017 ACC/AHA guidelines. aA lower BP target (<130 mm Hg) may be beneficial, especially among those at high risk of CVD events. ASCVD, a"
+    },
+    "rutherford-vascular:p0244-u1": {
+      "figure": null,
+      "pdf_page": 244,
+      "reason": "no caption",
+      "caption": "No Yes"
+    },
+    "rutherford-vascular:p0244-u2": {
+      "figure": null,
+      "pdf_page": 244,
+      "reason": "no caption",
+      "caption": "First-line therapy in patients with stable ischemic heart disease in accordance with the 2017 ACC/AHA guidelines. aGoal-directed medical management beta blockers include carvedilol, metoprolol succina"
+    },
+    "rutherford-vascular:p0244-u3": {
+      "figure": null,
+      "pdf_page": 244,
+      "reason": "no caption",
+      "caption": "First-line therapy in patients with heart failure in accordance with the 2017 ACC/AHA guidelines. aGoal-directed medical management beta blockers include carvedilol, metoprolol succinate, or bisoprolo"
+    },
+    "rutherford-vascular:p0259-u1": {
+      "figure": null,
+      "pdf_page": 259,
+      "reason": "no caption",
+      "caption": "+ Monogenic"
+    },
+    "rutherford-vascular:fig-17.1": {
+      "figure": "17.1",
+      "pdf_page": 277,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 17.1 Trends in Global Prevalence of Current Tobacco Use by Gender, 2000–2015."
+    },
+    "rutherford-vascular:fig-17.3-p279": {
+      "figure": "17.3",
+      "pdf_page": 279,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 17.3 Trends in Global Burden of Stroke, 1990 to 2015. (A) Prevalence rate (per 100,000 people). (B) Disability-adjusted life-years (DALYs) lost."
+    },
+    "rutherford-vascular:fig-17.5": {
+      "figure": "17.5",
+      "pdf_page": 281,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 17.5 Trends in Mortality Rates Attributed to Peripheral Arterial Disease by Geographic Regions, 1990 to 2015."
+    },
+    "rutherford-vascular:fig-17.7": {
+      "figure": "17.7",
+      "pdf_page": 282,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 17.7 Racial/Ethnic Trends in Age-Adjusted Rates of Diagnosed Diabe- tes per 100 Persons in the United States, 1980 to 2014."
+    },
+    "rutherford-vascular:fig-17.8": {
+      "figure": "17.8",
+      "pdf_page": 283,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 17.8 Racial/Ethnic Trends in Age-Adjusted Prevalence Rates of Hypertension in the United States, The National Health and Nutrition Examination Survey (NHANES)."
+    },
+    "rutherford-vascular:fig-17.9": {
+      "figure": "17.9",
+      "pdf_page": 283,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 17.9 Racial/Ethnic Trends in Prevalence of Adult Cigarette Smokers in the United States, 2005 to 2018."
+    },
+    "rutherford-vascular:fig-17.10": {
+      "figure": "17.10",
+      "pdf_page": 284,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 17.10 Racial Trends in Age-Adjusted Hospital Discharge Rates for Nontraumatic Lower Extremity Amputation per 1000 Diabetic Population in the United States, 1990 to 2009."
+    },
+    "rutherford-vascular:p0301-u1": {
+      "figure": null,
+      "pdf_page": 301,
+      "reason": "no caption",
+      "caption": "Neurologic Conditions"
+    },
+    "rutherford-vascular:p0302-u1": {
+      "figure": null,
+      "pdf_page": 302,
+      "reason": "no caption",
+      "caption": "What happens to the pain if you stand still? Answer = Relieved in 10 minutes or less"
+    },
+    "rutherford-vascular:p0303-u1": {
+      "figure": null,
+      "pdf_page": 303,
+      "reason": "no caption",
+      "caption": "add to the ability to decide whether or not surgical treatment is the best course."
+    },
+    "rutherford-vascular:p0304-u1": {
+      "figure": null,
+      "pdf_page": 304,
+      "reason": "no caption",
+      "caption": "TABLE 19.4 \u0007Differential Diagnosis of Common Leg Ulcers"
+    },
+    "rutherford-vascular:p0306-u1": {
+      "figure": null,
+      "pdf_page": 306,
+      "reason": "no caption",
+      "caption": "vascular disease"
+    },
+    "rutherford-vascular:p0312-u1": {
+      "figure": null,
+      "pdf_page": 312,
+      "reason": "no caption",
+      "caption": "*The superficial femoral vein is now referred to as the femoral vein. From Rutherford, 6th edition, Table 155.2, p. 2234. From Porter JM, Moneta GL. Reporting standards in venous disease: an update. I"
+    },
+    "rutherford-vascular:p0312-u2": {
+      "figure": null,
+      "pdf_page": 312,
+      "reason": "no caption",
+      "caption": "Pathophysiologic Reflux Pr Obstruction Po Reflux and obstruction Pro No pathophysiology"
+    },
+    "rutherford-vascular:p0313-u1": {
+      "figure": null,
+      "pdf_page": 313,
+      "reason": "no caption",
+      "caption": "Compressive therapy Not used or not"
+    },
+    "rutherford-vascular:p0314-u1": {
+      "figure": null,
+      "pdf_page": 314,
+      "reason": "no caption",
+      "caption": "10 Maximum reflux score 10 Maximum obstruction scoree"
+    },
+    "rutherford-vascular:p0315-u1": {
+      "figure": null,
+      "pdf_page": 315,
+      "reason": "no caption",
+      "caption": "Venous ulcer Absent Present"
+    },
+    "rutherford-vascular:p0315-u2": {
+      "figure": null,
+      "pdf_page": 315,
+      "reason": "no caption",
+      "caption": "aAscending scores indicate that a higher score means a better QoL, whereas a descending score indicates that a lower score has a better QoL. CVD, chronic venous disease; QoL, quality of life; SF-36, s"
+    },
+    "rutherford-vascular:p0316-u1": {
+      "figure": null,
+      "pdf_page": 316,
+      "reason": "no caption",
+      "caption": "Low probability, ≤0 points; moderate probability, 1–2 points; high probability, 3 points. From Rutherford, 6th edition, Table 148.3, p. 2151. Modified from Wells PS, Anderson DR, Bormanis J, et al. Va"
+    },
+    "rutherford-vascular:p0316-u2": {
+      "figure": null,
+      "pdf_page": 316,
+      "reason": "no caption",
+      "caption": "BMI, Body Mass Index; COPD, chronic obstructive pulmonary disease; IBD, inflammatory bowel disease; VTE, venous thromboembolism. From Sterbling HM, Rosen AK, Hachey KJ, et al. Caprini Risk Model decre"
+    },
+    "rutherford-vascular:p0319-u1": {
+      "figure": null,
+      "pdf_page": 319,
+      "reason": "no caption",
+      "caption": "From Rutherford 7th edition, Table 13.5, p. 214."
+    },
+    "rutherford-vascular:p0321-u1": {
+      "figure": null,
+      "pdf_page": 321,
+      "reason": "no caption",
+      "caption": "A. \u0007Filariasis B. \u0007Lymph node excision ± radiation C. \u0007Tumor invasion D. \u0007Infection E. \u0007Trauma F. \u0007Other"
+    },
+    "rutherford-vascular:p0322-u1": {
+      "figure": null,
+      "pdf_page": 322,
+      "reason": "no caption",
+      "caption": "This algorithm illustrates the stepwise evaluation and management of patients presenting with arterial, venous, or lymphatic disease. The diagnosis and localization of the disease process involves the"
+    },
+    "rutherford-vascular:p0322-u2": {
+      "figure": null,
+      "pdf_page": 322,
+      "reason": "no caption",
+      "caption": "Risk of intervention"
+    },
+    "rutherford-vascular:p0322-u3": {
+      "figure": null,
+      "pdf_page": 322,
+      "reason": "no caption",
+      "caption": "Risk of intervention"
+    },
+    "rutherford-vascular:p0328-u1": {
+      "figure": null,
+      "pdf_page": 328,
+      "reason": "no caption",
+      "caption": "A"
+    },
+    "rutherford-vascular:fig-21.7": {
+      "figure": "21.7",
+      "pdf_page": 331,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 21.7 Hazard ratios (unadjusted) of all-cause mortality, cardiovascular mortality, and major coronary events (coronary death, nonfatal myocardial infarction) in men and women, by ankle–brachial "
+    },
+    "rutherford-vascular:p0337-u1": {
+      "figure": null,
+      "pdf_page": 337,
+      "reason": "no caption",
+      "caption": "Modified from Fronek A, Coel M, Bernstein EF. The pulse-reappearance time: an index of over-all blood flow impairment in the ischemic extremity. Surgery. 1977;81:376."
+    },
+    "rutherford-vascular:p0344-u1": {
+      "figure": null,
+      "pdf_page": 344,
+      "reason": "no caption",
+      "caption": "Mesenteric duplex X X X X X"
+    },
+    "rutherford-vascular:p0355-u1": {
+      "figure": null,
+      "pdf_page": 355,
+      "reason": "no caption",
+      "caption": "Laser Doppler and laser speckle contrast perfusion techniques (LDPI and LSCI)"
+    },
+    "rutherford-vascular:p0356-u1": {
+      "figure": null,
+      "pdf_page": 356,
+      "reason": "no caption",
+      "caption": "Thermal imaging"
+    },
+    "rutherford-vascular:p0358-u1": {
+      "figure": null,
+      "pdf_page": 358,
+      "reason": "no caption",
+      "caption": "Contrast-enhanced ultrasound (CEUS)"
+    },
+    "rutherford-vascular:p0358-u2": {
+      "figure": null,
+      "pdf_page": 358,
+      "reason": "no caption",
+      "caption": "Contrast-enhanced ultrasound (CEUS)"
+    },
+    "rutherford-vascular:p0359-u1": {
+      "figure": null,
+      "pdf_page": 359,
+      "reason": "no caption",
+      "caption": "Kundi (2017)32 13 patients with PAD and 8 healthy"
+    },
+    "rutherford-vascular:p0359-u2": {
+      "figure": null,
+      "pdf_page": 359,
+      "reason": "no caption",
+      "caption": "Kundi (2017)32 13 patients with PAD and 8 healthy"
+    },
+    "rutherford-vascular:p0360-u1": {
+      "figure": null,
+      "pdf_page": 360,
+      "reason": "no caption",
+      "caption": "Grambow (2019)56 24 PAD, 25 patients without PAD, and"
+    },
+    "rutherford-vascular:p0361-u1": {
+      "figure": null,
+      "pdf_page": 361,
+      "reason": "no caption",
+      "caption": "Near-infrared spectroscopy (NIRS)"
+    },
+    "rutherford-vascular:p0362-u1": {
+      "figure": null,
+      "pdf_page": 362,
+      "reason": "no caption",
+      "caption": "CHAPTER 23 Techniques to Assess Tissue Perfusion in Peripheral Arterial Occlusive Disease 273"
+    },
+    "rutherford-vascular:p0396-u1": {
+      "figure": null,
+      "pdf_page": 396,
+      "reason": "no caption",
+      "caption": "obstruction"
+    },
+    "rutherford-vascular:p0399-u1": {
+      "figure": null,
+      "pdf_page": 399,
+      "reason": "no caption",
+      "caption": "1. For patients with high pre-test probability for DVT, a bilateral venous duplex scan is appropriate. 2. For lower risk patients in outpatient settings, a limited (unilateral) examination may be perf"
+    },
+    "rutherford-vascular:p0405-u1": {
+      "figure": null,
+      "pdf_page": 405,
+      "reason": "no caption",
+      "caption": "Equivalent"
+    },
+    "rutherford-vascular:p0408-u1": {
+      "figure": null,
+      "pdf_page": 408,
+      "reason": "no caption",
+      "caption": "TABLE 26.5"
+    },
+    "rutherford-vascular:p0408-u2": {
+      "figure": null,
+      "pdf_page": 408,
+      "reason": "no caption",
+      "caption": "Coronary angiogram 5–15"
+    },
+    "rutherford-vascular:p0408-u3": {
+      "figure": null,
+      "pdf_page": 408,
+      "reason": "no caption",
+      "caption": "Occupation Effective Dose (mSv/year)"
+    },
+    "rutherford-vascular:p0412-u1": {
+      "figure": null,
+      "pdf_page": 412,
+      "reason": "no caption",
+      "caption": "Modified from the International Commission on Radiological Protection guidelines."
+    },
+    "rutherford-vascular:p0440-u1": {
+      "figure": null,
+      "pdf_page": 440,
+      "reason": "no caption",
+      "caption": "Magnetic resonance"
+    },
+    "rutherford-vascular:p0443-u1": {
+      "figure": null,
+      "pdf_page": 443,
+      "reason": "no caption",
+      "caption": "From Kistner RL, Ferris EB, Randhawa G, Kamida C. A method of performing descending venography. J Vasc Surg. 1986;4:464–468; and Herman RJ, Neiman HL, Yao JS, et al. Descending venography: a method of"
+    },
+    "rutherford-vascular:fig-30.2": {
+      "figure": "30.2",
+      "pdf_page": 472,
+      "reason": "ECG tracing",
+      "caption": "Figure 30.2 (A) Coronal MIP of time-of-flight MRA of the renal arteries. (B) Coronal MIP of noncontrast MRA acquired with a newer method that uses ECG gating to subtract diastolic from systolic images"
+    },
+    "rutherford-vascular:p0510-u1": {
+      "figure": null,
+      "pdf_page": 510,
+      "reason": "no caption",
+      "caption": "The combined modalities, SPECT/CT and PET/CT, of- fer greater detail and a higher level of accuracy. These stud- ies, however, are associated with higher radiation exposure for the patient. For instan"
+    },
+    "rutherford-vascular:p0554-u1": {
+      "figure": null,
+      "pdf_page": 554,
+      "reason": "no caption",
+      "caption": "ASA VI Brain death, anesthesia performed for organ donation"
+    },
+    "rutherford-vascular:p0560-u1": {
+      "figure": null,
+      "pdf_page": 560,
+      "reason": "no caption",
+      "caption": "*If given <8 h since last dose of Apixaban or Rivaroxaban; half-dose Andexanet alfa if last DOAC dose >8 h prior. FEIBA, factor eight inhibitory bypassing activity; FFP, fresh frozen plasma; IV, intra"
+    },
+    "rutherford-vascular:p0568-u1": {
+      "figure": null,
+      "pdf_page": 568,
+      "reason": "no caption",
+      "caption": "Amides Lidocaine Topical, infiltration,"
+    },
+    "rutherford-vascular:p0569-u1": {
+      "figure": null,
+      "pdf_page": 569,
+      "reason": "no caption",
+      "caption": "Fentanyl Opioid Sedation Analgesia"
+    },
+    "rutherford-vascular:p0570-u1": {
+      "figure": null,
+      "pdf_page": 570,
+      "reason": "no caption",
+      "caption": "Modified from Horlocker TT, Wedel DJ, Rowlingson JC, et al. Regional anesthesia in the patient receiving antithrombotic or thrombolytic therapy: American Society of Regional Anesthesia and Pain Medici"
+    },
+    "rutherford-vascular:p0576-u1": {
+      "figure": null,
+      "pdf_page": 576,
+      "reason": "no caption",
+      "caption": "Fondaparinux Arixtra"
+    },
+    "rutherford-vascular:p0594-u1": {
+      "figure": null,
+      "pdf_page": 594,
+      "reason": "no caption",
+      "caption": "Figure 36.3 i-STAT. (Abbott, Abbott A, and iSTAT are trademarks of Abbott or its related companies. Reproduced with permission of Abbott, © 2021. All rights reserved.)"
+    },
+    "rutherford-vascular:p0594-u2": {
+      "figure": null,
+      "pdf_page": 594,
+      "reason": "no caption",
+      "caption": "aPTT, activated partial thromboplastin time; FFP, fresh frozen plasma; INR, international normalized ratio."
+    },
+    "rutherford-vascular:p0615-u1": {
+      "figure": null,
+      "pdf_page": 615,
+      "reason": "no caption",
+      "caption": "aFactor V Leiden mutation associated with thrombosis. bProthrombin 20210A mutation associated with thrombosis. cSome fibrinogen mutations associated with thrombosis. dButenas S, Parhami-Seren B, Mann "
+    },
+    "rutherford-vascular:p0615-u2": {
+      "figure": null,
+      "pdf_page": 615,
+      "reason": "no caption",
+      "caption": "Endothelial protein C"
+    },
+    "rutherford-vascular:p0637-u1": {
+      "figure": null,
+      "pdf_page": 637,
+      "reason": "no caption",
+      "caption": "Level 4 Strongly suggestive history of"
+    },
+    "rutherford-vascular:p0638-u1": {
+      "figure": null,
+      "pdf_page": 638,
+      "reason": "no caption",
+      "caption": "Euglobulin lysis time (ELT) Fibrinolysis DIC, primary fibrinolysis Monitor fibrinolysis, adjunct"
+    },
+    "rutherford-vascular:p0638-u2": {
+      "figure": null,
+      "pdf_page": 638,
+      "reason": "no caption",
+      "caption": "TABLE 39.3 \u0007Causes of Prolonged PT and aPTT"
+    },
+    "rutherford-vascular:p0639-u1": {
+      "figure": null,
+      "pdf_page": 639,
+      "reason": "no caption",
+      "caption": "Hemophilia A (factor VIII"
+    },
+    "rutherford-vascular:p0642-u1": {
+      "figure": null,
+      "pdf_page": 642,
+      "reason": "no caption",
+      "caption": "improve platelet count is optimal. Thrombopoietin mimetics such as eltrombopag may also be used for perioperative man agement of immune thrombocytopenia.42"
+    },
+    "rutherford-vascular:p0643-u1": {
+      "figure": null,
+      "pdf_page": 643,
+      "reason": "no caption",
+      "caption": "DIC, disseminated intravascular coagulation; ↑, increased/prolonged; ↓, decreased."
+    },
+    "rutherford-vascular:p0643-u2": {
+      "figure": null,
+      "pdf_page": 643,
+      "reason": "no caption",
+      "caption": "Adapted from: Taylor FB, Toh CH, Hoots WK, Wada H, Levi M. Towards definition, clinical and laboratory criteria, and a scoring systemic for disseminated intravascular coagulation. J Thromb Haemost. 20"
+    },
+    "rutherford-vascular:p0644-u1": {
+      "figure": null,
+      "pdf_page": 644,
+      "reason": "no caption",
+      "caption": "Argatroban 45 aPTT Problematic in hepatic"
+    },
+    "rutherford-vascular:p0645-u1": {
+      "figure": null,
+      "pdf_page": 645,
+      "reason": "no caption",
+      "caption": "t½, half life."
+    },
+    "rutherford-vascular:p0646-u1": {
+      "figure": null,
+      "pdf_page": 646,
+      "reason": "no caption",
+      "caption": "TABLE 39.11 \u0007Blood/Coagulation Factor Replacements for Achieving Hemostasis"
+    },
+    "rutherford-vascular:p0651-u1": {
+      "figure": null,
+      "pdf_page": 651,
+      "reason": "no caption",
+      "caption": "Active Hemostatic Agents"
+    },
+    "rutherford-vascular:p0652-u1": {
+      "figure": null,
+      "pdf_page": 652,
+      "reason": "no caption",
+      "caption": "Sealants"
+    },
+    "rutherford-vascular:p0654-u1": {
+      "figure": null,
+      "pdf_page": 654,
+      "reason": "no caption",
+      "caption": "Correct reversible"
+    },
+    "rutherford-vascular:p0661-u1": {
+      "figure": null,
+      "pdf_page": 661,
+      "reason": "no caption",
+      "caption": "Dysfibrinogenemia Unknown <1 Unknown Unknown"
+    },
+    "rutherford-vascular:p0662-u1": {
+      "figure": null,
+      "pdf_page": 662,
+      "reason": "no caption",
+      "caption": "Heparin-induced"
+    },
+    "rutherford-vascular:p0665-u1": {
+      "figure": null,
+      "pdf_page": 665,
+      "reason": "no caption",
+      "caption": "High risk for recurrence 1 to 3 Intermediate risk of VTE 1–2"
+    },
+    "rutherford-vascular:p0668-u1": {
+      "figure": null,
+      "pdf_page": 668,
+      "reason": "no caption",
+      "caption": "products?"
+    },
+    "rutherford-vascular:p0668-u2": {
+      "figure": null,
+      "pdf_page": 668,
+      "reason": "no caption",
+      "caption": "Diagnostic algorithm"
+    },
+    "rutherford-vascular:p0675-u1": {
+      "figure": null,
+      "pdf_page": 675,
+      "reason": "no caption",
+      "caption": "Pharmacology of Heparin Heparin must be given parenterally. It is usually administered subcutaneously when given for prophylaxis and by continuous intravenous infusion when used for therapeutic purpos"
+    },
+    "rutherford-vascular:p0676-u1": {
+      "figure": null,
+      "pdf_page": 676,
+      "reason": "no caption",
+      "caption": "Thrombocytopenia"
+    },
+    "rutherford-vascular:p0676-u2": {
+      "figure": null,
+      "pdf_page": 676,
+      "reason": "no caption",
+      "caption": "Thrombocytopenia"
+    },
+    "rutherford-vascular:p0677-u1": {
+      "figure": null,
+      "pdf_page": 677,
+      "reason": "no caption",
+      "caption": "TABLE 41.4 \u0007Advantages of LMWH Over Heparin"
+    },
+    "rutherford-vascular:p0678-u1": {
+      "figure": null,
+      "pdf_page": 678,
+      "reason": "no caption",
+      "caption": "HIT <5% <1% Never"
+    },
+    "rutherford-vascular:p0679-u1": {
+      "figure": null,
+      "pdf_page": 679,
+      "reason": "no caption",
+      "caption": "Bivalirudin, and Argatroban"
+    },
+    "rutherford-vascular:p0681-u1": {
+      "figure": null,
+      "pdf_page": 681,
+      "reason": "no caption",
+      "caption": "Reversal agent Idarucizumab Andexanet Andexanet Andexanet"
+    },
+    "rutherford-vascular:p0684-u1": {
+      "figure": null,
+      "pdf_page": 684,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:fig-42.3": {
+      "figure": "42.3",
+      "pdf_page": 695,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 42.3 Vorapaxar and acute limb ischemia by etiology.64 CI, confidence interval; HR, hazard ratio; KM, Ka plan–Meier; PAD, peripheral arterial disease."
+    },
+    "rutherford-vascular:p0698-u1": {
+      "figure": null,
+      "pdf_page": 698,
+      "reason": "no caption",
+      "caption": "Aspirin indefinitely"
+    },
+    "rutherford-vascular:p0705-u1": {
+      "figure": null,
+      "pdf_page": 705,
+      "reason": "no caption",
+      "caption": "aCosts for thrombolytic agents vary depending on location and individual pricing agreements. These costs are from a tertiary hospital based in the Los Angeles, California, region. NA, no longer manufa"
+    },
+    "rutherford-vascular:p0709-u1": {
+      "figure": null,
+      "pdf_page": 709,
+      "reason": "no caption",
+      "caption": "Dosages are for adult use (≈70 kg) and intravenous injection."
+    },
+    "rutherford-vascular:p0710-u1": {
+      "figure": null,
+      "pdf_page": 710,
+      "reason": "no caption",
+      "caption": "Dosages are for adult use (≈70 kg)."
+    },
+    "rutherford-vascular:p0711-u1": {
+      "figure": null,
+      "pdf_page": 711,
+      "reason": "no caption",
+      "caption": "aThese dosing guidelines are based on case reports and series. Additional dosing schedules (not reported here) have been used. Given the lack of clinical trials, caution should be used if thrombolytic"
+    },
+    "rutherford-vascular:p0713-u1": {
+      "figure": null,
+      "pdf_page": 713,
+      "reason": "no caption",
+      "caption": "aThe volume instilled is not to exceed the internal lumen volume. Clamp the catheter and try to aspirate its contents in 30 minutes. If no result, a second dose can be attempted (see individual agents"
+    },
+    "rutherford-vascular:p0713-u2": {
+      "figure": null,
+      "pdf_page": 713,
+      "reason": "no caption",
+      "caption": "Arterial"
+    },
+    "rutherford-vascular:p0714-u1": {
+      "figure": null,
+      "pdf_page": 714,
+      "reason": "no caption",
+      "caption": "Fails?"
+    },
+    "rutherford-vascular:p0714-u2": {
+      "figure": null,
+      "pdf_page": 714,
+      "reason": "no caption",
+      "caption": "Venous"
+    },
+    "rutherford-vascular:p0714-u3": {
+      "figure": null,
+      "pdf_page": 714,
+      "reason": "no caption",
+      "caption": "Venous"
+    },
+    "rutherford-vascular:p0720-u1": {
+      "figure": null,
+      "pdf_page": 720,
+      "reason": "no caption",
+      "caption": "ASA, American Society of Anesthesiologists; CHF, congestive heart failure; COPD, chronic obstructive pulmonary disease; OSA, obstructive sleep apnea."
+    },
+    "rutherford-vascular:p0722-u1": {
+      "figure": null,
+      "pdf_page": 722,
+      "reason": "no caption",
+      "caption": "≤50 1 —"
+    },
+    "rutherford-vascular:p0726-u1": {
+      "figure": null,
+      "pdf_page": 726,
+      "reason": "no caption",
+      "caption": "increased mortality rates and prolonged mechanical ventila- tion.132 Management strategies for ARDS will be discussed below."
+    },
+    "rutherford-vascular:p0735-u1": {
+      "figure": null,
+      "pdf_page": 735,
+      "reason": "no caption",
+      "caption": "1. Renal corpuscle 2. Proximal convoluted tubule 3. Proximal straight tubule 4. Descending thin limb 5. Ascending thin limb 6. Distal straight tubule (thick ascending limb)"
+    },
+    "rutherford-vascular:p0738-u1": {
+      "figure": null,
+      "pdf_page": 738,
+      "reason": "no caption",
+      "caption": "Urine/plasma"
+    },
+    "rutherford-vascular:p0746-u1": {
+      "figure": null,
+      "pdf_page": 746,
+      "reason": "no caption",
+      "caption": "diuretics"
+    },
+    "rutherford-vascular:p0746-u2": {
+      "figure": null,
+      "pdf_page": 746,
+      "reason": "no caption",
+      "caption": "TABLE 46.2"
+    },
+    "rutherford-vascular:p0747-u1": {
+      "figure": null,
+      "pdf_page": 747,
+      "reason": "no caption",
+      "caption": "FeNa >1% U osmolality <350 mosmol FeNa <1% U osmolality >500 mosmol"
+    },
+    "rutherford-vascular:p0747-u2": {
+      "figure": null,
+      "pdf_page": 747,
+      "reason": "no caption",
+      "caption": "Approach to the Patient with Azotemia. FeNa, fractional excretion of sodium; GBM, glomerular basement membrane; RBC, red blood cell; WBC, white blood cell."
+    },
+    "rutherford-vascular:p0747-u3": {
+      "figure": null,
+      "pdf_page": 747,
+      "reason": "no caption",
+      "caption": "– +"
+    },
+    "rutherford-vascular:p0755-u1": {
+      "figure": null,
+      "pdf_page": 755,
+      "reason": "no caption",
+      "caption": "Commonly Bilateral"
+    },
+    "rutherford-vascular:p0757-u1": {
+      "figure": null,
+      "pdf_page": 757,
+      "reason": "no caption",
+      "caption": "606 SECTION 7 Complications"
+    },
+    "rutherford-vascular:p0763-u1": {
+      "figure": null,
+      "pdf_page": 763,
+      "reason": "no caption",
+      "caption": "Abbreviations: ACS, acute compartment syndrome; ASIS, anterior superior iliac spine; CABG, coronary artery bypass grafting; EVLT, endovascular laser treatment; GSV, great saphenous vein; IL, inguinal "
+    },
+    "rutherford-vascular:p0763-u2": {
+      "figure": null,
+      "pdf_page": 763,
+      "reason": "no caption",
+      "caption": "Diagnostic algorithm: Ischemic vs. nonischemic neuropathy"
+    },
+    "rutherford-vascular:p0768-u1": {
+      "figure": null,
+      "pdf_page": 768,
+      "reason": "no caption",
+      "caption": "Duplex Ultrasonography With the addition of flow-measuring capability to B-mode ul- trasonography, duplex scanning brings a more powerful tool to the operating room. Like B-mode ultrasound probes, dup"
+    },
+    "rutherford-vascular:p0782-u1": {
+      "figure": null,
+      "pdf_page": 782,
+      "reason": "no caption",
+      "caption": "Peripheral stent <0.1"
+    },
+    "rutherford-vascular:p0784-u1": {
+      "figure": null,
+      "pdf_page": 784,
+      "reason": "no caption",
+      "caption": "aEscherichia coli; Enterococcus, Bacteroides, Klebsiella, Enterobacter, Serratia, Proteus species."
+    },
+    "rutherford-vascular:p0788-u1": {
+      "figure": null,
+      "pdf_page": 788,
+      "reason": "no caption",
+      "caption": "Autologous vein No sepsis, no GEE/GEF, severe"
+    },
+    "rutherford-vascular:p0790-u1": {
+      "figure": null,
+      "pdf_page": 790,
+      "reason": "no caption",
+      "caption": "Neo-aortoiliac System/Superficial Femoropopliteal Vein"
+    },
+    "rutherford-vascular:p0795-u1": {
+      "figure": null,
+      "pdf_page": 795,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p0795-u2": {
+      "figure": null,
+      "pdf_page": 795,
+      "reason": "no caption",
+      "caption": "Suggested treatment algorithm for infected cavitary aortic prosthetic grafts and endografts (Bunt extent P0 infection). Parameters affecting selection of optimal reconstruc- tion approach included. EA"
+    },
+    "rutherford-vascular:p0805-u1": {
+      "figure": null,
+      "pdf_page": 805,
+      "reason": "no caption",
+      "caption": "Series Year No. of"
+    },
+    "rutherford-vascular:p0809-u1": {
+      "figure": null,
+      "pdf_page": 809,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p0815-u1": {
+      "figure": null,
+      "pdf_page": 815,
+      "reason": "no caption",
+      "caption": "Pulsatile pressure Rupture Mycotic aneurysm Aortitis"
+    },
+    "rutherford-vascular:p0832-u1": {
+      "figure": null,
+      "pdf_page": 832,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p0842-u1": {
+      "figure": null,
+      "pdf_page": 842,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p0931-u1": {
+      "figure": null,
+      "pdf_page": 931,
+      "reason": "no caption",
+      "caption": "eFigure 61.1 DeBakey–Bahnson aortic aneurysm clamp."
+    },
+    "rutherford-vascular:p0931-u2": {
+      "figure": null,
+      "pdf_page": 931,
+      "reason": "no caption",
+      "caption": "eFigure 61.2 Fogarty aortic clamp."
+    },
+    "rutherford-vascular:p0931-u3": {
+      "figure": null,
+      "pdf_page": 931,
+      "reason": "no caption",
+      "caption": "eFigure 61.3 Lambert–Kay aortic clamp."
+    },
+    "rutherford-vascular:p0931-u4": {
+      "figure": null,
+      "pdf_page": 931,
+      "reason": "no caption",
+      "caption": "eFigure 61.1 DeBakey–Bahnson aortic aneurysm clamp."
+    },
+    "rutherford-vascular:p0931-u5": {
+      "figure": null,
+      "pdf_page": 931,
+      "reason": "no caption",
+      "caption": "eFigure 61.2 Fogarty aortic clamp."
+    },
+    "rutherford-vascular:p0931-u6": {
+      "figure": null,
+      "pdf_page": 931,
+      "reason": "no caption",
+      "caption": "eFigure 61.3 Lambert–Kay aortic clamp."
+    },
+    "rutherford-vascular:p0932-u1": {
+      "figure": null,
+      "pdf_page": 932,
+      "reason": "no caption",
+      "caption": "eFigure 61.7 Lemole–Strong aortic clamp."
+    },
+    "rutherford-vascular:p0932-u2": {
+      "figure": null,
+      "pdf_page": 932,
+      "reason": "no caption",
+      "caption": "eFigure 61.8 Satinsky clamp."
+    },
+    "rutherford-vascular:p0932-u3": {
+      "figure": null,
+      "pdf_page": 932,
+      "reason": "no caption",
+      "caption": "eFigure 61.7 Lemole–Strong aortic clamp."
+    },
+    "rutherford-vascular:p0932-u4": {
+      "figure": null,
+      "pdf_page": 932,
+      "reason": "no caption",
+      "caption": "eFigure 61.8 Satinsky clamp."
+    },
+    "rutherford-vascular:p0933-u1": {
+      "figure": null,
+      "pdf_page": 933,
+      "reason": "no caption",
+      "caption": "eFigure 61.11 (A and B) Jaw of DeBakey vascular clamp."
+    },
+    "rutherford-vascular:p0933-u2": {
+      "figure": null,
+      "pdf_page": 933,
+      "reason": "no caption",
+      "caption": "eFigure 61.14 Bottom to top, Bishop–Harmon forceps, microsuture ring-tip for ceps, and fine DeBakey forceps."
+    },
+    "rutherford-vascular:p0933-u3": {
+      "figure": null,
+      "pdf_page": 933,
+      "reason": "no caption",
+      "caption": "eFigure 61.15 Top to bottom, Tips of DeBakey and ring-tip forceps."
+    },
+    "rutherford-vascular:p0933-u4": {
+      "figure": null,
+      "pdf_page": 933,
+      "reason": "no caption",
+      "caption": "eFigure 61.14 Bottom to top, Bishop–Harmon forceps, microsuture ring-tip for ceps, and fine DeBakey forceps."
+    },
+    "rutherford-vascular:p0933-u5": {
+      "figure": null,
+      "pdf_page": 933,
+      "reason": "no caption",
+      "caption": "eFigure 61.15 Top to bottom, Tips of DeBakey and ring-tip forceps."
+    },
+    "rutherford-vascular:p0934-u1": {
+      "figure": null,
+      "pdf_page": 934,
+      "reason": "no caption",
+      "caption": "eFigure 61.19 Right-angle clamps. eFigure 61.16 Top to bottom, Church and Metzenbaum scissors."
+    },
+    "rutherford-vascular:p0934-u2": {
+      "figure": null,
+      "pdf_page": 934,
+      "reason": "no caption",
+      "caption": "eFigure 61.19 Right-angle clamps. eFigure 61.16 Top to bottom, Church and Metzenbaum scissors."
+    },
+    "rutherford-vascular:p0934-u3": {
+      "figure": null,
+      "pdf_page": 934,
+      "reason": "no caption",
+      "caption": "eFigure 61.17 Potts scissors."
+    },
+    "rutherford-vascular:p0934-u4": {
+      "figure": null,
+      "pdf_page": 934,
+      "reason": "no caption",
+      "caption": "eFigure 61.18 Castroviejo scissors. eFigure 61.21 Bookwalter retractor."
+    },
+    "rutherford-vascular:p0934-u5": {
+      "figure": null,
+      "pdf_page": 934,
+      "reason": "no caption",
+      "caption": "eFigure 61.18 Castroviejo scissors. eFigure 61.21 Bookwalter retractor."
+    },
+    "rutherford-vascular:p0934-u6": {
+      "figure": null,
+      "pdf_page": 934,
+      "reason": "no caption",
+      "caption": "eFigure 61.20 Omni-Tract retractor."
+    },
+    "rutherford-vascular:p0935-u1": {
+      "figure": null,
+      "pdf_page": 935,
+      "reason": "no caption",
+      "caption": "eFigure 61.22 Weitlaner retractor."
+    },
+    "rutherford-vascular:p0935-u2": {
+      "figure": null,
+      "pdf_page": 935,
+      "reason": "no caption",
+      "caption": "eFigure 61.23 Miskimon retractor."
+    },
+    "rutherford-vascular:p0935-u3": {
+      "figure": null,
+      "pdf_page": 935,
+      "reason": "no caption",
+      "caption": "eFigure 61.22 Weitlaner retractor."
+    },
+    "rutherford-vascular:p0936-u1": {
+      "figure": null,
+      "pdf_page": 936,
+      "reason": "no caption",
+      "caption": "DeBakey aortic aneurysm clamp (side-to-side apposition of aortic wall) Supraceliac, infrarenal aorta"
+    },
+    "rutherford-vascular:p0937-u1": {
+      "figure": null,
+      "pdf_page": 937,
+      "reason": "no caption",
+      "caption": "aFor arterial anastomoses, the following suture and needle sizes are recommended: 2-0 or 3-0, aorta; 4-0, iliac arteries; 5-0, axillary, common carotid, common femoral, and superficial femoral arterie"
+    },
+    "rutherford-vascular:p0940-u1": {
+      "figure": null,
+      "pdf_page": 940,
+      "reason": "no caption",
+      "caption": "eFigure 61.27 Thromboembolectomy catheters."
+    },
+    "rutherford-vascular:p0975-u1": {
+      "figure": null,
+      "pdf_page": 975,
+      "reason": "no caption",
+      "caption": "Fluency Bard 8–10 6–13.5 40–120 0.035"
+    },
+    "rutherford-vascular:p0990-u1": {
+      "figure": null,
+      "pdf_page": 990,
+      "reason": "no caption",
+      "caption": "Pressure Gradient A systolic pressure gradient that exceeds 10 mmHg across the le sion after PTA usually requires a repeat PTA or stent placement."
+    },
+    "rutherford-vascular:p1002-u1": {
+      "figure": null,
+      "pdf_page": 1002,
+      "reason": "no caption",
+      "caption": "Ricco36 2016 52 250 50 6 2/52 7/52"
+    },
+    "rutherford-vascular:p1002-u2": {
+      "figure": null,
+      "pdf_page": 1002,
+      "reason": "no caption",
+      "caption": "Nine studies (410 patients) with total laparoscopic aortic repair for AAA. Operative time, clamping times and length of stay in the hospital are presented as median values. NR, value not reported. Cog"
+    },
+    "rutherford-vascular:p1003-u1": {
+      "figure": null,
+      "pdf_page": 1003,
+      "reason": "no caption",
+      "caption": "Seven studies (211 patients) with hand-assisted or minilaparotomy-assisted procedures. Operative time, clamping times and length of stay in the hospital are presented as median values. NR, value not r"
+    },
+    "rutherford-vascular:p1003-u2": {
+      "figure": null,
+      "pdf_page": 1003,
+      "reason": "no caption",
+      "caption": "Seven studies (583 patients) with hand-assisted or minilaparotomy-assisted procedures. Operative time, clamping times and length of stay in the hospital are presented as median values. NR, value not r"
+    },
+    "rutherford-vascular:p1003-u3": {
+      "figure": null,
+      "pdf_page": 1003,
+      "reason": "no caption",
+      "caption": "Stádler21 2016 224 da Vinci 194 37 5 0/224 2/224"
+    },
+    "rutherford-vascular:p1024-u1": {
+      "figure": null,
+      "pdf_page": 1024,
+      "reason": "no caption",
+      "caption": "Dacron InterVascular, Inc. InterGard Heparin Knitted, collagen coated"
+    },
+    "rutherford-vascular:p1025-u1": {
+      "figure": null,
+      "pdf_page": 1025,
+      "reason": "no caption",
+      "caption": "Polyurethane Bard Peripheral Vascular, Inc. Vectra Self-bonded, trilayer Thoralon design"
+    },
+    "rutherford-vascular:p1029-u1": {
+      "figure": null,
+      "pdf_page": 1029,
+      "reason": "no caption",
+      "caption": "Miller, 1984 114 72 (18 m)"
+    },
+    "rutherford-vascular:fig-66.8": {
+      "figure": "66.8",
+      "pdf_page": 1031,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 66.8 Vein Bypass vs. DVP. Primary patency of tibial bypass using heparin-bonded ePTFE (HePTFE) conduit with a DVP compared to great saphenous vein bypass. Kaplan–Meier survival curves for prima"
+    },
+    "rutherford-vascular:p1047-u1": {
+      "figure": null,
+      "pdf_page": 1047,
+      "reason": "no caption",
+      "caption": "Leseche et al.106 25 NR 52 78"
+    },
+    "rutherford-vascular:p1049-u1": {
+      "figure": null,
+      "pdf_page": 1049,
+      "reason": "no caption",
+      "caption": "NR, not reported. *Median follow-up. †Mean follow-up. ‡In-hospital mortality."
+    },
+    "rutherford-vascular:p1050-u1": {
+      "figure": null,
+      "pdf_page": 1050,
+      "reason": "no caption",
+      "caption": "Lilly et al.146 1980 BCA (113) NR 73 NR"
+    },
+    "rutherford-vascular:p1050-u2": {
+      "figure": null,
+      "pdf_page": 1050,
+      "reason": "no caption",
+      "caption": "ePTFE (83) NR 84 NR"
+    },
+    "rutherford-vascular:p1059-u1": {
+      "figure": null,
+      "pdf_page": 1059,
+      "reason": "no caption",
+      "caption": "Lifeline100 152 ± 50 3523 3.4–8.8 (at 6 months)"
+    },
+    "rutherford-vascular:p1065-u1": {
+      "figure": null,
+      "pdf_page": 1065,
+      "reason": "no caption",
+      "caption": "87% (87/100) at 18 months 60.5% – 12 months (16/26)"
+    },
+    "rutherford-vascular:p1095-u1": {
+      "figure": null,
+      "pdf_page": 1095,
+      "reason": "no caption",
+      "caption": "Bifurcation 113 2.3 0.3 112 2.0 0.2 <0.001"
+    },
+    "rutherford-vascular:p1095-u2": {
+      "figure": null,
+      "pdf_page": 1095,
+      "reason": "no caption",
+      "caption": "Normal Diameter (cm)"
+    },
+    "rutherford-vascular:p1095-u3": {
+      "figure": null,
+      "pdf_page": 1095,
+      "reason": "no caption",
+      "caption": "TABLE 71.2 \u0007Definition of Aneurysm at Various Aortic"
+    },
+    "rutherford-vascular:p1104-u1": {
+      "figure": null,
+      "pdf_page": 1104,
+      "reason": "no caption",
+      "caption": "TABLE 72.1 \u0007Prevalence of Abdominal Aortic Aneurysm by Age and Gender"
+    },
+    "rutherford-vascular:p1105-u1": {
+      "figure": null,
+      "pdf_page": 1105,
+      "reason": "no caption",
+      "caption": "AAA, abdominal aortic aneurysms."
+    },
+    "rutherford-vascular:p1107-u1": {
+      "figure": null,
+      "pdf_page": 1107,
+      "reason": "no caption",
+      "caption": "Familial abdominal aortic"
+    },
+    "rutherford-vascular:p1112-u1": {
+      "figure": null,
+      "pdf_page": 1112,
+      "reason": "no caption",
+      "caption": "(A simple algorithm for the management of patients with abdominal aortic aneurysms (AAAs). EVAR, endovascular aneurysm repair.)"
+    },
+    "rutherford-vascular:p1118-u1": {
+      "figure": null,
+      "pdf_page": 1118,
+      "reason": "no caption",
+      "caption": "TABLE 73.1 \u0007Early Mortality in Population-Based and Database-Derived Series"
+    },
+    "rutherford-vascular:p1119-u1": {
+      "figure": null,
+      "pdf_page": 1119,
+      "reason": "no caption",
+      "caption": "Tshomba et al.288,b 2015 222 4.9% NR"
+    },
+    "rutherford-vascular:p1138-u1": {
+      "figure": null,
+      "pdf_page": 1138,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p1148-u1": {
+      "figure": null,
+      "pdf_page": 1148,
+      "reason": "no caption",
+      "caption": "*Updated implant number undisclosed by Lombard Medical. FDA, Food and Drug Administration."
+    },
+    "rutherford-vascular:p1161-u1": {
+      "figure": null,
+      "pdf_page": 1161,
+      "reason": "no caption",
+      "caption": "ZenithFlex Cook Length: 15 mm Diameter: 18–32 mm"
+    },
+    "rutherford-vascular:p1173-u1": {
+      "figure": null,
+      "pdf_page": 1173,
+      "reason": "no caption",
+      "caption": "Surveillance strategy following endovascular repair of an abdominal aortic aneurysm."
+    },
+    "rutherford-vascular:fig-76.7": {
+      "figure": "76.7",
+      "pdf_page": 1192,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 76.7 Perioperative outcomes of endovascular versus open ruptured abdominal aortic aneurysm repair from meta-analysis of randomized trial data for patients with confirmed rupture, and observatio"
+    },
+    "rutherford-vascular:fig-76.8": {
+      "figure": "76.8",
+      "pdf_page": 1193,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 76.8 Outcomes of endovascular versus open repair of ruptured abdominal aortic aneurysm. (A) Kaplan–Meier estimates of long-term outcomes of REVAR versus open RAAA repair from the IMPROVE random"
+    },
+    "rutherford-vascular:fig-76.9": {
+      "figure": "76.9",
+      "pdf_page": 1195,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 76.9 Kaplan–Meier survival estimates after abdominal aortic aneurysms (AAA) repair compared with an age and gender-matched general population."
+    },
+    "rutherford-vascular:p1196-u1": {
+      "figure": null,
+      "pdf_page": 1196,
+      "reason": "no caption",
+      "caption": "Algorithm for escalation of management of abdominal compartment syndrome (ACS) after endovascular repair of ruptured abdominal aortic aneurysms (RAAAs). IAH, intraabdominal hypertension; IAP, intraabd"
+    },
+    "rutherford-vascular:p1211-u1": {
+      "figure": null,
+      "pdf_page": 1211,
+      "reason": "no caption",
+      "caption": "European Society for"
+    },
+    "rutherford-vascular:p1217-u1": {
+      "figure": null,
+      "pdf_page": 1217,
+      "reason": "no caption",
+      "caption": "+ Neck + Bifurcation"
+    },
+    "rutherford-vascular:p1223-u1": {
+      "figure": null,
+      "pdf_page": 1223,
+      "reason": "no caption",
+      "caption": "Thoracoabdominal 1.7–2.6a NR 10"
+    },
+    "rutherford-vascular:p1223-u2": {
+      "figure": null,
+      "pdf_page": 1223,
+      "reason": "no caption",
+      "caption": "Diaphragmatic"
+    },
+    "rutherford-vascular:fig-78.2": {
+      "figure": "78.2",
+      "pdf_page": 1225,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 78.2 Increasing incidence of thoracoabdominal aortic aneurysms and dissection in the Swedish population (men and women), 1987 to 2002 (cases per million). (Used with permission from Olsson C, T"
+    },
+    "rutherford-vascular:p1233-u1": {
+      "figure": null,
+      "pdf_page": 1233,
+      "reason": "no caption",
+      "caption": "I/C For patients with thoracoabdominal aneurysms in"
+    },
+    "rutherford-vascular:p1235-u1": {
+      "figure": null,
+      "pdf_page": 1235,
+      "reason": "no caption",
+      "caption": "for Patients Undergoing TAA Repair5"
+    },
+    "rutherford-vascular:p1235-u2": {
+      "figure": null,
+      "pdf_page": 1235,
+      "reason": "no caption",
+      "caption": "aPer year of age. bPer millimeter of diameter increase. All-cause mortality score = 0.0398×(age) + 0.516×(renal insufficiency) + 0.46×(previous history of cerebrovascular disease) + 0.352×(prior tobac"
+    },
+    "rutherford-vascular:fig-78.10": {
+      "figure": "78.10",
+      "pdf_page": 1236,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 78.10 Ten-year actuarial survival for patients undergoing thoracoab dominal aortic aneurysm repair with and without preoperative renal failure. HR, hazard ratio."
+    },
+    "rutherford-vascular:p1246-u1": {
+      "figure": null,
+      "pdf_page": 1246,
+      "reason": "no caption",
+      "caption": "SCI, spinal cord ischemia; ARM, aneurysm-related mortality. aGore TAG – Pivotal Trial bCook TX2 Starz – Pivotal Trial cMedtronic Talent – Pivotal Trial dGore TAG Conformable – SURPASS Observational Re"
+    },
+    "rutherford-vascular:p1248-u1": {
+      "figure": null,
+      "pdf_page": 1248,
+      "reason": "no caption",
+      "caption": "Terumo Relay Plus 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 44, 46"
+    },
+    "rutherford-vascular:fig-81.4": {
+      "figure": "81.4",
+      "pdf_page": 1272,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 81.4 Risk-Adjusted Survival for F/BEVAR, Hybrid, and Open Re pair of Extent II/III TAAAs. (From Arnaoutakis DJ, Scali ST, Beck AW, et al. Comparative outcomes of open, hybrid, and fenestrated b"
+    },
+    "rutherford-vascular:fig-83.10": {
+      "figure": "83.10",
+      "pdf_page": 1314,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 83.10 Kaplan–Meier curve for survival of 298 patients with uncompli cated acute type B dissection from the time of presentation. The cohorts are strati fied by those undergoing intervention (gr"
+    },
+    "rutherford-vascular:p1315-u1": {
+      "figure": null,
+      "pdf_page": 1315,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p1315-u2": {
+      "figure": null,
+      "pdf_page": 1315,
+      "reason": "no caption",
+      "caption": "Persistent malperfusion Open repair"
+    },
+    "rutherford-vascular:p1323-u1": {
+      "figure": null,
+      "pdf_page": 1323,
+      "reason": "no caption",
+      "caption": "EVAR, endovascular aneurysm repair; PAU, penetrating aortic ulcer; TEVAR, thoracic endovascular aortic repair."
+    },
+    "rutherford-vascular:p1324-u1": {
+      "figure": null,
+      "pdf_page": 1324,
+      "reason": "no caption",
+      "caption": "Patel et al. 2009 37 72 37 100 5 38 24"
+    },
+    "rutherford-vascular:fig-85.11": {
+      "figure": "85.11",
+      "pdf_page": 1343,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 85.11 Rates of primary patency (A) and secondary patency (B) and sur vival (C) after open repair (OR) versus endovascular repair (EVPAR) of popliteal artery aneurysms and Kaplan–Meier analysis "
+    },
+    "rutherford-vascular:fig-88.2": {
+      "figure": "88.2",
+      "pdf_page": 1384,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 88.2 Annual incidence of first cerebral infarction by age, sex, and race (Greater Cincinnati/Northern Ken tucky Stroke Study: 1999). Rates for black men and women 45 to 54 years of age and for "
+    },
+    "rutherford-vascular:fig-88.3": {
+      "figure": "88.3",
+      "pdf_page": 1385,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 88.3 Trends in annual incidence rates of ischemic stroke in participants aged ≥30 years. The Tromso Study, 1995 to 2012. (From Vangen-Lonne AM, et al. Declining Incidence of Ischemic Stroke: Wh"
+    },
+    "rutherford-vascular:p1390-u1": {
+      "figure": null,
+      "pdf_page": 1390,
+      "reason": "no caption",
+      "caption": "aCovariate combination, which occurred less than five times in observed data. bCovariate combination, which did not occur in observed data, DWAs, discrete white areas; GSM, gray scale median; NASCET, "
+    },
+    "rutherford-vascular:fig-88.11": {
+      "figure": "88.11",
+      "pdf_page": 1395,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 88.11 (A) Effects of changes in stenosis on ipsilateral cerebrovascular or retinal ischemic events (CORI). (B) Effect of changes in stenosis on ipsilateral hemispheric stroke. (From Kakkos SK, "
+    },
+    "rutherford-vascular:fig-88.12": {
+      "figure": "88.12",
+      "pdf_page": 1394,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 88.12 Kaplan–Meier curves of freedom from ipsilateral neurologic symptoms (INS) in the entire cohort and stratified according to lesion severity. (From Conrad MF, et al. The natural history of "
+    },
+    "rutherford-vascular:p1394-u1": {
+      "figure": null,
+      "pdf_page": 1394,
+      "reason": "no caption",
+      "caption": "0 1 2 3 4 5 6 7 8 0 1 2 3 4 5 6 7 8"
+    },
+    "rutherford-vascular:fig-88.13": {
+      "figure": "88.13",
+      "pdf_page": 1395,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 88.13 Kaplan–Meier curves for cardiovascular disease (all-cause death, stroke, and coronary heart disease) in participants according to the degree of carotid atherosclerosis. (A) Cardiovascular"
+    },
+    "rutherford-vascular:p1395-u1": {
+      "figure": null,
+      "pdf_page": 1395,
+      "reason": "no caption",
+      "caption": "All-cause death CVD"
+    },
+    "rutherford-vascular:p1404-u1": {
+      "figure": null,
+      "pdf_page": 1404,
+      "reason": "no caption",
+      "caption": "TABLE 89.1 \u0007Stable and Unstable Plaques31–33"
+    },
+    "rutherford-vascular:fig-90.2": {
+      "figure": "90.2",
+      "pdf_page": 1417,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 90.2 Proportion of carotid stenosis patients vs. vascular risk factor–matched controls demonstrating im pairment in individual cognitive domains. *P = 0.01; #P = 0.03. (Adapted from: Lal BK, Du"
+    },
+    "rutherford-vascular:p1423-u1": {
+      "figure": null,
+      "pdf_page": 1423,
+      "reason": "no caption",
+      "caption": "Total occlusion Undetectable Visible, no detectable lumen Not applicable Not applicable"
+    },
+    "rutherford-vascular:p1423-u2": {
+      "figure": null,
+      "pdf_page": 1423,
+      "reason": "no caption",
+      "caption": "(0.90–0.99) CEMRA 0.96 (0.90–0.99) 0.96"
+    },
+    "rutherford-vascular:p1431-u1": {
+      "figure": null,
+      "pdf_page": 1431,
+      "reason": "no caption",
+      "caption": "ALGORITHM 1"
+    },
+    "rutherford-vascular:p1431-u2": {
+      "figure": null,
+      "pdf_page": 1431,
+      "reason": "no caption",
+      "caption": "Acute stroke"
+    },
+    "rutherford-vascular:p1437-u1": {
+      "figure": null,
+      "pdf_page": 1437,
+      "reason": "no caption",
+      "caption": "*Data derived from CETC individual patient meta-analysis48,49 with all pre-randomization angiograms remeasured using NASCET method. nb, no benefit conferred by CEA; ARR, Absolute Risk Reduction; RRR, "
+    },
+    "rutherford-vascular:p1439-u1": {
+      "figure": null,
+      "pdf_page": 1439,
+      "reason": "no caption",
+      "caption": ">12 weeks −21.7% nb nb −2.4% nb nb"
+    },
+    "rutherford-vascular:p1439-u2": {
+      "figure": null,
+      "pdf_page": 1439,
+      "reason": "no caption",
+      "caption": "Marnane 2014125 5% 9% 9% 16%"
+    },
+    "rutherford-vascular:p1441-u1": {
+      "figure": null,
+      "pdf_page": 1441,
+      "reason": "no caption",
+      "caption": "OR (95%CI) 1.38 (0.81–2.34) 1.73 (1.38–2.18) 1.71 (1.38–2.11) 1.35 (0.91–1.99) 1.42 (1.00–2.02) 0.50 (0.24– 1.02) 1.61 (1.21–2.14)"
+    },
+    "rutherford-vascular:p1444-u1": {
+      "figure": null,
+      "pdf_page": 1444,
+      "reason": "no caption",
+      "caption": "*Data derived from ACAS83 and ACST.81,84 In the seminal papers, ACST did not publish late ipsilateral stroke data. y, years."
+    },
+    "rutherford-vascular:p1447-u1": {
+      "figure": null,
+      "pdf_page": 1447,
+      "reason": "no caption",
+      "caption": "OR (95% CI) 1.02 (0.18–5.90) 1.73 (1.06–2.84) 1.64 (1.02–2.64) 1.57 (0.40–6.19) Insufficient"
+    },
+    "rutherford-vascular:p1448-u1": {
+      "figure": null,
+      "pdf_page": 1448,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p1465-u1": {
+      "figure": null,
+      "pdf_page": 1465,
+      "reason": "no caption",
+      "caption": "ACST Asx: >60% 3.1% 5.4%/5 years <0.0001"
+    },
+    "rutherford-vascular:p1466-u1": {
+      "figure": null,
+      "pdf_page": 1466,
+      "reason": "no caption",
+      "caption": "CVA, cerebrovascular accident; NSQIP, National Surgical Quality Improvement Project; VA, Veterans Administration hospitals; VSGNE, Vascular Study Group of New England. Source: references 158–164."
+    },
+    "rutherford-vascular:p1466-u2": {
+      "figure": null,
+      "pdf_page": 1466,
+      "reason": "no caption",
+      "caption": "Spinal accessory <1.0"
+    },
+    "rutherford-vascular:p1483-u1": {
+      "figure": null,
+      "pdf_page": 1483,
+      "reason": "no caption",
+      "caption": "ACT-I12 2016 1453 >80%"
+    },
+    "rutherford-vascular:p1485-u1": {
+      "figure": null,
+      "pdf_page": 1485,
+      "reason": "no caption",
+      "caption": "ESVS27 2017 It is recommended that most patients who have suffered carotid territory symptoms"
+    },
+    "rutherford-vascular:p1486-u1": {
+      "figure": null,
+      "pdf_page": 1486,
+      "reason": "no caption",
+      "caption": "ESVS27 2017 In “average surgical risk” patients with an asymptomatic 60%–99% stenosis in the"
+    },
+    "rutherford-vascular:p1486-u2": {
+      "figure": null,
+      "pdf_page": 1486,
+      "reason": "no caption",
+      "caption": "CEA, carotid endarterectomy; IDE, Investigational Device Exemption."
+    },
+    "rutherford-vascular:p1497-u1": {
+      "figure": null,
+      "pdf_page": 1497,
+      "reason": "no caption",
+      "caption": "TABLE 94.5 \u0007Recommended Techniques to Reduce Periprocedural Adverse Events During Carotid Artery Stenting"
+    },
+    "rutherford-vascular:p1504-u1": {
+      "figure": null,
+      "pdf_page": 1504,
+      "reason": "no caption",
+      "caption": "Adapted from https://www.ninds.nih.gov/sites/default/files/NIH_Stroke_Scale.pdf"
+    },
+    "rutherford-vascular:p1505-u1": {
+      "figure": null,
+      "pdf_page": 1505,
+      "reason": "no caption",
+      "caption": "hemiparesis)"
+    },
+    "rutherford-vascular:p1505-u2": {
+      "figure": null,
+      "pdf_page": 1505,
+      "reason": "no caption",
+      "caption": "Adapted from Liferidge AT, Brice JH, Overby BA, Evenson KR. Ability of laypersons to use the Cincinnati Prehospital Stroke Scale. Prehosp Emerg Care. 2004;8(4):384–387."
+    },
+    "rutherford-vascular:p1505-u3": {
+      "figure": null,
+      "pdf_page": 1505,
+      "reason": "no caption",
+      "caption": "Category Score description"
+    },
+    "rutherford-vascular:p1509-u1": {
+      "figure": null,
+      "pdf_page": 1509,
+      "reason": "no caption",
+      "caption": "Figure 95.4 cont’d (C) The patient is taken for emergent thrombectomy. Digital subtraction angiography showing left ICA terminus occlusion (arrow). (D) During thrombectomy, the occlusion is crossed “b"
+    },
+    "rutherford-vascular:p1510-u1": {
+      "figure": null,
+      "pdf_page": 1510,
+      "reason": "no caption",
+      "caption": "Parallel Group,"
+    },
+    "rutherford-vascular:p1512-u1": {
+      "figure": null,
+      "pdf_page": 1512,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p1512-u2": {
+      "figure": null,
+      "pdf_page": 1512,
+      "reason": "no caption",
+      "caption": "Algorithm for imaging and treatment of patients with acute ischemic stroke. Abbreviations: ASPECTS, Alberta Stroke Program Early CT Score; CT, computed tomog- raphy; CTA, computed tomography angiogram"
+    },
+    "rutherford-vascular:p1522-u1": {
+      "figure": null,
+      "pdf_page": 1522,
+      "reason": "no caption",
+      "caption": "- Enlarging aneurysm"
+    },
+    "rutherford-vascular:p1522-u2": {
+      "figure": null,
+      "pdf_page": 1522,
+      "reason": "no caption",
+      "caption": "CAD, carotid artery dissection; CTA, computed tomographic angiography; DSA, digital subtraction angiography; DUS, duplex ultrasound; Dx, diagnosis; MRA, magnetic resonant angiography,"
+    },
+    "rutherford-vascular:p1522-u3": {
+      "figure": null,
+      "pdf_page": 1522,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p1526-u1": {
+      "figure": null,
+      "pdf_page": 1526,
+      "reason": "no caption",
+      "caption": "Not reported 336 25"
+    },
+    "rutherford-vascular:p1537-u1": {
+      "figure": null,
+      "pdf_page": 1537,
+      "reason": "no caption",
+      "caption": "Management algorithm for ECAA"
+    },
+    "rutherford-vascular:p1550-u1": {
+      "figure": null,
+      "pdf_page": 1550,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p1585-u1": {
+      "figure": null,
+      "pdf_page": 1585,
+      "reason": "no caption",
+      "caption": "Figure 101.2, cont’d. (C) Sternotomy with right supraclavicular extension exposure for blunt and penetrating injuries from an explosive device. The right subclavian injury was penetrating laceration w"
+    },
+    "rutherford-vascular:p1588-u1": {
+      "figure": null,
+      "pdf_page": 1588,
+      "reason": "no caption",
+      "caption": "Figure 101.4, cont’d. Single-vessel and multiple-vessel configurations may be constructed such as aorto-innominate, aorto-carotid, aorto-subclavian, or aorto-innominate-LCCA, and aorto-innominate-LCCA"
+    },
+    "rutherford-vascular:p1590-u1": {
+      "figure": null,
+      "pdf_page": 1590,
+      "reason": "no caption",
+      "caption": "MI, myocardial infarction; NA, not available."
+    },
+    "rutherford-vascular:p1608-u1": {
+      "figure": null,
+      "pdf_page": 1608,
+      "reason": "no caption",
+      "caption": "TABLE 102.2 \u0007Technical Success Rates for Arch Vessel Interventions"
+    },
+    "rutherford-vascular:p1609-u1": {
+      "figure": null,
+      "pdf_page": 1609,
+      "reason": "no caption",
+      "caption": "Akif Cakar et al.48 Duplex (>60%) + clinical symptoms 93.3 93.3"
+    },
+    "rutherford-vascular:p1620-u1": {
+      "figure": null,
+      "pdf_page": 1620,
+      "reason": "no caption",
+      "caption": "From Rutherford RB, Baker JD, Ernst C, et al. Recommended standards for reports dealing with lower extremity ischemia: revised version. J Vasc Surg. 1997;26:517–538."
+    },
+    "rutherford-vascular:p1634-u1": {
+      "figure": null,
+      "pdf_page": 1634,
+      "reason": "no caption",
+      "caption": "U.S. FDA, United States Food and Drug Administration. (From Endovascular Today 2019 Buyers Guide US Edition – US Device Guide – Therapeutic Infusion Systems.)"
+    },
+    "rutherford-vascular:p1637-u1": {
+      "figure": null,
+      "pdf_page": 1637,
+      "reason": "no caption",
+      "caption": "Continued"
+    },
+    "rutherford-vascular:p1638-u1": {
+      "figure": null,
+      "pdf_page": 1638,
+      "reason": "no caption",
+      "caption": "Terumo"
+    },
+    "rutherford-vascular:p1639-u1": {
+      "figure": null,
+      "pdf_page": 1639,
+      "reason": "no caption",
+      "caption": "(F)"
+    },
+    "rutherford-vascular:p1640-u1": {
+      "figure": null,
+      "pdf_page": 1640,
+      "reason": "no caption",
+      "caption": "Revive PV Peripheral"
+    },
+    "rutherford-vascular:p1641-u1": {
+      "figure": null,
+      "pdf_page": 1641,
+      "reason": "no caption",
+      "caption": "Device (4 × 20; 4 ×"
+    },
+    "rutherford-vascular:p1642-u1": {
+      "figure": null,
+      "pdf_page": 1642,
+      "reason": "no caption",
+      "caption": "or React 68 or 71)"
+    },
+    "rutherford-vascular:p1643-u1": {
+      "figure": null,
+      "pdf_page": 1643,
+      "reason": "no caption",
+      "caption": "CATD, CAT6, CAT5,"
+    },
+    "rutherford-vascular:p1644-u1": {
+      "figure": null,
+      "pdf_page": 1644,
+      "reason": "no caption",
+      "caption": "4 × 30 mm, 6 × 25 mm"
+    },
+    "rutherford-vascular:p1645-u1": {
+      "figure": null,
+      "pdf_page": 1645,
+      "reason": "no caption",
+      "caption": "Inc. Bashir Endovascular"
+    },
+    "rutherford-vascular:p1646-u1": {
+      "figure": null,
+      "pdf_page": 1646,
+      "reason": "no caption",
+      "caption": "Walk"
+    },
+    "rutherford-vascular:p1648-u1": {
+      "figure": null,
+      "pdf_page": 1648,
+      "reason": "no caption",
+      "caption": "Acute limb ischemia"
+    },
+    "rutherford-vascular:p1648-u2": {
+      "figure": null,
+      "pdf_page": 1648,
+      "reason": "no caption",
+      "caption": "Postoperative care and surveillance"
+    },
+    "rutherford-vascular:p1656-u1": {
+      "figure": null,
+      "pdf_page": 1656,
+      "reason": "no caption",
+      "caption": "ICP, intracompartmental pressure."
+    },
+    "rutherford-vascular:p1662-u1": {
+      "figure": null,
+      "pdf_page": 1662,
+      "reason": "no caption",
+      "caption": "Patient with suspected acute compartment syndrome"
+    },
+    "rutherford-vascular:p1678-u1": {
+      "figure": null,
+      "pdf_page": 1678,
+      "reason": "no caption",
+      "caption": "From Scolari F, Ravani P. Atheroembolic renal disease. Lancet. 2010;375:1650–1660."
+    },
+    "rutherford-vascular:p1688-u1": {
+      "figure": null,
+      "pdf_page": 1688,
+      "reason": "no caption",
+      "caption": "aFontaine Grades III and IV, Rutherford categories 4–6 correspond to CLTI. bFive minutes at 2 miles per hour on a 12% incline. cNonhealing ulcer or focal gangrene with diffuse pedal ischemia. dExtendi"
+    },
+    "rutherford-vascular:fig-107.5": {
+      "figure": "107.5",
+      "pdf_page": 1689,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 107.5 Estimated odds ratios for all- cause mortality for individuals with asymptom- atic or symptomatic peripheral arterial disease (PAD). (From Fowkes FG, Aboyans V, Fowkes FJ, McDermott MM, S"
+    },
+    "rutherford-vascular:p1690-u1": {
+      "figure": null,
+      "pdf_page": 1690,
+      "reason": "no caption",
+      "caption": "AFS, amputation-free survival; BMI, body mass index; CHF, congestive heart failure; CKD, chronic kidney disease; COPD, chronic obstructive pulmonary disease; CAD, coronary artery disease; DM, diabetes"
+    },
+    "rutherford-vascular:p1691-u1": {
+      "figure": null,
+      "pdf_page": 1691,
+      "reason": "no caption",
+      "caption": "Clinical Stage 5 = Unsalvageable limb"
+    },
+    "rutherford-vascular:p1701-u1": {
+      "figure": null,
+      "pdf_page": 1701,
+      "reason": "no caption",
+      "caption": "Major adverse cardiovascular event (MACE) Myocardial infarction, stroke, or death (any cause). 6.2 (4.7–8.1)"
+    },
+    "rutherford-vascular:p1708-u1": {
+      "figure": null,
+      "pdf_page": 1708,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p1724-u1": {
+      "figure": null,
+      "pdf_page": 1724,
+      "reason": "no caption",
+      "caption": "aRobot assisted. bBypasses: 21 aortofemoral, 19 aortobifemoral."
+    },
+    "rutherford-vascular:p1725-u1": {
+      "figure": null,
+      "pdf_page": 1725,
+      "reason": "no caption",
+      "caption": "aMeta-analysis of 23 studies between 1975 and 1996, limb-based. bMeta-analysis of 23 studies between 1975 and 1996, patient-based. cMeta-analysis of 18 reports between 1985 and 1992. dPrimary patency "
+    },
+    "rutherford-vascular:p1727-u1": {
+      "figure": null,
+      "pdf_page": 1727,
+      "reason": "no caption",
+      "caption": "Hemorrhage 1–2"
+    },
+    "rutherford-vascular:p1739-u1": {
+      "figure": null,
+      "pdf_page": 1739,
+      "reason": "no caption",
+      "caption": "bypass"
+    },
+    "rutherford-vascular:p1752-u1": {
+      "figure": null,
+      "pdf_page": 1752,
+      "reason": "no caption",
+      "caption": "Zavatta41 2018 1472 TASC C and D Stent graft and bare metal stent 79% (1-yr)"
+    },
+    "rutherford-vascular:fig-111.10": {
+      "figure": "111.10",
+      "pdf_page": 1755,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 111.10 Kaplan–Meier curve of overall primary patency rates of both stent groups. The overall patency rate was 74.7% in the covered stent (CS) group vs. 62.9% in the bare metal stent (BMS) group"
+    },
+    "rutherford-vascular:fig-111.11": {
+      "figure": "111.11",
+      "pdf_page": 1755,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 111.11 Kaplan–Meier primary patency curves for patients with common femoral artery (CFA) disease as a variable. Patients with concomitant CFA endar- terectomy had significantly better patency t"
+    },
+    "rutherford-vascular:p1757-u1": {
+      "figure": null,
+      "pdf_page": 1757,
+      "reason": "no caption",
+      "caption": "Symptomatic PAD (claudication or CLTI)"
+    },
+    "rutherford-vascular:p1771-u1": {
+      "figure": null,
+      "pdf_page": 1771,
+      "reason": "no caption",
+      "caption": "Continued"
+    },
+    "rutherford-vascular:p1772-u1": {
+      "figure": null,
+      "pdf_page": 1772,
+      "reason": "no caption",
+      "caption": "Above-Knee Popliteal Bypass: Vein Versus Prosthetic (Polytetrafluoroethylene or Human Umbilical Vein)"
+    },
+    "rutherford-vascular:p1778-u1": {
+      "figure": null,
+      "pdf_page": 1778,
+      "reason": "no caption",
+      "caption": "AK, above knee; BK, below knee; NS, not significant; RVG, reversed vein graft. aValues at 36 months. bValues at 24 months. cValues at 30 months. dTen-year results."
+    },
+    "rutherford-vascular:p1778-u2": {
+      "figure": null,
+      "pdf_page": 1778,
+      "reason": "no caption",
+      "caption": "aAll series published since 1981."
+    },
+    "rutherford-vascular:p1779-u1": {
+      "figure": null,
+      "pdf_page": 1779,
+      "reason": "no caption",
+      "caption": "aAll series published since 1981."
+    },
+    "rutherford-vascular:fig-112.16": {
+      "figure": "112.16",
+      "pdf_page": 1781,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 112.16 Patency of Infrageniculate Bypass Grafts. PTFE, polytetrafluoroethylene. (A) Random effects meta-analysis of popliteodistal bypass grafts for primary patency (green line), secondary pate"
+    },
+    "rutherford-vascular:p1782-u1": {
+      "figure": null,
+      "pdf_page": 1782,
+      "reason": "no caption",
+      "caption": "From Moxey PW, Brownrigg J, Kumar SS, et al. The BASIL prediction model in patients with peripheral arterial disease undergoing revascularization in a university hospital setting and comparison with t"
+    },
+    "rutherford-vascular:p1785-u1": {
+      "figure": null,
+      "pdf_page": 1785,
+      "reason": "no caption",
+      "caption": "Appropriate indication:"
+    },
+    "rutherford-vascular:p1785-u2": {
+      "figure": null,
+      "pdf_page": 1785,
+      "reason": "no caption",
+      "caption": "CLTI patient, especially WIfI limb stages 3 and 4 VQI CLTI mortality prediction model: IPG calculator. Bypass for high GLASS stage patients with low to average mortality risk"
+    },
+    "rutherford-vascular:p1785-u3": {
+      "figure": null,
+      "pdf_page": 1785,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "rutherford-vascular:p1799-u1": {
+      "figure": null,
+      "pdf_page": 1799,
+      "reason": "no caption",
+      "caption": "Fixed effects model 1.84 (1.27–2.68)"
+    },
+    "rutherford-vascular:p1805-u1": {
+      "figure": null,
+      "pdf_page": 1805,
+      "reason": "no caption",
+      "caption": "*phone only"
+    },
+    "rutherford-vascular:fig-114.1": {
+      "figure": "114.1",
+      "pdf_page": 1812,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 114.1 Trends in nontraumatic lower extremity amputations (NLEA) among US medication beneficiaries with diabetes between 2000 and 2017 by sex (A), age group (B), race/ethnicity (C) and NLEA leve"
+    },
+    "rutherford-vascular:p1815-u1": {
+      "figure": null,
+      "pdf_page": 1815,
+      "reason": "no caption",
+      "caption": "From Abou-Zamzam AM, Jr, Teruya TH, Killeen JD, Ballard JL. Major lower extremity amputation in an academic vascular center. Ann Vasc Surg. 2003;17:86–90."
+    },
+    "rutherford-vascular:p1820-u1": {
+      "figure": null,
+      "pdf_page": 1820,
+      "reason": "no caption",
+      "caption": "Hip disarticulation 82 0–10 (vascular patients)"
+    },
+    "rutherford-vascular:p1830-u1": {
+      "figure": null,
+      "pdf_page": 1830,
+      "reason": "no caption",
+      "caption": "Figure 115.1, cont’d"
+    },
+    "rutherford-vascular:fig-115.14": {
+      "figure": "115.14",
+      "pdf_page": 1843,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 115.14 Bar graph showing survival at 30 days, 1 year, and 5 years following foot (toe/transmetatarsal), below- knee, and above-knee amputations during three periods (1987–1989, 1990–1994, and 1"
+    },
+    "rutherford-vascular:p1844-u1": {
+      "figure": null,
+      "pdf_page": 1844,
+      "reason": "no caption",
+      "caption": "aAKA, above-knee amputation; BKA, below-knee amputation. bKazmers A, Perkins AJ, Jacobs LA. Major lower extremity amputation in Veterans Affairs Medical Centers. Ann Vasc Surg. 2000;14:216–222. cFeing"
+    },
+    "rutherford-vascular:p1845-u1": {
+      "figure": null,
+      "pdf_page": 1845,
+      "reason": "no caption",
+      "caption": "after AKA. In this study, patients with elevated international normalized ratio (INR) and patients aged 50 to 59 were more likely to develop wound complications after a BKA, whereas current smokers an"
+    },
+    "rutherford-vascular:p1852-u1": {
+      "figure": null,
+      "pdf_page": 1852,
+      "reason": "no caption",
+      "caption": "4 Signs of systemic infection (>2 of the following): Temperature >38°C, or, <36°C Heart rate >90 bpm Respiratory rate >20 breaths/min tcPO2 <32 mm Hg WBC >12, or >10% bands"
+    },
+    "rutherford-vascular:p1868-u1": {
+      "figure": null,
+      "pdf_page": 1868,
+      "reason": "no caption",
+      "caption": "D Infection and ischemia Infection and ischemia Infection and ischemia Infection and ischemia"
+    },
+    "rutherford-vascular:p1871-u1": {
+      "figure": null,
+      "pdf_page": 1871,
+      "reason": "no caption",
+      "caption": "Adapted from Lavery LA, Ryan EC, Ahn J, et al. The Infected Diabetic Foot: Re-evaluating the Infectious Diseases Society of America Diabetic Foot Infection Classification. Clin Infect Dis. 2020;70(8):"
+    },
+    "rutherford-vascular:p1872-u1": {
+      "figure": null,
+      "pdf_page": 1872,
+      "reason": "no caption",
+      "caption": "Prevention of recurrent diabetic foot ulcers. Expanded from Bus SA, Lavery LA, Monteiro-Soares M, et al. Guidelines on the prevention of foot ulcers in persons with diabetes (IWGDF 2019 update). Diabe"
+    },
+    "rutherford-vascular:p1880-u1": {
+      "figure": null,
+      "pdf_page": 1880,
+      "reason": "no caption",
+      "caption": "CBC, complete blood count; ESR, erythrocyte sedimentation rate; FANA, fluorescent antinuclear antibody test; PPD, purified protein derivative; tcPO2, transcutaneous oxygen tension; TIBC, total iron-bi"
+    },
+    "rutherford-vascular:p1880-u2": {
+      "figure": null,
+      "pdf_page": 1880,
+      "reason": "no caption",
+      "caption": "Limb Ulcers Associated with Arterial Insufficiency"
+    },
+    "rutherford-vascular:fig-118.4": {
+      "figure": "118.4",
+      "pdf_page": 1882,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 118.4 Incidence of major amputation and complete wound closure by life-table analysis in 169 limbs with tissue loss and nonrevascularized arterial in- sufficiency. (From Marston WA, et al. Natu"
+    },
+    "rutherford-vascular:p1884-u1": {
+      "figure": null,
+      "pdf_page": 1884,
+      "reason": "no caption",
+      "caption": "5 Whole foot gangrene 100"
+    },
+    "rutherford-vascular:p1887-u1": {
+      "figure": null,
+      "pdf_page": 1887,
+      "reason": "no caption",
+      "caption": "Super Absorbents Absorb large amounts of exudate ConvaMax"
+    },
+    "rutherford-vascular:fig-118.10": {
+      "figure": "118.10",
+      "pdf_page": 1889,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 118.10 Incidence of ulcer recurrence in patients with chronic venous insufficiency due to superficial venous reflux treated with compression alone com- pared with compression plus surgical stri"
+    },
+    "rutherford-vascular:fig-118.11": {
+      "figure": "118.11",
+      "pdf_page": 1891,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 118.11 Mean popliteal artery blood flow in claudicants at baseline com- pared with claudicants using intermittent pneumatic compression (IPC) of vari- ous types. Each type of IPC resulted in si"
+    },
+    "rutherford-vascular:p1900-u1": {
+      "figure": null,
+      "pdf_page": 1900,
+      "reason": "no caption",
+      "caption": "3 Previous history of an"
+    },
+    "rutherford-vascular:p1900-u2": {
+      "figure": null,
+      "pdf_page": 1900,
+      "reason": "no caption",
+      "caption": "D (Charcot foot with"
+    },
+    "rutherford-vascular:p1909-u1": {
+      "figure": null,
+      "pdf_page": 1909,
+      "reason": "no caption",
+      "caption": "TABLE 120.1 \u0007Arterial Diseases and Artery Affected"
+    },
+    "rutherford-vascular:p1925-u1": {
+      "figure": null,
+      "pdf_page": 1925,
+      "reason": "no caption",
+      "caption": "Figure 122.5, cont’d. (B) Completion of all anterior and posterior attachment transections."
+    },
+    "rutherford-vascular:p1926-u1": {
+      "figure": null,
+      "pdf_page": 1926,
+      "reason": "no caption",
+      "caption": "Skin flap"
+    },
+    "rutherford-vascular:p1933-u1": {
+      "figure": null,
+      "pdf_page": 1933,
+      "reason": "no caption",
+      "caption": "EMG, electromyography; MAC, medial antebrachial cutaneous nerve; MRI, magnetic resonance imaging; NCV, nerve conduction velocity; PTA, percutaneous transluminal angioplasty; RSI, repetitive strain inj"
+    },
+    "rutherford-vascular:p1948-u1": {
+      "figure": null,
+      "pdf_page": 1948,
+      "reason": "no caption",
+      "caption": "Modified from Roos DB. Congenital anomalies associated with thoracic outlet syndrome. Am J Surg. 1976;132:771–778."
+    },
+    "rutherford-vascular:p1951-u1": {
+      "figure": null,
+      "pdf_page": 1951,
+      "reason": "no caption",
+      "caption": "Brachial plexus injury Caused by direct injury or stretch; arm pain and weakness, hand paresthesias; symptoms constant not intermittent"
+    },
+    "rutherford-vascular:p1952-u1": {
+      "figure": null,
+      "pdf_page": 1952,
+      "reason": "no caption",
+      "caption": "5B: Positive 3-minute EAST"
+    },
+    "rutherford-vascular:p1960-u1": {
+      "figure": null,
+      "pdf_page": 1960,
+      "reason": "no caption",
+      "caption": "Modified from Sanders RJ. Thoracic Outlet Syndrome: A Common Sequelae of Neck Injuries. Philadelphia: J. B. Lippincott Company; 1991."
+    },
+    "rutherford-vascular:p1960-u2": {
+      "figure": null,
+      "pdf_page": 1960,
+      "reason": "no caption",
+      "caption": "Roos77 1982 1315 92 0 8"
+    },
+    "rutherford-vascular:p1966-u1": {
+      "figure": null,
+      "pdf_page": 1966,
+      "reason": "no caption",
+      "caption": "aPercentages represent a compendium of 162 patients from six large series.6,7,13–16"
+    },
+    "rutherford-vascular:p1973-u1": {
+      "figure": null,
+      "pdf_page": 1973,
+      "reason": "no caption",
+      "caption": "Aneurysm, fixed stenosis, intimal irregularity"
+    },
+    "rutherford-vascular:p1987-u1": {
+      "figure": null,
+      "pdf_page": 1987,
+      "reason": "no caption",
+      "caption": "Orlando et al.14 225 100 97 NR"
+    },
+    "rutherford-vascular:p1988-u1": {
+      "figure": null,
+      "pdf_page": 1988,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p1994-u1": {
+      "figure": null,
+      "pdf_page": 1994,
+      "reason": "no caption",
+      "caption": "CAD, coronary artery disease; RAS, renal artery stenosis."
+    },
+    "rutherford-vascular:p1995-u1": {
+      "figure": null,
+      "pdf_page": 1995,
+      "reason": "no caption",
+      "caption": "BP, blood pressure."
+    },
+    "rutherford-vascular:p1997-u1": {
+      "figure": null,
+      "pdf_page": 1997,
+      "reason": "no caption",
+      "caption": "Essential Hypertension Strong family history"
+    },
+    "rutherford-vascular:p2000-u1": {
+      "figure": null,
+      "pdf_page": 2000,
+      "reason": "no caption",
+      "caption": "Caps et al.64 1998 170 Duplex"
+    },
+    "rutherford-vascular:fig-127.6": {
+      "figure": "127.6",
+      "pdf_page": 2002,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 127.6 Histogram summarizing data from ran- domized trials of renal revascularization. (Adapted from Bavry AA, Kapadia SR, Bhatt DL, Kumbhani DJ. Renal artery revascularization: updated meta-ana"
+    },
+    "rutherford-vascular:p2016-u1": {
+      "figure": null,
+      "pdf_page": 2016,
+      "reason": "no caption",
+      "caption": "Both preoperative parameters and postoperative blood pres- sure and renal function response are associated with progres- sion to death or dialysis among patients with atherosclerotic"
+    },
+    "rutherford-vascular:p2018-u1": {
+      "figure": null,
+      "pdf_page": 2018,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p2030-u1": {
+      "figure": null,
+      "pdf_page": 2030,
+      "reason": "no caption",
+      "caption": "Indications: 1. Refractory hypertension (>4 agents with poor control) 2. Declining renal function over a short period of time (<6 months)"
+    },
+    "rutherford-vascular:p2045-u1": {
+      "figure": null,
+      "pdf_page": 2045,
+      "reason": "no caption",
+      "caption": "Yes"
+    },
+    "rutherford-vascular:p2045-u2": {
+      "figure": null,
+      "pdf_page": 2045,
+      "reason": "no caption",
+      "caption": "Determine etiology, medical management"
+    },
+    "rutherford-vascular:p2057-u1": {
+      "figure": null,
+      "pdf_page": 2057,
+      "reason": "no caption",
+      "caption": "or nephrectomy"
+    },
+    "rutherford-vascular:p2072-u1": {
+      "figure": null,
+      "pdf_page": 2072,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p2088-u1": {
+      "figure": null,
+      "pdf_page": 2088,
+      "reason": "no caption",
+      "caption": "Algorithm for Diagnosis and Management of Acute Mesenteric Ischemia"
+    },
+    "rutherford-vascular:p2106-u1": {
+      "figure": null,
+      "pdf_page": 2106,
+      "reason": "no caption",
+      "caption": "Kasirajan (2001) 28 32 82 100 11 18 34 – 73 at 3 years 24"
+    },
+    "rutherford-vascular:p2107-u1": {
+      "figure": null,
+      "pdf_page": 2107,
+      "reason": "no caption",
+      "caption": "Total 1026 1244 6 34 14 12 38"
+    },
+    "rutherford-vascular:p2108-u1": {
+      "figure": null,
+      "pdf_page": 2108,
+      "reason": "no caption",
+      "caption": "prior interventions"
+    },
+    "rutherford-vascular:p2132-u1": {
+      "figure": null,
+      "pdf_page": 2132,
+      "reason": "no caption",
+      "caption": "release and ganglionectomy"
+    },
+    "rutherford-vascular:p2132-u2": {
+      "figure": null,
+      "pdf_page": 2132,
+      "reason": "no caption",
+      "caption": "Diagnosis and Treatment of Median Arcuate Ligament Syndrome"
+    },
+    "rutherford-vascular:p2139-u1": {
+      "figure": null,
+      "pdf_page": 2139,
+      "reason": "no caption",
+      "caption": "Centrala mesenteric venous thrombosis 98 (96.1)"
+    },
+    "rutherford-vascular:p2141-u1": {
+      "figure": null,
+      "pdf_page": 2141,
+      "reason": "no caption",
+      "caption": "CHAPTER 137 Mesenteric Venous Thrombosis 1805"
+    },
+    "rutherford-vascular:p2142-u1": {
+      "figure": null,
+      "pdf_page": 2142,
+      "reason": "no caption",
+      "caption": "Figure 137.6 cont’d (D) Intraoperatively placed catheter in the superior mesenteric vein at laparotomy. (From Salim S. On Acute Mesenteric Venous Thrombosis. Lund: Lund University; 2020. Figures reuse"
+    },
+    "rutherford-vascular:p2148-u1": {
+      "figure": null,
+      "pdf_page": 2148,
+      "reason": "no caption",
+      "caption": "Thromboangiitis obliterans (Buerger disease) was not classified at the Chapel Hill conference but fits best into the variable-vessel vasculitis group."
+    },
+    "rutherford-vascular:p2153-u1": {
+      "figure": null,
+      "pdf_page": 2153,
+      "reason": "no caption",
+      "caption": "Biopsy of small or"
+    },
+    "rutherford-vascular:p2165-u1": {
+      "figure": null,
+      "pdf_page": 2165,
+      "reason": "no caption",
+      "caption": "Joint manifestations, % 7.6–12.5"
+    },
+    "rutherford-vascular:p2170-u1": {
+      "figure": null,
+      "pdf_page": 2170,
+      "reason": "no caption",
+      "caption": "Exclusion criteria Atherosclerotic risk"
+    },
+    "rutherford-vascular:p2173-u1": {
+      "figure": null,
+      "pdf_page": 2173,
+      "reason": "no caption",
+      "caption": "ABI, ankle–brachial index; ANA, antinuclear antibody; ANCA, antineutrophil cytoplasm antibody; CRP, C-reactive protein; ESR, Erythrocyte sedimentation rate; RF, rheumatoid factor; SCL-70, scleroderma-"
+    },
+    "rutherford-vascular:p2175-u1": {
+      "figure": null,
+      "pdf_page": 2175,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "rutherford-vascular:p2180-u1": {
+      "figure": null,
+      "pdf_page": 2180,
+      "reason": "no caption",
+      "caption": "Sayın337 1993 R 21 21 62.5% at 5 y† * 4 major"
+    },
+    "rutherford-vascular:p2197-u1": {
+      "figure": null,
+      "pdf_page": 2197,
+      "reason": "no caption",
+      "caption": "Angiographic abnormalities Narrowing or occlusion of the aorta,"
+    },
+    "rutherford-vascular:p2198-u1": {
+      "figure": null,
+      "pdf_page": 2198,
+      "reason": "no caption",
+      "caption": "artery origin to a point 3 cm distal to the origin"
+    },
+    "rutherford-vascular:p2202-u1": {
+      "figure": null,
+      "pdf_page": 2202,
+      "reason": "no caption",
+      "caption": "Type I Aortic arch and its branches"
+    },
+    "rutherford-vascular:p2205-u1": {
+      "figure": null,
+      "pdf_page": 2205,
+      "reason": "no caption",
+      "caption": "Glucocorticoids"
+    },
+    "rutherford-vascular:p2205-u2": {
+      "figure": null,
+      "pdf_page": 2205,
+      "reason": "no caption",
+      "caption": "H"
+    },
+    "rutherford-vascular:p2211-u1": {
+      "figure": null,
+      "pdf_page": 2211,
+      "reason": "no caption",
+      "caption": "Proteoglycans (>30"
+    },
+    "rutherford-vascular:p2218-u1": {
+      "figure": null,
+      "pdf_page": 2218,
+      "reason": "no caption",
+      "caption": "AD, autosomal dominant; AR, autosomal recessive."
+    },
+    "rutherford-vascular:fig-141.7": {
+      "figure": "141.7",
+      "pdf_page": 2219,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 141.7 Kaplan–Meier survival curve of vascular Ehlers–Danlos syndrome study population comparing muta- tion type (A) to null mutations (B), and overall survival (C). (From Pepin MG, Schwarze U, "
+    },
+    "rutherford-vascular:p2228-u1": {
+      "figure": null,
+      "pdf_page": 2228,
+      "reason": "no caption",
+      "caption": "+"
+    },
+    "rutherford-vascular:p2239-u1": {
+      "figure": null,
+      "pdf_page": 2239,
+      "reason": "no caption",
+      "caption": "ACE, angiotensin-converting enzyme; bid, twice a day; IV, intravenous; PO, orally; qd, once a day; qhs, every evening; tid, three times a day. From Landry G. Current medical and surgical management of"
+    },
+    "rutherford-vascular:p2243-u1": {
+      "figure": null,
+      "pdf_page": 2243,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p2248-u1": {
+      "figure": null,
+      "pdf_page": 2248,
+      "reason": "no caption",
+      "caption": "Multiple vascular involvement"
+    },
+    "rutherford-vascular:p2249-u1": {
+      "figure": null,
+      "pdf_page": 2249,
+      "reason": "no caption",
+      "caption": "TABLE 143.2 \u0007Classification of Dysplasias"
+    },
+    "rutherford-vascular:p2275-u1": {
+      "figure": null,
+      "pdf_page": 2275,
+      "reason": "no caption",
+      "caption": "aPAD, atherosclerotic peripheral artery disease; CTA, computed tomographic angiography; GCA, giant cell arteritis; MRA, magnetic resonance angiography; TA, Takayasu arteritis; TAO, thromboangiitis obl"
+    },
+    "rutherford-vascular:p2278-u1": {
+      "figure": null,
+      "pdf_page": 2278,
+      "reason": "no caption",
+      "caption": "Abnormal"
+    },
+    "rutherford-vascular:p2285-u1": {
+      "figure": null,
+      "pdf_page": 2285,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p2289-u1": {
+      "figure": null,
+      "pdf_page": 2289,
+      "reason": "no caption",
+      "caption": "Adapted from Wilson SE, Van Wagenen P, Passaro E Jr. Arterial infection. Curr Probl Surg. 1978;15:1–89."
+    },
+    "rutherford-vascular:p2320-u1": {
+      "figure": null,
+      "pdf_page": 2320,
+      "reason": "no caption",
+      "caption": "TABLE 147.1 \u0007“3 Bucket” Model21"
+    },
+    "rutherford-vascular:p2320-u2": {
+      "figure": null,
+      "pdf_page": 2320,
+      "reason": "no caption",
+      "caption": "Each risk factor represents 3 points"
+    },
+    "rutherford-vascular:p2338-u1": {
+      "figure": null,
+      "pdf_page": 2338,
+      "reason": "no caption",
+      "caption": "Re-coverb,161 Re-medy213 Re-novate214"
+    },
+    "rutherford-vascular:p2341-u1": {
+      "figure": null,
+      "pdf_page": 2341,
+      "reason": "no caption",
+      "caption": "Diagnostic algorithm for evaluation of patients with suspected DVT. This algorithm can be utilized for patients who are deemed at risk for DVT. Clinical risk tools should not be utilized in patients f"
+    },
+    "rutherford-vascular:p2354-u1": {
+      "figure": null,
+      "pdf_page": 2354,
+      "reason": "no caption",
+      "caption": "The Scandinavian investigators reported a randomized tri al of operative venous thrombectomy versus anticoagulation alone in patients with IFDVT.21–23 Patients underwent system atic follow-up with ven"
+    },
+    "rutherford-vascular:p2360-u1": {
+      "figure": null,
+      "pdf_page": 2360,
+      "reason": "no caption",
+      "caption": "Figure 149.8 cont’d The bulk of the thrombus from the proximal popliteal vein to the common iliac vein was treated with the Trellis catheter via an ultrasound-guided popliteal vein approach (H). The c"
+    },
+    "rutherford-vascular:p2361-u1": {
+      "figure": null,
+      "pdf_page": 2361,
+      "reason": "no caption",
+      "caption": "Figure 149.8 cont’d Segmental phlebography is performed to check the results of treatment before moving to an adjacent thrombosed segment (K and L). Residual thrombus is removed by rheolytic thrombect"
+    },
+    "rutherford-vascular:p2362-u1": {
+      "figure": null,
+      "pdf_page": 2362,
+      "reason": "no caption",
+      "caption": "MANAGEMENT OF ILIOFEMORAL DVT"
+    },
+    "rutherford-vascular:p2368-u1": {
+      "figure": null,
+      "pdf_page": 2368,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p2383-u1": {
+      "figure": null,
+      "pdf_page": 2383,
+      "reason": "no caption",
+      "caption": "PE likely ≥6 ≥3"
+    },
+    "rutherford-vascular:p2384-u1": {
+      "figure": null,
+      "pdf_page": 2384,
+      "reason": "no caption",
+      "caption": "H-FABP, heart-type fatty acid-binding protein; RV, right ventricle."
+    },
+    "rutherford-vascular:p2385-u1": {
+      "figure": null,
+      "pdf_page": 2385,
+      "reason": "no caption",
+      "caption": "PESI Original: ≥86 (class III–V) Simplified: ≥1"
+    },
+    "rutherford-vascular:p2392-u1": {
+      "figure": null,
+      "pdf_page": 2392,
+      "reason": "no caption",
+      "caption": "aIntermediate high risk is defined differently by each society but generally entails combination of imaging signs of RV dysfunctions with positive biomarkers or worsening clinical signs."
+    },
+    "rutherford-vascular:p2394-u1": {
+      "figure": null,
+      "pdf_page": 2394,
+      "reason": "no caption",
+      "caption": "Diagnostic Algorithm. CTPA, computed tomography pulmonary arteriography; PE, pulmonary embolism; RV, right ventricular."
+    },
+    "rutherford-vascular:p2394-u2": {
+      "figure": null,
+      "pdf_page": 2394,
+      "reason": "no caption",
+      "caption": "Suggested Algorithm for the Management of Acute Pulmonary Embolism. ECMO, extracorporeal membrane oxygenation; PESI, Pulmonary Embolism Severity Index; sPESI, Simplified Pulmonary Embolism Severity In"
+    },
+    "rutherford-vascular:p2402-u1": {
+      "figure": null,
+      "pdf_page": 2402,
+      "reason": "no caption",
+      "caption": "FDA, U.S. Food and Drug Administration."
+    },
+    "rutherford-vascular:p2408-u1": {
+      "figure": null,
+      "pdf_page": 2408,
+      "reason": "no caption",
+      "caption": "Anticoagulation Usually appropriate"
+    },
+    "rutherford-vascular:p2423-u1": {
+      "figure": null,
+      "pdf_page": 2423,
+      "reason": "no caption",
+      "caption": "ASVAL, ambulatory selective varices ablation; CHIVA, Cure Conservatrice et Hémodynamique de l’Insuffisance veineuse en Ambulatoire. Modified from Gloviczki, Comerota AJ, Dalsing MC, et al. The care of"
+    },
+    "rutherford-vascular:p2434-u1": {
+      "figure": null,
+      "pdf_page": 2434,
+      "reason": "no caption",
+      "caption": "Φ, No difference; ⊕, better with EVA."
+    },
+    "rutherford-vascular:p2438-u1": {
+      "figure": null,
+      "pdf_page": 2438,
+      "reason": "no caption",
+      "caption": "ALGORITHM 1"
+    },
+    "rutherford-vascular:p2438-u2": {
+      "figure": null,
+      "pdf_page": 2438,
+      "reason": "no caption",
+      "caption": "ALGORITHM 2"
+    },
+    "rutherford-vascular:p2443-u1": {
+      "figure": null,
+      "pdf_page": 2443,
+      "reason": "no caption",
+      "caption": "C6r Recurrent active venous ulcer"
+    },
+    "rutherford-vascular:p2443-u2": {
+      "figure": null,
+      "pdf_page": 2443,
+      "reason": "no caption",
+      "caption": "En No cause identified"
+    },
+    "rutherford-vascular:p2445-u1": {
+      "figure": null,
+      "pdf_page": 2445,
+      "reason": "no caption",
+      "caption": "Visual or surface sclerotherapy Varicose veins"
+    },
+    "rutherford-vascular:p2452-u1": {
+      "figure": null,
+      "pdf_page": 2452,
+      "reason": "no caption",
+      "caption": "FDA, U.S. Food and Drug Administration."
+    },
+    "rutherford-vascular:fig-157.6": {
+      "figure": "157.6",
+      "pdf_page": 2477,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 157.6 Ulcer healing rates were not statistically significantly different between the groups at 3 years (compression, 89%; surgery–compression, 93%; P = 0.73). (From Barwell JR, Davies CE, Deaco"
+    },
+    "rutherford-vascular:p2495-u1": {
+      "figure": null,
+      "pdf_page": 2495,
+      "reason": "no caption",
+      "caption": "Ting, 2006l 53 15 34 100 100 3 31"
+    },
+    "rutherford-vascular:p2499-u1": {
+      "figure": null,
+      "pdf_page": 2499,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p2514-u1": {
+      "figure": null,
+      "pdf_page": 2514,
+      "reason": "no caption",
+      "caption": "Tripathi et al.64 2004d 38 24 29/61 17/38"
+    },
+    "rutherford-vascular:p2536-u1": {
+      "figure": null,
+      "pdf_page": 2536,
+      "reason": "no caption",
+      "caption": ">>>, Embolization superior to other techniques. IIVT, internal iliac vein tributaries; OV, ovarian vein; OVR, ovarian vein resection; SS, statistically improved; STS, sodium tetradecyl sulfate."
+    },
+    "rutherford-vascular:p2537-u1": {
+      "figure": null,
+      "pdf_page": 2537,
+      "reason": "no caption",
+      "caption": "Femorocaval PTFE bypass, with transitory"
+    },
+    "rutherford-vascular:p2537-u2": {
+      "figure": null,
+      "pdf_page": 2537,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHMS"
+    },
+    "rutherford-vascular:p2537-u3": {
+      "figure": null,
+      "pdf_page": 2537,
+      "reason": "no caption",
+      "caption": "DS, duplex-scan; LL VV, lower limb varicose veins; PVV, pelvic varicose veins; NCS, nutcracker syndrome; MTS, May–Thurner syndrome; LCIV, left common iliac vein; GV, gonadal vein; LGV, left gonadal ve"
+    },
+    "rutherford-vascular:p2553-u1": {
+      "figure": null,
+      "pdf_page": 2553,
+      "reason": "no caption",
+      "caption": "Murphy, 2017 71 52% 85% 93% Access site hematoma—1"
+    },
+    "rutherford-vascular:p2554-u1": {
+      "figure": null,
+      "pdf_page": 2554,
+      "reason": "no caption",
+      "caption": "Murphy, 2017 60 66% had cumulative improvement in pain No death"
+    },
+    "rutherford-vascular:fig-161.15": {
+      "figure": "161.15",
+      "pdf_page": 2555,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 161.15 Cumulative Ulcer Healing in Limbs With and Without Deep Reflux. Note stable curve (few recur rences) after initial healing. There is no difference between limbs with and without axial re"
+    },
+    "rutherford-vascular:p2560-u1": {
+      "figure": null,
+      "pdf_page": 2560,
+      "reason": "no caption",
+      "caption": "From Rizvi AZ, Kalra M, Bjarnason H, Bower TC, Schleck C, Gloviczki P. Benign superior vena cava syndrome: stenting is now the first line of treatment. J Vasc Surg. 2008;47:372–380, with permission."
+    },
+    "rutherford-vascular:fig-162.11": {
+      "figure": "162.11",
+      "pdf_page": 2572,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 162.11 (A) Treatment of benign superior vena cava syndrome. Secondary interventions required to maintain patency in (A), the open surgical group (n = 42), and (B), the endovascular group (n = 2"
+    },
+    "rutherford-vascular:p2581-u1": {
+      "figure": null,
+      "pdf_page": 2581,
+      "reason": "no caption",
+      "caption": "Reported Cases and 10 Patients"
+    },
+    "rutherford-vascular:p2583-u1": {
+      "figure": null,
+      "pdf_page": 2583,
+      "reason": "no caption",
+      "caption": "DVT, Deep venous thrombosis; F, female; LMWH, low-molecular-weight heparin; M, male; NR, not reported; VKA, vitamin K antagonist. Reprinted with permission from Lambert M, Marboeuf P, Midulla M, et al"
+    },
+    "rutherford-vascular:p2587-u1": {
+      "figure": null,
+      "pdf_page": 2587,
+      "reason": "no caption",
+      "caption": "Constrictive pericarditis"
+    },
+    "rutherford-vascular:p2597-u1": {
+      "figure": null,
+      "pdf_page": 2597,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p2603-u1": {
+      "figure": null,
+      "pdf_page": 2603,
+      "reason": "no caption",
+      "caption": "This venous network also plays an important role as col lateral circulation in the setting of the gonadal vein reflux induced by the LRV hypertension, and may in certain cases explain absence of sympt"
+    },
+    "rutherford-vascular:p2610-u1": {
+      "figure": null,
+      "pdf_page": 2610,
+      "reason": "no caption",
+      "caption": "Algorithm for the diagnosis and management of NCS. CTA, computer tomography with angiography; LRV, left renal vein; MRV, magnetic resonance venography; NCS, nutcracker syndrome."
+    },
+    "rutherford-vascular:p2645-u1": {
+      "figure": null,
+      "pdf_page": 2645,
+      "reason": "no caption",
+      "caption": "Lower limbs with recalcitrant"
+    },
+    "rutherford-vascular:p2645-u2": {
+      "figure": null,
+      "pdf_page": 2645,
+      "reason": "no caption",
+      "caption": "Resting pressure"
+    },
+    "rutherford-vascular:p2649-u1": {
+      "figure": null,
+      "pdf_page": 2649,
+      "reason": "no caption",
+      "caption": "MLD, manual lymphatic drainage."
+    },
+    "rutherford-vascular:p2649-u2": {
+      "figure": null,
+      "pdf_page": 2649,
+      "reason": "no caption",
+      "caption": "• \u0007Short-stretch"
+    },
+    "rutherford-vascular:fig-168.13": {
+      "figure": "168.13",
+      "pdf_page": 2650,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 168.13 Other Treatment Algorithm."
+    },
+    "rutherford-vascular:p2650-u1": {
+      "figure": null,
+      "pdf_page": 2650,
+      "reason": "no caption",
+      "caption": "beneficial"
+    },
+    "rutherford-vascular:p2650-u2": {
+      "figure": null,
+      "pdf_page": 2650,
+      "reason": "no caption",
+      "caption": "beneficial"
+    },
+    "rutherford-vascular:p2652-u1": {
+      "figure": null,
+      "pdf_page": 2652,
+      "reason": "no caption",
+      "caption": "TABLE 168.5 \u0007Helpful Resources"
+    },
+    "rutherford-vascular:p2696-u1": {
+      "figure": null,
+      "pdf_page": 2696,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p2708-u1": {
+      "figure": null,
+      "pdf_page": 2708,
+      "reason": "no caption",
+      "caption": "Type determined by history, physical exam, imaging (US, MRI, CT), and biopsy (as needed)"
+    },
+    "rutherford-vascular:p2721-u1": {
+      "figure": null,
+      "pdf_page": 2721,
+      "reason": "no caption",
+      "caption": "IV (Decompensation) Lesion associated with cardiac"
+    },
+    "rutherford-vascular:p2721-u2": {
+      "figure": null,
+      "pdf_page": 2721,
+      "reason": "no caption",
+      "caption": "IV Infiltrative form of AVM Transcatheter embolization and direct puncture embolization (50%"
+    },
+    "rutherford-vascular:fig-172.7": {
+      "figure": "172.7",
+      "pdf_page": 2724,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 172.7 (A) Foot and lower leg of a 24-year-old male with Parkes–Weber syndrome. Note thickened skin le sions as outlined by white arrows. Similar changes are also noted in the anterior lower shi"
+    },
+    "rutherford-vascular:p2725-u1": {
+      "figure": null,
+      "pdf_page": 2725,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p2743-u1": {
+      "figure": null,
+      "pdf_page": 2743,
+      "reason": "no caption",
+      "caption": "BT, blunt trauma. †Had recurrence after EVT. *Carotid cavernous arteriovenous fistula excluded. ^Initial OR or EVT. **Initial technical success. ^^Failed initial EVT and required OR. From references 1"
+    },
+    "rutherford-vascular:p2745-u1": {
+      "figure": null,
+      "pdf_page": 2745,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:fig-174.1": {
+      "figure": "174.1",
+      "pdf_page": 2753,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 174.1 Trends in the crude and standard ized incidence rates of ESRD in the US population, 1980–2017. (Reproduced from United States Renal Data System [USRDS] 2019 Annual Data Report: Epidemiolo"
+    },
+    "rutherford-vascular:fig-174.2": {
+      "figure": "174.2",
+      "pdf_page": 2753,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 174.2 Trends in the annual number of ESRD incident cases, by modality, in the US population, 1980–2017. (Reproduced from United States Renal Data System [USRDS]2019 Annual Data Report: Epidemio"
+    },
+    "rutherford-vascular:fig-174.3": {
+      "figure": "174.3",
+      "pdf_page": 2754,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 174.3 Trends in total Medicare & ESRD fee-for-service (FFS) spending ($, in billions), 2008–2017. (Reproduced from United States Renal Data System [USRDS] 2019 Annual Data Report: Epi demiology"
+    },
+    "rutherford-vascular:p2755-u1": {
+      "figure": null,
+      "pdf_page": 2755,
+      "reason": "no caption",
+      "caption": "Access Patency"
+    },
+    "rutherford-vascular:fig-174.4": {
+      "figure": "174.4",
+      "pdf_page": 2758,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 174.4 Algorithm: Selection of Access Location. AV, arteriovenous; ESRD, end-stage renal disease."
+    },
+    "rutherford-vascular:p2764-u1": {
+      "figure": null,
+      "pdf_page": 2764,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p2764-u2": {
+      "figure": null,
+      "pdf_page": 2764,
+      "reason": "no caption",
+      "caption": "Patient creatinine clearance < 25 mL/min"
+    },
+    "rutherford-vascular:p2771-u1": {
+      "figure": null,
+      "pdf_page": 2771,
+      "reason": "no caption",
+      "caption": "Cull et al.13 PTL 116 68 54 41 — 11"
+    },
+    "rutherford-vascular:p2774-u1": {
+      "figure": null,
+      "pdf_page": 2774,
+      "reason": "no caption",
+      "caption": "AA, axillary artery; BA, brachial artery; cAV, contralateral axillary vein; cIJV, contralateral internal jugular vein; iAV, ipsilateral axillary vein; IJV, internal jugular vein."
+    },
+    "rutherford-vascular:p2834-u1": {
+      "figure": null,
+      "pdf_page": 2834,
+      "reason": "no caption",
+      "caption": "Laceration Pseudoaneurysm or thrombosis Ischemia, rupture, embolization"
+    },
+    "rutherford-vascular:p2849-u1": {
+      "figure": null,
+      "pdf_page": 2849,
+      "reason": "no caption",
+      "caption": "Risk Factors Le Fort II or III fracture pattern Le Fort II or III fracture pattern Le Fort II or III fracture pattern (3.7)"
+    },
+    "rutherford-vascular:p2850-u1": {
+      "figure": null,
+      "pdf_page": 2850,
+      "reason": "no caption",
+      "caption": "Modified from Biffl WL, et al: Blunt carotid arterial injuries: implications of a new grading scale. J Trauma. 1999;47:845–853. Borsetto D, et al. Penetrating neck trauma: radiological predictors of v"
+    },
+    "rutherford-vascular:p2857-u1": {
+      "figure": null,
+      "pdf_page": 2857,
+      "reason": "no caption",
+      "caption": "Neurosurgery service has agreed that 325 mg ASA may be started 24 h after intracranial hemorrhage has stabilized on CT similar to the protocol for DVT prophylaxis"
+    },
+    "rutherford-vascular:p2857-u2": {
+      "figure": null,
+      "pdf_page": 2857,
+      "reason": "no caption",
+      "caption": "Neurosurgery service has agreed that 325 mg ASA may be started 24 h after intracranial hemorrhage has stabilized on CT similar to the protocol for DVT prophylaxis"
+    },
+    "rutherford-vascular:p2857-u3": {
+      "figure": null,
+      "pdf_page": 2857,
+      "reason": "no caption",
+      "caption": "No emboli"
+    },
+    "rutherford-vascular:p2858-u1": {
+      "figure": null,
+      "pdf_page": 2858,
+      "reason": "no caption",
+      "caption": "HMC penetrating neck injury algorithm"
+    },
+    "rutherford-vascular:p2858-u2": {
+      "figure": null,
+      "pdf_page": 2858,
+      "reason": "no caption",
+      "caption": "• Expanding hematoma • Active external bleeding • Asphyxiation • Hypotension"
+    },
+    "rutherford-vascular:p2874-u1": {
+      "figure": null,
+      "pdf_page": 2874,
+      "reason": "no caption",
+      "caption": "No"
+    },
+    "rutherford-vascular:p2874-u2": {
+      "figure": null,
+      "pdf_page": 2874,
+      "reason": "no caption",
+      "caption": "Hemodynamically stable"
+    },
+    "rutherford-vascular:fig-182.5": {
+      "figure": "182.5",
+      "pdf_page": 2880,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 182.5 Algorithm for the Evaluation of Abdominal Trauma."
+    },
+    "rutherford-vascular:p2911-u1": {
+      "figure": null,
+      "pdf_page": 2911,
+      "reason": "no caption",
+      "caption": "sources"
+    },
+    "rutherford-vascular:p2916-u1": {
+      "figure": null,
+      "pdf_page": 2916,
+      "reason": "no caption",
+      "caption": "Modified from Gemne G, Pyylo I, eds. The Stockholm Workshop scale for the classification of cold-induced Raynaud’s phenomenon in the hand-arm vibration syndrome. Scan J Work Environ Health. 1987;13(4)"
+    },
+    "rutherford-vascular:p2936-u1": {
+      "figure": null,
+      "pdf_page": 2936,
+      "reason": "no caption",
+      "caption": "TABLE 186.1 Pediatric Aneurysms"
+    },
+    "rutherford-vascular:p2948-u1": {
+      "figure": null,
+      "pdf_page": 2948,
+      "reason": "no caption",
+      "caption": "Adapted from ISSVA Classification of Vascular Anomalies. ©2018 International Society for the Study of Vascular Anomalies. Available at: issva.org/classification. aMany experts believe that tufted angi"
+    },
+    "rutherford-vascular:p2953-u1": {
+      "figure": null,
+      "pdf_page": 2953,
+      "reason": "no caption",
+      "caption": "Duration of Treatment While no consensus guidelines exist for the treatment duration of propranolol, a prospective, multi-institutional"
+    },
+    "rutherford-vascular:fig-187.4": {
+      "figure": "187.4",
+      "pdf_page": 2954,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 187.4 Progressive Regression of a Rapidly Involuting Congenital Hemangioma of an Extremity."
+    },
+    "rutherford-vascular:p2976-u1": {
+      "figure": null,
+      "pdf_page": 2976,
+      "reason": "no caption",
+      "caption": "22–29 15.7 42.3 54.1"
+    },
+    "rutherford-vascular:fig-190.2": {
+      "figure": "190.2",
+      "pdf_page": 2984,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 190.2 (A) Nomogram comparing femoral artery (FA) diameter to age. (B) Nomogram comparing FA cross- sectional area to age. (From Tadphale SD, Zurakowski D, Bird LE, et al. Construction of Femora"
+    },
+    "rutherford-vascular:p2987-u1": {
+      "figure": null,
+      "pdf_page": 2987,
+      "reason": "no caption",
+      "caption": "na all 129 ± 43 U/kg/dose q24h 92 ± 52 U/kg/dose q24h"
+    },
+    "rutherford-vascular:p2988-u1": {
+      "figure": null,
+      "pdf_page": 2988,
+      "reason": "no caption",
+      "caption": "Direct thrombin inhibitors or direct factor"
+    },
+    "rutherford-vascular:p2989-u1": {
+      "figure": null,
+      "pdf_page": 2989,
+      "reason": "no caption",
+      "caption": "Note: There are no standardized dosing protocols for thrombolysis in children. These are examples gleaned from the literature. Each patient should be assessed individually for risks, benefits and goal"
+    },
+    "rutherford-vascular:p2998-u1": {
+      "figure": null,
+      "pdf_page": 2998,
+      "reason": "no caption",
+      "caption": "Avanafil Stendra 45 5.1 30%"
+    },
+    "rutherford-vascular:p3001-u1": {
+      "figure": null,
+      "pdf_page": 3001,
+      "reason": "no caption",
+      "caption": "comes of Penile Revascularization"
+    },
+    "rutherford-vascular:p3003-u1": {
+      "figure": null,
+      "pdf_page": 3003,
+      "reason": "no caption",
+      "caption": "CHAPTER ALGORITHM"
+    },
+    "rutherford-vascular:p3016-u1": {
+      "figure": null,
+      "pdf_page": 3016,
+      "reason": "no caption",
+      "caption": "Yes"
+    },
+    "rutherford-vascular:p3028-u1": {
+      "figure": null,
+      "pdf_page": 3028,
+      "reason": "no caption",
+      "caption": "TABLE 193.1 \u0007Denervation Levels for Different Indications"
+    },
+    "rutherford-vascular:p3049-u1": {
+      "figure": null,
+      "pdf_page": 3049,
+      "reason": "no caption",
+      "caption": "Bower† (2015) 110 PVL Secondary"
+    },
+    "rutherford-vascular:p3050-u1": {
+      "figure": null,
+      "pdf_page": 3050,
+      "reason": "no caption",
+      "caption": "Clinical evaluation"
+    },
+    "rutherford-vascular:p3050-u2": {
+      "figure": null,
+      "pdf_page": 3050,
+      "reason": "no caption",
+      "caption": "No anticoagulation 6–12 months anticoagulation Lifelong anticoagulation"
+    },
+    "rutherford-vascular:p3073-u1": {
+      "figure": null,
+      "pdf_page": 3073,
+      "reason": "no caption",
+      "caption": "Yes No"
+    },
+    "rutherford-vascular:p3080-u1": {
+      "figure": null,
+      "pdf_page": 3080,
+      "reason": "no caption",
+      "caption": "Variation in"
+    },
+    "rutherford-vascular:p3082-u1": {
+      "figure": null,
+      "pdf_page": 3082,
+      "reason": "no caption",
+      "caption": "TABLE 197.4 \u0007Key Performance Indicators in Creating a Cardiovascular (CV) Scorecard"
+    },
+    "rutherford-vascular:p3086-u1": {
+      "figure": null,
+      "pdf_page": 3086,
+      "reason": "no caption",
+      "caption": "Transfer"
+    },
+    "rutherford-vascular:p3089-u1": {
+      "figure": null,
+      "pdf_page": 3089,
+      "reason": "no caption",
+      "caption": "AED, automated external defibrillator; EHR, electronic health record; PAC, picture archiving and communication."
+    },
+    "rutherford-vascular:p3090-u1": {
+      "figure": null,
+      "pdf_page": 3090,
+      "reason": "no caption",
+      "caption": "TABLE 198.4 \u0007Supplies"
+    },
+    "rutherford-vascular:p3090-u2": {
+      "figure": null,
+      "pdf_page": 3090,
+      "reason": "no caption",
+      "caption": "Local hemostatic agents"
+    },
+    "rutherford-vascular:p3092-u1": {
+      "figure": null,
+      "pdf_page": 3092,
+      "reason": "no caption",
+      "caption": "Infection"
+    },
+    "rutherford-vascular:p3113-u1": {
+      "figure": null,
+      "pdf_page": 3113,
+      "reason": "no caption",
+      "caption": "Characterization of the"
+    },
+    "rutherford-vascular:p3113-u2": {
+      "figure": null,
+      "pdf_page": 3113,
+      "reason": "no caption",
+      "caption": "TABLE 201.1 \u0007Types of Registry-Based Studies"
+    },
+    "rutherford-vascular:fig-201.4": {
+      "figure": "201.4",
+      "pdf_page": 3117,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 201.4 Example of Center Opportunity Profile for Improvement (COPI) report regarding surgical site in fection (SSI) after lower extremity bypass to a fictional Vascular Quality Initiative (VQI) "
+    },
+    "rutherford-vascular:p3119-u1": {
+      "figure": null,
+      "pdf_page": 3119,
+      "reason": "no caption",
+      "caption": "TABLE 201.3 \u0007VQI Assessment of AAA Guideline Compliance and Effect on Clinical Outcomes"
+    },
+    "rutherford-vascular:p3160-u1": {
+      "figure": null,
+      "pdf_page": 3160,
+      "reason": "no caption",
+      "caption": "Michigan score University of Michigan Consumer Health Website Checklist is a"
+    },
+    "rutherford-vascular:p3161-u1": {
+      "figure": null,
+      "pdf_page": 3161,
+      "reason": "no caption",
+      "caption": "Keogh, 2014 100 CEA (50) Median (range) LIDA total: 82% (62%–94%) LIDA accessibility: 83% (57%–98%) LIDA usability: 75% (50%–100%) LIDA reliability: 87% (33%–100%)"
+    },
+    "rutherford-vascular:p3162-u1": {
+      "figure": null,
+      "pdf_page": 3162,
+      "reason": "no caption",
+      "caption": "education) Suitability score: 45% (40%–69% means adequate)"
+    },
+    "rutherford-vascular:p3162-u2": {
+      "figure": null,
+      "pdf_page": 3162,
+      "reason": "no caption",
+      "caption": "Poor: 0%–20%; Fair: 20%–40%; Average: 40%–60%; Good: 60%–80%; Excellent: 80%–100%. Readability: Poor – FRE score 0–49 or text easily understandable by college students using other readability formulas"
+    },
+    "rutherford-vascular:p3163-u1": {
+      "figure": null,
+      "pdf_page": 3163,
+      "reason": "no caption",
+      "caption": "Appropriate readability"
+    }
+  },
+  "excluded_count": 535,
+  "audit_missing": [
+    "9.51",
+    "16.8",
+    "17.35",
+    "17.36",
+    "18.34",
+    "18.41",
+    "18.42",
+    "18.46",
+    "18.48",
+    "18.49",
+    "19.2",
+    "19.8",
+    "19.17",
+    "20.11",
+    "24.248",
+    "24.749",
+    "35.3",
+    "36.3",
+    "48.8",
+    "157.152",
+    "158.151",
+    "158.152"
+  ]
+}

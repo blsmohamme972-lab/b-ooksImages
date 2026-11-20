@@ -1,0 +1,561 @@
+{
+  "book": "shields-thoracic",
+  "status": "extracted",
+  "total_pages": 4739,
+  "next_page": 4740,
+  "figures_expected": 1930,
+  "images_cataloged": 1934,
+  "needs_review": 12,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        4739
+      ],
+      "added": 1934
+    }
+  ],
+  "excluded": {
+    "shields-thoracic:p0001-u1": {
+      "figure": null,
+      "pdf_page": 1,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "shields-thoracic:p0002-u1": {
+      "figure": null,
+      "pdf_page": 2,
+      "reason": "no caption",
+      "caption": "Gaetano Rocco, MD, FRCSEd Professor Chief, Division of Thoracic Surgery Instituto Nazionale Tumori, IRCCS, Pascale Foundation Naples, Italy"
+    },
+    "shields-thoracic:fig-6.27": {
+      "figure": "6.27",
+      "pdf_page": 230,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 6.27 The pulmonary diffusing capacity (full dots) and maximal O2 consumption (open circles) scale with body mass at a different slope on a double-logarithmic plot. (From Weibel ER. The Pathway "
+    },
+    "shields-thoracic:fig-9.6": {
+      "figure": "9.6",
+      "pdf_page": 295,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 9.6. The mean number was higher in male patients, right lung surgical procedures, pneumonectomy, and in case of lymph node involvement. The mean number of harvested mediastinal lymph nodes was "
+    },
+    "shields-thoracic:fig-10.6": {
+      "figure": "10.6",
+      "pdf_page": 337,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 10.6 Isovolume pressure flow plot at three different lung volumes. TLC, total lung capacity."
+    },
+    "shields-thoracic:fig-10.14": {
+      "figure": "10.14",
+      "pdf_page": 346,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 10.14 Ventilation versus tidal volume relationship for sedentary subject before (closed circles) and after (open circles) training program. The graph reports iso-Respiratory Rate lines (dashed "
+    },
+    "shields-thoracic:fig-10.20": {
+      "figure": "10.20",
+      "pdf_page": 354,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 10.20 Method to measure DLCO subcomponent by using three oxygen gas mixtures allowing to vary Θ (the chemical reaction rate of CO with hemoglobin) so as to obtain a linear regression whose inte"
+    },
+    "shields-thoracic:p0509-u1": {
+      "figure": null,
+      "pdf_page": 509,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "shields-thoracic:p0514-u1": {
+      "figure": null,
+      "pdf_page": 514,
+      "reason": "no caption",
+      "caption": "The T designation is based on the size of tumor, involvement of contiguous structures, and the presence or absence of satellite nodules which can be evaluated with PET/CT if sufficient size. T1–T3 les"
+    },
+    "shields-thoracic:fig-23.1": {
+      "figure": "23.1",
+      "pdf_page": 735,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 23.1 Radar chart showing preoperative SF36v2 quality of life domains of elderly patients versus younger patients. (*), significant differences between the two groups (p <0.05). PF, physical fun"
+    },
+    "shields-thoracic:fig-23.2": {
+      "figure": "23.2",
+      "pdf_page": 736,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 23.2 American College of Chest Physicians Cardiologic algorithm to stratify the risk of lung resection candidates. (Reprinted from Brunelli A, Kim AW, Berger KI, et al. Physiologic evaluation o"
+    },
+    "shields-thoracic:fig-23.4": {
+      "figure": "23.4",
+      "pdf_page": 740,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 23.4 Incidence of complications according to EVAD score and type of complications. (From Ferguson MK, Durkin AE. A comparison of three scoring systems for predicting complications after major l"
+    },
+    "shields-thoracic:fig-23.5": {
+      "figure": "23.5",
+      "pdf_page": 743,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 23.5 Calibration plot of observed versus predicted in-hospital mortality after lung cancer surgery for the two models developed from the Epithor. (Reproduced with permission from Bernard A, Riv"
+    },
+    "shields-thoracic:fig-24.6": {
+      "figure": "24.6",
+      "pdf_page": 755,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 24.6 Comparison of calculated and measured postoperative FEV1 for patients after lobectomy (left) and pneumonectomy (right). The solid lines were calculated by linear regression and the dashed "
+    },
+    "shields-thoracic:fig-24.13": {
+      "figure": "24.13",
+      "pdf_page": 762,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 24.13 Incidence of complications after lung resection related to DLCO and chronic obstructive pulmonary disease (COPD) category. (Data from Ferguson MK, Gaissert HA, Grab JD, et al. Pulmonary c"
+    },
+    "shields-thoracic:fig-24.15": {
+      "figure": "24.15",
+      "pdf_page": 768,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 24.15 Incidence of complications after major lung resection according to risk and complication categories for the EVAD system. (Based on preoperative spirometry, diffusing capacity, and age; se"
+    },
+    "shields-thoracic:fig-24.16": {
+      "figure": "24.16",
+      "pdf_page": 770,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 24.16 Suggested algorithm for evaluating patients for their suitability for major lung resection (ppoFEV1%: predicted postoperative FEV1 expressed as a percent of normal; ppoDLCO%, predicted po"
+    },
+    "shields-thoracic:fig-24.17": {
+      "figure": "24.17",
+      "pdf_page": 772,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 24.17 Incidence of pulmonary complications after esophagectomy according to risk score. (From Reinersman J, Allen MS, Deschamps C, et al. External validation of the Ferguson pulmonary risk scor"
+    },
+    "shields-thoracic:fig-25.2": {
+      "figure": "25.2",
+      "pdf_page": 786,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 25.2 Incidence of postoperative pulmonary complications over 4-week moving averages among current smokers, recent smokers, and ex-smokers. W, week. (Adapted from Nakagawa M, Tanaka H, Tsukuma H"
+    },
+    "shields-thoracic:p0864-u1": {
+      "figure": null,
+      "pdf_page": 864,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "shields-thoracic:p0879-u1": {
+      "figure": null,
+      "pdf_page": 879,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "shields-thoracic:p0881-u1": {
+      "figure": null,
+      "pdf_page": 881,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "shields-thoracic:p0883-u1": {
+      "figure": null,
+      "pdf_page": 883,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "shields-thoracic:p0885-u1": {
+      "figure": null,
+      "pdf_page": 885,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "shields-thoracic:fig-31.13": {
+      "figure": "31.13",
+      "pdf_page": 945,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 31.13 Actuarial survival of patients with bronchogenic carcinoma undergoing carinal resection. Survival was significantly better in patients with pN0/N1 disease than in patients with pN2/N3 dis"
+    },
+    "shields-thoracic:p1053-u1": {
+      "figure": null,
+      "pdf_page": 1053,
+      "reason": "no caption",
+      "caption": "Video 36.2 Manipulating and division of the left upper lobe bronchus during non-intubated uniportal VATS left upper lobectomy for early stage non-small cell lung carcinoma. The lung has good collapse,"
+    },
+    "shields-thoracic:fig-39.1": {
+      "figure": "39.1",
+      "pdf_page": 1163,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 39.1 Duration of air leak among 186 patients. A: Percentage of patients with an air leak. The vertical bars are 68% confidence limits. Numbers in parentheses represent patients with an air leak"
+    },
+    "shields-thoracic:fig-39.2": {
+      "figure": "39.2",
+      "pdf_page": 1164,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 39.2 Forest plots showing weighted mean difference for the duration of air leak (A), the duration of chest drain (B), and the duration of hospital stay (C) after upper lobectomy with or without"
+    },
+    "shields-thoracic:fig-39.3": {
+      "figure": "39.3",
+      "pdf_page": 1165,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 39.3 Forest plot of the meta-analysis of the outcomes of air leak more than 7 days. CI, confidence interval; OR, odds ratio. (Reprinted from Malapert G, Hanna HA, Pages PB, et al. Surgical seal"
+    },
+    "shields-thoracic:fig-40.1": {
+      "figure": "40.1",
+      "pdf_page": 1184,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 40.1 Algorithm for the management of postoperative atrial arrhythmias. (Adapted from Dunning J, Treasure T, Versteegh M, et al. Guidelines on the prevention and management of de novo atrial fib"
+    },
+    "shields-thoracic:fig-41.6": {
+      "figure": "41.6",
+      "pdf_page": 1206,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 41.6 A breath-by-breath plot of respiratory frequency and tidal volume in a patient who failed a weaning trial. The arrow indicates the point of resuming spontaneous breathing. Rapid shallow br"
+    },
+    "shields-thoracic:p1247-u1": {
+      "figure": null,
+      "pdf_page": 1247,
+      "reason": "no caption",
+      "caption": "strut is then secured to the soft tissue on either end with suture. The closing wedge osteotomy is secured with heavy nonabsorbable suture. Time is then spent assuring hemostasis. Some surgeons place "
+    },
+    "shields-thoracic:fig-49.1": {
+      "figure": "49.1",
+      "pdf_page": 1358,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 49.1 Algorithm for full-thickness chest wall defect management. Decision-making is based on the extent of resection, the location, and the need for skeletal reconstruction and soft tissue cover"
+    },
+    "shields-thoracic:p1418-u1": {
+      "figure": null,
+      "pdf_page": 1418,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "shields-thoracic:p1541-u1": {
+      "figure": null,
+      "pdf_page": 1541,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "shields-thoracic:p1544-u1": {
+      "figure": null,
+      "pdf_page": 1544,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "shields-thoracic:p1606-u1": {
+      "figure": null,
+      "pdf_page": 1606,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "shields-thoracic:fig-67.1": {
+      "figure": "67.1",
+      "pdf_page": 1687,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 67.1 Overall survival is shown according to type of curative-intent procedure (EPP or P/D) and stage: (A) Stages I to II and (B) stages III to IV. The 95% confidence interval is shown in parent"
+    },
+    "shields-thoracic:fig-69.11": {
+      "figure": "69.11",
+      "pdf_page": 1742,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 69.11 Suggested algorithm for management of malignant pleural effusion."
+    },
+    "shields-thoracic:p1872-u1": {
+      "figure": null,
+      "pdf_page": 1872,
+      "reason": "no caption",
+      "caption": "Felson and Palayew21 showed that the two common variations are retroesophageal left subclavian artery (65%) and mirror-image branching (35%) (Fig. 75.8A,B). In either case it is the left ligamentum ar"
+    },
+    "shields-thoracic:p2040-u1": {
+      "figure": null,
+      "pdf_page": 2040,
+      "reason": "no caption",
+      "caption": "Regardless of the approach, it is necessary when first entering the chest to be aware of pleural adhesions. These are very common—and indeed largely expected—in patients with emphysematous lungs, perh"
+    },
+    "shields-thoracic:fig-82.5": {
+      "figure": "82.5",
+      "pdf_page": 2072,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 82.5 The risk-stratification subgroups defined in the National Emphysema Treatment Trial and the relative risk (RR) and odds ratios (OR) for change in the lung volume reduction cohort as compar"
+    },
+    "shields-thoracic:fig-82.6": {
+      "figure": "82.6",
+      "pdf_page": 2075,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 82.6 Kaplan–Meier estimates of the cumulative probability of death as a function of years after randomization to lung volume reduction surgery (LVRS, gray line) or medical treatment (black line"
+    },
+    "shields-thoracic:fig-82.7": {
+      "figure": "82.7",
+      "pdf_page": 2077,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 82.7 Mean change from post-rehabilitation baseline in exercise capacity (maximum work) among patients who completed the procedure 6 months and 1, 2, and 3 years after randomization to lung-volu"
+    },
+    "shields-thoracic:fig-82.8": {
+      "figure": "82.8",
+      "pdf_page": 2079,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 82.8 Mean change from post-rehabilitation baseline in health-related quality of life (St. George’s Respiratory Questionnaire) among patients who completed the procedure 6 months and 1, 2, 3, 4,"
+    },
+    "shields-thoracic:fig-88.1": {
+      "figure": "88.1",
+      "pdf_page": 2241,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 88.1 A: Number of isolated lung transplantations. B: Heart–lung transplantations reported by year and by procedure type to the ISHLT Registry from the beginning in early eighties until 2013. Th"
+    },
+    "shields-thoracic:fig-91.8": {
+      "figure": "91.8",
+      "pdf_page": 2353,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 91.8 Management of indeterminate solid solitary pulmonary nodule. (Adapted from Patel VK, Naik SK, Naidich DP, et al. A practical algorithmic approach to the diagnosis and management of solitar"
+    },
+    "shields-thoracic:fig-91.9-p2354": {
+      "figure": "91.9",
+      "pdf_page": 2354,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 91.9 Management of subsolid solitary pulmonary nodule. (Adapted from Patel VK, Naik SK, Naidich DP, et al. A practical algorithmic approach to the diagnosis and management of solitary pulmonary"
+    },
+    "shields-thoracic:fig-92.1": {
+      "figure": "92.1",
+      "pdf_page": 2360,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 92.1 The algorithm for classifying lung cancer in biopsy and cytology specimens based on the IASLC/ATS/ERS classification. SCLC, small cell lung carcinoma; ADC, adenocarcinoma; SQCC, Squamous c"
+    },
+    "shields-thoracic:fig-95.4": {
+      "figure": "95.4",
+      "pdf_page": 2458,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 95.4 Kaplan-Meier survival estimates for (A) time to recurrence and (B) overall survival between propensity score– matched patients undergoing segmentectomy or lobectomy. (From Landreneau RJ, N"
+    },
+    "shields-thoracic:fig-104.1": {
+      "figure": "104.1",
+      "pdf_page": 2637,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 104.1 Age distribution of patients with bronchial carcinoid tumors (line graph) and percentage of carcinoid tumors"
+    },
+    "shields-thoracic:fig-111.6": {
+      "figure": "111.6",
+      "pdf_page": 2898,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 111.6 Algorithm for selection of ECLS support level and configuration. (From Keshavjee S, Cypel M. Extracorporeal life support pre and post lung transplantation. In: Annich GM, Lynch WR, MacLar"
+    },
+    "shields-thoracic:fig-115.4": {
+      "figure": "115.4",
+      "pdf_page": 2969,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 115.4 Treatment algorithm for esophageal perforation."
+    },
+    "shields-thoracic:fig-116.4": {
+      "figure": "116.4",
+      "pdf_page": 2988,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 116.4 An example of linear regression plots comparing the relationships between pulmonary function variables. There capacity (FVC%; top panel); in contrast, the coefficient of determination bet"
+    },
+    "shields-thoracic:fig-116.8": {
+      "figure": "116.8",
+      "pdf_page": 2995,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 116.8 An example of a Kaplan–Meier survival curve depicting outcomes after resection for pathologic stage I nonsmall cell lung cancer."
+    },
+    "shields-thoracic:fig-116.9": {
+      "figure": "116.9",
+      "pdf_page": 2996,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 116.9 Kaplan–Meier survival curves comparing outcomes according to postoperative predicted diffusing capacity (ppoDLCO%), compared using Cox proportional hazard modeling. (From Ferguson MK, Wat"
+    },
+    "shields-thoracic:fig-116.10": {
+      "figure": "116.10",
+      "pdf_page": 2998,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 116.10 A decision tree designed to identify optimal management of Barrett’s esophagus with high-grade dysplasia. Management options include endoscopic surveillance, esophageal resection, or end"
+    },
+    "shields-thoracic:fig-116.17": {
+      "figure": "116.17",
+      "pdf_page": 3003,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 116.17 This forest plot identifies the effect size (squares) and confidence interval (horizontal lines) of individual or does not represent a general population. In such instances, meta-analysi"
+    },
+    "shields-thoracic:fig-122.4": {
+      "figure": "122.4",
+      "pdf_page": 3073,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 122.4 Nomogram of subject’s height versus esophageal length."
+    },
+    "shields-thoracic:fig-123.3": {
+      "figure": "123.3",
+      "pdf_page": 3088,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 123.3 Topographic distribution of lymph node metastases shown as the number of patients with positive nodes at the specified regions in relation to the total number of patients in the group. Al"
+    },
+    "shields-thoracic:fig-124.6": {
+      "figure": "124.6",
+      "pdf_page": 3105,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 124.6 Normal EPT plot."
+    },
+    "shields-thoracic:p3110-u1": {
+      "figure": null,
+      "pdf_page": 3110,
+      "reason": "no caption",
+      "caption": "Solid boluses may trigger esophageal dysmotility more than small liquid swallows and may increase the diagnostic yield of esophageal motor disorders in patients reporting dysphagia. Slower CFV, longer"
+    },
+    "shields-thoracic:p3400-u1": {
+      "figure": null,
+      "pdf_page": 3400,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "shields-thoracic:fig-134.6": {
+      "figure": "134.6",
+      "pdf_page": 3481,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 134.6 Management algorithm for EA with TEF. Management is determined by cardiac and respiratory stability. Stable infants undergo repair at 24 to 48 hours after birth. EA, esophageal atresia; T"
+    },
+    "shields-thoracic:p3637-u1": {
+      "figure": null,
+      "pdf_page": 3637,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "shields-thoracic:fig-141.9-p3664": {
+      "figure": "141.9",
+      "pdf_page": 3664,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 141.9 Suggested management algorithm for benign esophageal tumors."
+    },
+    "shields-thoracic:fig-142.1": {
+      "figure": "142.1",
+      "pdf_page": 3669,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 142.1 Relative change in incidence of esophageal adenocarcinoma and other malignancies (1975–2001). Data for the National Cancer Institue’s Surveillance Epidemiology and End Results program wit"
+    },
+    "shields-thoracic:fig-142.2": {
+      "figure": "142.2",
+      "pdf_page": 3670,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 142.2 Incidence of adenocarcinoma of the esophagus among white Americans by sex. (From Brown LM, Devesa SS, Chow WH; Incidence of Adenocarcinoma of the Esophagus Among White Americans by Sex, S"
+    },
+    "shields-thoracic:fig-142.11": {
+      "figure": "142.11",
+      "pdf_page": 3684,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 142.11 Survival curves of patients subgroups stratified by pathologic nodal status (N0 = 0, N1 = 1–2, N2 = 3–6, N3 ≥7 lymph nodes). (Talsma K, van Hagen P, Grotenhuis BA, et al. Comparison of t"
+    },
+    "shields-thoracic:fig-142.13": {
+      "figure": "142.13",
+      "pdf_page": 3685,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 142.13 WECC figures. Risk-adjusted survival curves for adenocarcinoma and squamous cell carcinoma. (From Rice TW, Rusch VW, Ishwaran H, et al.; Worldwide Esophageal Cancer Collaboration. Cancer"
+    },
+    "shields-thoracic:fig-142.18": {
+      "figure": "142.18",
+      "pdf_page": 3692,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 142.18 Tumor infiltration and lymph node metastases of T1 cancer. Early cancers are in situ lesion (Tis) or T1 tumors. T1 tumors are split into T1a and T1b subcategories depending of the depth "
+    },
+    "shields-thoracic:fig-142.20": {
+      "figure": "142.20",
+      "pdf_page": 3695,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 142.20 A: Age-adjusted incidence rates per 100,000 population in the United States from the Surveillance, Epidemiology, and End Results Program of the National Cancer Institute between 1977 and"
+    },
+    "shields-thoracic:fig-142.21": {
+      "figure": "142.21",
+      "pdf_page": 3697,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 142.21 Graph shows SEER 9 esophageal adenocarcinoma incidence and incidence-based mortality, 1975 to 2009. From 1975 to 1997, EAC incidence increased at an annual percentage change (APC) of 8.4"
+    },
+    "shields-thoracic:fig-142A.2": {
+      "figure": "142A.2",
+      "pdf_page": 3721,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 142A.2 Risk-adjusted survival for squamous cell carcinoma according to 2009 AJCC/UICC stage groups. (From DeVita VT Jr., Lawrence TS, Rosenberg SA. DeVita, Hellman, and Rosenberg’s Cancer: Prin"
+    },
+    "shields-thoracic:fig-142A.1": {
+      "figure": "142A.1",
+      "pdf_page": 3721,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 142A.1 Risk-adjusted survival for adenocarcinoma according to 2009 AJCC/UICC stage groups. (From DeVita VT Jr., Lawrence TS, Rosenberg SA. DeVita, Hellman, and Rosenberg’s Cancer: Principles & "
+    },
+    "shields-thoracic:p3820-u1": {
+      "figure": null,
+      "pdf_page": 3820,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "shields-thoracic:p3825-u1": {
+      "figure": null,
+      "pdf_page": 3825,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "shields-thoracic:p3864-u1": {
+      "figure": null,
+      "pdf_page": 3864,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "shields-thoracic:p3983-u1": {
+      "figure": null,
+      "pdf_page": 3983,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "shields-thoracic:fig-156B.6": {
+      "figure": "156B.6",
+      "pdf_page": 4034,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 156B.6 The Kaplan–Meier curve demonstrating the rate of complete remission in our published surgical experience, with CR defined to include patients on low-dose, single-drug immunosuppression ("
+    },
+    "shields-thoracic:fig-156B.7": {
+      "figure": "156B.7",
+      "pdf_page": 4036,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 156B.7 The Kaplan–Meier curve demonstrating the rate of drug-free complete remission strictly defined."
+    },
+    "shields-thoracic:fig-160.2": {
+      "figure": "160.2",
+      "pdf_page": 4137,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 160.2 Treatment algorithm."
+    },
+    "shields-thoracic:p4173-u1": {
+      "figure": null,
+      "pdf_page": 4173,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "shields-thoracic:p4233-u1": {
+      "figure": null,
+      "pdf_page": 4233,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "shields-thoracic:p4235-u1": {
+      "figure": null,
+      "pdf_page": 4235,
+      "reason": "no caption",
+      "caption": "The stage categorization is such that up to stage IIIB, advancement in the T descriptor advances the stage. Stage IVA is characterized by the presence of N1 or M1a disease while stage IVB is character"
+    },
+    "shields-thoracic:fig-169.9": {
+      "figure": "169.9",
+      "pdf_page": 4308,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 169.9 Suggested treatment algorithm for management of GCTM."
+    },
+    "shields-thoracic:fig-170.6": {
+      "figure": "170.6",
+      "pdf_page": 4326,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 170.6 Kaplan–Meier curves showing event-free survival rates for favorable and unfavorable neuroblastomas. (p ="
+    },
+    "shields-thoracic:fig-170.8": {
+      "figure": "170.8",
+      "pdf_page": 4328,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 170.8 Survival curves for thoracic (n = 114) and nonthoracic (n = 540) patients for whom the DNA index was recorded (stratified log-rank test; p <0.0001). Numbers above the curves represent cas"
+    },
+    "shields-thoracic:fig-170.9": {
+      "figure": "170.9",
+      "pdf_page": 4328,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 170.9 Survival curves for thoracic (n = 84) and nonthoracic (n = 409) patients for whom N-myc amplification was recorded (stratified log-rank test; p = 0.003). Numbers above the curves represen"
+    }
+  },
+  "excluded_count": 89,
+  "audit_missing": [
+    "33.10",
+    "134.1675",
+    "139.657"
+  ]
+}
