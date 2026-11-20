@@ -112,6 +112,9 @@ drawings page, so it is extracted with `python3 tools/extract_doty.py doty-cardi
 `python3 tools/extract_scanned.py <slug>` (OCR with rapidocr; ~7 s per page; run it in the background).
 **A book made of phone photographs of text pages** (e.g. Thoracic Surgery Secrets) has no figures: close it in
 `progress/<slug>.json` with a note. Probe every new book first: `python3 tools/probe.py <slug>`.
+**Books whose figures are video stills with legends like "Clip 3 <text>"** (Hraška's Surgical Management
+of Congenital Heart Disease) set `"legend_style": "clip"` for the book in `sources/sources.json`; their labels
+become `clip-N`.
 **Netter's Atlas in Drive is the Spanish edition** (plates, no "Figure n.n" legends); the repo is
 English only, so it has NOT been extracted; ask the user before touching it.
 Mixed layouts are normal: if a book has many `needs_review` entries, find the layout cause

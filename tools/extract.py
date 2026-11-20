@@ -41,6 +41,10 @@ MAX_SIDE_PX = 1600
 JPEG_Q = 80
 
 
+CLIP_RE = re.compile(r"^[\s\u2022\u00b7\u00a0\u25a0]*Clip\s*(\d+)\b")
+LEGEND_STYLE = {"clip": False}        # set by main() from the book's "legend_style" in sources.json
+
+
 def clean(t):
     return re.sub(r"\s+", " ", t.replace("­", "")).strip()
 
@@ -174,6 +178,13 @@ def captions_on(page):
                 pend = (txt, ln)
                 continue
             m = CAPTION_RE.match(txt)
+            if LEGEND_STYLE["clip"] and not m:
+                mc = CLIP_RE.match(txt)
+                if mc:                       # video-still books: "Clip 3  Proximal shunt anastomosis."
+                    if cur:
+                        caps.append(cur)
+                    cur = {"label": "clip-" + mc.group(1), "text": txt, "rect": pymupdf.Rect(ln["bbox"])}
+                    continue
             ok = False
             if m:
                 rest = txt[m.end():].lstrip(" .:\u2002\u2009\u00a0–—-")
@@ -200,6 +211,16 @@ def captions_on(page):
                 cur["rect"] |= pymupdf.Rect(ln["bbox"])
         if cur:
             caps.append(cur)
+    if LEGEND_STYLE["clip"]:
+        blocks = [(pymupdf.Rect(b[:4]), clean(b[4])) for b in page.get_text("blocks") if b[6] == 0 and clean(b[4])]
+        for c in caps:
+            if not c["label"].startswith("clip-") or len(clean(c["text"])) > 12:
+                continue
+            r = c["rect"]
+            near = [(abs(br.y0 - r.y0), t) for br, t in blocks
+                    if t != clean(c["text"]) and not CLIP_RE.match(t) and br.x0 >= r.x0 - 60 and r.y0 - 4 <= br.y0 <= r.y1 + 45 and len(t) < 300]
+            if near:
+                c["text"] += " " + min(near)[1]
     for c in caps:
         c["text"] = clean(c["text"])
     return caps
@@ -270,6 +291,7 @@ def main():
     a = ap.parse_args()
 
     book = get_book(a.slug)
+    LEGEND_STYLE["clip"] = book.get("legend_style") == "clip"
     folder = load_sources()["drive_folder_id"]
     pdf = a.pdf
     if not pdf:

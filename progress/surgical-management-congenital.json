@@ -1,0 +1,166 @@
+{
+  "book": "surgical-management-congenital",
+  "status": "done",
+  "total_pages": 312,
+  "next_page": 313,
+  "figures_expected": 17,
+  "images_cataloged": 339,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        312
+      ],
+      "added": 339
+    }
+  ],
+  "excluded": {
+    "surgical-management-congenital:p0001-u1": {
+      "figure": null,
+      "pdf_page": 1,
+      "reason": "no caption",
+      "caption": "Surgical Management of Congenital Heart Disease II"
+    },
+    "surgical-management-congenital:p0035-u1": {
+      "figure": null,
+      "pdf_page": 35,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0041-u1": {
+      "figure": null,
+      "pdf_page": 41,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0046-u1": {
+      "figure": null,
+      "pdf_page": 46,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0051-u1": {
+      "figure": null,
+      "pdf_page": 51,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0064-u1": {
+      "figure": null,
+      "pdf_page": 64,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0072-u1": {
+      "figure": null,
+      "pdf_page": 72,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0086-u1": {
+      "figure": null,
+      "pdf_page": 86,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0092-u1": {
+      "figure": null,
+      "pdf_page": 92,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0112-u1": {
+      "figure": null,
+      "pdf_page": 112,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0117-u1": {
+      "figure": null,
+      "pdf_page": 117,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0124-u1": {
+      "figure": null,
+      "pdf_page": 124,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0129-u1": {
+      "figure": null,
+      "pdf_page": 129,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0146-u1": {
+      "figure": null,
+      "pdf_page": 146,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0168-u1": {
+      "figure": null,
+      "pdf_page": 168,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0178-u1": {
+      "figure": null,
+      "pdf_page": 178,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0190-u1": {
+      "figure": null,
+      "pdf_page": 190,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0207-u1": {
+      "figure": null,
+      "pdf_page": 207,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0212-u1": {
+      "figure": null,
+      "pdf_page": 212,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0219-u1": {
+      "figure": null,
+      "pdf_page": 219,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0285-u1": {
+      "figure": null,
+      "pdf_page": 285,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0293-u1": {
+      "figure": null,
+      "pdf_page": 293,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0303-u1": {
+      "figure": null,
+      "pdf_page": 303,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    },
+    "surgical-management-congenital:p0308-u1": {
+      "figure": null,
+      "pdf_page": 308,
+      "reason": "no caption",
+      "caption": "Fullversion"
+    }
+  },
+  "excluded_count": 24
+}

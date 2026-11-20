@@ -19,6 +19,9 @@
   python3 tools/review.py cropabove <id> [<id> ...]
         crop the area directly above each figure's legend, inside the legend's column, up to the
         nearest text above (grid pages where several figures were merged into one box)
+  python3 tools/review.py cropnear <id> [<id> ...]
+        crop to the tight picture group directly above (or, failing that, below) the legend of each
+        figure, within the legend's column; use when a grid page was paired wrongly
   python3 tools/review.py excluded <slug>
         list figures skipped as out of scope (charts, tables, ECGs, chapters), with reasons
   python3 tools/review.py include <slug> <figure-label-or-id>
@@ -58,6 +61,7 @@ def main():
     ad.add_argument("--page", type=int, required=True); ad.add_argument("--caption", required=True)
     ad.add_argument("--box", nargs=4, type=float, required=True); ad.add_argument("--pdf")
     ca = sub.add_parser("cropabove"); ca.add_argument("ids", nargs="+"); ca.add_argument("--pdf")
+    cn = sub.add_parser("cropnear"); cn.add_argument("ids", nargs="+"); cn.add_argument("--pdf")
     cg = sub.add_parser("cropgroups"); cg.add_argument("id"); cg.add_argument("idx"); cg.add_argument("--pdf"); cg.add_argument("--page", type=int, help="take the picture from this PDF page (figure printed before its legend)")
     x = sub.add_parser("excluded"); x.add_argument("slug")
     i = sub.add_parser("include"); i.add_argument("slug"); i.add_argument("label")
@@ -125,6 +129,33 @@ def main():
             if clip.height < 40:
                 print("too small, skipped", eid); continue
             e["width"], e["height"] = render(page, clip, ROOT / e["file"])
+            e["status"] = "reviewed"; e.pop("review_reason", None)
+            write_catalog(slug, entries)
+            print("cropped", e["file"])
+        prog = read_progress(slug); prog["needs_review"] = sum(1 for x in read_catalog(slug) if x["status"] == "needs_review")
+        write_progress(slug, prog)
+        return
+    if a.cmd == "cropnear":
+        from extract import captions_on, page_visuals, render
+        for eid in a.ids:
+            slug, entries, e = find(eid)
+            doc = pymupdf.open(a.pdf or str(CACHE_DIR / slug / f"{slug}.pdf"))
+            page = doc[e["source"]["pdf_page"] - 1]
+            caps = [c for c in captions_on(page) if c["label"] == e["figure"]]
+            if not caps:
+                print("no legend on page for", eid); continue
+            cr = caps[0]["rect"]
+            gs = page_visuals(page, tight=True)[0]
+            def xo(g):
+                return min(g.x1, cr.x1 + 30) - max(g.x0, cr.x0 - 30)
+            above = [g for g in gs if g.y1 <= cr.y0 + 8 and xo(g) > 0.3 * min(g.width, max(cr.width, 60))]
+            pick = min(above, key=lambda g: cr.y0 - g.y1) if above else None
+            if pick is None:
+                below = [g for g in gs if g.y0 >= cr.y1 - 8 and xo(g) > 0]
+                pick = min(below, key=lambda g: g.y0 - cr.y1) if below else None
+            if pick is None:
+                print("no picture near legend for", eid); continue
+            e["width"], e["height"] = render(page, pick, ROOT / e["file"])
             e["status"] = "reviewed"; e.pop("review_reason", None)
             write_catalog(slug, entries)
             print("cropped", e["file"])

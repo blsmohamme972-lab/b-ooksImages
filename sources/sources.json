@@ -506,7 +506,9 @@
           "id": "1JBEnD4ULtzFwCpwXkTrXrKud_2Jc-EFw",
           "size": 15281216
         }
-      ]
+      ],
+      "legend_style": "clip",
+      "scope_note": "Intra-operative video stills; legends are \"Clip N <text>\" (labels become clip-N)."
     },
     {
       "slug": "cardiac-surgery-complete-guide",
@@ -721,21 +723,149 @@
           "size": 23428691
         }
       ]
-    }
-  ],
-  "incomplete_uploads": [
+    },
     {
-      "name": "Surgery_Congenital_Heart_Defects",
-      "seen_parts": [
+      "slug": "gateways-vascular-surgery",
+      "title": "Gateways to Vascular Surgery",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Gateways_Vascular_Surgery.part-aa",
+          "id": "1b_hw2bylsl8W1XbJVX9UIGHrScai1koC",
+          "size": 99614720
+        },
+        {
+          "name": "Gateways_Vascular_Surgery.part-ab",
+          "id": "1b9Q32R-Eeqk0orQe4hnr3p2jE_Al4aC-",
+          "size": 99614720
+        },
+        {
+          "name": "Gateways_Vascular_Surgery.part-ac",
+          "id": "1ibUn08PvRGTa8aYy_0jIqcKdsjoFBSyu",
+          "size": 11886324
+        }
+      ]
+    },
+    {
+      "slug": "abrahams-clinical-atlas",
+      "title": "Abrahams' Clinical Atlas of Human Anatomy",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Abrahams_Clinical_Atlas.part-aa",
+          "id": "1oLy9ZADdvn7VnawCOA8AB0V5XkvBPwz4",
+          "size": 99614720
+        },
+        {
+          "name": "Abrahams_Clinical_Atlas.part-ab",
+          "id": "1YVMZZdE0EvXOFG6e5iiQlCdKQIL_bvVR",
+          "size": 41831973
+        }
+      ]
+    },
+    {
+      "slug": "pediatric-cardiology-2024",
+      "title": "Pediatric Cardiology (2024)",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Pediatric_Cardiology_2024.part-aa",
+          "id": "1RMlaC198OyNG6VwAP87C3mPvUyHICoRa",
+          "size": 99614720
+        },
+        {
+          "name": "Pediatric_Cardiology_2024.part-ab",
+          "id": "1skYeAyJtJcU9U8pkAkjnmRz6tvJHBkKS",
+          "size": 9690314
+        }
+      ]
+    },
+    {
+      "slug": "surgery-congenital-heart-defects",
+      "title": "Surgery for Congenital Heart Defects",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Surgery_Congenital_Heart_Defects.part-aa",
+          "id": "18IlFL8WCndhFXymk5a_bostcZKtro6CV",
+          "size": 99614720
+        },
+        {
+          "name": "Surgery_Congenital_Heart_Defects.part-ab",
+          "id": "1kusw3SGbA6EItWhgomPsv8D68-RczoJO",
+          "size": 99614720
+        },
         {
           "name": "Surgery_Congenital_Heart_Defects.part-ac",
           "id": "1az6sANtT-llvYpy8mlgkqljKysJeE4rF",
           "size": 8001371
         }
-      ],
-      "note": "only part-ac seen (smaller than chunk size = last part); register when part-aa and part-ab appear in the Drive folder"
+      ]
     }
   ],
+  "incomplete_uploads": [],
   "edition_rule": "One edition per book. When the folder holds several editions of the same book, extract only the newest and list the others under skipped_editions.",
-  "skipped_editions": []
+  "skipped_editions": [
+    {
+      "book": "Rutherford's Vascular Surgery",
+      "kept": "rutherford-vascular (2023 edition, already extracted)",
+      "skipped": "Rutherford_Vascular_11e (6 parts, newer edition)",
+      "parts": [
+        [
+          "Rutherford_Vascular_11e.part-aa",
+          "1qnoC1573vsiHGEnPir7O44qA9rQHiaXs",
+          99614720
+        ],
+        [
+          "Rutherford_Vascular_11e.part-ab",
+          "1CWHi9f6510viFuDb2p3q7LMCFEGxhG6V",
+          99614720
+        ],
+        [
+          "Rutherford_Vascular_11e.part-ac",
+          "1rPsVT6Q7SBo3-LbF1FBtccaBeMBIE_oE",
+          99614720
+        ],
+        [
+          "Rutherford_Vascular_11e.part-ad",
+          "1LR6dn_xT-ofyD1GuheTMyf_QG0O_eS5q",
+          99614720
+        ],
+        [
+          "Rutherford_Vascular_11e.part-ae",
+          "1_NQaqo1y0rV5_tfImO2raZ1nYtYOXQcg",
+          99614720
+        ],
+        [
+          "Rutherford_Vascular_11e.part-af",
+          "1F4xSI_BBlaCuECYGomXl787FXj74m-vv",
+          67094149
+        ]
+      ],
+      "note": "one edition per book (user rule); swap to the newer edition only if the user asks"
+    },
+    {
+      "book": "Uflacker's Atlas of Vascular Anatomy",
+      "kept": "uflacker-vascular-anatomy-atlas (2nd edition, already extracted)",
+      "skipped": "Uflacker_Atlas_Vascular_3e (3 parts, 3rd edition)",
+      "parts": [
+        [
+          "Uflacker_Atlas_Vascular_3e.part-aa",
+          "1aViPxAy0EkOLZbKHr_3WhtvodqxgEBZc",
+          99614720
+        ],
+        [
+          "Uflacker_Atlas_Vascular_3e.part-ab",
+          "1XEeKuUfytktaf2KdzN3rSYfCsZfhzIUb",
+          99614720
+        ],
+        [
+          "Uflacker_Atlas_Vascular_3e.part-ac",
+          "1ju4xsOTQ9bWgt0VHb7iTeC5jzGHw9YqT",
+          22997132
+        ]
+      ],
+      "note": "one edition per book (user rule); swap to the newer edition only if the user asks"
+    }
+  ]
 }
