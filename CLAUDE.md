@@ -16,7 +16,14 @@ python3 tools/search.py coarctation CT            # words in caption / tags / ch
 python3 tools/search.py "mitral valve" --book khonsari-safeguards
 python3 tools/search.py 54.23                     # by figure number
 python3 tools/search.py aortic valve --json       # full records
+python3 tools/eval_search.py                      # search quality on tests/golden_queries.json
 ```
+
+Ranking is BM25 over caption, tags, the book's own text about the figure (`context`), and
+chapter, with word normalisation and abbreviation/synonym expansion (`SYN` in
+`tools/search.py`). If a real search fails to find a good image, add that query and the right
+image id to `tests/golden_queries.json` (never delete one to raise the score), then improve
+`SYN`/tags until `eval_search.py` passes. Backfill context for a book: `python3 tools/context.py <slug>`.
 
 Each hit gives the image path (`images/<book>/<file>.jpg`), the caption and a ready-made
 citation. Look at the image (Read tool) before using it. Always give the citation with it.
@@ -81,10 +88,17 @@ python3 tools/extract.py <slug>                      # resumes at progress next_
 python3 tools/extract.py <slug> --pages-per-run 400  # or do a chunk (use for very large books)
 ```
 
-A 600-page book takes ~20 s. The script finds every caption ("Figure/FIG./Fig. n.n"),
+A 600-page book takes ~20 s. **On a book you have not run before, first test ~40 pages
+from the middle of the book (a scratch run: delete its outputs afterwards, so progress stays
+contiguous from page 1), look at the images and captions, and fix the script if needed.**
+Known: Doty's Cardiac Surgery (operative atlas) and Netter have no "Figure n.n" captions
+(Doty's plates have only a running page title and in-image labels), so they need a different
+caption rule before extraction; do not run them with the default script. The script finds every caption ("Figure/FIG./Fig. n.n"),
 crops the drawing/photo that belongs to it (also when the figure is on the page before its
 caption), writes `images/<slug>/fig-<n.n>.jpg`, appends to `catalog/<slug>.jsonl`, and
-updates `progress/<slug>.json`. Anything it is unsure about is still saved, with
+updates `progress/<slug>.json`. Images with no caption anywhere near (covers, logos, scanned tables)
+are NOT saved; they are logged in `progress/<slug>.json` `"excluded"` with reason "no caption".
+A caption it cannot match to a picture is saved as a whole page with
 `status: needs_review` and a `review_reason`. It never overwrites existing entries, so
 re-running is safe.
 

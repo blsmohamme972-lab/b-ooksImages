@@ -26,6 +26,7 @@ import sys
 
 import pymupdf
 
+from context import find_context
 from scope import caption_exclusion, chapter_exclusion
 from common import (IMAGES_DIR, ROOT, get_book, load_sources, norm_label, read_catalog,
                     read_progress, write_catalog, write_progress)
@@ -142,12 +143,16 @@ def captions_on(page):
 
 def cost(g, c):
     cr = c["rect"]
+    overlap = min(g.x1, cr.x1) - max(g.x0, cr.x0)
+    # captions sit under/over their own figure: penalise horizontal misalignment
+    h = 0 if overlap > 0.3 * min(g.width, cr.width) else 120 + max(-overlap, 0)
+    h += abs((g.x0 + g.x1) / 2 - (cr.x0 + cr.x1) / 2) * 0.2
     if cr.y0 >= g.y1 - 6:                       # caption below figure
-        return cr.y0 - g.y1
+        return cr.y0 - g.y1 + h
     if cr.y1 <= g.y0 + 6:                       # caption above figure
-        return (g.y0 - cr.y1) + 150
+        return (g.y0 - cr.y1) + 150 + h
     hgap = max(cr.x0 - g.x1, g.x0 - cr.x1, 0)   # side caption
-    return hgap + 60
+    return hgap + 60 + h
 
 
 def render(page, clip, out):
@@ -229,7 +234,7 @@ def main():
              "source": dict(src_base, pdf_page=pno, printed_page=page.get_label() or None,
                             citation=f"{book['title']}{', ' + book['edition'] + ' ed.' if book.get('edition') else ''}"
                                      f"{', Figure ' + label if label else ''}, PDF page {pno}"),
-             "width": w, "height": h, "status": status}
+             "context": find_context(doc, pno, label), "width": w, "height": h, "status": status}
         if reason:
             e["review_reason"] = reason
         entries[eid] = e
@@ -256,7 +261,7 @@ def main():
             """body text between a figure and a caption means they don't belong together"""
             cr = c["rect"]
             top, bot = (cr.y1, g.y0) if cr.y1 <= g.y0 + 6 else (g.y1, cr.y0)
-            return any(r.y0 >= top - 2 and r.y1 <= bot + 2 and r.x0 < max(g.x1, cr.x1)
+            return any(r.height > 34 and r.y0 >= top - 2 and r.y1 <= bot + 2 and r.x0 < max(g.x1, cr.x1)
                        and r.x1 > min(g.x0, cr.x0) for r in body)
 
         for g in groups:
@@ -310,9 +315,11 @@ def main():
                       "no image found near caption (figure may be on previous/next page): whole page saved"
                 add(eid, label, c["text"], doc[pno - 1].rect, pno, "needs_review", why, "figure")
         for j, g in enumerate(info["loose"], 1):
-            add(f"{a.slug}:p{pno:04d}-u{j}", None, nearby_text(doc[pno - 1], g) or f"Uncaptioned image, PDF page {pno}", g, pno,
-                "needs_review", "no caption found for this image: write a caption, or drop if decorative",
-                "uncaptioned")
+            # no caption anywhere near: covers, logos, scanned tables, decoration. Logged, not saved.
+            eid = f"{a.slug}:p{pno:04d}-u{j}"
+            if eid not in force:
+                excluded[eid] = {"figure": None, "pdf_page": pno, "reason": "no caption",
+                                 "caption": nearby_text(doc[pno - 1], g)[:200]}
 
     prev = None
     for pno in range(start, end + 1):

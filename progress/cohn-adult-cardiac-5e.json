@@ -1,0 +1,466 @@
+{
+  "book": "cohn-adult-cardiac-5e",
+  "status": "in_progress",
+  "total_pages": 1454,
+  "next_page": 701,
+  "figures_expected": 352,
+  "images_cataloged": 354,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        700
+      ],
+      "added": 358
+    }
+  ],
+  "excluded": {
+    "cohn-adult-cardiac-5e:p0006-u1": {
+      "figure": null,
+      "pdf_page": 6,
+      "reason": "no caption",
+      "caption": "Lawrence H. Cohn, MD"
+    },
+    "cohn-adult-cardiac-5e:p0022-u1": {
+      "figure": null,
+      "pdf_page": 22,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0024-u1": {
+      "figure": null,
+      "pdf_page": 24,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0042-u1": {
+      "figure": null,
+      "pdf_page": 42,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0064-u1": {
+      "figure": null,
+      "pdf_page": 64,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:fig-3.11": {
+      "figure": "3.11",
+      "pdf_page": 78,
+      "reason": "ECG tracing",
+      "caption": "FIGURE 3-11 Temporal correlation of left atrial and ventricular, aortic, and systemic venous pressures, aortic flow, left ventricular volume, and surface electrocardiogram."
+    },
+    "cohn-adult-cardiac-5e:fig-3.13": {
+      "figure": "3.13",
+      "pdf_page": 80,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 3-13 Two series of declining left ventricular pressure-volume loops generated during transient bicaval occlusion. Loops were generated in normal left ventricles (normal) and after 30 minutes of"
+    },
+    "cohn-adult-cardiac-5e:fig-3.14": {
+      "figure": "3.14",
+      "pdf_page": 81,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 3-14 Plot of hypothetical measurement of preload recruit- able stroke work."
+    },
+    "cohn-adult-cardiac-5e:p0092-u1": {
+      "figure": null,
+      "pdf_page": 92,
+      "reason": "no caption",
+      "caption": "Myocardial contractility is a manifestation of the interac- tion of actin and myosin, with conversion of chemical energy from adenosine triphosphate (ATP) hydrolysis into mechani- cal energy. The inte"
+    },
+    "cohn-adult-cardiac-5e:p0120-u1": {
+      "figure": null,
+      "pdf_page": 120,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0178-u1": {
+      "figure": null,
+      "pdf_page": 178,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0204-u1": {
+      "figure": null,
+      "pdf_page": 204,
+      "reason": "no caption",
+      "caption": "•• Performance measure—A quantitative entity that pro- vides an indication of an organization’s or surgeon’s per- formance in relation to a specified process or outcome. •• Outcome measure—A measure t"
+    },
+    "cohn-adult-cardiac-5e:p0228-u1": {
+      "figure": null,
+      "pdf_page": 228,
+      "reason": "no caption",
+      "caption": "Surgical simulation may provide an important modality for measuring proficiency for certification, recertification, or for judging appropriateness of clinical advancement within a training program. Fo"
+    },
+    "cohn-adult-cardiac-5e:p0238-u1": {
+      "figure": null,
+      "pdf_page": 238,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0242-u1": {
+      "figure": null,
+      "pdf_page": 242,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0244-u1": {
+      "figure": null,
+      "pdf_page": 244,
+      "reason": "no caption",
+      "caption": "GENDER Some but not all epidemiologic studies suggest that female gender is an independent predictor of postoperative morbid- ity and mortality.8-10 Gender differences are present in both traditional "
+    },
+    "cohn-adult-cardiac-5e:p0254-u1": {
+      "figure": null,
+      "pdf_page": 254,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:fig-11.2": {
+      "figure": "11.2",
+      "pdf_page": 258,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 11-2 Algorithm for diagnosing, preventing, and treating inadequate systemic perfusion. (Data from Johnston WE: Applied Cardiac Physiology. ASA Refresher Courses in Anesthesiology, 2012;40(1):73"
+    },
+    "cohn-adult-cardiac-5e:p0288-u1": {
+      "figure": null,
+      "pdf_page": 288,
+      "reason": "no caption",
+      "caption": "It is important that surgeons appreciate the potential and the limitations of perioperative ultrasound to provide case- specific predictors and intraoperative procedural guidance to improve surgical o"
+    },
+    "cohn-adult-cardiac-5e:fig-12.20": {
+      "figure": "12.20",
+      "pdf_page": 306,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 12-20 AHA/ACC guidelines: Algorithm for management of AS. (Reproduced with permission from Nishimura RA, Otto CM, Bonow RO, et al: 2014 AHA/ACC guideline for the management of patients with val"
+    },
+    "cohn-adult-cardiac-5e:fig-12.22": {
+      "figure": "12.22",
+      "pdf_page": 308,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 12-22 AR algorithm. (Reproduced with permission from Nishimura RA, Otto CM, Bonow RO, et al: 2014 AHA/ACC guideline for the management of patients with valvular heart disease: a report of the A"
+    },
+    "cohn-adult-cardiac-5e:p0320-u1": {
+      "figure": null,
+      "pdf_page": 320,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:fig-13.8": {
+      "figure": "13.8",
+      "pdf_page": 335,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 13-8 Nomogram relating oxygen consumption to perfu- sion flow rate and temperature. The small xs indicate clinical flow rates used by Kirklin and Barratt-Boyes. (Reproduced with permis- sion fr"
+    },
+    "cohn-adult-cardiac-5e:p0347-u1": {
+      "figure": null,
+      "pdf_page": 347,
+      "reason": "no caption",
+      "caption": "The normal equilibrium of blood"
+    },
+    "cohn-adult-cardiac-5e:fig-13.20": {
+      "figure": "13.20",
+      "pdf_page": 352,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 13-20 Changes in C5b-9 (TCC) terminal complement complex in heparin coated (n = 15) and uncoated (n = 14) perfusion circuits during myocardial revascularization. The two curves are significantl"
+    },
+    "cohn-adult-cardiac-5e:p0368-u1": {
+      "figure": null,
+      "pdf_page": 368,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0382-u1": {
+      "figure": null,
+      "pdf_page": 382,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0383-u1": {
+      "figure": null,
+      "pdf_page": 383,
+      "reason": "no caption",
+      "caption": "Temperature (°C)"
+    },
+    "cohn-adult-cardiac-5e:p0394-u1": {
+      "figure": null,
+      "pdf_page": 394,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0426-u1": {
+      "figure": null,
+      "pdf_page": 426,
+      "reason": "no caption",
+      "caption": "A basic initial hemodynamic assessment includes a review of current medications, heart rate and rhythm, mean arte- rial pressure (MAP), central venous pressure (CVP), and an ECG analysis to exclude is"
+    },
+    "cohn-adult-cardiac-5e:fig-17.2": {
+      "figure": "17.2",
+      "pdf_page": 439,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 17-2 Survival after isolated CABG stratified by number of RBC units transfused. Increasing number of perioperative RBC trans- fusions results in incremental decreases in postoperative survival."
+    },
+    "cohn-adult-cardiac-5e:p0450-u1": {
+      "figure": null,
+      "pdf_page": 450,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0472-u1": {
+      "figure": null,
+      "pdf_page": 472,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0474-u1": {
+      "figure": null,
+      "pdf_page": 474,
+      "reason": "no caption",
+      "caption": "a. \u0007Choose proper guide catheter support b. \u0007Maintain distal wire position c. \u0007Keep the guide, device, and distal wire tip visible during any"
+    },
+    "cohn-adult-cardiac-5e:p0492-u1": {
+      "figure": null,
+      "pdf_page": 492,
+      "reason": "no caption",
+      "caption": "The practicing cardiac surgeon is confronted with no clini- cal question more often than, “Is coronary bypass indicated in this patient?” In brief, the indications established by the American College "
+    },
+    "cohn-adult-cardiac-5e:p0509-u1": {
+      "figure": null,
+      "pdf_page": 509,
+      "reason": "no caption",
+      "caption": "95% Confidence interval"
+    },
+    "cohn-adult-cardiac-5e:p0540-u1": {
+      "figure": null,
+      "pdf_page": 540,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:fig-21.10": {
+      "figure": "21.10",
+      "pdf_page": 549,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 21-10 Risk-adjusted odds ratios for major adverse events in all patients undergoing on-pump coronary artery bypass (ONCAB) versus off-pump procedures (OPCAB). MACE = Major adverse cardiac event"
+    },
+    "cohn-adult-cardiac-5e:fig-21.11": {
+      "figure": "21.11",
+      "pdf_page": 550,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 21-11 No difference in long-term survival comparing on-pump CABG versus OPCAB in the SMART randomized controlled trial. (Reproduced with permission from Puskas JD, Williams WH, O’Donnell R, et "
+    },
+    "cohn-adult-cardiac-5e:fig-21.13": {
+      "figure": "21.13",
+      "pdf_page": 551,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 21-13 Forest plot for stroke. Forty-nine strokes were observed among 3605 off-pump coronary artery bypass patients compared with 76 among 3589 conventional coronary artery bypass patients, repr"
+    },
+    "cohn-adult-cardiac-5e:fig-21.14": {
+      "figure": "21.14",
+      "pdf_page": 552,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 21-14 Regression curve comparison of observed mor- tality rates for off-pump coronary artery bypass grafting (OPCAB) and coronary artery bypass grafting (CABG) on cardiopulmonary bypass (CPB) a"
+    },
+    "cohn-adult-cardiac-5e:fig-21.16": {
+      "figure": "21.16",
+      "pdf_page": 555,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 21-16 Forest plot for the major clinical outcomes comparing HCR versus coronary artery bypass surgery: a meta-analysis of 1190 patients. (Reproduced with permission from Harskamp RE, Bagai A, H"
+    },
+    "cohn-adult-cardiac-5e:p0560-u1": {
+      "figure": null,
+      "pdf_page": 560,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:fig-22.2": {
+      "figure": "22.2",
+      "pdf_page": 563,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 22-2 Relationship between time to treatment and 1-year mortality, as a continuous function, was assessed with a quadratic regression model. Dotted lines represent 95% confidence intervals of pr"
+    },
+    "cohn-adult-cardiac-5e:fig-22.3": {
+      "figure": "22.3",
+      "pdf_page": 566,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 22-3 Revascularization rates in patients with cardiogenic shock at presentation (n = 7356). (Reproduced with permission from Babaev A, Frederick PD, Pasta DJ, et al: Trends in management and ou"
+    },
+    "cohn-adult-cardiac-5e:fig-22.4": {
+      "figure": "22.4",
+      "pdf_page": 567,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 22-4 Survival estimates for early revascularization (n = 152) and initial medical stabilization (n = 150) groups in the SHOCK trial. Log-rank test, p = .03. (Reproduced with permission from Hoc"
+    },
+    "cohn-adult-cardiac-5e:fig-22.7": {
+      "figure": "22.7",
+      "pdf_page": 569,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 22-7 Kaplan-Meier survival estimates at 96 hours (A), 30 days (B), and 1 year (C) in patients treated with emergency percu- taneous coronary intervention (PCI) versus emergency coronary artery "
+    },
+    "cohn-adult-cardiac-5e:fig-22.10": {
+      "figure": "22.10",
+      "pdf_page": 573,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 22-10 Acute myocardial infarction algorithm."
+    },
+    "cohn-adult-cardiac-5e:p0573-u1": {
+      "figure": null,
+      "pdf_page": 573,
+      "reason": "no caption",
+      "caption": "Cardiogenic shock"
+    },
+    "cohn-adult-cardiac-5e:p0580-u1": {
+      "figure": null,
+      "pdf_page": 580,
+      "reason": "no caption",
+      "caption": "OPCAB is performed under general anesthesia in most centers. Incidental reports in literature demonstrate that OPCAB can also be performed under high epidural anesthe- sia in an awake patient breathin"
+    },
+    "cohn-adult-cardiac-5e:p0584-u1": {
+      "figure": null,
+      "pdf_page": 584,
+      "reason": "no caption",
+      "caption": "Comparison of pooled outcomes for mixed-risk and high-risk patients"
+    },
+    "cohn-adult-cardiac-5e:fig-23.4": {
+      "figure": "23.4",
+      "pdf_page": 586,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 23-4 Kaplan-Meier (including 95% confidence interval) five-year survival curve (A) and event-free survival curve (freedom from death, myocardial infarction, stroke, freedom from angina, free- d"
+    },
+    "cohn-adult-cardiac-5e:fig-23.6": {
+      "figure": "23.6",
+      "pdf_page": 590,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 23-6 Kaplan-Meier (including 95% confidence interval) 5-year survival curve (A) and event-free survival curve (freedom from death, myocardial infarction, stroke, freedom from angina, freedom fr"
+    },
+    "cohn-adult-cardiac-5e:p0596-u1": {
+      "figure": null,
+      "pdf_page": 596,
+      "reason": "no caption",
+      "caption": "After a primary bypass operation, the likelihood of a patient undergoing a reoperation depends on patient-related vari- ables, primary operation-related variables, adherence to strict medical control "
+    },
+    "cohn-adult-cardiac-5e:fig-24.2": {
+      "figure": "24.2",
+      "pdf_page": 597,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 24-2 Study of 21,568 patients who underwent bypass surgery from 1990 to 2003 showed a steady decrease in the number of patients undergoing redo coronary artery operations. (Data from Sabik JF, "
+    },
+    "cohn-adult-cardiac-5e:fig-24.7": {
+      "figure": "24.7",
+      "pdf_page": 600,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 24-7 If patients had late (≥5 years after operation) ste- noses in LAD vein grafts, they had a better survival rate (p = .004) with immediate reoperation than if they received initial nonoperat"
+    },
+    "cohn-adult-cardiac-5e:p0616-u1": {
+      "figure": null,
+      "pdf_page": 616,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:fig-25.13": {
+      "figure": "25.13",
+      "pdf_page": 629,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 25-13 Nomograms (specific solutions to the multivariate equation) depicting the effect of age on risk in two different hypo- thetical patients. In both curves the patient was considered to have"
+    },
+    "cohn-adult-cardiac-5e:fig-25.14": {
+      "figure": "25.14",
+      "pdf_page": 629,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 25-14 Nomograms (specific solutions of the multivari- ate equation) depicting the predicted survival in three hypothetical 65-year-old patients who present with ventricular septal defect. Each "
+    },
+    "cohn-adult-cardiac-5e:fig-25.12": {
+      "figure": "25.12",
+      "pdf_page": 629,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 25-12 (A) Time-related survival after repair of postinfarc- tion ventricular septal defect at the Massachusetts General Hospital (n = 114). Note that the horizontal axis extends to 20 years. Ci"
+    },
+    "cohn-adult-cardiac-5e:fig-25.19": {
+      "figure": "25.19",
+      "pdf_page": 636,
+      "reason": "ECG tracing",
+      "caption": "FIGURE 25-19 Electrocardiogram showing persistent ST-segment elevation with pathologic Q waves in a 72-year-old man with left ventricular aneurysm."
+    },
+    "cohn-adult-cardiac-5e:fig-25.39": {
+      "figure": "25.39",
+      "pdf_page": 645,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 25-39 Nomogram of 18-month survival after ventricular restoration as a function of patient age and postoperative ejection fraction. (Reproduced with permission from Athanasuleas CL, Stanley AWH"
+    },
+    "cohn-adult-cardiac-5e:fig-25.40": {
+      "figure": "25.40",
+      "pdf_page": 646,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 25-40 Preoperative (PRE) and latest follow-up (POST) symptoms of congestive heart failure (NYHA class) in patients undergoing coronary bypass alone (CABG) or CABG plus ventricular restoration ("
+    },
+    "cohn-adult-cardiac-5e:p0652-u1": {
+      "figure": null,
+      "pdf_page": 652,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:p0654-u1": {
+      "figure": null,
+      "pdf_page": 654,
+      "reason": "no caption",
+      "caption": "mebooksfree.com"
+    },
+    "cohn-adult-cardiac-5e:fig-27.10": {
+      "figure": "27.10",
+      "pdf_page": 677,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 27-10 Freedom from all valve-related complications over 20 years. Note that in the first 10-year period of follow-up, complica- tions related to mechanical valves exceeded those of tissue valve"
+    },
+    "cohn-adult-cardiac-5e:fig-27.11": {
+      "figure": "27.11",
+      "pdf_page": 678,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 27-11 Kaplan-Meier curve of freedom from anticoagulation-related hemorrhage for patients having aortic valve replacement. (Reproduced with permission from Emery RW, Krogh CC, Arom DV, et al: Th"
+    },
+    "cohn-adult-cardiac-5e:fig-27.12": {
+      "figure": "27.12",
+      "pdf_page": 678,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 27-12 Freedom from thromboembolism in patients fol- lowed for 20 years. Note that there is no difference in the incidence of thromboembolic events between mechanical and tissue valves. (Reprodu"
+    },
+    "cohn-adult-cardiac-5e:fig-27.13": {
+      "figure": "27.13",
+      "pdf_page": 680,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 27-13 Freedom from reoperations in patients having mechanical valve replacement followed over 25 years. Note that the rate of reop- eration in patients with aortic valve replacement is less tha"
+    },
+    "cohn-adult-cardiac-5e:fig-27.15": {
+      "figure": "27.15",
+      "pdf_page": 681,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 27-15 Kaplan-Meier determination of valve-related late mortality in patients having insignificant, moderate, or severe patient-prosthesis mismatch according to the criteria of Pibarot and colle"
+    },
+    "cohn-adult-cardiac-5e:p0686-u1": {
+      "figure": null,
+      "pdf_page": 686,
+      "reason": "no caption",
+      "caption": "SYMPTOMATIC PATIENTS As AS progresses to become hemodynamically significant, progressive LVH leads to the cardinal symptoms of AS, those being (1) angina, (2) syncope, and (3) dyspnea or congestive he"
+    },
+    "cohn-adult-cardiac-5e:fig-28.11": {
+      "figure": "28.11",
+      "pdf_page": 695,
+      "reason": "statistical chart / algorithm",
+      "caption": "FIGURE 28-11 Freedom from ascending aortic complications for patients with a bicuspid aortic valve with an ascending aortic diameter of <4 cm, 4.0 to 4.5 cm, and 4.5 to 4.9 cm at the time of aortic va"
+    }
+  },
+  "excluded_count": 72,
+  "dropped": [
+    "cohn-adult-cardiac-5e:fig-16.3",
+    "cohn-adult-cardiac-5e:fig-20.2",
+    "cohn-adult-cardiac-5e:fig-23.2",
+    "cohn-adult-cardiac-5e:fig-13.15"
+  ],
+  "drop_reasons": {
+    "cohn-adult-cardiac-5e:fig-16.3": "flow-chart/table graphic of cardioplegia methods",
+    "cohn-adult-cardiac-5e:fig-20.2": "statistical bar chart (survival months)",
+    "cohn-adult-cardiac-5e:fig-23.2": "statistical forest plot",
+    "cohn-adult-cardiac-5e:fig-13.15": "text-only coagulation schematic, no anatomy/imaging"
+  }
+}

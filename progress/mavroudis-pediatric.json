@@ -1,0 +1,128 @@
+{
+  "book": "mavroudis-pediatric",
+  "status": "in_progress",
+  "total_pages": 1123,
+  "next_page": 701,
+  "figures_expected": 447,
+  "images_cataloged": 448,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        700
+      ],
+      "added": 451
+    }
+  ],
+  "excluded": {
+    "mavroudis-pediatric:fig-4.1": {
+      "figure": "4.1",
+      "pdf_page": 66,
+      "reason": "ECG tracing",
+      "caption": "Figure 4.1 Electrocardioigram (ECG) from a neonate with Ebstein anomaly. (A) Sinus rhythm with marked right atrial enlargement and incomplete right bundle branch block."
+    },
+    "mavroudis-pediatric:p0070-u1": {
+      "figure": null,
+      "pdf_page": 70,
+      "reason": "no caption",
+      "caption": "(A)"
+    },
+    "mavroudis-pediatric:p0086-u1": {
+      "figure": null,
+      "pdf_page": 86,
+      "reason": "no caption",
+      "caption": "not definitive, or in adults with risk factors for coronary atherosclerosis [328]."
+    },
+    "mavroudis-pediatric:fig-5.4": {
+      "figure": "5.4",
+      "pdf_page": 105,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 5.4 Actuarial survival = 93% at 1, 5, and 15 years in 56 consecutive hybrid-treated newborns at the Pediatric Heart Center of Giessen, Germany. After ﬁnal biventricular repair, surgical mortali"
+    },
+    "mavroudis-pediatric:fig-7.1": {
+      "figure": "7.1",
+      "pdf_page": 133,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 7.1 Real-time near-infrared spectroscopy (NIRS) graph showing 2.5 hours of data that demonstrate acute decrease in rSO2 associated with chest closure in a newborn patient with hypoplastic left "
+    },
+    "mavroudis-pediatric:fig-13.6": {
+      "figure": "13.6",
+      "pdf_page": 267,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 13.6 Survival curve of patients with coarctation of the aorta surviving the ﬁrst year of life compared with normal"
+    },
+    "mavroudis-pediatric:fig-13.17": {
+      "figure": "13.17",
+      "pdf_page": 281,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 13.17 Percentage of patients with persistent or late hypertension listed according to age at operation. The percentage of patients with late hypertension was signiﬁcantly less in the neonatal a"
+    },
+    "mavroudis-pediatric:fig-16.17": {
+      "figure": "16.17",
+      "pdf_page": 346,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 16.17 Probability of eventual spontaneous closure of a large ventricular septal defect (VSD) according to the age at which the patient is observed. The broken lines enclose the 70% conﬁdence li"
+    },
+    "mavroudis-pediatric:fig-16.18": {
+      "figure": "16.18",
+      "pdf_page": 347,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 16.18 Onset curve of aortic insufﬁciency. Comparison of age versus probability of being free of aortic insufﬁciency in patients before operation for conal ventricular septal defect (Kaplan–Meie"
+    },
+    "mavroudis-pediatric:fig-17.21": {
+      "figure": "17.21",
+      "pdf_page": 386,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 17.21 Closure of the atrial component of a complete atrioventricular septal defect. Separate horizontal mattress sutures of polypropylene are passed through the crest of the ventricular septal "
+    },
+    "mavroudis-pediatric:p0486-u1": {
+      "figure": null,
+      "pdf_page": 486,
+      "reason": "no caption",
+      "caption": "Major Aortopulmonary Collateral Artery Ligation/Embolization MAPCAs may need to be ligated if there is a dual blood supply resulting in pulmonary overcirculation and heart failure. Sometimes competiti"
+    },
+    "mavroudis-pediatric:fig-26.4": {
+      "figure": "26.4",
+      "pdf_page": 598,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 26.4 Anatomy of the atrioventricular (AV) conduction axis in congenitally corrected transposition of the great arteries (ccTGA), showing morphologic detail (A) and surgical view (B). The anteri"
+    },
+    "mavroudis-pediatric:p0604-u1": {
+      "figure": null,
+      "pdf_page": 604,
+      "reason": "no caption",
+      "caption": "We prefer the Senning technique in ccTGA (usually with pulmonary venous chamber enlargement) for atrial reconstruction, in combination with the arterial switch operation (Figure 26.14) [55]. The prefe"
+    },
+    "mavroudis-pediatric:fig-28.29": {
+      "figure": "28.29",
+      "pdf_page": 655,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 28.29 Atrial view of a patient with tricuspid atresia who had an atriopulmonary Fontan operation after aortic cross-clamping and cardioplegic arrest. The inferior and superior caval veins have "
+    },
+    "mavroudis-pediatric:fig-29.10": {
+      "figure": "29.10",
+      "pdf_page": 669,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 29.10 This simpliﬁed algorithm provides a guideline for decision-making with the symptomatic neonate with Ebstein malformation. A good anterior leaﬂet for potential monocusp repair is large, sa"
+    },
+    "mavroudis-pediatric:p0674-u1": {
+      "figure": null,
+      "pdf_page": 674,
+      "reason": "no caption",
+      "caption": "(C) (D)"
+    }
+  },
+  "excluded_count": 16,
+  "dropped": [
+    "mavroudis-pediatric:fig-9.5",
+    "mavroudis-pediatric:fig-10.4",
+    "mavroudis-pediatric:fig-26.7"
+  ],
+  "drop_reasons": {
+    "mavroudis-pediatric:fig-9.5": "statistical scatter plot (R, p value)",
+    "mavroudis-pediatric:fig-10.4": "statistical box plot",
+    "mavroudis-pediatric:fig-26.7": "text-only timeline schematic, no anatomy/imaging"
+  }
+}

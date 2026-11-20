@@ -1,0 +1,240 @@
+{
+  "book": "haimovici-vascular-6e",
+  "status": "in_progress",
+  "total_pages": 1321,
+  "next_page": 401,
+  "figures_expected": 284,
+  "images_cataloged": 289,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        400
+      ],
+      "added": 291
+    }
+  ],
+  "excluded": {
+    "haimovici-vascular-6e:p0058-u1": {
+      "figure": null,
+      "pdf_page": 58,
+      "reason": "no caption",
+      "caption": "Table 2.4 Differences Between Duplex Arteriography and Intraoperative Findings (completion angiography or graft - pressure measurements)"
+    },
+    "haimovici-vascular-6e:p0073-u1": {
+      "figure": null,
+      "pdf_page": 73,
+      "reason": "no caption",
+      "caption": "Table 3.1 Commonly Used Iodinated Contrast Agents"
+    },
+    "haimovici-vascular-6e:p0075-u1": {
+      "figure": null,
+      "pdf_page": 75,
+      "reason": "no caption",
+      "caption": "Table 3.2 Typical Contrast Injection Methods, Rates, and Volumes"
+    },
+    "haimovici-vascular-6e:fig-4.30": {
+      "figure": "4.30",
+      "pdf_page": 95,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 4.30 Comparative incidence of atherosclerotic lesions of the tibial and peroneal arteries alone and combined with other patterns. ASO, arteriosclerosis obliterans."
+    },
+    "haimovici-vascular-6e:fig-5.7": {
+      "figure": "5.7",
+      "pdf_page": 109,
+      "reason": "ECG tracing",
+      "caption": "Figure 5.7 The ascending thoracic aorta experiences constant physiological motion owing to pulsation occurring with every cardiac systole. This can cause blurring or even duplication of the aortic wal"
+    },
+    "haimovici-vascular-6e:p0158-u1": {
+      "figure": null,
+      "pdf_page": 158,
+      "reason": "no caption",
+      "caption": "Table 8.1 Pressure gradients across grafts (mmHg)"
+    },
+    "haimovici-vascular-6e:p0163-u1": {
+      "figure": null,
+      "pdf_page": 163,
+      "reason": "no caption",
+      "caption": "Table 8.2 Relation of Apparent Outﬂ ow Resistance to “ True ” Peripheral Resistance"
+    },
+    "haimovici-vascular-6e:p0163-u2": {
+      "figure": null,
+      "pdf_page": 163,
+      "reason": "no caption",
+      "caption": "Table 8.3 Theoretic Effect of Femoral - Femoral Graft (84)"
+    },
+    "haimovici-vascular-6e:p0187-u1": {
+      "figure": null,
+      "pdf_page": 187,
+      "reason": "no caption",
+      "caption": "Phospholipids"
+    },
+    "haimovici-vascular-6e:p0191-u1": {
+      "figure": null,
+      "pdf_page": 191,
+      "reason": "no caption",
+      "caption": "Table 9.6 Major cardiovascular risk factors"
+    },
+    "haimovici-vascular-6e:p0223-u1": {
+      "figure": null,
+      "pdf_page": 223,
+      "reason": "no caption",
+      "caption": "Table 11.1 Phase II Gene - Therapy Trials for Peripheral Arterial Disease"
+    },
+    "haimovici-vascular-6e:p0225-u1": {
+      "figure": null,
+      "pdf_page": 225,
+      "reason": "no caption",
+      "caption": "Table 11.2 Clinical Trials of Stem Cell Therapy for Critical Limb Ischemia"
+    },
+    "haimovici-vascular-6e:p0235-u1": {
+      "figure": null,
+      "pdf_page": 235,
+      "reason": "no caption",
+      "caption": "Alteplase is a tissue plasminogen activator produced by recombinant DNA technology. Its uses include man- agement of patients with acute myocardial infarctions, acute ischemic strokes, pulmonary embol"
+    },
+    "haimovici-vascular-6e:p0236-u1": {
+      "figure": null,
+      "pdf_page": 236,
+      "reason": "no caption",
+      "caption": "Antithrombin III deﬁ ciency Prolonged immobilization"
+    },
+    "haimovici-vascular-6e:p0236-u2": {
+      "figure": null,
+      "pdf_page": 236,
+      "reason": "no caption",
+      "caption": "Table 12.3 Drug Etiologies of Thrombocytopenia"
+    },
+    "haimovici-vascular-6e:p0239-u1": {
+      "figure": null,
+      "pdf_page": 239,
+      "reason": "no caption",
+      "caption": "Table 12.5 Etiologies of Disseminated Intravascular Coagulation"
+    },
+    "haimovici-vascular-6e:p0239-u2": {
+      "figure": null,
+      "pdf_page": 239,
+      "reason": "no caption",
+      "caption": "Table 12.6 Findings That Should Raise Suspicion for a Hypercoagulable State"
+    },
+    "haimovici-vascular-6e:p0239-u3": {
+      "figure": null,
+      "pdf_page": 239,
+      "reason": "no caption",
+      "caption": "Severe trauma"
+    },
+    "haimovici-vascular-6e:p0255-u1": {
+      "figure": null,
+      "pdf_page": 255,
+      "reason": "no caption",
+      "caption": "Table 14.1 Outcomes Studies in Major Vascular Surgery Procedures in the Past Four Years"
+    },
+    "haimovici-vascular-6e:p0255-u2": {
+      "figure": null,
+      "pdf_page": 255,
+      "reason": "no caption",
+      "caption": "Table 14.1 Outcomes Studies in Major Vascular Surgery Procedures in the Past Four Years"
+    },
+    "haimovici-vascular-6e:p0256-u1": {
+      "figure": null,
+      "pdf_page": 256,
+      "reason": "no caption",
+      "caption": "Table 14.3 Components of the Vascular POSSUM Score. The operative parameter of blood loss needs to be estimated — the other aspects of surgery are known preoperatively"
+    },
+    "haimovici-vascular-6e:p0256-u2": {
+      "figure": null,
+      "pdf_page": 256,
+      "reason": "no caption",
+      "caption": "The most recent guidelines for preoperative cardiac risk assessment have been published by the European Society of Cardiology (ESC) in 2009 (21) . This very com- prehensive paper includes a thorough r"
+    },
+    "haimovici-vascular-6e:p0258-u1": {
+      "figure": null,
+      "pdf_page": 258,
+      "reason": "no caption",
+      "caption": "Table 14.5 Meta - analyses of Beta - blocker Use in Noncardiac Surgery"
+    },
+    "haimovici-vascular-6e:p0259-u1": {
+      "figure": null,
+      "pdf_page": 259,
+      "reason": "no caption",
+      "caption": "Table 14.6 Selected Factors in the Pneumonia Risk Index (adapted from Arozullah et al .) (33)"
+    },
+    "haimovici-vascular-6e:p0260-u1": {
+      "figure": null,
+      "pdf_page": 260,
+      "reason": "no caption",
+      "caption": "References"
+    },
+    "haimovici-vascular-6e:p0290-u1": {
+      "figure": null,
+      "pdf_page": 290,
+      "reason": "no caption",
+      "caption": "Table 18.1 TASC Classiﬁ cation of Aortoiliac Lesions . Reprinted with permission from Elsevier. (19)"
+    },
+    "haimovici-vascular-6e:p0290-u2": {
+      "figure": null,
+      "pdf_page": 290,
+      "reason": "no caption",
+      "caption": "Table 18.2 TASC Classiﬁ cation of Femoral - popliteal Lesions . Reprinted with permission from Elsevier. (19)"
+    },
+    "haimovici-vascular-6e:p0296-u1": {
+      "figure": null,
+      "pdf_page": 296,
+      "reason": "no caption",
+      "caption": "Table 18.3 Periprocedural Criteria for Determining Technical Success of PTA"
+    },
+    "haimovici-vascular-6e:p0305-u1": {
+      "figure": null,
+      "pdf_page": 305,
+      "reason": "no caption",
+      "caption": "Sentinol s tent"
+    },
+    "haimovici-vascular-6e:p0310-u1": {
+      "figure": null,
+      "pdf_page": 310,
+      "reason": "no caption",
+      "caption": "Table 19.7 Results of Selective Stent Placement for Iliac Occlusive Disease 1"
+    },
+    "haimovici-vascular-6e:p0311-u1": {
+      "figure": null,
+      "pdf_page": 311,
+      "reason": "no caption",
+      "caption": "Table 19.9 Results of PTA Versus Primary Stent Placement in Occluded Iliac Vessels"
+    },
+    "haimovici-vascular-6e:p0312-u1": {
+      "figure": null,
+      "pdf_page": 312,
+      "reason": "no caption",
+      "caption": "Table 19.10 Estimated Pooled Primary Patency Rates after PTA and Stent Implantation in Patients with Claudication [modiﬁ ed from Muradin et al. (103) ]"
+    },
+    "haimovici-vascular-6e:p0312-u2": {
+      "figure": null,
+      "pdf_page": 312,
+      "reason": "no caption",
+      "caption": "Table 19.11 Estimated Pooled Primary Patency Rates after PTA and Stent Implantation in Patients with Critical Ischemia [modiﬁ ed from Muradin et al. (103) ]"
+    },
+    "haimovici-vascular-6e:p0313-u1": {
+      "figure": null,
+      "pdf_page": 313,
+      "reason": "no caption",
+      "caption": "Table 19.14 Results of Primary Stent Placement for Femoropopliteal Occlusive Disease"
+    },
+    "haimovici-vascular-6e:p0315-u1": {
+      "figure": null,
+      "pdf_page": 315,
+      "reason": "no caption",
+      "caption": "Table 19.18 Results of PTA Versus Primary Stent Placement in Infrapopliteal Iliac Vessels"
+    }
+  },
+  "excluded_count": 35,
+  "dropped": [
+    "haimovici-vascular-6e:fig-25.2",
+    "haimovici-vascular-6e:fig-28.3"
+  ],
+  "drop_reasons": {
+    "haimovici-vascular-6e:fig-25.2": "false caption: body sentence 'Figure 25.2 A depicts...'; real figure cataloged separately",
+    "haimovici-vascular-6e:fig-28.3": "false caption: body sentence 'Figure 28.3 C and D indicate...'; real figure cataloged separately"
+  }
+}
