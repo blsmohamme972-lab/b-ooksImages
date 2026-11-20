@@ -1,0 +1,1474 @@
+{
+  "book": "atlas-cardiac-surgical-techniques",
+  "status": "done",
+  "total_pages": 756,
+  "next_page": 757,
+  "figures_expected": 395,
+  "images_cataloged": 399,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        756
+      ],
+      "added": 399
+    }
+  ],
+  "excluded": {
+    "atlas-cardiac-surgical-techniques:p0003-u1": {
+      "figure": null,
+      "pdf_page": 3,
+      "reason": "no caption",
+      "caption": "Last digit is the print number: 9 8 7 6 5 4 3 2 1"
+    },
+    "atlas-cardiac-surgical-techniques:p0012-u1": {
+      "figure": null,
+      "pdf_page": 12,
+      "reason": "no caption",
+      "caption": "Sharvcn Taghavi, Abecl A. Mangi, and Arvind K. Agnihotri"
+    },
+    "atlas-cardiac-surgical-techniques:p0012-u2": {
+      "figure": null,
+      "pdf_page": 12,
+      "reason": "no caption",
+      "caption": "Joseph Lamelas"
+    },
+    "atlas-cardiac-surgical-techniques:p0013-u1": {
+      "figure": null,
+      "pdf_page": 13,
+      "reason": "no caption",
+      "caption": "Michael J. Paulsen, Andrew B. Goldst0ne, and Y. Joseph Woo"
+    },
+    "atlas-cardiac-surgical-techniques:p0013-u2": {
+      "figure": null,
+      "pdf_page": 13,
+      "reason": "no caption",
+      "caption": "CHAPTER 31 APPROACHES AND TECHNIQUES FOR EXTRACORPOREAL 1\\1\\EMBRANE"
+    },
+    "atlas-cardiac-surgical-techniques:p0015-u1": {
+      "figure": null,
+      "pdf_page": 15,
+      "reason": "no caption",
+      "caption": "'"
+    },
+    "atlas-cardiac-surgical-techniques:p0017-u1": {
+      "figure": null,
+      "pdf_page": 17,
+      "reason": "no caption",
+      "caption": "Surgical Incisions"
+    },
+    "atlas-cardiac-surgical-techniques:fig-1.1-p21": {
+      "figure": "1.1",
+      "pdf_page": 21,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 1.1"
+    },
+    "atlas-cardiac-surgical-techniques:fig-1.2-p24": {
+      "figure": "1.2",
+      "pdf_page": 24,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 1.2"
+    },
+    "atlas-cardiac-surgical-techniques:fig-1.3-p24": {
+      "figure": "1.3",
+      "pdf_page": 24,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 1.3"
+    },
+    "atlas-cardiac-surgical-techniques:fig-1.4-p28": {
+      "figure": "1.4",
+      "pdf_page": 28,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 1.4 Supramammary anterolateral thoracotomy. Excellent exposure of the aortic valve could be obtained with reduced incidence of wound healing disturbance."
+    },
+    "atlas-cardiac-surgical-techniques:fig-1.5-p28": {
+      "figure": "1.5",
+      "pdf_page": 28,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 1.5"
+    },
+    "atlas-cardiac-surgical-techniques:fig-1.6-p28": {
+      "figure": "1.6",
+      "pdf_page": 28,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 1.6"
+    },
+    "atlas-cardiac-surgical-techniques:fig-1.7-p31": {
+      "figure": "1.7",
+      "pdf_page": 31,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 1.7 By the clamshell approach, the sternum is transversally divided at the level between the 3rd and 5th intercostal space. The upper part of the thorax is opened like a clamshell with retracto"
+    },
+    "atlas-cardiac-surgical-techniques:p0033-u1": {
+      "figure": null,
+      "pdf_page": 33,
+      "reason": "no caption",
+      "caption": "Cannulation Techniques for Cardiopulmonary Bypass"
+    },
+    "atlas-cardiac-surgical-techniques:fig-2.14-p48": {
+      "figure": "2.14",
+      "pdf_page": 48,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 2.14"
+    },
+    "atlas-cardiac-surgical-techniques:fig-2.15-p48": {
+      "figure": "2.15",
+      "pdf_page": 48,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 2.15 Double lumen “Avalon” catheter through the superior vena cava with guidewire showing inflow upper and lower ports in the superior vena cava and inferior vena cava and a small jet of blood "
+    },
+    "atlas-cardiac-surgical-techniques:p0052-u1": {
+      "figure": null,
+      "pdf_page": 52,
+      "reason": "no caption",
+      "caption": "'"
+    },
+    "atlas-cardiac-surgical-techniques:p0053-u1": {
+      "figure": null,
+      "pdf_page": 53,
+      "reason": "no caption",
+      "caption": "On-Pump Coronary Artery Bypass Grafting"
+    },
+    "atlas-cardiac-surgical-techniques:p0070-u1": {
+      "figure": null,
+      "pdf_page": 70,
+      "reason": "no caption",
+      "caption": "Off-Pump Coronary Artery Bypass Grafting"
+    },
+    "atlas-cardiac-surgical-techniques:fig-4.1-p75": {
+      "figure": "4.1",
+      "pdf_page": 75,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 4.1"
+    },
+    "atlas-cardiac-surgical-techniques:fig-4.2-p79": {
+      "figure": "4.2",
+      "pdf_page": 79,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 4.2"
+    },
+    "atlas-cardiac-surgical-techniques:fig-4.4-p82": {
+      "figure": "4.4",
+      "pdf_page": 82,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 4.4"
+    },
+    "atlas-cardiac-surgical-techniques:fig-4.3-p82": {
+      "figure": "4.3",
+      "pdf_page": 82,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 4.3 Location of the three Lima stitches. (1) Anterior to the LSPV; (2) anterior to the LIPV; and (3) halfway between the IVC and LIPV."
+    },
+    "atlas-cardiac-surgical-techniques:fig-4.5-p85": {
+      "figure": "4.5",
+      "pdf_page": 85,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 4.5"
+    },
+    "atlas-cardiac-surgical-techniques:fig-4.6-p88": {
+      "figure": "4.6",
+      "pdf_page": 88,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 4.6"
+    },
+    "atlas-cardiac-surgical-techniques:fig-4.7-p91": {
+      "figure": "4.7",
+      "pdf_page": 91,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 4.7"
+    },
+    "atlas-cardiac-surgical-techniques:fig-4.8-p91": {
+      "figure": "4.8",
+      "pdf_page": 91,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 4.8 Right side stabilizer position and convex shape of the stabilizer prongs to achieve optimal pericardial suctioning for lateral wall stabilization."
+    },
+    "atlas-cardiac-surgical-techniques:fig-4.9-p91": {
+      "figure": "4.9",
+      "pdf_page": 91,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 4.9 Coronary stabilizer on the right side (A) and left side (B). Prongs are left straight and facing down."
+    },
+    "atlas-cardiac-surgical-techniques:fig-4.10-p94": {
+      "figure": "4.10",
+      "pdf_page": 94,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 4.10"
+    },
+    "atlas-cardiac-surgical-techniques:fig-4.11-p97": {
+      "figure": "4.11",
+      "pdf_page": 97,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 4.11 Coronary occlusion with silicone tape for proximal blood vessel control."
+    },
+    "atlas-cardiac-surgical-techniques:fig-4.12-p97": {
+      "figure": "4.12",
+      "pdf_page": 97,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 4.12 Coronary shunt in place."
+    },
+    "atlas-cardiac-surgical-techniques:p0100-u1": {
+      "figure": null,
+      "pdf_page": 100,
+      "reason": "no caption",
+      "caption": "Minimally Invasive"
+    },
+    "atlas-cardiac-surgical-techniques:fig-5.1-p104": {
+      "figure": "5.1",
+      "pdf_page": 104,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 5.1"
+    },
+    "atlas-cardiac-surgical-techniques:fig-5.2-p107": {
+      "figure": "5.2",
+      "pdf_page": 107,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 5.2"
+    },
+    "atlas-cardiac-surgical-techniques:fig-5.3-p110": {
+      "figure": "5.3",
+      "pdf_page": 110,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 5.3"
+    },
+    "atlas-cardiac-surgical-techniques:fig-5.5-p117": {
+      "figure": "5.5",
+      "pdf_page": 117,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 5.5"
+    },
+    "atlas-cardiac-surgical-techniques:p0119-u1": {
+      "figure": null,
+      "pdf_page": 119,
+      "reason": "no caption",
+      "caption": "Hybrid Coronary Revascularization"
+    },
+    "atlas-cardiac-surgical-techniques:fig-6.1-p125": {
+      "figure": "6.1",
+      "pdf_page": 125,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 6.1"
+    },
+    "atlas-cardiac-surgical-techniques:fig-6.2-p125": {
+      "figure": "6.2",
+      "pdf_page": 125,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 6.2"
+    },
+    "atlas-cardiac-surgical-techniques:fig-6.3-p128": {
+      "figure": "6.3",
+      "pdf_page": 128,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 6.3"
+    },
+    "atlas-cardiac-surgical-techniques:fig-6.4-p128": {
+      "figure": "6.4",
+      "pdf_page": 128,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 6.4"
+    },
+    "atlas-cardiac-surgical-techniques:fig-6.5-p131": {
+      "figure": "6.5",
+      "pdf_page": 131,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 6.5"
+    },
+    "atlas-cardiac-surgical-techniques:fig-6.6-p135": {
+      "figure": "6.6",
+      "pdf_page": 135,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 6.6"
+    },
+    "atlas-cardiac-surgical-techniques:fig-6.7-p135": {
+      "figure": "6.7",
+      "pdf_page": 135,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 6.7"
+    },
+    "atlas-cardiac-surgical-techniques:fig-6.8-p135": {
+      "figure": "6.8",
+      "pdf_page": 135,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 6.8"
+    },
+    "atlas-cardiac-surgical-techniques:fig-6.9-p139": {
+      "figure": "6.9",
+      "pdf_page": 139,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 6.9"
+    },
+    "atlas-cardiac-surgical-techniques:fig-6.10-p139": {
+      "figure": "6.10",
+      "pdf_page": 139,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 6.10 Hybrid cardiac operating room at the London Health Sciences Centre and Canadian Surgical Technologies and Advance Robotics (CSTAR). The room is fully equipped for robotic surgery, angiogra"
+    },
+    "atlas-cardiac-surgical-techniques:p0145-u1": {
+      "figure": null,
+      "pdf_page": 145,
+      "reason": "no caption",
+      "caption": "Robotic Coronary Artery"
+    },
+    "atlas-cardiac-surgical-techniques:fig-7.1-p150": {
+      "figure": "7.1",
+      "pdf_page": 150,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 7.1"
+    },
+    "atlas-cardiac-surgical-techniques:fig-7.2-p153": {
+      "figure": "7.2",
+      "pdf_page": 153,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 7.2"
+    },
+    "atlas-cardiac-surgical-techniques:fig-7.3-p153": {
+      "figure": "7.3",
+      "pdf_page": 153,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 7.3"
+    },
+    "atlas-cardiac-surgical-techniques:fig-7.4-p153": {
+      "figure": "7.4",
+      "pdf_page": 153,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 7.4"
+    },
+    "atlas-cardiac-surgical-techniques:fig-7.5-p158": {
+      "figure": "7.5",
+      "pdf_page": 158,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 7.5"
+    },
+    "atlas-cardiac-surgical-techniques:fig-7.6-p158": {
+      "figure": "7.6",
+      "pdf_page": 158,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 7.6"
+    },
+    "atlas-cardiac-surgical-techniques:fig-7.7-p158": {
+      "figure": "7.7",
+      "pdf_page": 158,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 7.7"
+    },
+    "atlas-cardiac-surgical-techniques:p0160-u1": {
+      "figure": null,
+      "pdf_page": 160,
+      "reason": "no caption",
+      "caption": "Postinfarction Ventricular Septal"
+    },
+    "atlas-cardiac-surgical-techniques:p0174-u1": {
+      "figure": null,
+      "pdf_page": 174,
+      "reason": "no caption",
+      "caption": "SECTION"
+    },
+    "atlas-cardiac-surgical-techniques:p0175-u1": {
+      "figure": null,
+      "pdf_page": 175,
+      "reason": "no caption",
+      "caption": "Aortic Valve Replacement"
+    },
+    "atlas-cardiac-surgical-techniques:p0187-u1": {
+      "figure": null,
+      "pdf_page": 187,
+      "reason": "no caption",
+      "caption": "Minimally Invasive, Mini-Thoracotomy Aortic"
+    },
+    "atlas-cardiac-surgical-techniques:fig-10.1-p194": {
+      "figure": "10.1",
+      "pdf_page": 194,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 10.1"
+    },
+    "atlas-cardiac-surgical-techniques:fig-10.2-p194": {
+      "figure": "10.2",
+      "pdf_page": 194,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 10.2 External landmarks for right mini thoracotomy incision."
+    },
+    "atlas-cardiac-surgical-techniques:fig-10.3-p197": {
+      "figure": "10.3",
+      "pdf_page": 197,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 10.3"
+    },
+    "atlas-cardiac-surgical-techniques:fig-10.4-p197": {
+      "figure": "10.4",
+      "pdf_page": 197,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 10.4 Left ventricular vent in right superior pulmonary vein."
+    },
+    "atlas-cardiac-surgical-techniques:fig-10.5-p200": {
+      "figure": "10.5",
+      "pdf_page": 200,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 10.5"
+    },
+    "atlas-cardiac-surgical-techniques:fig-10.6-p200": {
+      "figure": "10.6",
+      "pdf_page": 200,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 10.6"
+    },
+    "atlas-cardiac-surgical-techniques:fig-10.7-p200": {
+      "figure": "10.7",
+      "pdf_page": 200,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 10.7"
+    },
+    "atlas-cardiac-surgical-techniques:fig-10.8-p200": {
+      "figure": "10.8",
+      "pdf_page": 200,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 10.8"
+    },
+    "atlas-cardiac-surgical-techniques:fig-10.9-p203": {
+      "figure": "10.9",
+      "pdf_page": 203,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 10.9"
+    },
+    "atlas-cardiac-surgical-techniques:fig-10.10-p203": {
+      "figure": "10.10",
+      "pdf_page": 203,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 10.10"
+    },
+    "atlas-cardiac-surgical-techniques:fig-10.11-p203": {
+      "figure": "10.11",
+      "pdf_page": 203,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 10.11"
+    },
+    "atlas-cardiac-surgical-techniques:fig-10.12-p203": {
+      "figure": "10.12",
+      "pdf_page": 203,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 10.12"
+    },
+    "atlas-cardiac-surgical-techniques:fig-10.13-p203": {
+      "figure": "10.13",
+      "pdf_page": 203,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 10.13"
+    },
+    "atlas-cardiac-surgical-techniques:fig-10.14-p203": {
+      "figure": "10.14",
+      "pdf_page": 203,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 10.14"
+    },
+    "atlas-cardiac-surgical-techniques:fig-10.15-p206": {
+      "figure": "10.15",
+      "pdf_page": 206,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 10.15"
+    },
+    "atlas-cardiac-surgical-techniques:fig-10.16-p206": {
+      "figure": "10.16",
+      "pdf_page": 206,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 10.16"
+    },
+    "atlas-cardiac-surgical-techniques:p0209-u1": {
+      "figure": null,
+      "pdf_page": 209,
+      "reason": "no caption",
+      "caption": "Aortic Root Enlargement"
+    },
+    "atlas-cardiac-surgical-techniques:p0231-u1": {
+      "figure": null,
+      "pdf_page": 231,
+      "reason": "no caption",
+      "caption": "Aortic Valve Repair"
+    },
+    "atlas-cardiac-surgical-techniques:fig-12.1-p234": {
+      "figure": "12.1",
+      "pdf_page": 234,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 12.1"
+    },
+    "atlas-cardiac-surgical-techniques:fig-12.2-p237": {
+      "figure": "12.2",
+      "pdf_page": 237,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 12.2"
+    },
+    "atlas-cardiac-surgical-techniques:fig-12.3-p237": {
+      "figure": "12.3",
+      "pdf_page": 237,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 12.3 Functional classification of aortic valve insufficiency."
+    },
+    "atlas-cardiac-surgical-techniques:fig-12.4-p240": {
+      "figure": "12.4",
+      "pdf_page": 240,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 12.4"
+    },
+    "atlas-cardiac-surgical-techniques:fig-12.5-p240": {
+      "figure": "12.5",
+      "pdf_page": 240,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 12.5 Aortic valve exposure using axial traction."
+    },
+    "atlas-cardiac-surgical-techniques:fig-12.6-p243": {
+      "figure": "12.6",
+      "pdf_page": 243,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 12.6 Cusp repair: central margin plication. (A) A polypropylene 7-0 suture is passed through the center of the two nonprolapsing reference cusps and gental axial traction is applied. The prolap"
+    },
+    "atlas-cardiac-surgical-techniques:fig-12.7-p246": {
+      "figure": "12.7",
+      "pdf_page": 246,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 12.7 Cusp repair: resuspension of the free margin. (A) A polypropylene 7-0 suture is passed through the center of the two nonprolapsing reference cusps and gentle axial traction is applied. (B)"
+    },
+    "atlas-cardiac-surgical-techniques:fig-12.8-p246": {
+      "figure": "12.8",
+      "pdf_page": 246,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 12.8"
+    },
+    "atlas-cardiac-surgical-techniques:fig-12.9-p249": {
+      "figure": "12.9",
+      "pdf_page": 249,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 12.9 Subcommisural annuloplasty. (A) Passing the sutures from one sinus to the other. (B) Illustration of the placement of the pledgeted sutures in relation to the interleaflet triangle."
+    },
+    "atlas-cardiac-surgical-techniques:fig-12.10-p252": {
+      "figure": "12.10",
+      "pdf_page": 252,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 12.10 Graft sizing using a Freestyle valve sizer."
+    },
+    "atlas-cardiac-surgical-techniques:fig-12.11-p255": {
+      "figure": "12.11",
+      "pdf_page": 255,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 12.11 Graft sizing using the NCC-LCC commissure height as reference. (A) Meauring the NCC-LCC commissure height. (B) This height corresponds to the height of the sinus portion of the Valsalva g"
+    },
+    "atlas-cardiac-surgical-techniques:fig-12.12-p258": {
+      "figure": "12.12",
+      "pdf_page": 258,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 12.12"
+    },
+    "atlas-cardiac-surgical-techniques:fig-12.13-p258": {
+      "figure": "12.13",
+      "pdf_page": 258,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 12.13"
+    },
+    "atlas-cardiac-surgical-techniques:fig-12.14-p261": {
+      "figure": "12.14",
+      "pdf_page": 261,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 12.14"
+    },
+    "atlas-cardiac-surgical-techniques:fig-12.15-p261": {
+      "figure": "12.15",
+      "pdf_page": 261,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 12.15"
+    },
+    "atlas-cardiac-surgical-techniques:p0264-u1": {
+      "figure": null,
+      "pdf_page": 264,
+      "reason": "no caption",
+      "caption": "Aortic Valve-Sparing"
+    },
+    "atlas-cardiac-surgical-techniques:fig-13.1-p267": {
+      "figure": "13.1",
+      "pdf_page": 267,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 13.1"
+    },
+    "atlas-cardiac-surgical-techniques:fig-13.3-p267": {
+      "figure": "13.3",
+      "pdf_page": 267,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 13.3"
+    },
+    "atlas-cardiac-surgical-techniques:fig-13.2-p267": {
+      "figure": "13.2",
+      "pdf_page": 267,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 13.2 Geometric relationship among various components of the aortic root."
+    },
+    "atlas-cardiac-surgical-techniques:fig-13.5-p270": {
+      "figure": "13.5",
+      "pdf_page": 270,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 13.5"
+    },
+    "atlas-cardiac-surgical-techniques:fig-13.4-p270": {
+      "figure": "13.4",
+      "pdf_page": 270,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 13.4 Dilation of the sinotubular junction prevents the cusps from coapting and causes aortic insufficiency."
+    },
+    "atlas-cardiac-surgical-techniques:fig-13.6-p273": {
+      "figure": "13.6",
+      "pdf_page": 273,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 13.6"
+    },
+    "atlas-cardiac-surgical-techniques:fig-13.7-p276": {
+      "figure": "13.7",
+      "pdf_page": 276,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 13.7"
+    },
+    "atlas-cardiac-surgical-techniques:fig-13.8-p276": {
+      "figure": "13.8",
+      "pdf_page": 276,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 13.8"
+    },
+    "atlas-cardiac-surgical-techniques:fig-13.9-p279": {
+      "figure": "13.9",
+      "pdf_page": 279,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 13.9 All three aortic sinuses can be replaced with a tailored tubular Dacron graft."
+    },
+    "atlas-cardiac-surgical-techniques:fig-13.10-p282": {
+      "figure": "13.10",
+      "pdf_page": 282,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 13.10"
+    },
+    "atlas-cardiac-surgical-techniques:fig-13.11-p282": {
+      "figure": "13.11",
+      "pdf_page": 282,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 13.11"
+    },
+    "atlas-cardiac-surgical-techniques:fig-13.12-p285": {
+      "figure": "13.12",
+      "pdf_page": 285,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 13.12"
+    },
+    "atlas-cardiac-surgical-techniques:p0288-u1": {
+      "figure": null,
+      "pdf_page": 288,
+      "reason": "no caption",
+      "caption": "Bentall Procedure"
+    },
+    "atlas-cardiac-surgical-techniques:p0299-u1": {
+      "figure": null,
+      "pdf_page": 299,
+      "reason": "no caption",
+      "caption": "Surgery of the Left Heart Valve Infective Endocarditis"
+    },
+    "atlas-cardiac-surgical-techniques:fig-15.1-p306": {
+      "figure": "15.1",
+      "pdf_page": 306,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 15.1"
+    },
+    "atlas-cardiac-surgical-techniques:fig-15.2-p310": {
+      "figure": "15.2",
+      "pdf_page": 310,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 15.2"
+    },
+    "atlas-cardiac-surgical-techniques:fig-15.3-p310": {
+      "figure": "15.3",
+      "pdf_page": 310,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 15.3 (A) Mitral valve endocarditis involving the medial trigone. (B) After resection and repair with a pericardial patch and an anuloplasty ring."
+    },
+    "atlas-cardiac-surgical-techniques:fig-15.4-p313": {
+      "figure": "15.4",
+      "pdf_page": 313,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 15.4 Reconstruction of mitral anulus. (A) Prosthetic valve endocarditis with posterior paravalvular abscess. The valve has been removed and the abscess debrided. A generous pericardial patch se"
+    },
+    "atlas-cardiac-surgical-techniques:fig-15.5-p316": {
+      "figure": "15.5",
+      "pdf_page": 316,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 15.5 Reconstruction of the fibrous trigones. (A) Infection involves the mitral and aortic valves. After removing both the aortic and mitral prostheses, the divided intervalvular fibrosa convert"
+    },
+    "atlas-cardiac-surgical-techniques:fig-15.6-p319": {
+      "figure": "15.6",
+      "pdf_page": 319,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 15.6 Survival after surgery for aortic valve endocarditis. (A) Survival after surgery for left-sided infective endocarditis (IE), stratified by the involved valve. Each symbol represents a deat"
+    },
+    "atlas-cardiac-surgical-techniques:p0322-u1": {
+      "figure": null,
+      "pdf_page": 322,
+      "reason": "no caption",
+      "caption": "Transcatheter Aortic"
+    },
+    "atlas-cardiac-surgical-techniques:p0325-u1": {
+      "figure": null,
+      "pdf_page": 325,
+      "reason": "no caption",
+      "caption": "Table 16.1 Sizing chart for the most commonly used transcatheter aortic valve replacement (TAVR) devices"
+    },
+    "atlas-cardiac-surgical-techniques:fig-16.1-p328": {
+      "figure": "16.1",
+      "pdf_page": 328,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 16.1"
+    },
+    "atlas-cardiac-surgical-techniques:fig-16.2-p331": {
+      "figure": "16.2",
+      "pdf_page": 331,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 16.2"
+    },
+    "atlas-cardiac-surgical-techniques:fig-16.3-p331": {
+      "figure": "16.3",
+      "pdf_page": 331,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 16.3 Safety net: femoral arterial and venous sheath in place."
+    },
+    "atlas-cardiac-surgical-techniques:fig-16.4-p334": {
+      "figure": "16.4",
+      "pdf_page": 334,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 16.4"
+    },
+    "atlas-cardiac-surgical-techniques:fig-16.5-p334": {
+      "figure": "16.5",
+      "pdf_page": 334,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 16.5"
+    },
+    "atlas-cardiac-surgical-techniques:fig-16.6-p334": {
+      "figure": "16.6",
+      "pdf_page": 334,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 16.6"
+    },
+    "atlas-cardiac-surgical-techniques:fig-16.7-p334": {
+      "figure": "16.7",
+      "pdf_page": 334,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 16.7"
+    },
+    "atlas-cardiac-surgical-techniques:fig-16.8-p334": {
+      "figure": "16.8",
+      "pdf_page": 334,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 16.8"
+    },
+    "atlas-cardiac-surgical-techniques:fig-16.9-p337": {
+      "figure": "16.9",
+      "pdf_page": 337,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 16.9"
+    },
+    "atlas-cardiac-surgical-techniques:fig-16.10-p337": {
+      "figure": "16.10",
+      "pdf_page": 337,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 16.10"
+    },
+    "atlas-cardiac-surgical-techniques:fig-16.11-p337": {
+      "figure": "16.11",
+      "pdf_page": 337,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 16.11"
+    },
+    "atlas-cardiac-surgical-techniques:fig-16.12-p340": {
+      "figure": "16.12",
+      "pdf_page": 340,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 16.12 Valve position CoreValve."
+    },
+    "atlas-cardiac-surgical-techniques:fig-16.13-p343": {
+      "figure": "16.13",
+      "pdf_page": 343,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 16.13"
+    },
+    "atlas-cardiac-surgical-techniques:fig-16.14-p343": {
+      "figure": "16.14",
+      "pdf_page": 343,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 16.14"
+    },
+    "atlas-cardiac-surgical-techniques:p0346-u1": {
+      "figure": null,
+      "pdf_page": 346,
+      "reason": "no caption",
+      "caption": "replacement (TAVR)"
+    },
+    "atlas-cardiac-surgical-techniques:p0347-u1": {
+      "figure": null,
+      "pdf_page": 347,
+      "reason": "no caption",
+      "caption": "Ross Procedure"
+    },
+    "atlas-cardiac-surgical-techniques:p0357-u1": {
+      "figure": null,
+      "pdf_page": 357,
+      "reason": "no caption",
+      "caption": "Repairing Degenerative"
+    },
+    "atlas-cardiac-surgical-techniques:fig-18.1-p360": {
+      "figure": "18.1",
+      "pdf_page": 360,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 18.1"
+    },
+    "atlas-cardiac-surgical-techniques:fig-18.2-p364": {
+      "figure": "18.2",
+      "pdf_page": 364,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 18.2"
+    },
+    "atlas-cardiac-surgical-techniques:p0370-u1": {
+      "figure": null,
+      "pdf_page": 370,
+      "reason": "no caption",
+      "caption": "Figure 18.3, cont’d"
+    },
+    "atlas-cardiac-surgical-techniques:fig-18.4-p373": {
+      "figure": "18.4",
+      "pdf_page": 373,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 18.4 (A) Placement of annuloplasty sutures. (B) Pertinent surgical anatomy. Note proximity of aortic valve leaflets and circumflex coronary artery. (C) Appropriate sizing of annuloplasty ring. "
+    },
+    "atlas-cardiac-surgical-techniques:fig-18.5-p376": {
+      "figure": "18.5",
+      "pdf_page": 376,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 18.5"
+    },
+    "atlas-cardiac-surgical-techniques:fig-18.6-p379": {
+      "figure": "18.6",
+      "pdf_page": 379,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 18.6"
+    },
+    "atlas-cardiac-surgical-techniques:p0380-u1": {
+      "figure": null,
+      "pdf_page": 380,
+      "reason": "no caption",
+      "caption": "Figure 18.6, cont’d"
+    },
+    "atlas-cardiac-surgical-techniques:fig-18.7-p383": {
+      "figure": "18.7",
+      "pdf_page": 383,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 18.7"
+    },
+    "atlas-cardiac-surgical-techniques:fig-18.8-p383": {
+      "figure": "18.8",
+      "pdf_page": 383,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 18.8"
+    },
+    "atlas-cardiac-surgical-techniques:fig-18.9-p386": {
+      "figure": "18.9",
+      "pdf_page": 386,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 18.9"
+    },
+    "atlas-cardiac-surgical-techniques:fig-18.10-p389": {
+      "figure": "18.10",
+      "pdf_page": 389,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 18.10"
+    },
+    "atlas-cardiac-surgical-techniques:fig-18.11-p392": {
+      "figure": "18.11",
+      "pdf_page": 392,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 18.11"
+    },
+    "atlas-cardiac-surgical-techniques:fig-18.12-p395": {
+      "figure": "18.12",
+      "pdf_page": 395,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 18.12"
+    },
+    "atlas-cardiac-surgical-techniques:fig-18.13-p395": {
+      "figure": "18.13",
+      "pdf_page": 395,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 18.13 Neochord placement."
+    },
+    "atlas-cardiac-surgical-techniques:fig-18.14-p398": {
+      "figure": "18.14",
+      "pdf_page": 398,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 18.14"
+    },
+    "atlas-cardiac-surgical-techniques:fig-18.15-p401": {
+      "figure": "18.15",
+      "pdf_page": 401,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 18.15"
+    },
+    "atlas-cardiac-surgical-techniques:fig-18.16-p404": {
+      "figure": "18.16",
+      "pdf_page": 404,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 18.16"
+    },
+    "atlas-cardiac-surgical-techniques:fig-18.17-p407": {
+      "figure": "18.17",
+      "pdf_page": 407,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 18.17"
+    },
+    "atlas-cardiac-surgical-techniques:p0410-u1": {
+      "figure": null,
+      "pdf_page": 410,
+      "reason": "no caption",
+      "caption": "Mitral Valve Replacement"
+    },
+    "atlas-cardiac-surgical-techniques:p0429-u1": {
+      "figure": null,
+      "pdf_page": 429,
+      "reason": "no caption",
+      "caption": "Figure 19.10, cont’d"
+    },
+    "atlas-cardiac-surgical-techniques:p0437-u1": {
+      "figure": null,
+      "pdf_page": 437,
+      "reason": "no caption",
+      "caption": "Minimally Invasive Mitral"
+    },
+    "atlas-cardiac-surgical-techniques:p0453-u1": {
+      "figure": null,
+      "pdf_page": 453,
+      "reason": "no caption",
+      "caption": "Robotic Mitral"
+    },
+    "atlas-cardiac-surgical-techniques:fig-21.2-p457": {
+      "figure": "21.2",
+      "pdf_page": 457,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 21.2 Cross-sectional view of the mitral valve."
+    },
+    "atlas-cardiac-surgical-techniques:fig-21.3-p461": {
+      "figure": "21.3",
+      "pdf_page": 461,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 21.3"
+    },
+    "atlas-cardiac-surgical-techniques:fig-21.4-p461": {
+      "figure": "21.4",
+      "pdf_page": 461,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 21.4 Cannulation of the femoral vessels."
+    },
+    "atlas-cardiac-surgical-techniques:fig-21.5-p464": {
+      "figure": "21.5",
+      "pdf_page": 464,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 21.5"
+    },
+    "atlas-cardiac-surgical-techniques:fig-21.6-p464": {
+      "figure": "21.6",
+      "pdf_page": 464,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 21.6"
+    },
+    "atlas-cardiac-surgical-techniques:fig-21.7-p467": {
+      "figure": "21.7",
+      "pdf_page": 467,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 21.7"
+    },
+    "atlas-cardiac-surgical-techniques:fig-21.8-p470": {
+      "figure": "21.8",
+      "pdf_page": 470,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 21.8 Repair of the mitral valve using artificial chordae."
+    },
+    "atlas-cardiac-surgical-techniques:fig-21.9-p473": {
+      "figure": "21.9",
+      "pdf_page": 473,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 21.9"
+    },
+    "atlas-cardiac-surgical-techniques:fig-21.10-p473": {
+      "figure": "21.10",
+      "pdf_page": 473,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 21.10 Band annulolasty using running stitches."
+    },
+    "atlas-cardiac-surgical-techniques:p0477-u1": {
+      "figure": null,
+      "pdf_page": 477,
+      "reason": "no caption",
+      "caption": "Percutaneous Mitral Valve Repair Techniques"
+    },
+    "atlas-cardiac-surgical-techniques:p0498-u1": {
+      "figure": null,
+      "pdf_page": 498,
+      "reason": "no caption",
+      "caption": "Tricuspid Valve"
+    },
+    "atlas-cardiac-surgical-techniques:fig-23.1-p502": {
+      "figure": "23.1",
+      "pdf_page": 502,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 23.1"
+    },
+    "atlas-cardiac-surgical-techniques:fig-23.2-p505": {
+      "figure": "23.2",
+      "pdf_page": 505,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 23.2 Triscupid valve annulus mode of dilation."
+    },
+    "atlas-cardiac-surgical-techniques:p0507-u1": {
+      "figure": null,
+      "pdf_page": 507,
+      "reason": "no caption",
+      "caption": "IIb Percutaneous balloon tricuspid commissurotomy might be considered in patients with isolated tricuspid severe tenosis"
+    },
+    "atlas-cardiac-surgical-techniques:fig-23.3-p510": {
+      "figure": "23.3",
+      "pdf_page": 510,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 23.3 Our approach for surgical treatment of secondary tricuspid valve regurgitation."
+    },
+    "atlas-cardiac-surgical-techniques:fig-23.4-p514": {
+      "figure": "23.4",
+      "pdf_page": 514,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 23.4 Cannulation for tricuspid valve surgery."
+    },
+    "atlas-cardiac-surgical-techniques:fig-23.5-p517": {
+      "figure": "23.5",
+      "pdf_page": 517,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 23.5"
+    },
+    "atlas-cardiac-surgical-techniques:fig-23.6-p517": {
+      "figure": "23.6",
+      "pdf_page": 517,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 23.6"
+    },
+    "atlas-cardiac-surgical-techniques:fig-23.7-p520": {
+      "figure": "23.7",
+      "pdf_page": 520,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 23.7"
+    },
+    "atlas-cardiac-surgical-techniques:fig-23.8-p520": {
+      "figure": "23.8",
+      "pdf_page": 520,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 23.8"
+    },
+    "atlas-cardiac-surgical-techniques:fig-23.9-p520": {
+      "figure": "23.9",
+      "pdf_page": 520,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 23.9"
+    },
+    "atlas-cardiac-surgical-techniques:fig-23.10-p523": {
+      "figure": "23.10",
+      "pdf_page": 523,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 23.10 Tricuspid valve replacement."
+    },
+    "atlas-cardiac-surgical-techniques:p0529-u1": {
+      "figure": null,
+      "pdf_page": 529,
+      "reason": "no caption",
+      "caption": "'"
+    },
+    "atlas-cardiac-surgical-techniques:p0530-u1": {
+      "figure": null,
+      "pdf_page": 530,
+      "reason": "no caption",
+      "caption": "Type A Aortic Dissections"
+    },
+    "atlas-cardiac-surgical-techniques:p0546-u1": {
+      "figure": null,
+      "pdf_page": 546,
+      "reason": "no caption",
+      "caption": "Aortic Arch Aneurysms"
+    },
+    "atlas-cardiac-surgical-techniques:p0561-u1": {
+      "figure": null,
+      "pdf_page": 561,
+      "reason": "no caption",
+      "caption": "Thoracoabdominal"
+    },
+    "atlas-cardiac-surgical-techniques:p0578-u1": {
+      "figure": null,
+      "pdf_page": 578,
+      "reason": "no caption",
+      "caption": "Thoracic Endovascular"
+    },
+    "atlas-cardiac-surgical-techniques:p0601-u1": {
+      "figure": null,
+      "pdf_page": 601,
+      "reason": "no caption",
+      "caption": "'"
+    },
+    "atlas-cardiac-surgical-techniques:p0602-u1": {
+      "figure": null,
+      "pdf_page": 602,
+      "reason": "no caption",
+      "caption": "Surgery for Atrial"
+    },
+    "atlas-cardiac-surgical-techniques:fig-28.1-p607": {
+      "figure": "28.1",
+      "pdf_page": 607,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 28.1"
+    },
+    "atlas-cardiac-surgical-techniques:fig-28.2-p610": {
+      "figure": "28.2",
+      "pdf_page": 610,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 28.2"
+    },
+    "atlas-cardiac-surgical-techniques:fig-28.3-p610": {
+      "figure": "28.3",
+      "pdf_page": 610,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 28.3"
+    },
+    "atlas-cardiac-surgical-techniques:fig-28.4-p614": {
+      "figure": "28.4",
+      "pdf_page": 614,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 28.4 (A) Right thoracotomy. (B) The heart is arrested after establishing cardiopulmonary bypass through peripheral bicaval cannulation."
+    },
+    "atlas-cardiac-surgical-techniques:p0616-u1": {
+      "figure": null,
+      "pdf_page": 616,
+      "reason": "no caption",
+      "caption": "Surgery for Hypertrophic"
+    },
+    "atlas-cardiac-surgical-techniques:fig-29.1-p619": {
+      "figure": "29.1",
+      "pdf_page": 619,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 29.1"
+    },
+    "atlas-cardiac-surgical-techniques:fig-29.3-p626": {
+      "figure": "29.3",
+      "pdf_page": 626,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 29.3"
+    },
+    "atlas-cardiac-surgical-techniques:fig-29.4-p626": {
+      "figure": "29.4",
+      "pdf_page": 626,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 29.4"
+    },
+    "atlas-cardiac-surgical-techniques:fig-29.5-p629": {
+      "figure": "29.5",
+      "pdf_page": 629,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 29.5"
+    },
+    "atlas-cardiac-surgical-techniques:fig-29.6-p632": {
+      "figure": "29.6",
+      "pdf_page": 632,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 29.6"
+    },
+    "atlas-cardiac-surgical-techniques:fig-29.7-p632": {
+      "figure": "29.7",
+      "pdf_page": 632,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 29.7"
+    },
+    "atlas-cardiac-surgical-techniques:fig-29.8-p635": {
+      "figure": "29.8",
+      "pdf_page": 635,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 29.8"
+    },
+    "atlas-cardiac-surgical-techniques:fig-29.9-p635": {
+      "figure": "29.9",
+      "pdf_page": 635,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 29.9"
+    },
+    "atlas-cardiac-surgical-techniques:fig-29.10-p638": {
+      "figure": "29.10",
+      "pdf_page": 638,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 29.10"
+    },
+    "atlas-cardiac-surgical-techniques:p0640-u1": {
+      "figure": null,
+      "pdf_page": 640,
+      "reason": "no caption",
+      "caption": "Surgery for Left Ventricular Aneurysm"
+    },
+    "atlas-cardiac-surgical-techniques:p0656-u1": {
+      "figure": null,
+      "pdf_page": 656,
+      "reason": "no caption",
+      "caption": "Approaches and Techniques"
+    },
+    "atlas-cardiac-surgical-techniques:fig-31.1-p659": {
+      "figure": "31.1",
+      "pdf_page": 659,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 31.1 Veno-venous ECMO circuit."
+    },
+    "atlas-cardiac-surgical-techniques:fig-31.2-p662": {
+      "figure": "31.2",
+      "pdf_page": 662,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 31.2"
+    },
+    "atlas-cardiac-surgical-techniques:fig-31.3-p662": {
+      "figure": "31.3",
+      "pdf_page": 662,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 31.3"
+    },
+    "atlas-cardiac-surgical-techniques:fig-31.4-p665": {
+      "figure": "31.4",
+      "pdf_page": 665,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 31.4"
+    },
+    "atlas-cardiac-surgical-techniques:fig-31.5-p665": {
+      "figure": "31.5",
+      "pdf_page": 665,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 31.5"
+    },
+    "atlas-cardiac-surgical-techniques:fig-31.6-p668": {
+      "figure": "31.6",
+      "pdf_page": 668,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 31.6 Central aortic cannulation with multiple pledgets."
+    },
+    "atlas-cardiac-surgical-techniques:fig-31.7-p671": {
+      "figure": "31.7",
+      "pdf_page": 671,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 31.7 (A) Avalon double catheter cannulation. (B) Close up/internal view of the double lumen Avalon catheter."
+    },
+    "atlas-cardiac-surgical-techniques:p0673-u1": {
+      "figure": null,
+      "pdf_page": 673,
+      "reason": "no caption",
+      "caption": "Ventricular Assistance"
+    },
+    "atlas-cardiac-surgical-techniques:fig-32.1-p676": {
+      "figure": "32.1",
+      "pdf_page": 676,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 32.1"
+    },
+    "atlas-cardiac-surgical-techniques:fig-32.2-p679": {
+      "figure": "32.2",
+      "pdf_page": 679,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 32.2"
+    },
+    "atlas-cardiac-surgical-techniques:fig-32.3-p679": {
+      "figure": "32.3",
+      "pdf_page": 679,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 32.3"
+    },
+    "atlas-cardiac-surgical-techniques:fig-32.4-p679": {
+      "figure": "32.4",
+      "pdf_page": 679,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 32.4"
+    },
+    "atlas-cardiac-surgical-techniques:fig-32.5-p679": {
+      "figure": "32.5",
+      "pdf_page": 679,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 32.5"
+    },
+    "atlas-cardiac-surgical-techniques:fig-32.6-p682": {
+      "figure": "32.6",
+      "pdf_page": 682,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 32.6"
+    },
+    "atlas-cardiac-surgical-techniques:fig-32.7-p682": {
+      "figure": "32.7",
+      "pdf_page": 682,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 32.7"
+    },
+    "atlas-cardiac-surgical-techniques:fig-32.8-p685": {
+      "figure": "32.8",
+      "pdf_page": 685,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 32.8"
+    },
+    "atlas-cardiac-surgical-techniques:fig-32.9-p688": {
+      "figure": "32.9",
+      "pdf_page": 688,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 32.9"
+    },
+    "atlas-cardiac-surgical-techniques:fig-32.10-p688": {
+      "figure": "32.10",
+      "pdf_page": 688,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 32.10"
+    },
+    "atlas-cardiac-surgical-techniques:fig-32.11-p691": {
+      "figure": "32.11",
+      "pdf_page": 691,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 32.11"
+    },
+    "atlas-cardiac-surgical-techniques:p0695-u1": {
+      "figure": null,
+      "pdf_page": 695,
+      "reason": "no caption",
+      "caption": "Heart Transplantation"
+    },
+    "atlas-cardiac-surgical-techniques:fig-33.1-p698": {
+      "figure": "33.1",
+      "pdf_page": 698,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 33.1"
+    },
+    "atlas-cardiac-surgical-techniques:fig-33.2-p703": {
+      "figure": "33.2",
+      "pdf_page": 703,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 33.2"
+    },
+    "atlas-cardiac-surgical-techniques:fig-33.3-p703": {
+      "figure": "33.3",
+      "pdf_page": 703,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 33.3"
+    },
+    "atlas-cardiac-surgical-techniques:fig-33.4-p709": {
+      "figure": "33.4",
+      "pdf_page": 709,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 33.4 Incision lines for native heart excision (A) and proper placement of a left atrial vent (B)."
+    },
+    "atlas-cardiac-surgical-techniques:fig-33.5-p712": {
+      "figure": "33.5",
+      "pdf_page": 712,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 33.5"
+    },
+    "atlas-cardiac-surgical-techniques:fig-33.6-p712": {
+      "figure": "33.6",
+      "pdf_page": 712,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 33.6"
+    },
+    "atlas-cardiac-surgical-techniques:fig-33.7-p715": {
+      "figure": "33.7",
+      "pdf_page": 715,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 33.7"
+    },
+    "atlas-cardiac-surgical-techniques:fig-33.8-p715": {
+      "figure": "33.8",
+      "pdf_page": 715,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 33.8"
+    },
+    "atlas-cardiac-surgical-techniques:fig-33.9-p718": {
+      "figure": "33.9",
+      "pdf_page": 718,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 33.9"
+    },
+    "atlas-cardiac-surgical-techniques:p0722-u1": {
+      "figure": null,
+      "pdf_page": 722,
+      "reason": "no caption",
+      "caption": "Chronic Thromboembolic"
+    },
+    "atlas-cardiac-surgical-techniques:fig-34.1-p725": {
+      "figure": "34.1",
+      "pdf_page": 725,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 34.1 Preoperative V/Q scan in a patient with CTEPH and a pulmonary artery systolic pressure of 100. Notice the reduced global perfusion to the right lung and segmental defects."
+    },
+    "atlas-cardiac-surgical-techniques:fig-34.2-p728": {
+      "figure": "34.2",
+      "pdf_page": 728,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 34.2 Pulmonary angiogram of a patient with CTEPH demonstrating missing segmental branches and pouches."
+    },
+    "atlas-cardiac-surgical-techniques:fig-34.3-p731": {
+      "figure": "34.3",
+      "pdf_page": 731,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 34.3"
+    },
+    "atlas-cardiac-surgical-techniques:fig-34.4-p731": {
+      "figure": "34.4",
+      "pdf_page": 731,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 34.4"
+    },
+    "atlas-cardiac-surgical-techniques:fig-34.5-p734": {
+      "figure": "34.5",
+      "pdf_page": 734,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 34.5 Initiation of the endarterectomy plane in the posterior pulmonary artery with a #15 blade in a transverse fashion incising the intima to reach the superficial media."
+    },
+    "atlas-cardiac-surgical-techniques:fig-34.6-p734": {
+      "figure": "34.6",
+      "pdf_page": 734,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 34.6"
+    },
+    "atlas-cardiac-surgical-techniques:fig-34.7-p734": {
+      "figure": "34.7",
+      "pdf_page": 734,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 34.7"
+    },
+    "atlas-cardiac-surgical-techniques:fig-34.8-p737": {
+      "figure": "34.8",
+      "pdf_page": 737,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 34.8"
+    },
+    "atlas-cardiac-surgical-techniques:fig-34.9-p737": {
+      "figure": "34.9",
+      "pdf_page": 737,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 34.9"
+    },
+    "atlas-cardiac-surgical-techniques:fig-34.10-p737": {
+      "figure": "34.10",
+      "pdf_page": 737,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 34.10"
+    },
+    "atlas-cardiac-surgical-techniques:fig-34.11-p737": {
+      "figure": "34.11",
+      "pdf_page": 737,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 34.11"
+    },
+    "atlas-cardiac-surgical-techniques:fig-34.12-p737": {
+      "figure": "34.12",
+      "pdf_page": 737,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 34.12"
+    }
+  },
+  "excluded_count": 242
+}

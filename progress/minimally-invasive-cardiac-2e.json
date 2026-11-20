@@ -1,0 +1,130 @@
+{
+  "book": "minimally-invasive-cardiac-2e",
+  "status": "done",
+  "total_pages": 468,
+  "next_page": 469,
+  "figures_expected": 17,
+  "images_cataloged": 182,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        468
+      ],
+      "added": 183
+    }
+  ],
+  "excluded": {
+    "minimally-invasive-cardiac-2e:p0001-u1": {
+      "figure": null,
+      "pdf_page": 1,
+      "reason": "no caption",
+      "caption": "Edited by Daniel J. Goldstein, MD Mehmet C. Oz, MD"
+    },
+    "minimally-invasive-cardiac-2e:p0001-u2": {
+      "figure": null,
+      "pdf_page": 1,
+      "reason": "no caption",
+      "caption": "Edited by Daniel J. Goldstein, MD Mehmet C. Oz, MD"
+    },
+    "minimally-invasive-cardiac-2e:p0001-u3": {
+      "figure": null,
+      "pdf_page": 1,
+      "reason": "no caption",
+      "caption": "Edited by Daniel J. Goldstein, MD Mehmet C. Oz, MD"
+    },
+    "minimally-invasive-cardiac-2e:p0001-u4": {
+      "figure": null,
+      "pdf_page": 1,
+      "reason": "no caption",
+      "caption": "Edited by Daniel J. Goldstein, MD Mehmet C. Oz, MD"
+    },
+    "minimally-invasive-cardiac-2e:fig-7": {
+      "figure": "7",
+      "pdf_page": 91,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 7. Relative changes in hemodynamic parameters during vertical displacement of the beating porcine heart by the Utrecht Octopus and the effect of head-down tilt (BASE = pericardial control positio"
+    },
+    "minimally-invasive-cardiac-2e:p0143-u1": {
+      "figure": null,
+      "pdf_page": 143,
+      "reason": "no caption",
+      "caption": "Chapter 10 / MICABG: The European Experience 137"
+    },
+    "minimally-invasive-cardiac-2e:fig-1-p237": {
+      "figure": "1",
+      "pdf_page": 237,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 1. Kaplan–Meier estimates of survival for patients with severe left ventricular dysfunction undergoing multivessel OPCAB."
+    },
+    "minimally-invasive-cardiac-2e:p0278-u1": {
+      "figure": null,
+      "pdf_page": 278,
+      "reason": "no caption",
+      "caption": "278 Part III / Minimally Invasive Valvular Surgery"
+    },
+    "minimally-invasive-cardiac-2e:p0278-u2": {
+      "figure": null,
+      "pdf_page": 278,
+      "reason": "no caption",
+      "caption": "278 Part III / Minimally Invasive Valvular Surgery"
+    },
+    "minimally-invasive-cardiac-2e:p0305-u1": {
+      "figure": null,
+      "pdf_page": 305,
+      "reason": "no caption",
+      "caption": "Chapter 21 / Minimally Invasive Aortic Valve Surgery 305"
+    },
+    "minimally-invasive-cardiac-2e:fig-1-p370": {
+      "figure": "1",
+      "pdf_page": 370,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 1. Kaplan-Meyer survival 48 mo after MIDCAB."
+    },
+    "minimally-invasive-cardiac-2e:fig-2-p371": {
+      "figure": "2",
+      "pdf_page": 371,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 2. Freedom from angina and acute myocardial infarction (AMI) 48 mo after MIDCAB."
+    },
+    "minimally-invasive-cardiac-2e:fig-3-p371": {
+      "figure": "3",
+      "pdf_page": 371,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 3. Freedom from reoperation, percutaneous coronary angioplasty (PTCA) to the left anteriordescending coronary artery (LAD), 48 mo after MIDCAB."
+    },
+    "minimally-invasive-cardiac-2e:fig-4-p372": {
+      "figure": "4",
+      "pdf_page": 372,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 4. Bar graph of the six different domains of the Psychological General Well-Being Index (PGWBI) as assessed before, 1 yr, and 4 yr after MIDCAB."
+    },
+    "minimally-invasive-cardiac-2e:fig-5-p373": {
+      "figure": "5",
+      "pdf_page": 373,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 5. Bar graph of the six different domains of the Notthingham Health Profile (NHP) Part I as assessed before, 1 yr, and 4 yr after MIDCAB."
+    },
+    "minimally-invasive-cardiac-2e:fig-6-p374": {
+      "figure": "6",
+      "pdf_page": 374,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 6. Bar graph of the seven different domains of the Notthingham Health Profile (NHP) Part II as assessed before, 1 yr, and 4 yr after MIDCAB."
+    },
+    "minimally-invasive-cardiac-2e:fig-9-p414": {
+      "figure": "9",
+      "pdf_page": 414,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 9. Effect of perfusionist intervention in the incidence of air detection in extreme entrainment model CORx GME output."
+    }
+  },
+  "excluded_count": 17,
+  "dropped": [
+    "minimally-invasive-cardiac-2e:fig-8-p93"
+  ],
+  "drop_reasons": {
+    "minimally-invasive-cardiac-2e:fig-8-p93": "table of hemodynamic parameters rotated (out of scope)"
+  }
+}

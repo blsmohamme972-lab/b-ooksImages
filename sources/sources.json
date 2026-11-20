@@ -603,6 +603,139 @@
           "size": 13265138
         }
       ]
+    },
+    {
+      "slug": "sugarbaker-thoracic-surgery",
+      "title": "Sugarbaker's Adult Chest Surgery / Thoracic Surgery",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Sugarbaker_Thoracic_Surgery.part-aa",
+          "id": "13iwj1TTOe6Xj6aUBcm_Vw0K461arv9qN",
+          "size": 99614720
+        },
+        {
+          "name": "Sugarbaker_Thoracic_Surgery.part-ab",
+          "id": "1IMq3TcASfMT0RBdfVljwg5l6HBi6rixz",
+          "size": 8081100
+        }
+      ]
+    },
+    {
+      "slug": "atlas-cardiac-surgical-techniques",
+      "title": "Atlas of Cardiac Surgical Techniques",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Atlas_Cardiac_Surgical_Techniques.part-aa",
+          "id": "1Wwjqj1y52_sT6_28bU3s6aaSptyrWUbt",
+          "size": 99614720
+        },
+        {
+          "name": "Atlas_Cardiac_Surgical_Techniques.part-ab",
+          "id": "18XokSpZX2iCLQ-gXVvnsjONgczK5uVJz",
+          "size": 44471172
+        }
+      ]
+    },
+    {
+      "slug": "endovascular-aortic-repair",
+      "title": "Endovascular Aortic Repair",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Endovascular_Aortic_Repair.pdf",
+          "id": "1jRUtpeeLYh2YCpXBlt6ckMKfKfMQ4A5y",
+          "size": 102287193
+        }
+      ]
+    },
+    {
+      "slug": "atlas-vascular-operative-procedures",
+      "title": "Atlas of Vascular Surgery: Operative Procedures",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Atlas_Vascular_Surgery_Operative_Procedures.pdf",
+          "id": "1s7tca7evgfZLoXmlBzF0Jh_VPc6CisZH",
+          "size": 29060322
+        }
+      ]
+    },
+    {
+      "slug": "atlas-thoracic-surgical-techniques",
+      "title": "Atlas of Thoracic Surgical Techniques",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Atlas_Thoracic_Surgical_Techniques.pdf",
+          "id": "1im2peMqmP2mSoQWkCXy2aeBH8mIRZ_NA",
+          "size": 72843479
+        }
+      ]
+    },
+    {
+      "slug": "difficult-decisions-thoracic-surgery",
+      "title": "Difficult Decisions in Thoracic Surgery",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Difficult_Decisions_Thoracic_Surgery.pdf",
+          "id": "1OZ13JHAlCh2-818h1UsE5caCI64DxAbk",
+          "size": 8883247
+        }
+      ]
+    },
+    {
+      "slug": "uflacker-vascular-anatomy-atlas",
+      "title": "Uflacker's Atlas of Vascular Anatomy",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Uflacker_Atlas_Vascular_Anatomy.pdf",
+          "id": "1KAPpNnXP4twJjJgxae-oblT5wFvodsVL",
+          "size": 69304410
+        }
+      ]
+    },
+    {
+      "slug": "vascular-surgery-review-book",
+      "title": "Vascular Surgery Review Book",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Vascular_Surgery_Review_Book.pdf",
+          "id": "1PGVGHoKY2lT87MNvUy7wR4nPVIAm_OC-",
+          "size": 11153853
+        }
+      ]
+    },
+    {
+      "slug": "primary-repeat-arterial-reconstructions",
+      "title": "Primary and Repeat Arterial Reconstructions",
+      "edition": "",
+      "parts": [
+        {
+          "name": "Primary_Repeat_Arterial_Reconstructions.pdf",
+          "id": "1bNld8mpTH7gshymYwMMhaswppuV5Uvq7",
+          "size": 23428691
+        }
+      ]
     }
-  ]
+  ],
+  "incomplete_uploads": [
+    {
+      "name": "Surgery_Congenital_Heart_Defects",
+      "seen_parts": [
+        {
+          "name": "Surgery_Congenital_Heart_Defects.part-ac",
+          "id": "1az6sANtT-llvYpy8mlgkqljKysJeE4rF",
+          "size": 8001371
+        }
+      ],
+      "note": "only part-ac seen (smaller than chunk size = last part); register when part-aa and part-ab appear in the Drive folder"
+    }
+  ],
+  "edition_rule": "One edition per book. When the folder holds several editions of the same book, extract only the newest and list the others under skipped_editions.",
+  "skipped_editions": []
 }

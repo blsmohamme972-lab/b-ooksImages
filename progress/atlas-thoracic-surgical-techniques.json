@@ -1,0 +1,270 @@
+{
+  "book": "atlas-thoracic-surgical-techniques",
+  "status": "done",
+  "total_pages": 440,
+  "next_page": 441,
+  "figures_expected": 281,
+  "images_cataloged": 282,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        440
+      ],
+      "added": 281
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        440
+      ],
+      "added": 4
+    }
+  ],
+  "excluded": {
+    "atlas-thoracic-surgical-techniques:p0016-u1": {
+      "figure": null,
+      "pdf_page": 16,
+      "reason": "no caption",
+      "caption": "Video-Assisted Thoracoscopic Surgery"
+    },
+    "atlas-thoracic-surgical-techniques:p0027-u1": {
+      "figure": null,
+      "pdf_page": 27,
+      "reason": "no caption",
+      "caption": "Resection of Solitary"
+    },
+    "atlas-thoracic-surgical-techniques:p0037-u1": {
+      "figure": null,
+      "pdf_page": 37,
+      "reason": "no caption",
+      "caption": "Right Upper Lobectomy"
+    },
+    "atlas-thoracic-surgical-techniques:p0047-u1": {
+      "figure": null,
+      "pdf_page": 47,
+      "reason": "no caption",
+      "caption": "Video-Assisted Thoracic"
+    },
+    "atlas-thoracic-surgical-techniques:p0058-u1": {
+      "figure": null,
+      "pdf_page": 58,
+      "reason": "no caption",
+      "caption": "Robotic Lobectomy"
+    },
+    "atlas-thoracic-surgical-techniques:p0067-u1": {
+      "figure": null,
+      "pdf_page": 67,
+      "reason": "no caption",
+      "caption": "Anatomic Segmentectomy"
+    },
+    "atlas-thoracic-surgical-techniques:p0076-u1": {
+      "figure": null,
+      "pdf_page": 76,
+      "reason": "no caption",
+      "caption": "Carinal Resections"
+    },
+    "atlas-thoracic-surgical-techniques:p0087-u1": {
+      "figure": null,
+      "pdf_page": 87,
+      "reason": "no caption",
+      "caption": "Bronchial and Pulmonary"
+    },
+    "atlas-thoracic-surgical-techniques:p0103-u1": {
+      "figure": null,
+      "pdf_page": 103,
+      "reason": "no caption",
+      "caption": "Kawahara 1994 112 NS 15.6 NS NS"
+    },
+    "atlas-thoracic-surgical-techniques:p0105-u1": {
+      "figure": null,
+      "pdf_page": 105,
+      "reason": "no caption",
+      "caption": "Techniques for Partial"
+    },
+    "atlas-thoracic-surgical-techniques:p0112-u1": {
+      "figure": null,
+      "pdf_page": 112,
+      "reason": "no caption",
+      "caption": "Extrapleural Pneumonectomy"
+    },
+    "atlas-thoracic-surgical-techniques:p0123-u1": {
+      "figure": null,
+      "pdf_page": 123,
+      "reason": "no caption",
+      "caption": "Tracheal Resection and Reconstruction"
+    },
+    "atlas-thoracic-surgical-techniques:p0142-u1": {
+      "figure": null,
+      "pdf_page": 142,
+      "reason": "no caption",
+      "caption": "Pancoast Tumors"
+    },
+    "atlas-thoracic-surgical-techniques:p0165-u1": {
+      "figure": null,
+      "pdf_page": 165,
+      "reason": "no caption",
+      "caption": "Radiofrequency Ablation"
+    },
+    "atlas-thoracic-surgical-techniques:p0174-u1": {
+      "figure": null,
+      "pdf_page": 174,
+      "reason": "no caption",
+      "caption": "Giant Bullous Emphysema"
+    },
+    "atlas-thoracic-surgical-techniques:p0185-u1": {
+      "figure": null,
+      "pdf_page": 185,
+      "reason": "no caption",
+      "caption": "Surgical Management"
+    },
+    "atlas-thoracic-surgical-techniques:p0191-u1": {
+      "figure": null,
+      "pdf_page": 191,
+      "reason": "no caption",
+      "caption": "Lung Volume Reduction Surgery: Open Technique"
+    },
+    "atlas-thoracic-surgical-techniques:p0198-u1": {
+      "figure": null,
+      "pdf_page": 198,
+      "reason": "no caption",
+      "caption": "Lung Volume Reduction"
+    },
+    "atlas-thoracic-surgical-techniques:p0206-u1": {
+      "figure": null,
+      "pdf_page": 206,
+      "reason": "no caption",
+      "caption": "Surgical Management of"
+    },
+    "atlas-thoracic-surgical-techniques:p0214-u1": {
+      "figure": null,
+      "pdf_page": 214,
+      "reason": "no caption",
+      "caption": "Diaphragmatic Eventration"
+    },
+    "atlas-thoracic-surgical-techniques:p0224-u1": {
+      "figure": null,
+      "pdf_page": 224,
+      "reason": "no caption",
+      "caption": "Chest Wall Resection"
+    },
+    "atlas-thoracic-surgical-techniques:p0232-u1": {
+      "figure": null,
+      "pdf_page": 232,
+      "reason": "no caption",
+      "caption": "Sternal-Splitting"
+    },
+    "atlas-thoracic-surgical-techniques:p0246-u1": {
+      "figure": null,
+      "pdf_page": 246,
+      "reason": "no caption",
+      "caption": "Pectus Excavatum: Minimally"
+    },
+    "atlas-thoracic-surgical-techniques:p0257-u1": {
+      "figure": null,
+      "pdf_page": 257,
+      "reason": "no caption",
+      "caption": "Thoracoscopic Sympathectomy"
+    },
+    "atlas-thoracic-surgical-techniques:p0259-u1": {
+      "figure": null,
+      "pdf_page": 259,
+      "reason": "no caption",
+      "caption": "figure 23-1"
+    },
+    "atlas-thoracic-surgical-techniques:p0264-u1": {
+      "figure": null,
+      "pdf_page": 264,
+      "reason": "no caption",
+      "caption": "Lung Transplantation"
+    },
+    "atlas-thoracic-surgical-techniques:p0278-u1": {
+      "figure": null,
+      "pdf_page": 278,
+      "reason": "no caption",
+      "caption": "Transthoracic Esophagectomy"
+    },
+    "atlas-thoracic-surgical-techniques:p0296-u1": {
+      "figure": null,
+      "pdf_page": 296,
+      "reason": "no caption",
+      "caption": "Transhiatal Esophagectomy"
+    },
+    "atlas-thoracic-surgical-techniques:p0319-u1": {
+      "figure": null,
+      "pdf_page": 319,
+      "reason": "no caption",
+      "caption": "Minimally Invasive"
+    },
+    "atlas-thoracic-surgical-techniques:p0334-u1": {
+      "figure": null,
+      "pdf_page": 334,
+      "reason": "no caption",
+      "caption": "Robotic Esophagectomy"
+    },
+    "atlas-thoracic-surgical-techniques:p0345-u1": {
+      "figure": null,
+      "pdf_page": 345,
+      "reason": "no caption",
+      "caption": "Esophageal Reconstruction"
+    },
+    "atlas-thoracic-surgical-techniques:p0364-u1": {
+      "figure": null,
+      "pdf_page": 364,
+      "reason": "no caption",
+      "caption": "Techniques of Esophageal Preservation for High-Grade"
+    },
+    "atlas-thoracic-surgical-techniques:p0367-u1": {
+      "figure": null,
+      "pdf_page": 367,
+      "reason": "no caption",
+      "caption": "(0.9%) w/epinephrine"
+    },
+    "atlas-thoracic-surgical-techniques:p0374-u1": {
+      "figure": null,
+      "pdf_page": 374,
+      "reason": "no caption",
+      "caption": "Laparoscopic Myotomy"
+    },
+    "atlas-thoracic-surgical-techniques:p0382-u1": {
+      "figure": null,
+      "pdf_page": 382,
+      "reason": "no caption",
+      "caption": "Transthoracic Antireflux"
+    },
+    "atlas-thoracic-surgical-techniques:p0399-u1": {
+      "figure": null,
+      "pdf_page": 399,
+      "reason": "no caption",
+      "caption": "Endoscopic Treatment for"
+    },
+    "atlas-thoracic-surgical-techniques:p0407-u1": {
+      "figure": null,
+      "pdf_page": 407,
+      "reason": "no caption",
+      "caption": "Resection of Benign"
+    },
+    "atlas-thoracic-surgical-techniques:p0419-u1": {
+      "figure": null,
+      "pdf_page": 419,
+      "reason": "no caption",
+      "caption": "Esophageal Diverticulum"
+    }
+  },
+  "excluded_count": 38,
+  "dropped": [],
+  "drop_reasons": {},
+  "audit_missing": [],
+  "audit_unfound": [
+    "23.1"
+  ],
+  "audit_ok": [
+    "23.1"
+  ],
+  "audit_notes": {
+    "23.1": "mentioned in text, no legend"
+  }
+}

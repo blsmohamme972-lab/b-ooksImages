@@ -1,0 +1,600 @@
+{
+  "book": "bojar-perioperative-cardiac",
+  "status": "done",
+  "total_pages": 922,
+  "next_page": 923,
+  "figures_expected": 142,
+  "images_cataloged": 142,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        922
+      ],
+      "added": 143
+    }
+  ],
+  "excluded": {
+    "bojar-perioperative-cardiac:p0002-u1": {
+      "figure": null,
+      "pdf_page": 2,
+      "reason": "no caption",
+      "caption": "Sixth Edition"
+    },
+    "bojar-perioperative-cardiac:p0003-u1": {
+      "figure": null,
+      "pdf_page": 3,
+      "reason": "no caption",
+      "caption": "Sixth Edition"
+    },
+    "bojar-perioperative-cardiac:p0011-u1": {
+      "figure": null,
+      "pdf_page": 11,
+      "reason": "no caption",
+      "caption": "Synopsis of Adult Cardiac Surgical Disease"
+    },
+    "bojar-perioperative-cardiac:p0031-u1": {
+      "figure": null,
+      "pdf_page": 31,
+      "reason": "no caption",
+      "caption": "Dimensionless index <0.25"
+    },
+    "bojar-perioperative-cardiac:p0032-u1": {
+      "figure": null,
+      "pdf_page": 32,
+      "reason": "no caption",
+      "caption": "Aortic Stenosis 23"
+    },
+    "bojar-perioperative-cardiac:p0047-u1": {
+      "figure": null,
+      "pdf_page": 47,
+      "reason": "no caption",
+      "caption": "38 Synopsis of Adult Cardiac Surgical Disease"
+    },
+    "bojar-perioperative-cardiac:p0065-u1": {
+      "figure": null,
+      "pdf_page": 65,
+      "reason": "no caption",
+      "caption": "Adapted with permission from Nishimura et al., Circulation 2014;129:e521–643.107"
+    },
+    "bojar-perioperative-cardiac:p0071-u1": {
+      "figure": null,
+      "pdf_page": 71,
+      "reason": "no caption",
+      "caption": "62 Synopsis of Adult Cardiac Surgical Disease"
+    },
+    "bojar-perioperative-cardiac:p0099-u1": {
+      "figure": null,
+      "pdf_page": 99,
+      "reason": "no caption",
+      "caption": "4. The INTERMACS (Interagency Registry for Mechanically Assisted Circulatory Support) profile identifies seven levels of advanced HF for patients who are in stage D with NYHA class IV (see Table 1.13 "
+    },
+    "bojar-perioperative-cardiac:p0129-u1": {
+      "figure": null,
+      "pdf_page": 129,
+      "reason": "no caption",
+      "caption": "Diagnostic Techniques in Cardiac Surgery"
+    },
+    "bojar-perioperative-cardiac:fig-2.2": {
+      "figure": "2.2",
+      "pdf_page": 135,
+      "reason": "ECG tracing",
+      "caption": "Figure 2.2 • Positive exercise stress test. (Left) baseline ECG before exercise (leads II, III, V5, V6). (Right) exercise ECG after four minutes of stage 2. At a heart rate of 157 bpm, note the presen"
+    },
+    "bojar-perioperative-cardiac:p0142-u1": {
+      "figure": null,
+      "pdf_page": 142,
+      "reason": "no caption",
+      "caption": "Table 2.2 • Hemodynamic Norms for Intracardiac Pressures"
+    },
+    "bojar-perioperative-cardiac:p0179-u1": {
+      "figure": null,
+      "pdf_page": 179,
+      "reason": "no caption",
+      "caption": "General Preoperative Considerations and Preparation of the Patient for Surgery"
+    },
+    "bojar-perioperative-cardiac:p0185-u1": {
+      "figure": null,
+      "pdf_page": 185,
+      "reason": "no caption",
+      "caption": "Poorly controlled: 3 points Poorly controlled: 3 points Class C: 10–15 points"
+    },
+    "bojar-perioperative-cardiac:p0191-u1": {
+      "figure": null,
+      "pdf_page": 191,
+      "reason": "no caption",
+      "caption": "Abciximab Inhibits IIb/IIIa receptor >24 hours 24 hours"
+    },
+    "bojar-perioperative-cardiac:p0194-u1": {
+      "figure": null,
+      "pdf_page": 194,
+      "reason": "no caption",
+      "caption": "Table 3.4 • Other Anticoagulants to Be Stopped Prior to Surgery"
+    },
+    "bojar-perioperative-cardiac:p0196-u1": {
+      "figure": null,
+      "pdf_page": 196,
+      "reason": "no caption",
+      "caption": "1These are the estimated half-lives with normal renal function; the half-life is influenced by age and GFR."
+    },
+    "bojar-perioperative-cardiac:p0207-u1": {
+      "figure": null,
+      "pdf_page": 207,
+      "reason": "no caption",
+      "caption": "I. Preoperative orders are written (in some hospitals, the anesthesia team is responsi-"
+    },
+    "bojar-perioperative-cardiac:p0211-u1": {
+      "figure": null,
+      "pdf_page": 211,
+      "reason": "no caption",
+      "caption": "*Data obtained from STS database website in mid‐1990s; data no longer available"
+    },
+    "bojar-perioperative-cardiac:p0222-u1": {
+      "figure": null,
+      "pdf_page": 222,
+      "reason": "no caption",
+      "caption": "Cardiac Anesthesia"
+    },
+    "bojar-perioperative-cardiac:fig-4.1": {
+      "figure": "4.1",
+      "pdf_page": 225,
+      "reason": "ECG tracing",
+      "caption": "Figure 4.1 • Display monitor in the OR. From top to bottom are displays of two ECG leads, the arterial pressure, pulmonary artery and central venous pressures from the Swan‐Ganz catheter, a third pres"
+    },
+    "bojar-perioperative-cardiac:p0231-u1": {
+      "figure": null,
+      "pdf_page": 231,
+      "reason": "no caption",
+      "caption": "(C) (D)"
+    },
+    "bojar-perioperative-cardiac:p0231-u2": {
+      "figure": null,
+      "pdf_page": 231,
+      "reason": "no caption",
+      "caption": "(E)"
+    },
+    "bojar-perioperative-cardiac:p0231-u3": {
+      "figure": null,
+      "pdf_page": 231,
+      "reason": "no caption",
+      "caption": "5-chamber view (0–10°) 4-chamber view (0–10°)"
+    },
+    "bojar-perioperative-cardiac:p0233-u1": {
+      "figure": null,
+      "pdf_page": 233,
+      "reason": "no caption",
+      "caption": "(E)"
+    },
+    "bojar-perioperative-cardiac:p0233-u2": {
+      "figure": null,
+      "pdf_page": 233,
+      "reason": "no caption",
+      "caption": "TG 2-chamber RV view (90–110°) TG LAX view (120–140°)"
+    },
+    "bojar-perioperative-cardiac:p0233-u3": {
+      "figure": null,
+      "pdf_page": 233,
+      "reason": "no caption",
+      "caption": "TG 2-chamber RV view (90–110°) TG LAX view (120–140°)"
+    },
+    "bojar-perioperative-cardiac:p0233-u4": {
+      "figure": null,
+      "pdf_page": 233,
+      "reason": "no caption",
+      "caption": "(A) (B)"
+    },
+    "bojar-perioperative-cardiac:p0233-u5": {
+      "figure": null,
+      "pdf_page": 233,
+      "reason": "no caption",
+      "caption": "(A) (B)"
+    },
+    "bojar-perioperative-cardiac:p0249-u1": {
+      "figure": null,
+      "pdf_page": 249,
+      "reason": "no caption",
+      "caption": "Induction and Maintenance of Anesthesia 245"
+    },
+    "bojar-perioperative-cardiac:p0250-u1": {
+      "figure": null,
+      "pdf_page": 250,
+      "reason": "no caption",
+      "caption": "246 Cardiac Anesthesia"
+    },
+    "bojar-perioperative-cardiac:p0286-u1": {
+      "figure": null,
+      "pdf_page": 286,
+      "reason": "no caption",
+      "caption": "Cardiopulmonary Bypass"
+    },
+    "bojar-perioperative-cardiac:p0296-u1": {
+      "figure": null,
+      "pdf_page": 296,
+      "reason": "no caption",
+      "caption": "294 Cardiopulmonary Bypass"
+    },
+    "bojar-perioperative-cardiac:p0324-u1": {
+      "figure": null,
+      "pdf_page": 324,
+      "reason": "no caption",
+      "caption": "Myocardial Protection"
+    },
+    "bojar-perioperative-cardiac:p0328-u1": {
+      "figure": null,
+      "pdf_page": 328,
+      "reason": "no caption",
+      "caption": "328 Myocardial Protection"
+    },
+    "bojar-perioperative-cardiac:p0341-u1": {
+      "figure": null,
+      "pdf_page": 341,
+      "reason": "no caption",
+      "caption": "Admission to the ICU and Monitoring Techniques"
+    },
+    "bojar-perioperative-cardiac:fig-7.1": {
+      "figure": "7.1",
+      "pdf_page": 349,
+      "reason": "ECG tracing",
+      "caption": "Figure 7.1 • Monitoring in the ICU. From top to bottom: two ECG leads, arterial blood pressure (ABP), pulmonary artery systolic/diastolic waveforms (PAP), central venous pressure (CVP), and pulse oxim"
+    },
+    "bojar-perioperative-cardiac:p0362-u1": {
+      "figure": null,
+      "pdf_page": 362,
+      "reason": "no caption",
+      "caption": "Early Postoperative Care"
+    },
+    "bojar-perioperative-cardiac:p0364-u1": {
+      "figure": null,
+      "pdf_page": 364,
+      "reason": "no caption",
+      "caption": "Table 8.1 • Options for a Fast‐track Protocol"
+    },
+    "bojar-perioperative-cardiac:fig-8.3": {
+      "figure": "8.3",
+      "pdf_page": 383,
+      "reason": "ECG tracing",
+      "caption": "Figure 8.3 • An ECG obtained several hours after an uneventful valve operation. Note the diffuse elevation in ST segments with PR depression, which is consistent with acute pericarditis."
+    },
+    "bojar-perioperative-cardiac:p0415-u1": {
+      "figure": null,
+      "pdf_page": 415,
+      "reason": "no caption",
+      "caption": "Mediastinal Bleeding"
+    },
+    "bojar-perioperative-cardiac:p0453-u1": {
+      "figure": null,
+      "pdf_page": 453,
+      "reason": "no caption",
+      "caption": "Respiratory Management"
+    },
+    "bojar-perioperative-cardiac:p0467-u1": {
+      "figure": null,
+      "pdf_page": 467,
+      "reason": "no caption",
+      "caption": "472 Respiratory Management"
+    },
+    "bojar-perioperative-cardiac:fig-10.3": {
+      "figure": "10.3",
+      "pdf_page": 481,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 10.3 • Algorithm for sedation in the ICU."
+    },
+    "bojar-perioperative-cardiac:p0482-u1": {
+      "figure": null,
+      "pdf_page": 482,
+      "reason": "no caption",
+      "caption": "Acute Respiratory Insufficiency/Short‐term Ventilatory Support 487"
+    },
+    "bojar-perioperative-cardiac:p0483-u1": {
+      "figure": null,
+      "pdf_page": 483,
+      "reason": "no caption",
+      "caption": "488 Respiratory Management"
+    },
+    "bojar-perioperative-cardiac:p0508-u1": {
+      "figure": null,
+      "pdf_page": 508,
+      "reason": "no caption",
+      "caption": "Cardiovascular Management"
+    },
+    "bojar-perioperative-cardiac:p0511-u1": {
+      "figure": null,
+      "pdf_page": 511,
+      "reason": "no caption",
+      "caption": "Table 11.1 • Hemodynamic Formulas"
+    },
+    "bojar-perioperative-cardiac:p0517-u1": {
+      "figure": null,
+      "pdf_page": 517,
+      "reason": "no caption",
+      "caption": "Low Cardiac Output Syndrome 523"
+    },
+    "bojar-perioperative-cardiac:p0530-u1": {
+      "figure": null,
+      "pdf_page": 530,
+      "reason": "no caption",
+      "caption": "536 Cardiovascular Management"
+    },
+    "bojar-perioperative-cardiac:p0531-u1": {
+      "figure": null,
+      "pdf_page": 531,
+      "reason": "no caption",
+      "caption": "demand. At doses of less than 2 μg/min (<0.02–0.03 μg/kg/min), it has a β2 effect that produces mild peripheral vasodilation, but the blood pressure is usu ally maintained or elevated by the increase "
+    },
+    "bojar-perioperative-cardiac:fig-11.3": {
+      "figure": "11.3",
+      "pdf_page": 546,
+      "reason": "ECG tracing",
+      "caption": "Figure 11.3 • IABP monitor showing the ECG, arterial pressure tracing with balloon augmentation, and balloon inflation/deflation pattern."
+    },
+    "bojar-perioperative-cardiac:p0570-u1": {
+      "figure": null,
+      "pdf_page": 570,
+      "reason": "no caption",
+      "caption": "1. A variety of medications can be used to control systemic hypertension (Table 11.8). Their hemodynamic effects depend on the patient’s intravascular volume and myocardial function and the site at wh"
+    },
+    "bojar-perioperative-cardiac:p0574-u1": {
+      "figure": null,
+      "pdf_page": 574,
+      "reason": "no caption",
+      "caption": "580 Cardiovascular Management"
+    },
+    "bojar-perioperative-cardiac:fig-11.15": {
+      "figure": "11.15",
+      "pdf_page": 586,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 11.15 • A simplified algorithm for the management of a cardiac arrest in the ICU. Note that up to three defibrillations for VF or pacing for asystole should be attempted within the first minute"
+    },
+    "bojar-perioperative-cardiac:p0587-u1": {
+      "figure": null,
+      "pdf_page": 587,
+      "reason": "no caption",
+      "caption": "Table 11.11 • Most Common Causes of Postoperative Cardiac Arrest"
+    },
+    "bojar-perioperative-cardiac:fig-11.17": {
+      "figure": "11.17",
+      "pdf_page": 595,
+      "reason": "ECG tracing",
+      "caption": "Figure 11.17 • Sinus rhythm in simultaneous monitor leads and AEGs. In the upper tracing, note that the bipolar AEG (lead I) produces predominantly an atrial complex with essentially no visible ventri"
+    },
+    "bojar-perioperative-cardiac:p0597-u1": {
+      "figure": null,
+      "pdf_page": 597,
+      "reason": "no caption",
+      "caption": "S – single chamber S – single chamber C – communicating"
+    },
+    "bojar-perioperative-cardiac:fig-11.19": {
+      "figure": "11.19",
+      "pdf_page": 598,
+      "reason": "ECG tracing",
+      "caption": "Figure 11.19 • Atrial pacing at a rate of 95 bpm. The atrial pacing stimulus artifact (Sa) is well seen in this tracing but is frequently difficult to identify on the monitor. The height of the atrial"
+    },
+    "bojar-perioperative-cardiac:fig-11.20": {
+      "figure": "11.20",
+      "pdf_page": 600,
+      "reason": "ECG tracing",
+      "caption": "Figure 11.20 • Rapid atrial bipolar pacing of atrial flutter in sequential ECG tracings. The upper tracings confirm the rhythm as type I atrial flutter (rate 300/min) with variable AV block. In the lo"
+    },
+    "bojar-perioperative-cardiac:fig-11.23": {
+      "figure": "11.23",
+      "pdf_page": 608,
+      "reason": "ECG tracing",
+      "caption": "Figure 11.23 • Sinus bradycardia at a rate of 54 bpm recorded simultaneously in lead I and a unipolar AEG. The AEG demonstrates the larger atrial complex, a PR interval of 0.18 seconds, and the smalle"
+    },
+    "bojar-perioperative-cardiac:fig-11.24": {
+      "figure": "11.24",
+      "pdf_page": 610,
+      "reason": "ECG tracing",
+      "caption": "Figure 11.24 • First‐degree AV block recorded simultaneously in lead II and a bipolar AEG. The PR interval is approximately 0.26 seconds (260 ms)."
+    },
+    "bojar-perioperative-cardiac:fig-11.27": {
+      "figure": "11.27",
+      "pdf_page": 611,
+      "reason": "ECG tracing",
+      "caption": "Figure 11.27 • Complete AV block. The AEG demonstrates type I atrial flutter, but the monitor ECG shows no ventricular complex until ventricular pacing is initiated."
+    },
+    "bojar-perioperative-cardiac:fig-11.29": {
+      "figure": "11.29",
+      "pdf_page": 613,
+      "reason": "ECG tracing",
+      "caption": "Figure 11.29 • Sinus tachycardia at a rate of 130 bpm on simultaneous recordings of monitor lead II and a unipolar AEG. Note the larger atrial and smaller ventricular complex in the unipolar AEG traci"
+    },
+    "bojar-perioperative-cardiac:fig-11.30": {
+      "figure": "11.30",
+      "pdf_page": 614,
+      "reason": "ECG tracing",
+      "caption": "Figure 11.30 • Premature atrial complexes (PACs) in monitor lead II and a unipolar AEG. Note the slightly different morphology of the normal (A) and premature (A′) atrial complexes and the slightly di"
+    },
+    "bojar-perioperative-cardiac:fig-11.33": {
+      "figure": "11.33",
+      "pdf_page": 622,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 11.33 • Simplified algorithm for management of AF."
+    },
+    "bojar-perioperative-cardiac:fig-11.36": {
+      "figure": "11.36",
+      "pdf_page": 629,
+      "reason": "ECG tracing",
+      "caption": "Figure 11.36 • Premature ventricular complexes (ventricular bigeminy) recorded simultaneously from monitor lead II and bipolar (upper) and unipolar (lower) AEGs. Note the wide QRS complex of unifocal "
+    },
+    "bojar-perioperative-cardiac:fig-11.37": {
+      "figure": "11.37",
+      "pdf_page": 631,
+      "reason": "ECG tracing",
+      "caption": "Figure 11.37 • Ventricular tachycardia recorded simultaneously in lead II and a bipolar AEG. There is dissociation between the sinus tachycardia at a rate of 72 bpm noted in the AEG and the wide compl"
+    },
+    "bojar-perioperative-cardiac:p0634-u1": {
+      "figure": null,
+      "pdf_page": 634,
+      "reason": "no caption",
+      "caption": "Class IVA: surface membrane CCBs Cav1.2 and Cav1.3"
+    },
+    "bojar-perioperative-cardiac:p0635-u1": {
+      "figure": null,
+      "pdf_page": 635,
+      "reason": "no caption",
+      "caption": "Antiarrhythmic Medications 641"
+    },
+    "bojar-perioperative-cardiac:p0666-u1": {
+      "figure": null,
+      "pdf_page": 666,
+      "reason": "no caption",
+      "caption": "Fluid Management, Renal, Metabolic, and Endocrine Problems"
+    },
+    "bojar-perioperative-cardiac:p0685-u1": {
+      "figure": null,
+      "pdf_page": 685,
+      "reason": "no caption",
+      "caption": "Postoperative Oliguria and Acute Kidney Injury 693"
+    },
+    "bojar-perioperative-cardiac:p0690-u1": {
+      "figure": null,
+      "pdf_page": 690,
+      "reason": "no caption",
+      "caption": "698 Fluid Management, Renal, Metabolic, and Endocrine Problems"
+    },
+    "bojar-perioperative-cardiac:p0696-u1": {
+      "figure": null,
+      "pdf_page": 696,
+      "reason": "no caption",
+      "caption": "704 Fluid Management, Renal, Metabolic, and Endocrine Problems"
+    },
+    "bojar-perioperative-cardiac:p0701-u1": {
+      "figure": null,
+      "pdf_page": 701,
+      "reason": "no caption",
+      "caption": "* indicated for hyperkalemic emergencies"
+    },
+    "bojar-perioperative-cardiac:p0713-u1": {
+      "figure": null,
+      "pdf_page": 713,
+      "reason": "no caption",
+      "caption": "Hypothyroidism 721"
+    },
+    "bojar-perioperative-cardiac:p0728-u1": {
+      "figure": null,
+      "pdf_page": 728,
+      "reason": "no caption",
+      "caption": "Post-ICU Care and Other Complications"
+    },
+    "bojar-perioperative-cardiac:p0730-u1": {
+      "figure": null,
+      "pdf_page": 730,
+      "reason": "no caption",
+      "caption": "Table 13.1 • Critical Pathway for Coronary Artery Bypass Grafting"
+    },
+    "bojar-perioperative-cardiac:p0731-u1": {
+      "figure": null,
+      "pdf_page": 731,
+      "reason": "no caption",
+      "caption": "Wounds open to air"
+    },
+    "bojar-perioperative-cardiac:p0760-u1": {
+      "figure": null,
+      "pdf_page": 760,
+      "reason": "no caption",
+      "caption": "Risk factors: hypercoagulable state, history of systemic thromboembolism, ejection fraction <35%, history of anteroapical infarction, atrial fibrillation ACCP, American College of Chest Physicians rec"
+    },
+    "bojar-perioperative-cardiac:p0763-u1": {
+      "figure": null,
+      "pdf_page": 763,
+      "reason": "no caption",
+      "caption": "1. Initiation of warfarin results in the more rapid depletion of factors VII, IX, and X than factor II (prothrombin), which has a longer half‐life. Thus, it exhibits an antihe mostatic effect before i"
+    },
+    "bojar-perioperative-cardiac:fig-13.2": {
+      "figure": "13.2",
+      "pdf_page": 764,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 13.2 • Algorithm for overanticoagulation management"
+    },
+    "bojar-perioperative-cardiac:p0833-u1": {
+      "figure": null,
+      "pdf_page": 833,
+      "reason": "no caption",
+      "caption": "APPENDICES"
+    },
+    "bojar-perioperative-cardiac:p0851-u1": {
+      "figure": null,
+      "pdf_page": 851,
+      "reason": "no caption",
+      "caption": "*PCC = 3-factor (Profilnine) or 4-factor (Kcentra) prothrombin complex concentrate"
+    },
+    "bojar-perioperative-cardiac:p0856-u1": {
+      "figure": null,
+      "pdf_page": 856,
+      "reason": "no caption",
+      "caption": "Acetazolamide"
+    },
+    "bojar-perioperative-cardiac:p0857-u1": {
+      "figure": null,
+      "pdf_page": 857,
+      "reason": "no caption",
+      "caption": "Aminophylline 5 mg/kg IV load → 0.2–0.9 mg/kg/h H no change"
+    },
+    "bojar-perioperative-cardiac:p0869-u1": {
+      "figure": null,
+      "pdf_page": 869,
+      "reason": "no caption",
+      "caption": "Height Body Surface Area Weight"
+    },
+    "bojar-perioperative-cardiac:p0870-u1": {
+      "figure": null,
+      "pdf_page": 870,
+      "reason": "no caption",
+      "caption": "Weight (in Pounds)"
+    },
+    "bojar-perioperative-cardiac:p0871-u1": {
+      "figure": null,
+      "pdf_page": 871,
+      "reason": "no caption",
+      "caption": "BSA (m2)"
+    },
+    "bojar-perioperative-cardiac:p0872-u1": {
+      "figure": null,
+      "pdf_page": 872,
+      "reason": "no caption",
+      "caption": "(inches) (m)"
+    },
+    "bojar-perioperative-cardiac:p0873-u1": {
+      "figure": null,
+      "pdf_page": 873,
+      "reason": "no caption",
+      "caption": "10 11 12 13 14 15 16 Diameter + Length (cm)"
+    },
+    "bojar-perioperative-cardiac:p0874-u1": {
+      "figure": null,
+      "pdf_page": 874,
+      "reason": "no caption",
+      "caption": "effusion has been located. A larger “intracatheter” needle is then passed into the pleural cavity, the plastic catheter advanced, and the metal needle withdrawn to prevent injury to the lung as it exp"
+    },
+    "bojar-perioperative-cardiac:p0875-u1": {
+      "figure": null,
+      "pdf_page": 875,
+      "reason": "no caption",
+      "caption": "1. Skin incision. One percent lidocaine is used for local anesthesia. A subcutaneous wheal is raised over the fifth or sixth intercostal space in the midaxillary line. The needle is passed to the uppe"
+    },
+    "bojar-perioperative-cardiac:p0875-u2": {
+      "figure": null,
+      "pdf_page": 875,
+      "reason": "no caption",
+      "caption": "1. Skin incision. One percent lidocaine is used for local anesthesia. A subcutaneous wheal is raised over the fifth or sixth intercostal space in the midaxillary line. The needle is passed to the uppe"
+    },
+    "bojar-perioperative-cardiac:p0876-u1": {
+      "figure": null,
+      "pdf_page": 876,
+      "reason": "no caption",
+      "caption": "3. Chest tube placement. The chest tube is inserted and directed towards the apex for air and posteriorly for fluid. The tube should be clamped during insertion if fluid is being drained. The tube is "
+    }
+  },
+  "excluded_count": 95,
+  "dropped": [
+    "bojar-perioperative-cardiac:fig-10.2.25"
+  ],
+  "drop_reasons": {
+    "bojar-perioperative-cardiac:fig-10.2.25": "false caption: running-text sentence, not a legend"
+  },
+  "audit_missing": [],
+  "audit_unfound": []
+}

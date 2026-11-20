@@ -1,0 +1,480 @@
+{
+  "book": "mechanical-support-heart-failure",
+  "status": "done",
+  "total_pages": 734,
+  "next_page": 735,
+  "figures_expected": 371,
+  "images_cataloged": 379,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        734
+      ],
+      "added": 393
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        734
+      ],
+      "added": 12
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        734
+      ],
+      "added": 1
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        734
+      ],
+      "added": 1
+    }
+  ],
+  "excluded": {
+    "mechanical-support-heart-failure:p0001-u1": {
+      "figure": null,
+      "pdf_page": 1,
+      "reason": "no caption",
+      "caption": "Mechanical Support for Heart Failure"
+    },
+    "mechanical-support-heart-failure:p0030-u1": {
+      "figure": null,
+      "pdf_page": 30,
+      "reason": "no caption",
+      "caption": "McKellar [14], p. 254, Table 7.1. © 2018 Johns Hopkins University Press. Reprinted with permission of Johns Hopkins University Press Note: FDA Food and Drug Administration, TAH total arti- ficial hear"
+    },
+    "mechanical-support-heart-failure:p0034-u1": {
+      "figure": null,
+      "pdf_page": 34,
+      "reason": "no caption",
+      "caption": "McKellar [14], p. 196, Table 5.1 and p. 231, Table 6.1. © 2018 Johns Hopkins University Press. Reprinted with permission of Johns Hopkins University Press Note: FDA Food and Drug Administration, LVAS "
+    },
+    "mechanical-support-heart-failure:p0047-u1": {
+      "figure": null,
+      "pdf_page": 47,
+      "reason": "no caption",
+      "caption": "Figs. 2.9 and 2.10 The final design embodied spherical bearings with a combination of sapphire and ceramic materi- als. (a) Saphire sphere on rotating assembly (b) Alumina ceramic cup for stator suppo"
+    },
+    "mechanical-support-heart-failure:fig-2.15": {
+      "figure": "2.15",
+      "pdf_page": 52,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 2.15. A skin button could dramatically reduce the incidence of infection and avoid the increased complexity and cost of transcutaneous power transmission and preserve the advantage of an external"
+    },
+    "mechanical-support-heart-failure:p0094-u1": {
+      "figure": null,
+      "pdf_page": 94,
+      "reason": "no caption",
+      "caption": "77"
+    },
+    "mechanical-support-heart-failure:fig-7.4": {
+      "figure": "7.4",
+      "pdf_page": 112,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 7.4 Algorithm for decisions in mechanical circulatory support: bridge-to-transplantation and destination therapy"
+    },
+    "mechanical-support-heart-failure:p0118-u1": {
+      "figure": null,
+      "pdf_page": 118,
+      "reason": "no caption",
+      "caption": "Table 7.1 Recipient selection for heart transplantation. Based on Shanewise, 2005 [70]"
+    },
+    "mechanical-support-heart-failure:fig-8.18": {
+      "figure": "8.18",
+      "pdf_page": 138,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 8.18 Suction detection algorithm. If a sudden change in the degree of pulsatility is detected, ventricular suction may be suspected (a), and the speed may be quickly lowered a pre-set amount (b),"
+    },
+    "mechanical-support-heart-failure:fig-10.1-p157": {
+      "figure": "10.1",
+      "pdf_page": 157,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 10.1 A potential selection algorithm, for short-term mechanical circulatory support LV left ventricle, RV right ventricle, BIV biventricular, RESP respiratory, LT-LVAD"
+    },
+    "mechanical-support-heart-failure:p0165-u1": {
+      "figure": null,
+      "pdf_page": 165,
+      "reason": "no caption",
+      "caption": "Table 11.2 INTERMACS profile of advanced heart fail- ure state and profiles @device implant2"
+    },
+    "mechanical-support-heart-failure:p0165-u2": {
+      "figure": null,
+      "pdf_page": 165,
+      "reason": "no caption",
+      "caption": "Table 11.1 FDA approval requirement for destination therapy (HeartMate2-DT trial)"
+    },
+    "mechanical-support-heart-failure:p0167-u1": {
+      "figure": null,
+      "pdf_page": 167,
+      "reason": "no caption",
+      "caption": "Table 11.4 Perioperative factors adversely affecting RV function during LVAD implantation"
+    },
+    "mechanical-support-heart-failure:p0168-u1": {
+      "figure": null,
+      "pdf_page": 168,
+      "reason": "no caption",
+      "caption": "Table 11.6 EUROMACS risk score for right heart fail- ure: preoperative risk model"
+    },
+    "mechanical-support-heart-failure:p0170-u1": {
+      "figure": null,
+      "pdf_page": 170,
+      "reason": "no caption",
+      "caption": "Table 11.7 Key points in the transesophageal echocar- diographic (TEE) examination during left ventricular assist device (LVAD) implantation"
+    },
+    "mechanical-support-heart-failure:p0178-u1": {
+      "figure": null,
+      "pdf_page": 178,
+      "reason": "no caption",
+      "caption": "Predicting RV failure after"
+    },
+    "mechanical-support-heart-failure:p0178-u2": {
+      "figure": null,
+      "pdf_page": 178,
+      "reason": "no caption",
+      "caption": "RVAD"
+    },
+    "mechanical-support-heart-failure:p0179-u1": {
+      "figure": null,
+      "pdf_page": 179,
+      "reason": "no caption",
+      "caption": "Table 11.11 Left atrial pressure monitoring"
+    },
+    "mechanical-support-heart-failure:p0191-u1": {
+      "figure": null,
+      "pdf_page": 191,
+      "reason": "no caption",
+      "caption": "CTS cardiothoracic surgery, EF ejection fraction, FAC fractional area change, LV left ventricle, RVEDD right ventricular end diastolic dimension, RV right ventricle, TAPSE tricuspid annular plane syst"
+    },
+    "mechanical-support-heart-failure:p0192-u1": {
+      "figure": null,
+      "pdf_page": 192,
+      "reason": "no caption",
+      "caption": "CI cardiac index, CO cardiac output, CVP central venous pressure, dPAP diastolic pulmonary artery pressure, mPAP mean pulmonary artery pressure, PAPI pulmonary artery pulsatility index, PADP pulmonary"
+    },
+    "mechanical-support-heart-failure:p0193-u1": {
+      "figure": null,
+      "pdf_page": 193,
+      "reason": "no caption",
+      "caption": "ACEi angiotensin-converting enzyme inhibitor, ARB angiotensin receptor blocker, CI cardiac index, Cr creatinine, CTS cardiothoracic surgery, CVP central venous pressure, ECMO extracorporeal membrane o"
+    },
+    "mechanical-support-heart-failure:p0219-u1": {
+      "figure": null,
+      "pdf_page": 219,
+      "reason": "no caption",
+      "caption": "Abbreviations: VA-ECMO venoarterial extracorporeal membrane oxygenation, CPR cardiopulmonary resuscita- tion, LVAD left ventricular assist device, PaO2 arterial par- tial pressure of oxygen, FiO2 frac"
+    },
+    "mechanical-support-heart-failure:p0257-u1": {
+      "figure": null,
+      "pdf_page": 257,
+      "reason": "no caption",
+      "caption": "Table 17.2 Indications for total artificial heart as a bridge to transplantation (BTT) in adults who have been selected as potential transplant candidates"
+    },
+    "mechanical-support-heart-failure:fig-20.10": {
+      "figure": "20.10",
+      "pdf_page": 320,
+      "reason": "ECG tracing",
+      "caption": "Fig. 20.10 ECG-synchronized pulsatile flow under atrial and ventricular arrhythmias in a simulated ECLS model. R pulsatile ratio. (Reprinted from Patel et al. [37], with permission from John Wiley and"
+    },
+    "mechanical-support-heart-failure:p0325-u1": {
+      "figure": null,
+      "pdf_page": 325,
+      "reason": "no caption",
+      "caption": "PF pulsatile flow, CF continuous flow, HVAD HeartWare ventricular assist device, BPM beats per minute, FDA Food and Drug Administration, BTT bridge to transplantation"
+    },
+    "mechanical-support-heart-failure:fig-21.5": {
+      "figure": "21.5",
+      "pdf_page": 332,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 21.5 Illustration demonstrating Lavare cycle algo- rithm for the HVAD centrifugal rotary pump (Medtronic, Minneapolis, MN). The Lavare algorithm is a 3-s cycle consisting of (1) decrease pump spe"
+    },
+    "mechanical-support-heart-failure:p0335-u1": {
+      "figure": null,
+      "pdf_page": 335,
+      "reason": "no caption",
+      "caption": "328"
+    },
+    "mechanical-support-heart-failure:p0343-u1": {
+      "figure": null,
+      "pdf_page": 343,
+      "reason": "no caption",
+      "caption": "VAD ventricular assist device, CE Mark certification mark within the European Economic Area, FDA Food and Drug Administration, IDE investigational device exemption, PMDA Japanese Pharmaceuticals and M"
+    },
+    "mechanical-support-heart-failure:p0347-u1": {
+      "figure": null,
+      "pdf_page": 347,
+      "reason": "no caption",
+      "caption": "IDE investigational device exemption, FDA Food and Drug Administration, BTT bridge to transplant, PTFE polytetrafluoroethylene. (Reproduced with permission from Selzman, CH24)"
+    },
+    "mechanical-support-heart-failure:fig-23.6": {
+      "figure": "23.6",
+      "pdf_page": 371,
+      "reason": "ECG tracing",
+      "caption": "Fig. 23.6 IABP waveforms mapped to EKG tracing. Balloon inflation should occur during diastole and defla- tion should occur just prior to systole. IABP waveforms should be kept in mind when interpreti"
+    },
+    "mechanical-support-heart-failure:p0391-u1": {
+      "figure": null,
+      "pdf_page": 391,
+      "reason": "no caption",
+      "caption": "CI cardiac index, PCWP pulmonary capillary wedge pressure, CPI cardiac power index, BP blood pressure"
+    },
+    "mechanical-support-heart-failure:p0398-u1": {
+      "figure": null,
+      "pdf_page": 398,
+      "reason": "no caption",
+      "caption": "CO2 carbon dioxide, FDA US Food and Drug Administration, IABP intra-aortic balloon pump, LV left ventricle/ventricu- lar, RV right ventricle; VA-ECMO venoarterial extracorporeal membrane oxygenation. "
+    },
+    "mechanical-support-heart-failure:p0411-u1": {
+      "figure": null,
+      "pdf_page": 411,
+      "reason": "no caption",
+      "caption": "Temporal Filtering According to Reynolds [21], a fluctuation of u can be defined by"
+    },
+    "mechanical-support-heart-failure:fig-25.6": {
+      "figure": "25.6",
+      "pdf_page": 414,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 25.6 Visualization of the power law with the param- eter regression by Zhang et al. [28] (compare Table 25.2) and corresponding data points of the experimental measurements"
+    },
+    "mechanical-support-heart-failure:fig-25.14": {
+      "figure": "25.14",
+      "pdf_page": 422,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 25.14 Illustration of a central composite design of experiment with three factors (a, b, and c) and an exem- plary response surface formed by data regression based on"
+    },
+    "mechanical-support-heart-failure:p0460-u1": {
+      "figure": null,
+      "pdf_page": 460,
+      "reason": "no caption",
+      "caption": "Note: Beat rate, % systole; and total blood volume inputs were held constant for all example cases VAD ventricular assist device;,MAP mean arterial pressure, PAP pulmonary arterial pressure, LAP left "
+    },
+    "mechanical-support-heart-failure:fig-34.1": {
+      "figure": "34.1",
+      "pdf_page": 553,
+      "reason": "ECG tracing",
+      "caption": "Fig. 34.1 The TORVAD system consists of the pump, magnetic inflow tip/sewing ring coupler, 14 mm outflow graft, integrated ECG sensing lead, and controller with integrated battery connected via a perc"
+    },
+    "mechanical-support-heart-failure:p0554-u1": {
+      "figure": null,
+      "pdf_page": 554,
+      "reason": "no caption",
+      "caption": "Table 34.1 The TORVAD is much smaller than first- generation sac-type pulsatile VADs and comparable in size and weight to existing continuous-flow technologies, which allows for surgical implantation "
+    },
+    "mechanical-support-heart-failure:p0575-u1": {
+      "figure": null,
+      "pdf_page": 575,
+      "reason": "no caption",
+      "caption": "Table 36.1 Potential indications for total artificial heart support in pediatrics"
+    },
+    "mechanical-support-heart-failure:fig-37.4": {
+      "figure": "37.4",
+      "pdf_page": 585,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 37.4 (a) Schematic arterial pressure curve in a heart failure patient. (b) Principle of algorithms for the modula- tion of rotary pump speed. A periodic crenel modulation of the pump rotational s"
+    },
+    "mechanical-support-heart-failure:p0617-u1": {
+      "figure": null,
+      "pdf_page": 617,
+      "reason": "no caption",
+      "caption": "Table 40.1 INTERMACS profile"
+    },
+    "mechanical-support-heart-failure:p0618-u1": {
+      "figure": null,
+      "pdf_page": 618,
+      "reason": "no caption",
+      "caption": "Reprinted from Stevenson et al. [6, with permission from Elsevier] ADL, activities of daily living, ECMO extracorporeal membrane oxygenator, IABP intra-aortic balloon pump, ICD implantable cardioverte"
+    },
+    "mechanical-support-heart-failure:p0620-u1": {
+      "figure": null,
+      "pdf_page": 620,
+      "reason": "no caption",
+      "caption": "Interagency Registry for Mechanically Assisted Circulatory Support (INTERMACS) [10] CVP central venous pressure, RVF right ventricular failure, VAD ventricular assist device, RAP right atrial pressure"
+    },
+    "mechanical-support-heart-failure:p0621-u1": {
+      "figure": null,
+      "pdf_page": 621,
+      "reason": "no caption",
+      "caption": "Reprinted from Matthews et al. [Reference 18, with per- mission from Elsevier]"
+    },
+    "mechanical-support-heart-failure:p0622-u1": {
+      "figure": null,
+      "pdf_page": 622,
+      "reason": "no caption",
+      "caption": "• Use of either prolonged detection time • Higher rate cutoffs (e.g., single zone ≥200 beats per minute) • VT monitoring zone at lower rates to be used only in the presence of unexplained symptoms"
+    },
+    "mechanical-support-heart-failure:p0625-u1": {
+      "figure": null,
+      "pdf_page": 625,
+      "reason": "no caption",
+      "caption": "Reprinted from Singh et al. [70], with permission from Oxford University Press]"
+    },
+    "mechanical-support-heart-failure:p0634-u1": {
+      "figure": null,
+      "pdf_page": 634,
+      "reason": "no caption",
+      "caption": "AVM Arteriovenous malformation"
+    },
+    "mechanical-support-heart-failure:p0642-u1": {
+      "figure": null,
+      "pdf_page": 642,
+      "reason": "no caption",
+      "caption": "\u0007Early Right Ventricular Failure (RVF)"
+    },
+    "mechanical-support-heart-failure:p0644-u1": {
+      "figure": null,
+      "pdf_page": 644,
+      "reason": "no caption",
+      "caption": "Table 42.3 Understanding LVAD parameters [11, 28–30]"
+    },
+    "mechanical-support-heart-failure:p0645-u1": {
+      "figure": null,
+      "pdf_page": 645,
+      "reason": "no caption",
+      "caption": "AI aortic insufficiency; LVAD left ventricular assist device; RPM revolutions per minute; LV left ventricle; BP blood pressure"
+    },
+    "mechanical-support-heart-failure:p0646-u1": {
+      "figure": null,
+      "pdf_page": 646,
+      "reason": "no caption",
+      "caption": "POD postoperative day; PTT partial thromboplastin time; INR international normalized ratio; HIT heparin-induced thrombocytopenia) aAspirin dose adjusted based on patient’s response [4] bBivalirudin us"
+    },
+    "mechanical-support-heart-failure:p0673-u1": {
+      "figure": null,
+      "pdf_page": 673,
+      "reason": "no caption",
+      "caption": "This document is intended to promote effective communication and quality end-of-life care. Specifically, the document guides clinicians when transitioning a patient's plan of care to comfort care only"
+    },
+    "mechanical-support-heart-failure:p0673-u2": {
+      "figure": null,
+      "pdf_page": 673,
+      "reason": "no caption",
+      "caption": "b"
+    },
+    "mechanical-support-heart-failure:p0673-u3": {
+      "figure": null,
+      "pdf_page": 673,
+      "reason": "no caption",
+      "caption": "This document is intended to promote effective communication and quality end-of-life care. Specifically, the document guides clinicians when transitioning a patient's plan of care to comfort care only"
+    },
+    "mechanical-support-heart-failure:p0685-u1": {
+      "figure": null,
+      "pdf_page": 685,
+      "reason": "no caption",
+      "caption": "Table 44.1 Challenges according to different-sized LVAD program"
+    },
+    "mechanical-support-heart-failure:p0687-u1": {
+      "figure": null,
+      "pdf_page": 687,
+      "reason": "no caption",
+      "caption": "Adapted from Goldstein et al. [23]"
+    },
+    "mechanical-support-heart-failure:fig-5.1a": {
+      "figure": "5.1a",
+      "pdf_page": 81,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Fig. 5.1a [13] and for a centrifugal flow pump (HVAD) in Fig. 5.1b [9]. Axial-flow pumps tend to have relatively linear HQ curves, whereas the HQ curve of centrifugal pumps is more nonlinear."
+    },
+    "mechanical-support-heart-failure:fig-18.9b": {
+      "figure": "18.9b",
+      "pdf_page": 273,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Fig. 18.9b."
+    },
+    "mechanical-support-heart-failure:fig-25.4-p409": {
+      "figure": "25.4",
+      "pdf_page": 409,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Fig. 25.4. The so-called Cross model [16] is given as"
+    },
+    "mechanical-support-heart-failure:fig-31.15-p516": {
+      "figure": "31.15",
+      "pdf_page": 516,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Fig. 31.15. Briefly, this is a detailed lumped parameter model implemented in LabVIEW 2016 (National Instrument, Austin, TX, USA). The simulator includes a model for the atria, ven- tricles, pulmonary"
+    },
+    "mechanical-support-heart-failure:fig-46.8": {
+      "figure": "46.8",
+      "pdf_page": 708,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Fig. 46.8 Higher-order control paradigms clustered into five blocks based on conceptual similarity of feedback variable"
+    }
+  },
+  "excluded_count": 61,
+  "dropped": [
+    "mechanical-support-heart-failure:fig-5.1a",
+    "mechanical-support-heart-failure:fig-8.13",
+    "mechanical-support-heart-failure:fig-8.17",
+    "mechanical-support-heart-failure:fig-9.1",
+    "mechanical-support-heart-failure:fig-16.3b",
+    "mechanical-support-heart-failure:fig-18.5",
+    "mechanical-support-heart-failure:fig-18.9b",
+    "mechanical-support-heart-failure:fig-25.4",
+    "mechanical-support-heart-failure:fig-25.7",
+    "mechanical-support-heart-failure:fig-25.15",
+    "mechanical-support-heart-failure:fig-29.2",
+    "mechanical-support-heart-failure:fig-31.10",
+    "mechanical-support-heart-failure:fig-31.13",
+    "mechanical-support-heart-failure:fig-31.15",
+    "mechanical-support-heart-failure:fig-31.17b",
+    "mechanical-support-heart-failure:fig-33.2",
+    "mechanical-support-heart-failure:fig-37.4c",
+    "mechanical-support-heart-failure:fig-37.13",
+    "mechanical-support-heart-failure:fig-40.1",
+    "mechanical-support-heart-failure:fig-46.8",
+    "mechanical-support-heart-failure:fig-18.2b",
+    "mechanical-support-heart-failure:fig-25.4-p409",
+    "mechanical-support-heart-failure:fig-31.15-p516",
+    "mechanical-support-heart-failure:fig-37.15-p588",
+    "mechanical-support-heart-failure:fig-40.1-p625",
+    "mechanical-support-heart-failure:fig-31.10-p510",
+    "mechanical-support-heart-failure:fig-37.13-p588"
+  ],
+  "drop_reasons": {
+    "mechanical-support-heart-failure:fig-5.1a": "false caption: running-text sentence, not a legend",
+    "mechanical-support-heart-failure:fig-8.13": "engineering H-Q plot (out of scope)",
+    "mechanical-support-heart-failure:fig-8.17": "engineering plot/schematic (out of scope)",
+    "mechanical-support-heart-failure:fig-9.1": "table (out of scope)",
+    "mechanical-support-heart-failure:fig-16.3b": "false caption: running-text sentence, not a legend",
+    "mechanical-support-heart-failure:fig-18.5": "block diagram (out of scope)",
+    "mechanical-support-heart-failure:fig-18.9b": "false caption: running-text sentence, not a legend",
+    "mechanical-support-heart-failure:fig-25.4": "false caption: running-text sentence, not a legend",
+    "mechanical-support-heart-failure:fig-25.7": "false caption: running-text sentence, not a legend",
+    "mechanical-support-heart-failure:fig-25.15": "false caption: running-text sentence, not a legend",
+    "mechanical-support-heart-failure:fig-29.2": "false caption: running-text sentence, not a legend",
+    "mechanical-support-heart-failure:fig-31.10": "engineering plot/model schematic (out of scope)",
+    "mechanical-support-heart-failure:fig-31.13": "engineering plot/model schematic (out of scope)",
+    "mechanical-support-heart-failure:fig-31.15": "engineering plot/model schematic (out of scope)",
+    "mechanical-support-heart-failure:fig-31.17b": "engineering plot/model schematic (out of scope)",
+    "mechanical-support-heart-failure:fig-33.2": "false caption: running-text sentence, not a legend",
+    "mechanical-support-heart-failure:fig-37.4c": "false caption: running-text sentence, not a legend",
+    "mechanical-support-heart-failure:fig-37.13": "false caption: running-text sentence, not a legend",
+    "mechanical-support-heart-failure:fig-40.1": "false caption: running-text sentence, not a legend",
+    "mechanical-support-heart-failure:fig-46.8": "block diagram (out of scope)",
+    "mechanical-support-heart-failure:fig-18.2b": "false caption: running-text fragment, not a legend",
+    "mechanical-support-heart-failure:fig-25.4-p409": "statistical chart / table / algorithm / tracing (out of scope)",
+    "mechanical-support-heart-failure:fig-31.15-p516": "statistical chart / table / algorithm / tracing (out of scope)",
+    "mechanical-support-heart-failure:fig-37.15-p588": "false caption: running-text fragment, not a legend",
+    "mechanical-support-heart-failure:fig-40.1-p625": "false caption: running-text fragment, not a legend",
+    "mechanical-support-heart-failure:fig-31.10-p510": "engineering plot (out of scope)",
+    "mechanical-support-heart-failure:fig-37.13-p588": "false caption: duplicate of fig 37.9/37.10 legend on the same page"
+  },
+  "audit_missing": [],
+  "audit_unfound": [],
+  "audit_ok": [
+    "2.10",
+    "2.9"
+  ],
+  "audit_notes": {
+    "2.9": "mentioned, no legend",
+    "2.10": "mentioned, no legend"
+  }
+}

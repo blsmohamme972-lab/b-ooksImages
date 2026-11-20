@@ -1,0 +1,34 @@
+{
+  "book": "sba-cardiothoracic",
+  "status": "done",
+  "total_pages": 352,
+  "next_page": 353,
+  "figures_expected": 11,
+  "images_cataloged": 12,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        352
+      ],
+      "added": 12
+    }
+  ],
+  "excluded": {
+    "sba-cardiothoracic:p0005-u1": {
+      "figure": null,
+      "pdf_page": 5,
+      "reason": "no caption",
+      "caption": "SHAHZAD G. RAJA"
+    },
+    "sba-cardiothoracic:p0347-u1": {
+      "figure": null,
+      "pdf_page": 347,
+      "reason": "no caption",
+      "caption": "Circulation 2008;118:e523-e661."
+    }
+  },
+  "excluded_count": 2
+}

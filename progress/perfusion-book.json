@@ -1,0 +1,158 @@
+{
+  "book": "perfusion-book",
+  "status": "done",
+  "total_pages": 127,
+  "next_page": 128,
+  "figures_expected": 92,
+  "images_cataloged": 99,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        127
+      ],
+      "added": 83
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        127
+      ],
+      "added": 17
+    }
+  ],
+  "excluded": {
+    "perfusion-book:p0022-u1": {
+      "figure": null,
+      "pdf_page": 22,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "perfusion-book:p0025-u1": {
+      "figure": null,
+      "pdf_page": 25,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "perfusion-book:p0025-u2": {
+      "figure": null,
+      "pdf_page": 25,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "perfusion-book:p0027-u1": {
+      "figure": null,
+      "pdf_page": 27,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "perfusion-book:p0035-u1": {
+      "figure": null,
+      "pdf_page": 35,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "perfusion-book:p0064-u1": {
+      "figure": null,
+      "pdf_page": 64,
+      "reason": "no caption",
+      "caption": "Fig11.6: site for SVC taping in a case with PAPVC"
+    },
+    "perfusion-book:p0065-u1": {
+      "figure": null,
+      "pdf_page": 65,
+      "reason": "no caption",
+      "caption": "Fig11.7: showing technique of closure of ASD with PAPVC"
+    },
+    "perfusion-book:p0068-u1": {
+      "figure": null,
+      "pdf_page": 68,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "perfusion-book:p0069-u1": {
+      "figure": null,
+      "pdf_page": 69,
+      "reason": "no caption",
+      "caption": "Fig12.3: hemodynamic changes before & following MPA banding"
+    },
+    "perfusion-book:p0071-u1": {
+      "figure": null,
+      "pdf_page": 71,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "perfusion-book:p0077-u1": {
+      "figure": null,
+      "pdf_page": 77,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "perfusion-book:p0081-u1": {
+      "figure": null,
+      "pdf_page": 81,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "perfusion-book:p0093-u1": {
+      "figure": null,
+      "pdf_page": 93,
+      "reason": "no caption",
+      "caption": "Fig. 16.1: diagrammatic presentation of pathoanatomy of d-TGA"
+    },
+    "perfusion-book:p0100-u1": {
+      "figure": null,
+      "pdf_page": 100,
+      "reason": "no caption",
+      "caption": "Following an atrial switch operation (ref. fig. 13A &B) RA becomes a pulmonary venous atrium (and the LA is the systemic venous atrium), hence, when CPB is used, the cave are cannulated directly and a"
+    },
+    "perfusion-book:p0103-u1": {
+      "figure": null,
+      "pdf_page": 103,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "perfusion-book:p0112-u1": {
+      "figure": null,
+      "pdf_page": 112,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "perfusion-book:p0121-u1": {
+      "figure": null,
+      "pdf_page": 121,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "perfusion-book:p0014-u1": {
+      "figure": null,
+      "pdf_page": 14,
+      "reason": "no caption",
+      "caption": "1. Anterior Tricuspid Leaflet (ATL) 2 Septal Tricuspid Leaflet (STL) 3. AV Node 4. Annulus 5. Posterior Tricuspid Leaflet (PTL) 6. Coronary Sinus"
+    },
+    "perfusion-book:p0109-u1": {
+      "figure": null,
+      "pdf_page": 109,
+      "reason": "no caption",
+      "caption": ""
+    }
+  },
+  "excluded_count": 19,
+  "dropped": [
+    "perfusion-book:fig-2.4"
+  ],
+  "drop_reasons": {
+    "perfusion-book:fig-2.4": "text list only, no picture"
+  },
+  "audit_missing": [],
+  "audit_unfound": [],
+  "audit_ok": [
+    "5.2"
+  ],
+  "audit_notes": {
+    "5.2": "mentioned in text, no legend or picture found"
+  }
+}

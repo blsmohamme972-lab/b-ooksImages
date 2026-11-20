@@ -1,0 +1,40 @@
+{
+  "book": "difficult-decisions-thoracic-surgery",
+  "status": "done",
+  "total_pages": 681,
+  "next_page": 682,
+  "figures_expected": 3,
+  "images_cataloged": 3,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        681
+      ],
+      "added": 3
+    }
+  ],
+  "excluded": {
+    "difficult-decisions-thoracic-surgery:p0001-u1": {
+      "figure": null,
+      "pdf_page": 1,
+      "reason": "no caption",
+      "caption": "Difficult Decisions in Surgery: An Evidence-Based Approach"
+    },
+    "difficult-decisions-thoracic-surgery:fig-3.1": {
+      "figure": "3.1",
+      "pdf_page": 47,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 3.1 A generic decision tree for cost-effectiveness analysis for treatment of cancer"
+    },
+    "difficult-decisions-thoracic-surgery:fig-3.2": {
+      "figure": "3.2",
+      "pdf_page": 48,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 3.2 Rolled back decision tree depicting the overall costs and the utilities associated with either treatment option"
+    }
+  },
+  "excluded_count": 3
+}

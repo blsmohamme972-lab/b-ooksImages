@@ -1,0 +1,5044 @@
+{
+  "book": "cardiac-surgery-important-lecture",
+  "status": "done",
+  "total_pages": 685,
+  "next_page": 686,
+  "figures_expected": 0,
+  "images_cataloged": 0,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        685
+      ],
+      "added": 0
+    }
+  ],
+  "excluded": {
+    "cardiac-surgery-important-lecture:p0001-u1": {
+      "figure": null,
+      "pdf_page": 1,
+      "reason": "no caption",
+      "caption": "CARDIAC SURGERY IMPORTANT LECTURES BY"
+    },
+    "cardiac-surgery-important-lecture:p0004-u1": {
+      "figure": null,
+      "pdf_page": 4,
+      "reason": "no caption",
+      "caption": "Early development"
+    },
+    "cardiac-surgery-important-lecture:p0004-u2": {
+      "figure": null,
+      "pdf_page": 4,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0005-u1": {
+      "figure": null,
+      "pdf_page": 5,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0005-u2": {
+      "figure": null,
+      "pdf_page": 5,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0005-u3": {
+      "figure": null,
+      "pdf_page": 5,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0006-u1": {
+      "figure": null,
+      "pdf_page": 6,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0006-u2": {
+      "figure": null,
+      "pdf_page": 6,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0007-u1": {
+      "figure": null,
+      "pdf_page": 7,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0007-u2": {
+      "figure": null,
+      "pdf_page": 7,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0008-u1": {
+      "figure": null,
+      "pdf_page": 8,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0009-u1": {
+      "figure": null,
+      "pdf_page": 9,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0009-u2": {
+      "figure": null,
+      "pdf_page": 9,
+      "reason": "no caption",
+      "caption": "ESTABLISHMENT OF THE CARDIOGENIC FIELD"
+    },
+    "cardiac-surgery-important-lecture:p0010-u1": {
+      "figure": null,
+      "pdf_page": 10,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0010-u2": {
+      "figure": null,
+      "pdf_page": 10,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0010-u3": {
+      "figure": null,
+      "pdf_page": 10,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0011-u1": {
+      "figure": null,
+      "pdf_page": 11,
+      "reason": "no caption",
+      "caption": "1. Folding of the embryo in a cephalocaudal direction 2. Simultaneous folding laterally"
+    },
+    "cardiac-surgery-important-lecture:p0011-u2": {
+      "figure": null,
+      "pdf_page": 11,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0012-u1": {
+      "figure": null,
+      "pdf_page": 12,
+      "reason": "no caption",
+      "caption": "Formation of the cardiac loop"
+    },
+    "cardiac-surgery-important-lecture:p0012-u2": {
+      "figure": null,
+      "pdf_page": 12,
+      "reason": "no caption",
+      "caption": "Formation of the cardiac loop"
+    },
+    "cardiac-surgery-important-lecture:p0012-u3": {
+      "figure": null,
+      "pdf_page": 12,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0013-u1": {
+      "figure": null,
+      "pdf_page": 13,
+      "reason": "no caption",
+      "caption": "U-SHAPED HEART TUBE • Bulbus cordis and ventricle grow faster than other regions. • So the heart bends upon itself, forming • The U-shaped heart tube, (bulboventricular loop)."
+    },
+    "cardiac-surgery-important-lecture:p0013-u2": {
+      "figure": null,
+      "pdf_page": 13,
+      "reason": "no caption",
+      "caption": "Loop formation Or S-Shaped Heart Tube"
+    },
+    "cardiac-surgery-important-lecture:p0014-u1": {
+      "figure": null,
+      "pdf_page": 14,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0015-u1": {
+      "figure": null,
+      "pdf_page": 15,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0015-u2": {
+      "figure": null,
+      "pdf_page": 15,
+      "reason": "no caption",
+      "caption": "Partitioning of Primordial Heart"
+    },
+    "cardiac-surgery-important-lecture:p0016-u1": {
+      "figure": null,
+      "pdf_page": 16,
+      "reason": "no caption",
+      "caption": "Development of the venous valves"
+    },
+    "cardiac-surgery-important-lecture:p0016-u2": {
+      "figure": null,
+      "pdf_page": 16,
+      "reason": "no caption",
+      "caption": "Partition of the common atrium"
+    },
+    "cardiac-surgery-important-lecture:p0017-u1": {
+      "figure": null,
+      "pdf_page": 17,
+      "reason": "no caption",
+      "caption": "• The ostium primum become smaller and disappears as the septum primum fuses completely with endocardial cushions (septum intermedium) to form the interatrial septum."
+    },
+    "cardiac-surgery-important-lecture:p0017-u2": {
+      "figure": null,
+      "pdf_page": 17,
+      "reason": "no caption",
+      "caption": "Septum Secundum"
+    },
+    "cardiac-surgery-important-lecture:p0018-u1": {
+      "figure": null,
+      "pdf_page": 18,
+      "reason": "no caption",
+      "caption": "Partitioning of the atrioventricular canal"
+    },
+    "cardiac-surgery-important-lecture:p0018-u2": {
+      "figure": null,
+      "pdf_page": 18,
+      "reason": "no caption",
+      "caption": "Septum formation of the AV canal"
+    },
+    "cardiac-surgery-important-lecture:p0018-u3": {
+      "figure": null,
+      "pdf_page": 18,
+      "reason": "no caption",
+      "caption": "Atrioventricular valves"
+    },
+    "cardiac-surgery-important-lecture:p0019-u1": {
+      "figure": null,
+      "pdf_page": 19,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0019-u2": {
+      "figure": null,
+      "pdf_page": 19,
+      "reason": "no caption",
+      "caption": "Interventricular Septum"
+    },
+    "cardiac-surgery-important-lecture:p0020-u1": {
+      "figure": null,
+      "pdf_page": 20,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0020-u2": {
+      "figure": null,
+      "pdf_page": 20,
+      "reason": "no caption",
+      "caption": "• So, now the pulmonary artery joins the right ventricle while the aorta joins the left ventricle."
+    },
+    "cardiac-surgery-important-lecture:p0021-u1": {
+      "figure": null,
+      "pdf_page": 21,
+      "reason": "no caption",
+      "caption": "• It forms the aortic Vestibule which leads to the aorta."
+    },
+    "cardiac-surgery-important-lecture:p0022-u1": {
+      "figure": null,
+      "pdf_page": 22,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0022-u2": {
+      "figure": null,
+      "pdf_page": 22,
+      "reason": "no caption",
+      "caption": "• Tricuspid atresia"
+    },
+    "cardiac-surgery-important-lecture:p0023-u1": {
+      "figure": null,
+      "pdf_page": 23,
+      "reason": "no caption",
+      "caption": "Persistent common AV canal"
+    },
+    "cardiac-surgery-important-lecture:p0023-u2": {
+      "figure": null,
+      "pdf_page": 23,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0024-u1": {
+      "figure": null,
+      "pdf_page": 24,
+      "reason": "no caption",
+      "caption": "• Aorta valvular stenosis and atresia"
+    },
+    "cardiac-surgery-important-lecture:p0024-u2": {
+      "figure": null,
+      "pdf_page": 24,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0025-u1": {
+      "figure": null,
+      "pdf_page": 25,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0025-u2": {
+      "figure": null,
+      "pdf_page": 25,
+      "reason": "no caption",
+      "caption": "Aortic valvular stenosis and atresia"
+    },
+    "cardiac-surgery-important-lecture:p0026-u1": {
+      "figure": null,
+      "pdf_page": 26,
+      "reason": "no caption",
+      "caption": "• The aortic sac also forms left and right horns which give rise to the brachiocephalic artery and proximal arch respectively"
+    },
+    "cardiac-surgery-important-lecture:p0027-u1": {
+      "figure": null,
+      "pdf_page": 27,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0027-u2": {
+      "figure": null,
+      "pdf_page": 27,
+      "reason": "no caption",
+      "caption": "Ductus arteriosus"
+    },
+    "cardiac-surgery-important-lecture:p0028-u1": {
+      "figure": null,
+      "pdf_page": 28,
+      "reason": "no caption",
+      "caption": "Coarctation of the aorta"
+    },
+    "cardiac-surgery-important-lecture:p0029-u1": {
+      "figure": null,
+      "pdf_page": 29,
+      "reason": "no caption",
+      "caption": "Abnormal origin of the right subclavian artery"
+    },
+    "cardiac-surgery-important-lecture:p0029-u2": {
+      "figure": null,
+      "pdf_page": 29,
+      "reason": "no caption",
+      "caption": "Double aortic arch"
+    },
+    "cardiac-surgery-important-lecture:p0030-u1": {
+      "figure": null,
+      "pdf_page": 30,
+      "reason": "no caption",
+      "caption": "Interrupted aortic arch"
+    },
+    "cardiac-surgery-important-lecture:p0030-u2": {
+      "figure": null,
+      "pdf_page": 30,
+      "reason": "no caption",
+      "caption": "Vitelline veins"
+    },
+    "cardiac-surgery-important-lecture:p0031-u1": {
+      "figure": null,
+      "pdf_page": 31,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0031-u2": {
+      "figure": null,
+      "pdf_page": 31,
+      "reason": "no caption",
+      "caption": "Umbilical veins"
+    },
+    "cardiac-surgery-important-lecture:p0032-u1": {
+      "figure": null,
+      "pdf_page": 32,
+      "reason": "no caption",
+      "caption": "Cardinal veins"
+    },
+    "cardiac-surgery-important-lecture:p0032-u2": {
+      "figure": null,
+      "pdf_page": 32,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0033-u1": {
+      "figure": null,
+      "pdf_page": 33,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0034-u1": {
+      "figure": null,
+      "pdf_page": 34,
+      "reason": "no caption",
+      "caption": "Right 4th to 11th intercostal veins -> right supracardinal vein"
+    },
+    "cardiac-surgery-important-lecture:p0035-u1": {
+      "figure": null,
+      "pdf_page": 35,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0035-u2": {
+      "figure": null,
+      "pdf_page": 35,
+      "reason": "no caption",
+      "caption": "Absence of the inferior cava : The right subcardinal vein fails to make the connection with the liver"
+    },
+    "cardiac-surgery-important-lecture:p0037-u1": {
+      "figure": null,
+      "pdf_page": 37,
+      "reason": "no caption",
+      "caption": "Pathway of Blood Through the Heart and Lungs"
+    },
+    "cardiac-surgery-important-lecture:p0038-u1": {
+      "figure": null,
+      "pdf_page": 38,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0039-u1": {
+      "figure": null,
+      "pdf_page": 39,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0040-u1": {
+      "figure": null,
+      "pdf_page": 40,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0041-u1": {
+      "figure": null,
+      "pdf_page": 41,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0041-u2": {
+      "figure": null,
+      "pdf_page": 41,
+      "reason": "no caption",
+      "caption": "External heart –Anterior view"
+    },
+    "cardiac-surgery-important-lecture:p0042-u1": {
+      "figure": null,
+      "pdf_page": 42,
+      "reason": "no caption",
+      "caption": "External heart-posterior view"
+    },
+    "cardiac-surgery-important-lecture:p0042-u2": {
+      "figure": null,
+      "pdf_page": 42,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0043-u1": {
+      "figure": null,
+      "pdf_page": 43,
+      "reason": "no caption",
+      "caption": "• Triangle of Koch · Tendon of Todaro · Inferior isthmusTendon of Todaro"
+    },
+    "cardiac-surgery-important-lecture:p0044-u1": {
+      "figure": null,
+      "pdf_page": 44,
+      "reason": "no caption",
+      "caption": "Interatrial septum"
+    },
+    "cardiac-surgery-important-lecture:p0044-u2": {
+      "figure": null,
+      "pdf_page": 44,
+      "reason": "no caption",
+      "caption": "• Anterior and posterior cusps"
+    },
+    "cardiac-surgery-important-lecture:p0045-u1": {
+      "figure": null,
+      "pdf_page": 45,
+      "reason": "no caption",
+      "caption": "• Pulmonary valve ( pulmonary trunk  lungs  pulmonary veins  left atrium)"
+    },
+    "cardiac-surgery-important-lecture:p0046-u1": {
+      "figure": null,
+      "pdf_page": 46,
+      "reason": "no caption",
+      "caption": "• · Parietal band (ventriculo-infundibular fold) · Pulmonary valve"
+    },
+    "cardiac-surgery-important-lecture:p0047-u1": {
+      "figure": null,
+      "pdf_page": 47,
+      "reason": "no caption",
+      "caption": "The crista supraventricularis gives origin to two large muscular bands, the septal band (SB), which courses along the interventricular septum and the parietal band (PB), which is located along the fre"
+    },
+    "cardiac-surgery-important-lecture:p0047-u2": {
+      "figure": null,
+      "pdf_page": 47,
+      "reason": "no caption",
+      "caption": "Parietal band:"
+    },
+    "cardiac-surgery-important-lecture:p0048-u1": {
+      "figure": null,
+      "pdf_page": 48,
+      "reason": "no caption",
+      "caption": "VSD"
+    },
+    "cardiac-surgery-important-lecture:p0048-u2": {
+      "figure": null,
+      "pdf_page": 48,
+      "reason": "no caption",
+      "caption": "Pulmonary valve:"
+    },
+    "cardiac-surgery-important-lecture:p0049-u1": {
+      "figure": null,
+      "pdf_page": 49,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0050-u1": {
+      "figure": null,
+      "pdf_page": 50,
+      "reason": "no caption",
+      "caption": "Aortic valve"
+    },
+    "cardiac-surgery-important-lecture:p0051-u1": {
+      "figure": null,
+      "pdf_page": 51,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0051-u2": {
+      "figure": null,
+      "pdf_page": 51,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0052-u1": {
+      "figure": null,
+      "pdf_page": 52,
+      "reason": "no caption",
+      "caption": "· Sinuses of Valsalva · Nodulus Aranti and lunulae"
+    },
+    "cardiac-surgery-important-lecture:p0053-u1": {
+      "figure": null,
+      "pdf_page": 53,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0053-u2": {
+      "figure": null,
+      "pdf_page": 53,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0054-u1": {
+      "figure": null,
+      "pdf_page": 54,
+      "reason": "no caption",
+      "caption": "Atrioventricular Valve Function"
+    },
+    "cardiac-surgery-important-lecture:p0054-u2": {
+      "figure": null,
+      "pdf_page": 54,
+      "reason": "no caption",
+      "caption": "Semilunar Valve Function"
+    },
+    "cardiac-surgery-important-lecture:p0055-u1": {
+      "figure": null,
+      "pdf_page": 55,
+      "reason": "no caption",
+      "caption": "Myocardial band"
+    },
+    "cardiac-surgery-important-lecture:p0055-u2": {
+      "figure": null,
+      "pdf_page": 55,
+      "reason": "no caption",
+      "caption": "Function of myocardial band"
+    },
+    "cardiac-surgery-important-lecture:p0056-u1": {
+      "figure": null,
+      "pdf_page": 56,
+      "reason": "no caption",
+      "caption": "Sinoatrial node - anterolateral RA · Interatrial conduction pathways- not well defined and somewhat controversial Atrioventricular node - triangle of Koch Bundle of His - AV node to membranous septum,"
+    },
+    "cardiac-surgery-important-lecture:p0057-u1": {
+      "figure": null,
+      "pdf_page": 57,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0058-u1": {
+      "figure": null,
+      "pdf_page": 58,
+      "reason": "no caption",
+      "caption": "· Right coronary artery-- acute marginal, AV nodal, sinus node arteries (and PDA in right dominant hearts)"
+    },
+    "cardiac-surgery-important-lecture:p0059-u1": {
+      "figure": null,
+      "pdf_page": 59,
+      "reason": "no caption",
+      "caption": "Venous drainage of Heart"
+    },
+    "cardiac-surgery-important-lecture:p0060-u1": {
+      "figure": null,
+      "pdf_page": 60,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0061-u1": {
+      "figure": null,
+      "pdf_page": 61,
+      "reason": "no caption",
+      "caption": "• Heart muscle behaves as a functional syncytium"
+    },
+    "cardiac-surgery-important-lecture:p0062-u1": {
+      "figure": null,
+      "pdf_page": 62,
+      "reason": "no caption",
+      "caption": "• gap junctions (which permit action potentials to easily spread from one cardiac muscle cell to adjacent cells)."
+    },
+    "cardiac-surgery-important-lecture:p0063-u1": {
+      "figure": null,
+      "pdf_page": 63,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0067-u1": {
+      "figure": null,
+      "pdf_page": 67,
+      "reason": "no caption",
+      "caption": "Contraction of atria increase pressure inside atria to 4-6 mmHg in right atrium and about 7-8mmHg in left atrium."
+    },
+    "cardiac-surgery-important-lecture:p0068-u1": {
+      "figure": null,
+      "pdf_page": 68,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0068-u2": {
+      "figure": null,
+      "pdf_page": 68,
+      "reason": "no caption",
+      "caption": "Graphical presentation of cardiac cycle"
+    },
+    "cardiac-surgery-important-lecture:p0069-u1": {
+      "figure": null,
+      "pdf_page": 69,
+      "reason": "no caption",
+      "caption": "Pressure- volume loop"
+    },
+    "cardiac-surgery-important-lecture:p0071-u1": {
+      "figure": null,
+      "pdf_page": 71,
+      "reason": "no caption",
+      "caption": "Segments, Connections, morphology"
+    },
+    "cardiac-surgery-important-lecture:p0071-u2": {
+      "figure": null,
+      "pdf_page": 71,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0072-u1": {
+      "figure": null,
+      "pdf_page": 72,
+      "reason": "no caption",
+      "caption": "Visceroatrial situs {X,-,-}"
+    },
+    "cardiac-surgery-important-lecture:p0073-u1": {
+      "figure": null,
+      "pdf_page": 73,
+      "reason": "no caption",
+      "caption": "Asplenia- Right Isomerism, Polysplenia- Left Isomerism"
+    },
+    "cardiac-surgery-important-lecture:p0073-u2": {
+      "figure": null,
+      "pdf_page": 73,
+      "reason": "no caption",
+      "caption": "Thoracoabdominal situs {X,-,-}"
+    },
+    "cardiac-surgery-important-lecture:p0074-u1": {
+      "figure": null,
+      "pdf_page": 74,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0074-u2": {
+      "figure": null,
+      "pdf_page": 74,
+      "reason": "no caption",
+      "caption": "Atrial situs and thoracoabdominal situs usually concordant"
+    },
+    "cardiac-surgery-important-lecture:p0075-u1": {
+      "figure": null,
+      "pdf_page": 75,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0075-u2": {
+      "figure": null,
+      "pdf_page": 75,
+      "reason": "no caption",
+      "caption": "Situs Ambiguous {A,-,-}"
+    },
+    "cardiac-surgery-important-lecture:p0076-u1": {
+      "figure": null,
+      "pdf_page": 76,
+      "reason": "no caption",
+      "caption": "Ventricular loop {-,D/L/X,-}"
+    },
+    "cardiac-surgery-important-lecture:p0076-u2": {
+      "figure": null,
+      "pdf_page": 76,
+      "reason": "no caption",
+      "caption": "Morphologic RV"
+    },
+    "cardiac-surgery-important-lecture:p0077-u1": {
+      "figure": null,
+      "pdf_page": 77,
+      "reason": "no caption",
+      "caption": "Morphologic LV"
+    },
+    "cardiac-surgery-important-lecture:p0077-u2": {
+      "figure": null,
+      "pdf_page": 77,
+      "reason": "no caption",
+      "caption": "Hand rule/ Loop rule for ventricular orientation"
+    },
+    "cardiac-surgery-important-lecture:p0077-u3": {
+      "figure": null,
+      "pdf_page": 77,
+      "reason": "no caption",
+      "caption": "Hand rule"
+    },
+    "cardiac-surgery-important-lecture:p0078-u1": {
+      "figure": null,
+      "pdf_page": 78,
+      "reason": "no caption",
+      "caption": "Loop rule {-,D/L/X,-}"
+    },
+    "cardiac-surgery-important-lecture:p0078-u2": {
+      "figure": null,
+      "pdf_page": 78,
+      "reason": "no caption",
+      "caption": "Situs of great vessel {-,-,X}"
+    },
+    "cardiac-surgery-important-lecture:p0078-u3": {
+      "figure": null,
+      "pdf_page": 78,
+      "reason": "no caption",
+      "caption": "Situs of great vessels {-,-,S/I/D-TGA/ L-TGA}"
+    },
+    "cardiac-surgery-important-lecture:p0079-u1": {
+      "figure": null,
+      "pdf_page": 79,
+      "reason": "no caption",
+      "caption": " Aorta is left wise of MPA- L-MGV{-,-,L-MGV}"
+    },
+    "cardiac-surgery-important-lecture:p0079-u2": {
+      "figure": null,
+      "pdf_page": 79,
+      "reason": "no caption",
+      "caption": "Conotruncal abnormalities:"
+    },
+    "cardiac-surgery-important-lecture:p0079-u3": {
+      "figure": null,
+      "pdf_page": 79,
+      "reason": "no caption",
+      "caption": "Conotruncal anomalies"
+    },
+    "cardiac-surgery-important-lecture:p0080-u1": {
+      "figure": null,
+      "pdf_page": 80,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0080-u2": {
+      "figure": null,
+      "pdf_page": 80,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0081-u1": {
+      "figure": null,
+      "pdf_page": 81,
+      "reason": "no caption",
+      "caption": "Conotruncal abnormalities"
+    },
+    "cardiac-surgery-important-lecture:p0081-u2": {
+      "figure": null,
+      "pdf_page": 81,
+      "reason": "no caption",
+      "caption": "AV connection"
+    },
+    "cardiac-surgery-important-lecture:p0082-u1": {
+      "figure": null,
+      "pdf_page": 82,
+      "reason": "no caption",
+      "caption": "AV connection anomalies"
+    },
+    "cardiac-surgery-important-lecture:p0082-u2": {
+      "figure": null,
+      "pdf_page": 82,
+      "reason": "no caption",
+      "caption": "AV connection"
+    },
+    "cardiac-surgery-important-lecture:p0083-u1": {
+      "figure": null,
+      "pdf_page": 83,
+      "reason": "no caption",
+      "caption": "Ventriculoarterial connection"
+    },
+    "cardiac-surgery-important-lecture:p0084-u1": {
+      "figure": null,
+      "pdf_page": 84,
+      "reason": "no caption",
+      "caption": "Associated abnormalities"
+    },
+    "cardiac-surgery-important-lecture:p0086-u1": {
+      "figure": null,
+      "pdf_page": 86,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0087-u1": {
+      "figure": null,
+      "pdf_page": 87,
+      "reason": "no caption",
+      "caption": "``"
+    },
+    "cardiac-surgery-important-lecture:p0088-u1": {
+      "figure": null,
+      "pdf_page": 88,
+      "reason": "no caption",
+      "caption": "septal leaflet of the tricuspid valve, which can partially or completely close the defect."
+    },
+    "cardiac-surgery-important-lecture:p0089-u1": {
+      "figure": null,
+      "pdf_page": 89,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0095-u1": {
+      "figure": null,
+      "pdf_page": 95,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0095-u2": {
+      "figure": null,
+      "pdf_page": 95,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0095-u3": {
+      "figure": null,
+      "pdf_page": 95,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0097-u1": {
+      "figure": null,
+      "pdf_page": 97,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0101-u1": {
+      "figure": null,
+      "pdf_page": 101,
+      "reason": "no caption",
+      "caption": "units have some degree of PVR. If the PVR drops with administration of supplemental oxygen, surgery should be performed. Most of these children do not have elevated pulmonary artery pressure at rest a"
+    },
+    "cardiac-surgery-important-lecture:p0102-u1": {
+      "figure": null,
+      "pdf_page": 102,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0106-u1": {
+      "figure": null,
+      "pdf_page": 106,
+      "reason": "no caption",
+      "caption": "Atrial Partitioning"
+    },
+    "cardiac-surgery-important-lecture:p0106-u2": {
+      "figure": null,
+      "pdf_page": 106,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0106-u3": {
+      "figure": null,
+      "pdf_page": 106,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0107-u1": {
+      "figure": null,
+      "pdf_page": 107,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0107-u2": {
+      "figure": null,
+      "pdf_page": 107,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0108-u1": {
+      "figure": null,
+      "pdf_page": 108,
+      "reason": "no caption",
+      "caption": "Types of ASD"
+    },
+    "cardiac-surgery-important-lecture:p0108-u2": {
+      "figure": null,
+      "pdf_page": 108,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0110-u1": {
+      "figure": null,
+      "pdf_page": 110,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0111-u1": {
+      "figure": null,
+      "pdf_page": 111,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0116-u1": {
+      "figure": null,
+      "pdf_page": 116,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0117-u1": {
+      "figure": null,
+      "pdf_page": 117,
+      "reason": "no caption",
+      "caption": "ASD 20- ECG:"
+    },
+    "cardiac-surgery-important-lecture:p0118-u1": {
+      "figure": null,
+      "pdf_page": 118,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0121-u1": {
+      "figure": null,
+      "pdf_page": 121,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0122-u1": {
+      "figure": null,
+      "pdf_page": 122,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0123-u1": {
+      "figure": null,
+      "pdf_page": 123,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0123-u2": {
+      "figure": null,
+      "pdf_page": 123,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0124-u1": {
+      "figure": null,
+      "pdf_page": 124,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0124-u2": {
+      "figure": null,
+      "pdf_page": 124,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0125-u1": {
+      "figure": null,
+      "pdf_page": 125,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0125-u2": {
+      "figure": null,
+      "pdf_page": 125,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0126-u1": {
+      "figure": null,
+      "pdf_page": 126,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0126-u2": {
+      "figure": null,
+      "pdf_page": 126,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0131-u1": {
+      "figure": null,
+      "pdf_page": 131,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0132-u1": {
+      "figure": null,
+      "pdf_page": 132,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0132-u2": {
+      "figure": null,
+      "pdf_page": 132,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0133-u1": {
+      "figure": null,
+      "pdf_page": 133,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0133-u2": {
+      "figure": null,
+      "pdf_page": 133,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0134-u1": {
+      "figure": null,
+      "pdf_page": 134,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0135-u1": {
+      "figure": null,
+      "pdf_page": 135,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0136-u1": {
+      "figure": null,
+      "pdf_page": 136,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0137-u1": {
+      "figure": null,
+      "pdf_page": 137,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0144-u1": {
+      "figure": null,
+      "pdf_page": 144,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0145-u1": {
+      "figure": null,
+      "pdf_page": 145,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0146-u1": {
+      "figure": null,
+      "pdf_page": 146,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0146-u2": {
+      "figure": null,
+      "pdf_page": 146,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0147-u1": {
+      "figure": null,
+      "pdf_page": 147,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0147-u2": {
+      "figure": null,
+      "pdf_page": 147,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0148-u1": {
+      "figure": null,
+      "pdf_page": 148,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0151-u1": {
+      "figure": null,
+      "pdf_page": 151,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0152-u1": {
+      "figure": null,
+      "pdf_page": 152,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0152-u2": {
+      "figure": null,
+      "pdf_page": 152,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0153-u1": {
+      "figure": null,
+      "pdf_page": 153,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0153-u2": {
+      "figure": null,
+      "pdf_page": 153,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0154-u1": {
+      "figure": null,
+      "pdf_page": 154,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0155-u1": {
+      "figure": null,
+      "pdf_page": 155,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0155-u2": {
+      "figure": null,
+      "pdf_page": 155,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0161-u1": {
+      "figure": null,
+      "pdf_page": 161,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0165-u1": {
+      "figure": null,
+      "pdf_page": 165,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0165-u2": {
+      "figure": null,
+      "pdf_page": 165,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0166-u1": {
+      "figure": null,
+      "pdf_page": 166,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0166-u2": {
+      "figure": null,
+      "pdf_page": 166,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0166-u3": {
+      "figure": null,
+      "pdf_page": 166,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0167-u1": {
+      "figure": null,
+      "pdf_page": 167,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0167-u2": {
+      "figure": null,
+      "pdf_page": 167,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0169-u1": {
+      "figure": null,
+      "pdf_page": 169,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0171-u1": {
+      "figure": null,
+      "pdf_page": 171,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0173-u1": {
+      "figure": null,
+      "pdf_page": 173,
+      "reason": "no caption",
+      "caption": "annulus and main pulmonary artery. Disrupts integrity of pulmonary valve annulus and results in free PR. It is used when the PV annulus is restrictive."
+    },
+    "cardiac-surgery-important-lecture:p0174-u1": {
+      "figure": null,
+      "pdf_page": 174,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0174-u2": {
+      "figure": null,
+      "pdf_page": 174,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0175-u1": {
+      "figure": null,
+      "pdf_page": 175,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0175-u2": {
+      "figure": null,
+      "pdf_page": 175,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0176-u1": {
+      "figure": null,
+      "pdf_page": 176,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0176-u2": {
+      "figure": null,
+      "pdf_page": 176,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0176-u3": {
+      "figure": null,
+      "pdf_page": 176,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0177-u1": {
+      "figure": null,
+      "pdf_page": 177,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0177-u2": {
+      "figure": null,
+      "pdf_page": 177,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0178-u1": {
+      "figure": null,
+      "pdf_page": 178,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0178-u2": {
+      "figure": null,
+      "pdf_page": 178,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0179-u1": {
+      "figure": null,
+      "pdf_page": 179,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0179-u2": {
+      "figure": null,
+      "pdf_page": 179,
+      "reason": "no caption",
+      "caption": " Complexity of MAPCAs.  Lack of suitable tissue for reconstruction.  Need for small valved conduit and reoperation.  Long complex operation in small infants."
+    },
+    "cardiac-surgery-important-lecture:p0179-u3": {
+      "figure": null,
+      "pdf_page": 179,
+      "reason": "no caption",
+      "caption": " Complexity of MAPCAs.  Lack of suitable tissue for reconstruction.  Need for small valved conduit and reoperation.  Long complex operation in small infants."
+    },
+    "cardiac-surgery-important-lecture:p0180-u1": {
+      "figure": null,
+      "pdf_page": 180,
+      "reason": "no caption",
+      "caption": "Pulmonary Atresia and VSD. When can the VSD be closed ?"
+    },
+    "cardiac-surgery-important-lecture:p0181-u1": {
+      "figure": null,
+      "pdf_page": 181,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0182-u1": {
+      "figure": null,
+      "pdf_page": 182,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0183-u1": {
+      "figure": null,
+      "pdf_page": 183,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0185-u1": {
+      "figure": null,
+      "pdf_page": 185,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0186-u1": {
+      "figure": null,
+      "pdf_page": 186,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0187-u1": {
+      "figure": null,
+      "pdf_page": 187,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0187-u2": {
+      "figure": null,
+      "pdf_page": 187,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0190-u1": {
+      "figure": null,
+      "pdf_page": 190,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0191-u1": {
+      "figure": null,
+      "pdf_page": 191,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0191-u2": {
+      "figure": null,
+      "pdf_page": 191,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0192-u1": {
+      "figure": null,
+      "pdf_page": 192,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0192-u2": {
+      "figure": null,
+      "pdf_page": 192,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0195-u1": {
+      "figure": null,
+      "pdf_page": 195,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0195-u2": {
+      "figure": null,
+      "pdf_page": 195,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0195-u3": {
+      "figure": null,
+      "pdf_page": 195,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0196-u1": {
+      "figure": null,
+      "pdf_page": 196,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0196-u2": {
+      "figure": null,
+      "pdf_page": 196,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0197-u1": {
+      "figure": null,
+      "pdf_page": 197,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0197-u2": {
+      "figure": null,
+      "pdf_page": 197,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0198-u1": {
+      "figure": null,
+      "pdf_page": 198,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0198-u2": {
+      "figure": null,
+      "pdf_page": 198,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0199-u1": {
+      "figure": null,
+      "pdf_page": 199,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0200-u1": {
+      "figure": null,
+      "pdf_page": 200,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0200-u2": {
+      "figure": null,
+      "pdf_page": 200,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0200-u3": {
+      "figure": null,
+      "pdf_page": 200,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0201-u1": {
+      "figure": null,
+      "pdf_page": 201,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0205-u1": {
+      "figure": null,
+      "pdf_page": 205,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0205-u2": {
+      "figure": null,
+      "pdf_page": 205,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0211-u1": {
+      "figure": null,
+      "pdf_page": 211,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0211-u2": {
+      "figure": null,
+      "pdf_page": 211,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0212-u1": {
+      "figure": null,
+      "pdf_page": 212,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0213-u1": {
+      "figure": null,
+      "pdf_page": 213,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0213-u2": {
+      "figure": null,
+      "pdf_page": 213,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0214-u1": {
+      "figure": null,
+      "pdf_page": 214,
+      "reason": "no caption",
+      "caption": "Bidirectional Glenn"
+    },
+    "cardiac-surgery-important-lecture:p0214-u2": {
+      "figure": null,
+      "pdf_page": 214,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0216-u1": {
+      "figure": null,
+      "pdf_page": 216,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0216-u2": {
+      "figure": null,
+      "pdf_page": 216,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0216-u3": {
+      "figure": null,
+      "pdf_page": 216,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0217-u1": {
+      "figure": null,
+      "pdf_page": 217,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0222-u1": {
+      "figure": null,
+      "pdf_page": 222,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0222-u2": {
+      "figure": null,
+      "pdf_page": 222,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0223-u1": {
+      "figure": null,
+      "pdf_page": 223,
+      "reason": "no caption",
+      "caption": "zones, exit through housing outer perimeter by centrifugal force  Non-occlusive  Flow depends on upstream/downstream resistance  ( stops at ±500mm Hg)  Less haemolysis  Non-pulsatile  Used for l"
+    },
+    "cardiac-surgery-important-lecture:p0223-u2": {
+      "figure": null,
+      "pdf_page": 223,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0225-u1": {
+      "figure": null,
+      "pdf_page": 225,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0226-u1": {
+      "figure": null,
+      "pdf_page": 226,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0227-u1": {
+      "figure": null,
+      "pdf_page": 227,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0228-u1": {
+      "figure": null,
+      "pdf_page": 228,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0228-u2": {
+      "figure": null,
+      "pdf_page": 228,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0229-u1": {
+      "figure": null,
+      "pdf_page": 229,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0229-u2": {
+      "figure": null,
+      "pdf_page": 229,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0230-u1": {
+      "figure": null,
+      "pdf_page": 230,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0230-u2": {
+      "figure": null,
+      "pdf_page": 230,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0231-u1": {
+      "figure": null,
+      "pdf_page": 231,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0232-u1": {
+      "figure": null,
+      "pdf_page": 232,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0233-u1": {
+      "figure": null,
+      "pdf_page": 233,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0233-u2": {
+      "figure": null,
+      "pdf_page": 233,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0242-u1": {
+      "figure": null,
+      "pdf_page": 242,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0243-u1": {
+      "figure": null,
+      "pdf_page": 243,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0250-u1": {
+      "figure": null,
+      "pdf_page": 250,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0251-u1": {
+      "figure": null,
+      "pdf_page": 251,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0252-u1": {
+      "figure": null,
+      "pdf_page": 252,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0262-u1": {
+      "figure": null,
+      "pdf_page": 262,
+      "reason": "no caption",
+      "caption": "public health problem in developing countries. Epidemiology • The epidemiology of RF in developed countries has changed dramatically over the past decades. In developing areas, the prevalence is still"
+    },
+    "cardiac-surgery-important-lecture:p0263-u1": {
+      "figure": null,
+      "pdf_page": 263,
+      "reason": "no caption",
+      "caption": "Guidelines for the diagnosis of initial attack of rheumatic fever (Jones Criteria, 1992 Update)."
+    },
+    "cardiac-surgery-important-lecture:p0263-u2": {
+      "figure": null,
+      "pdf_page": 263,
+      "reason": "no caption",
+      "caption": "Guidelines for the diagnosis of initial attack of rheumatic fever (Jones Criteria, 1992 Update)."
+    },
+    "cardiac-surgery-important-lecture:p0264-u1": {
+      "figure": null,
+      "pdf_page": 264,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0265-u1": {
+      "figure": null,
+      "pdf_page": 265,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0266-u1": {
+      "figure": null,
+      "pdf_page": 266,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0267-u1": {
+      "figure": null,
+      "pdf_page": 267,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0267-u2": {
+      "figure": null,
+      "pdf_page": 267,
+      "reason": "no caption",
+      "caption": "swollen cusps, chordal rupture or papillary muscle dysfunction.  In the chronic phase, obstructive lesions are more frequent."
+    },
+    "cardiac-surgery-important-lecture:p0268-u1": {
+      "figure": null,
+      "pdf_page": 268,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0268-u2": {
+      "figure": null,
+      "pdf_page": 268,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0268-u3": {
+      "figure": null,
+      "pdf_page": 268,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0269-u1": {
+      "figure": null,
+      "pdf_page": 269,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0269-u2": {
+      "figure": null,
+      "pdf_page": 269,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0270-u1": {
+      "figure": null,
+      "pdf_page": 270,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0270-u2": {
+      "figure": null,
+      "pdf_page": 270,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0271-u1": {
+      "figure": null,
+      "pdf_page": 271,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0272-u1": {
+      "figure": null,
+      "pdf_page": 272,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0272-u2": {
+      "figure": null,
+      "pdf_page": 272,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0272-u3": {
+      "figure": null,
+      "pdf_page": 272,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0277-u1": {
+      "figure": null,
+      "pdf_page": 277,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0278-u1": {
+      "figure": null,
+      "pdf_page": 278,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0279-u1": {
+      "figure": null,
+      "pdf_page": 279,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0279-u2": {
+      "figure": null,
+      "pdf_page": 279,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0280-u1": {
+      "figure": null,
+      "pdf_page": 280,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0281-u1": {
+      "figure": null,
+      "pdf_page": 281,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0281-u2": {
+      "figure": null,
+      "pdf_page": 281,
+      "reason": "no caption",
+      "caption": "After left atriotomy and adequate exposure of the mitral valve, the anterior cusp is excised from the annulus and centrally spilt into two halves with its chordae tendineae complex, fixed to the oppos"
+    },
+    "cardiac-surgery-important-lecture:p0282-u1": {
+      "figure": null,
+      "pdf_page": 282,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0284-u1": {
+      "figure": null,
+      "pdf_page": 284,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0285-u1": {
+      "figure": null,
+      "pdf_page": 285,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0287-u1": {
+      "figure": null,
+      "pdf_page": 287,
+      "reason": "no caption",
+      "caption": "•"
+    },
+    "cardiac-surgery-important-lecture:p0287-u2": {
+      "figure": null,
+      "pdf_page": 287,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0287-u3": {
+      "figure": null,
+      "pdf_page": 287,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0290-u1": {
+      "figure": null,
+      "pdf_page": 290,
+      "reason": "no caption",
+      "caption": "pulmonary hemosiderosis"
+    },
+    "cardiac-surgery-important-lecture:p0291-u1": {
+      "figure": null,
+      "pdf_page": 291,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0292-u1": {
+      "figure": null,
+      "pdf_page": 292,
+      "reason": "no caption",
+      "caption": "Balloon valvuloplasty: Indicated for patients with class II-IV symptoms and valve area ≤ 1.5 cm2 or valve area > 1.5 cm2 and pulmonary HT (PA systolic pressure 50 mm Hg at rest or 60 mm Hg with exerci"
+    },
+    "cardiac-surgery-important-lecture:p0294-u1": {
+      "figure": null,
+      "pdf_page": 294,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0295-u1": {
+      "figure": null,
+      "pdf_page": 295,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0296-u1": {
+      "figure": null,
+      "pdf_page": 296,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0296-u2": {
+      "figure": null,
+      "pdf_page": 296,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0297-u1": {
+      "figure": null,
+      "pdf_page": 297,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0297-u2": {
+      "figure": null,
+      "pdf_page": 297,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0298-u1": {
+      "figure": null,
+      "pdf_page": 298,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0300-u1": {
+      "figure": null,
+      "pdf_page": 300,
+      "reason": "no caption",
+      "caption": "Standard left atrial approach/ Sondergaad"
+    },
+    "cardiac-surgery-important-lecture:p0300-u2": {
+      "figure": null,
+      "pdf_page": 300,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0301-u1": {
+      "figure": null,
+      "pdf_page": 301,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0301-u2": {
+      "figure": null,
+      "pdf_page": 301,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0301-u3": {
+      "figure": null,
+      "pdf_page": 301,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0302-u1": {
+      "figure": null,
+      "pdf_page": 302,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0302-u2": {
+      "figure": null,
+      "pdf_page": 302,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0303-u1": {
+      "figure": null,
+      "pdf_page": 303,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0304-u1": {
+      "figure": null,
+      "pdf_page": 304,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0304-u2": {
+      "figure": null,
+      "pdf_page": 304,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0306-u1": {
+      "figure": null,
+      "pdf_page": 306,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0307-u1": {
+      "figure": null,
+      "pdf_page": 307,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0308-u1": {
+      "figure": null,
+      "pdf_page": 308,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0309-u1": {
+      "figure": null,
+      "pdf_page": 309,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0309-u2": {
+      "figure": null,
+      "pdf_page": 309,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0310-u1": {
+      "figure": null,
+      "pdf_page": 310,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0310-u2": {
+      "figure": null,
+      "pdf_page": 310,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0311-u1": {
+      "figure": null,
+      "pdf_page": 311,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0311-u2": {
+      "figure": null,
+      "pdf_page": 311,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0311-u3": {
+      "figure": null,
+      "pdf_page": 311,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0312-u1": {
+      "figure": null,
+      "pdf_page": 312,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0314-u1": {
+      "figure": null,
+      "pdf_page": 314,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0315-u1": {
+      "figure": null,
+      "pdf_page": 315,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0316-u1": {
+      "figure": null,
+      "pdf_page": 316,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0319-u1": {
+      "figure": null,
+      "pdf_page": 319,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0320-u1": {
+      "figure": null,
+      "pdf_page": 320,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0322-u1": {
+      "figure": null,
+      "pdf_page": 322,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0322-u2": {
+      "figure": null,
+      "pdf_page": 322,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0324-u1": {
+      "figure": null,
+      "pdf_page": 324,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0325-u1": {
+      "figure": null,
+      "pdf_page": 325,
+      "reason": "no caption",
+      "caption": "•"
+    },
+    "cardiac-surgery-important-lecture:p0325-u2": {
+      "figure": null,
+      "pdf_page": 325,
+      "reason": "no caption",
+      "caption": "Difficult Valve excision"
+    },
+    "cardiac-surgery-important-lecture:p0328-u1": {
+      "figure": null,
+      "pdf_page": 328,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0329-u1": {
+      "figure": null,
+      "pdf_page": 329,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0329-u2": {
+      "figure": null,
+      "pdf_page": 329,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0329-u3": {
+      "figure": null,
+      "pdf_page": 329,
+      "reason": "no caption",
+      "caption": "Unlike traditional heart valve replacements, the Perceval S is self-anchoring, which means that it does not need to be sutured into place. Because no sutures are required, using the Perceval S results"
+    },
+    "cardiac-surgery-important-lecture:p0330-u1": {
+      "figure": null,
+      "pdf_page": 330,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0331-u1": {
+      "figure": null,
+      "pdf_page": 331,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0332-u1": {
+      "figure": null,
+      "pdf_page": 332,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0333-u1": {
+      "figure": null,
+      "pdf_page": 333,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0334-u1": {
+      "figure": null,
+      "pdf_page": 334,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0334-u2": {
+      "figure": null,
+      "pdf_page": 334,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0334-u3": {
+      "figure": null,
+      "pdf_page": 334,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0335-u1": {
+      "figure": null,
+      "pdf_page": 335,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0335-u2": {
+      "figure": null,
+      "pdf_page": 335,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0336-u1": {
+      "figure": null,
+      "pdf_page": 336,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0336-u2": {
+      "figure": null,
+      "pdf_page": 336,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0337-u1": {
+      "figure": null,
+      "pdf_page": 337,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0338-u1": {
+      "figure": null,
+      "pdf_page": 338,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0338-u2": {
+      "figure": null,
+      "pdf_page": 338,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0338-u3": {
+      "figure": null,
+      "pdf_page": 338,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0339-u1": {
+      "figure": null,
+      "pdf_page": 339,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0340-u1": {
+      "figure": null,
+      "pdf_page": 340,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0342-u1": {
+      "figure": null,
+      "pdf_page": 342,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0342-u2": {
+      "figure": null,
+      "pdf_page": 342,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0344-u1": {
+      "figure": null,
+      "pdf_page": 344,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0345-u1": {
+      "figure": null,
+      "pdf_page": 345,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0346-u1": {
+      "figure": null,
+      "pdf_page": 346,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0346-u2": {
+      "figure": null,
+      "pdf_page": 346,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0347-u1": {
+      "figure": null,
+      "pdf_page": 347,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0347-u2": {
+      "figure": null,
+      "pdf_page": 347,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0348-u1": {
+      "figure": null,
+      "pdf_page": 348,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0348-u2": {
+      "figure": null,
+      "pdf_page": 348,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0348-u3": {
+      "figure": null,
+      "pdf_page": 348,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0349-u1": {
+      "figure": null,
+      "pdf_page": 349,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0349-u2": {
+      "figure": null,
+      "pdf_page": 349,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0350-u1": {
+      "figure": null,
+      "pdf_page": 350,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0350-u2": {
+      "figure": null,
+      "pdf_page": 350,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0351-u1": {
+      "figure": null,
+      "pdf_page": 351,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0351-u2": {
+      "figure": null,
+      "pdf_page": 351,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0351-u3": {
+      "figure": null,
+      "pdf_page": 351,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0352-u1": {
+      "figure": null,
+      "pdf_page": 352,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0352-u2": {
+      "figure": null,
+      "pdf_page": 352,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0353-u1": {
+      "figure": null,
+      "pdf_page": 353,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0353-u2": {
+      "figure": null,
+      "pdf_page": 353,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0353-u3": {
+      "figure": null,
+      "pdf_page": 353,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0354-u1": {
+      "figure": null,
+      "pdf_page": 354,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0354-u2": {
+      "figure": null,
+      "pdf_page": 354,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0355-u1": {
+      "figure": null,
+      "pdf_page": 355,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0356-u1": {
+      "figure": null,
+      "pdf_page": 356,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0356-u2": {
+      "figure": null,
+      "pdf_page": 356,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0357-u1": {
+      "figure": null,
+      "pdf_page": 357,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0357-u2": {
+      "figure": null,
+      "pdf_page": 357,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0359-u1": {
+      "figure": null,
+      "pdf_page": 359,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0359-u2": {
+      "figure": null,
+      "pdf_page": 359,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0359-u3": {
+      "figure": null,
+      "pdf_page": 359,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0360-u1": {
+      "figure": null,
+      "pdf_page": 360,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0360-u2": {
+      "figure": null,
+      "pdf_page": 360,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0360-u3": {
+      "figure": null,
+      "pdf_page": 360,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0361-u1": {
+      "figure": null,
+      "pdf_page": 361,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0361-u2": {
+      "figure": null,
+      "pdf_page": 361,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0361-u3": {
+      "figure": null,
+      "pdf_page": 361,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0362-u1": {
+      "figure": null,
+      "pdf_page": 362,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0362-u2": {
+      "figure": null,
+      "pdf_page": 362,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0363-u1": {
+      "figure": null,
+      "pdf_page": 363,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0364-u1": {
+      "figure": null,
+      "pdf_page": 364,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0364-u2": {
+      "figure": null,
+      "pdf_page": 364,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0365-u1": {
+      "figure": null,
+      "pdf_page": 365,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0366-u1": {
+      "figure": null,
+      "pdf_page": 366,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0366-u2": {
+      "figure": null,
+      "pdf_page": 366,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0366-u3": {
+      "figure": null,
+      "pdf_page": 366,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0369-u1": {
+      "figure": null,
+      "pdf_page": 369,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0371-u1": {
+      "figure": null,
+      "pdf_page": 371,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0372-u1": {
+      "figure": null,
+      "pdf_page": 372,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0372-u2": {
+      "figure": null,
+      "pdf_page": 372,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0373-u1": {
+      "figure": null,
+      "pdf_page": 373,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0374-u1": {
+      "figure": null,
+      "pdf_page": 374,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0376-u1": {
+      "figure": null,
+      "pdf_page": 376,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0377-u1": {
+      "figure": null,
+      "pdf_page": 377,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0378-u1": {
+      "figure": null,
+      "pdf_page": 378,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0379-u1": {
+      "figure": null,
+      "pdf_page": 379,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0379-u2": {
+      "figure": null,
+      "pdf_page": 379,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0380-u1": {
+      "figure": null,
+      "pdf_page": 380,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0380-u2": {
+      "figure": null,
+      "pdf_page": 380,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0381-u1": {
+      "figure": null,
+      "pdf_page": 381,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0381-u2": {
+      "figure": null,
+      "pdf_page": 381,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0382-u1": {
+      "figure": null,
+      "pdf_page": 382,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0382-u2": {
+      "figure": null,
+      "pdf_page": 382,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0384-u1": {
+      "figure": null,
+      "pdf_page": 384,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0384-u2": {
+      "figure": null,
+      "pdf_page": 384,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0385-u1": {
+      "figure": null,
+      "pdf_page": 385,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0386-u1": {
+      "figure": null,
+      "pdf_page": 386,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0388-u1": {
+      "figure": null,
+      "pdf_page": 388,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0389-u1": {
+      "figure": null,
+      "pdf_page": 389,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0389-u2": {
+      "figure": null,
+      "pdf_page": 389,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0390-u1": {
+      "figure": null,
+      "pdf_page": 390,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0391-u1": {
+      "figure": null,
+      "pdf_page": 391,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0391-u2": {
+      "figure": null,
+      "pdf_page": 391,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0392-u1": {
+      "figure": null,
+      "pdf_page": 392,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0393-u1": {
+      "figure": null,
+      "pdf_page": 393,
+      "reason": "no caption",
+      "caption": "Two techniques to avoid injury to conduction bundle & RCA"
+    },
+    "cardiac-surgery-important-lecture:p0397-u1": {
+      "figure": null,
+      "pdf_page": 397,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0399-u1": {
+      "figure": null,
+      "pdf_page": 399,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0403-u1": {
+      "figure": null,
+      "pdf_page": 403,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0404-u1": {
+      "figure": null,
+      "pdf_page": 404,
+      "reason": "no caption",
+      "caption": " Long saphenous Vein  Short saphenous vein  Upper limb veins  LITA  RITA  Radial artery  Gastroepiploic artery  Inferior epigastric artery  Cryopreserved allografts"
+    },
+    "cardiac-surgery-important-lecture:p0408-u1": {
+      "figure": null,
+      "pdf_page": 408,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0408-u2": {
+      "figure": null,
+      "pdf_page": 408,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0409-u1": {
+      "figure": null,
+      "pdf_page": 409,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0412-u1": {
+      "figure": null,
+      "pdf_page": 412,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0412-u2": {
+      "figure": null,
+      "pdf_page": 412,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0412-u3": {
+      "figure": null,
+      "pdf_page": 412,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0413-u1": {
+      "figure": null,
+      "pdf_page": 413,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0413-u2": {
+      "figure": null,
+      "pdf_page": 413,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0414-u1": {
+      "figure": null,
+      "pdf_page": 414,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0414-u2": {
+      "figure": null,
+      "pdf_page": 414,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0415-u1": {
+      "figure": null,
+      "pdf_page": 415,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0416-u1": {
+      "figure": null,
+      "pdf_page": 416,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0416-u2": {
+      "figure": null,
+      "pdf_page": 416,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0416-u3": {
+      "figure": null,
+      "pdf_page": 416,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0417-u1": {
+      "figure": null,
+      "pdf_page": 417,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0417-u2": {
+      "figure": null,
+      "pdf_page": 417,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0418-u1": {
+      "figure": null,
+      "pdf_page": 418,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0418-u2": {
+      "figure": null,
+      "pdf_page": 418,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0419-u1": {
+      "figure": null,
+      "pdf_page": 419,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0419-u2": {
+      "figure": null,
+      "pdf_page": 419,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0419-u3": {
+      "figure": null,
+      "pdf_page": 419,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0420-u1": {
+      "figure": null,
+      "pdf_page": 420,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0420-u2": {
+      "figure": null,
+      "pdf_page": 420,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0420-u3": {
+      "figure": null,
+      "pdf_page": 420,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0421-u1": {
+      "figure": null,
+      "pdf_page": 421,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0422-u1": {
+      "figure": null,
+      "pdf_page": 422,
+      "reason": "no caption",
+      "caption": "."
+    },
+    "cardiac-surgery-important-lecture:p0422-u2": {
+      "figure": null,
+      "pdf_page": 422,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0423-u1": {
+      "figure": null,
+      "pdf_page": 423,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0423-u2": {
+      "figure": null,
+      "pdf_page": 423,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0424-u1": {
+      "figure": null,
+      "pdf_page": 424,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0424-u2": {
+      "figure": null,
+      "pdf_page": 424,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0425-u1": {
+      "figure": null,
+      "pdf_page": 425,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0425-u2": {
+      "figure": null,
+      "pdf_page": 425,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0426-u1": {
+      "figure": null,
+      "pdf_page": 426,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0426-u2": {
+      "figure": null,
+      "pdf_page": 426,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0427-u1": {
+      "figure": null,
+      "pdf_page": 427,
+      "reason": "no caption",
+      "caption": "Mitral valve repairBackground information:"
+    },
+    "cardiac-surgery-important-lecture:p0428-u1": {
+      "figure": null,
+      "pdf_page": 428,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0428-u2": {
+      "figure": null,
+      "pdf_page": 428,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0429-u1": {
+      "figure": null,
+      "pdf_page": 429,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0430-u1": {
+      "figure": null,
+      "pdf_page": 430,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0430-u2": {
+      "figure": null,
+      "pdf_page": 430,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0431-u1": {
+      "figure": null,
+      "pdf_page": 431,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0431-u2": {
+      "figure": null,
+      "pdf_page": 431,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0431-u3": {
+      "figure": null,
+      "pdf_page": 431,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0431-u4": {
+      "figure": null,
+      "pdf_page": 431,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0432-u1": {
+      "figure": null,
+      "pdf_page": 432,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0432-u2": {
+      "figure": null,
+      "pdf_page": 432,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0433-u1": {
+      "figure": null,
+      "pdf_page": 433,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0433-u2": {
+      "figure": null,
+      "pdf_page": 433,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0433-u3": {
+      "figure": null,
+      "pdf_page": 433,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0433-u4": {
+      "figure": null,
+      "pdf_page": 433,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0433-u5": {
+      "figure": null,
+      "pdf_page": 433,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0434-u1": {
+      "figure": null,
+      "pdf_page": 434,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0434-u2": {
+      "figure": null,
+      "pdf_page": 434,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0434-u3": {
+      "figure": null,
+      "pdf_page": 434,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0439-u1": {
+      "figure": null,
+      "pdf_page": 439,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0440-u1": {
+      "figure": null,
+      "pdf_page": 440,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0442-u1": {
+      "figure": null,
+      "pdf_page": 442,
+      "reason": "no caption",
+      "caption": "Cooley, 1959, The first surgical treatment of large dyskinetic, LV aneurysm on CPB Linear closure, does not address septal aneurysm, distortion of LV geometry and persistence of this damaged area lead"
+    },
+    "cardiac-surgery-important-lecture:p0443-u1": {
+      "figure": null,
+      "pdf_page": 443,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0443-u2": {
+      "figure": null,
+      "pdf_page": 443,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0444-u1": {
+      "figure": null,
+      "pdf_page": 444,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0444-u2": {
+      "figure": null,
+      "pdf_page": 444,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0445-u1": {
+      "figure": null,
+      "pdf_page": 445,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0446-u1": {
+      "figure": null,
+      "pdf_page": 446,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0446-u2": {
+      "figure": null,
+      "pdf_page": 446,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0446-u3": {
+      "figure": null,
+      "pdf_page": 446,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0446-u4": {
+      "figure": null,
+      "pdf_page": 446,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0447-u1": {
+      "figure": null,
+      "pdf_page": 447,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0447-u2": {
+      "figure": null,
+      "pdf_page": 447,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0447-u3": {
+      "figure": null,
+      "pdf_page": 447,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0448-u1": {
+      "figure": null,
+      "pdf_page": 448,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0448-u2": {
+      "figure": null,
+      "pdf_page": 448,
+      "reason": "no caption",
+      "caption": "Triangular patch ventriculoplasty"
+    },
+    "cardiac-surgery-important-lecture:p0448-u3": {
+      "figure": null,
+      "pdf_page": 448,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0449-u1": {
+      "figure": null,
+      "pdf_page": 449,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0449-u2": {
+      "figure": null,
+      "pdf_page": 449,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0449-u3": {
+      "figure": null,
+      "pdf_page": 449,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0450-u1": {
+      "figure": null,
+      "pdf_page": 450,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0451-u1": {
+      "figure": null,
+      "pdf_page": 451,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0451-u2": {
+      "figure": null,
+      "pdf_page": 451,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0451-u3": {
+      "figure": null,
+      "pdf_page": 451,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0454-u1": {
+      "figure": null,
+      "pdf_page": 454,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0455-u1": {
+      "figure": null,
+      "pdf_page": 455,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0455-u2": {
+      "figure": null,
+      "pdf_page": 455,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0456-u1": {
+      "figure": null,
+      "pdf_page": 456,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0456-u2": {
+      "figure": null,
+      "pdf_page": 456,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0457-u1": {
+      "figure": null,
+      "pdf_page": 457,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0457-u2": {
+      "figure": null,
+      "pdf_page": 457,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0457-u3": {
+      "figure": null,
+      "pdf_page": 457,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0458-u1": {
+      "figure": null,
+      "pdf_page": 458,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0458-u2": {
+      "figure": null,
+      "pdf_page": 458,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0460-u1": {
+      "figure": null,
+      "pdf_page": 460,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0460-u2": {
+      "figure": null,
+      "pdf_page": 460,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0460-u3": {
+      "figure": null,
+      "pdf_page": 460,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0461-u1": {
+      "figure": null,
+      "pdf_page": 461,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0461-u2": {
+      "figure": null,
+      "pdf_page": 461,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0461-u3": {
+      "figure": null,
+      "pdf_page": 461,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0462-u1": {
+      "figure": null,
+      "pdf_page": 462,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0463-u1": {
+      "figure": null,
+      "pdf_page": 463,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0464-u1": {
+      "figure": null,
+      "pdf_page": 464,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0464-u2": {
+      "figure": null,
+      "pdf_page": 464,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0465-u1": {
+      "figure": null,
+      "pdf_page": 465,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0466-u1": {
+      "figure": null,
+      "pdf_page": 466,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0466-u2": {
+      "figure": null,
+      "pdf_page": 466,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0466-u3": {
+      "figure": null,
+      "pdf_page": 466,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0467-u1": {
+      "figure": null,
+      "pdf_page": 467,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0471-u1": {
+      "figure": null,
+      "pdf_page": 471,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0475-u1": {
+      "figure": null,
+      "pdf_page": 475,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0475-u2": {
+      "figure": null,
+      "pdf_page": 475,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0475-u3": {
+      "figure": null,
+      "pdf_page": 475,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0477-u1": {
+      "figure": null,
+      "pdf_page": 477,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0477-u2": {
+      "figure": null,
+      "pdf_page": 477,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0480-u1": {
+      "figure": null,
+      "pdf_page": 480,
+      "reason": "no caption",
+      "caption": "Slow vs. rapid fluid accumulation"
+    },
+    "cardiac-surgery-important-lecture:p0480-u2": {
+      "figure": null,
+      "pdf_page": 480,
+      "reason": "no caption",
+      "caption": "Acute vs. Chronic"
+    },
+    "cardiac-surgery-important-lecture:p0483-u1": {
+      "figure": null,
+      "pdf_page": 483,
+      "reason": "no caption",
+      "caption": "hear"
+    },
+    "cardiac-surgery-important-lecture:p0484-u1": {
+      "figure": null,
+      "pdf_page": 484,
+      "reason": "no caption",
+      "caption": "Pulsus Paradoxus"
+    },
+    "cardiac-surgery-important-lecture:p0485-u1": {
+      "figure": null,
+      "pdf_page": 485,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0485-u2": {
+      "figure": null,
+      "pdf_page": 485,
+      "reason": "no caption",
+      "caption": "Pulsus Paradoxus:"
+    },
+    "cardiac-surgery-important-lecture:p0486-u1": {
+      "figure": null,
+      "pdf_page": 486,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0487-u1": {
+      "figure": null,
+      "pdf_page": 487,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0488-u1": {
+      "figure": null,
+      "pdf_page": 488,
+      "reason": "no caption",
+      "caption": "ECG:"
+    },
+    "cardiac-surgery-important-lecture:p0488-u2": {
+      "figure": null,
+      "pdf_page": 488,
+      "reason": "no caption",
+      "caption": "ECG:"
+    },
+    "cardiac-surgery-important-lecture:p0488-u3": {
+      "figure": null,
+      "pdf_page": 488,
+      "reason": "no caption",
+      "caption": "Pericarditis"
+    },
+    "cardiac-surgery-important-lecture:p0489-u1": {
+      "figure": null,
+      "pdf_page": 489,
+      "reason": "no caption",
+      "caption": "Chest X Ray"
+    },
+    "cardiac-surgery-important-lecture:p0490-u1": {
+      "figure": null,
+      "pdf_page": 490,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0490-u2": {
+      "figure": null,
+      "pdf_page": 490,
+      "reason": "no caption",
+      "caption": "Swinging of the Heart with a Large Pericardial Effusion (PE), Causing Electrical Alternation and Consequent Tamponade"
+    },
+    "cardiac-surgery-important-lecture:p0491-u1": {
+      "figure": null,
+      "pdf_page": 491,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0491-u2": {
+      "figure": null,
+      "pdf_page": 491,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0492-u1": {
+      "figure": null,
+      "pdf_page": 492,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0495-u1": {
+      "figure": null,
+      "pdf_page": 495,
+      "reason": "no caption",
+      "caption": "Gross anatomic features of relapsing pericarditis. Left, Anterior view of fibrinous pericardium in a patient with recurrent pericarditis. Right, Thickened fibrinous pericardium after surgical pericard"
+    },
+    "cardiac-surgery-important-lecture:p0496-u1": {
+      "figure": null,
+      "pdf_page": 496,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0497-u1": {
+      "figure": null,
+      "pdf_page": 497,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0497-u2": {
+      "figure": null,
+      "pdf_page": 497,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0503-u1": {
+      "figure": null,
+      "pdf_page": 503,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0508-u1": {
+      "figure": null,
+      "pdf_page": 508,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0508-u2": {
+      "figure": null,
+      "pdf_page": 508,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0509-u1": {
+      "figure": null,
+      "pdf_page": 509,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0509-u2": {
+      "figure": null,
+      "pdf_page": 509,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0510-u1": {
+      "figure": null,
+      "pdf_page": 510,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0510-u2": {
+      "figure": null,
+      "pdf_page": 510,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0511-u1": {
+      "figure": null,
+      "pdf_page": 511,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0511-u2": {
+      "figure": null,
+      "pdf_page": 511,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0512-u1": {
+      "figure": null,
+      "pdf_page": 512,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0512-u2": {
+      "figure": null,
+      "pdf_page": 512,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0512-u3": {
+      "figure": null,
+      "pdf_page": 512,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0513-u1": {
+      "figure": null,
+      "pdf_page": 513,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0514-u1": {
+      "figure": null,
+      "pdf_page": 514,
+      "reason": "no caption",
+      "caption": "• The absence of another well-defined cause of the disease."
+    },
+    "cardiac-surgery-important-lecture:p0514-u2": {
+      "figure": null,
+      "pdf_page": 514,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0515-u1": {
+      "figure": null,
+      "pdf_page": 515,
+      "reason": "no caption",
+      "caption": "Immune-Mediated Inflammatory Diseases"
+    },
+    "cardiac-surgery-important-lecture:p0520-u1": {
+      "figure": null,
+      "pdf_page": 520,
+      "reason": "no caption",
+      "caption": "Challenges in Cardiac Patients"
+    },
+    "cardiac-surgery-important-lecture:p0523-u1": {
+      "figure": null,
+      "pdf_page": 523,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0524-u1": {
+      "figure": null,
+      "pdf_page": 524,
+      "reason": "no caption",
+      "caption": "• Similar to bypass used in the operating room but can be used for longer periods of time"
+    },
+    "cardiac-surgery-important-lecture:p0525-u1": {
+      "figure": null,
+      "pdf_page": 525,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0526-u1": {
+      "figure": null,
+      "pdf_page": 526,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0526-u2": {
+      "figure": null,
+      "pdf_page": 526,
+      "reason": "no caption",
+      "caption": "VAD (Ventricular Assist Devices)"
+    },
+    "cardiac-surgery-important-lecture:p0531-u1": {
+      "figure": null,
+      "pdf_page": 531,
+      "reason": "no caption",
+      "caption": "CLASSIFICATION / On the basis of three functions"
+    },
+    "cardiac-surgery-important-lecture:p0533-u1": {
+      "figure": null,
+      "pdf_page": 533,
+      "reason": "no caption",
+      "caption": "A/C mode"
+    },
+    "cardiac-surgery-important-lecture:p0534-u1": {
+      "figure": null,
+      "pdf_page": 534,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0535-u1": {
+      "figure": null,
+      "pdf_page": 535,
+      "reason": "no caption",
+      "caption": "Pressure support ventilation"
+    },
+    "cardiac-surgery-important-lecture:p0536-u1": {
+      "figure": null,
+      "pdf_page": 536,
+      "reason": "no caption",
+      "caption": "Mechanical ventilation that is achieved regardless of the patient's spontaneous breathing, but that uses pressure as the major determining variable, along with rate and time, of how much air the patie"
+    },
+    "cardiac-surgery-important-lecture:p0545-u1": {
+      "figure": null,
+      "pdf_page": 545,
+      "reason": "no caption",
+      "caption": "Conduction tissue and its pacemaker rate"
+    },
+    "cardiac-surgery-important-lecture:p0545-u2": {
+      "figure": null,
+      "pdf_page": 545,
+      "reason": "no caption",
+      "caption": "NORMAL ECG"
+    },
+    "cardiac-surgery-important-lecture:p0546-u1": {
+      "figure": null,
+      "pdf_page": 546,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0547-u1": {
+      "figure": null,
+      "pdf_page": 547,
+      "reason": "no caption",
+      "caption": "Bradyarrhythmia"
+    },
+    "cardiac-surgery-important-lecture:p0547-u2": {
+      "figure": null,
+      "pdf_page": 547,
+      "reason": "no caption",
+      "caption": "Bradyarrhythmia of AV block"
+    },
+    "cardiac-surgery-important-lecture:p0548-u1": {
+      "figure": null,
+      "pdf_page": 548,
+      "reason": "no caption",
+      "caption": "Supraventricular Tachycardia, ESC 2019"
+    },
+    "cardiac-surgery-important-lecture:p0548-u2": {
+      "figure": null,
+      "pdf_page": 548,
+      "reason": "no caption",
+      "caption": "D/D Narrow QRS vs. Wide QRS"
+    },
+    "cardiac-surgery-important-lecture:p0549-u1": {
+      "figure": null,
+      "pdf_page": 549,
+      "reason": "no caption",
+      "caption": "Ventricular Tachycardia Classification"
+    },
+    "cardiac-surgery-important-lecture:p0550-u1": {
+      "figure": null,
+      "pdf_page": 550,
+      "reason": "no caption",
+      "caption": "Mechanisms of Cardiac Arrhythmias."
+    },
+    "cardiac-surgery-important-lecture:p0550-u2": {
+      "figure": null,
+      "pdf_page": 550,
+      "reason": "no caption",
+      "caption": "Reentry"
+    },
+    "cardiac-surgery-important-lecture:p0551-u1": {
+      "figure": null,
+      "pdf_page": 551,
+      "reason": "no caption",
+      "caption": "needs unidirectional block, altered conduction velocity, altered refractory period, abnormal connection"
+    },
+    "cardiac-surgery-important-lecture:p0553-u1": {
+      "figure": null,
+      "pdf_page": 553,
+      "reason": "no caption",
+      "caption": "Antiarrhythmic drug-Indication"
+    },
+    "cardiac-surgery-important-lecture:p0554-u1": {
+      "figure": null,
+      "pdf_page": 554,
+      "reason": "no caption",
+      "caption": "• Surgical complications Post-operative blood transfusion required"
+    },
+    "cardiac-surgery-important-lecture:p0555-u1": {
+      "figure": null,
+      "pdf_page": 555,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0555-u2": {
+      "figure": null,
+      "pdf_page": 555,
+      "reason": "no caption",
+      "caption": "Ventricular Tachycardia"
+    },
+    "cardiac-surgery-important-lecture:p0556-u1": {
+      "figure": null,
+      "pdf_page": 556,
+      "reason": "no caption",
+      "caption": "ACLS"
+    },
+    "cardiac-surgery-important-lecture:p0559-u1": {
+      "figure": null,
+      "pdf_page": 559,
+      "reason": "no caption",
+      "caption": "Cardiac Pacing for the Surgeons"
+    },
+    "cardiac-surgery-important-lecture:p0559-u2": {
+      "figure": null,
+      "pdf_page": 559,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0561-u1": {
+      "figure": null,
+      "pdf_page": 561,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0563-u1": {
+      "figure": null,
+      "pdf_page": 563,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0563-u2": {
+      "figure": null,
+      "pdf_page": 563,
+      "reason": "no caption",
+      "caption": "Indications for Pacing for Sinus Node Dysfunction"
+    },
+    "cardiac-surgery-important-lecture:p0564-u1": {
+      "figure": null,
+      "pdf_page": 564,
+      "reason": "no caption",
+      "caption": "Basic pacemaker function"
+    },
+    "cardiac-surgery-important-lecture:p0565-u1": {
+      "figure": null,
+      "pdf_page": 565,
+      "reason": "no caption",
+      "caption": "intrinsic beats"
+    },
+    "cardiac-surgery-important-lecture:p0566-u1": {
+      "figure": null,
+      "pdf_page": 566,
+      "reason": "no caption",
+      "caption": "• Pulse generators can be set to a fixed-rate (asynchronous) or demand (synchronous) mode. In the fixed-rate mode, an impulse is produced at a set rate and has no relationship to the patient's intrins"
+    },
+    "cardiac-surgery-important-lecture:p0567-u1": {
+      "figure": null,
+      "pdf_page": 567,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0568-u1": {
+      "figure": null,
+      "pdf_page": 568,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0569-u1": {
+      "figure": null,
+      "pdf_page": 569,
+      "reason": "no caption",
+      "caption": "• Presence of Chronotropic Incompetence"
+    },
+    "cardiac-surgery-important-lecture:p0570-u1": {
+      "figure": null,
+      "pdf_page": 570,
+      "reason": "no caption",
+      "caption": "in groups of heart failure patients."
+    },
+    "cardiac-surgery-important-lecture:p0571-u1": {
+      "figure": null,
+      "pdf_page": 571,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0572-u1": {
+      "figure": null,
+      "pdf_page": 572,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0573-u1": {
+      "figure": null,
+      "pdf_page": 573,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0574-u1": {
+      "figure": null,
+      "pdf_page": 574,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0575-u1": {
+      "figure": null,
+      "pdf_page": 575,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0576-u1": {
+      "figure": null,
+      "pdf_page": 576,
+      "reason": "no caption",
+      "caption": "Diagnostic Procedures in Cardiothoracic surgery"
+    },
+    "cardiac-surgery-important-lecture:p0576-u2": {
+      "figure": null,
+      "pdf_page": 576,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0577-u1": {
+      "figure": null,
+      "pdf_page": 577,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0577-u2": {
+      "figure": null,
+      "pdf_page": 577,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0578-u1": {
+      "figure": null,
+      "pdf_page": 578,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0578-u2": {
+      "figure": null,
+      "pdf_page": 578,
+      "reason": "no caption",
+      "caption": "ECG-Waveforms and Intervals"
+    },
+    "cardiac-surgery-important-lecture:p0579-u1": {
+      "figure": null,
+      "pdf_page": 579,
+      "reason": "no caption",
+      "caption": "Standard Limb Leads"
+    },
+    "cardiac-surgery-important-lecture:p0579-u2": {
+      "figure": null,
+      "pdf_page": 579,
+      "reason": "no caption",
+      "caption": "All Limb Leads"
+    },
+    "cardiac-surgery-important-lecture:p0579-u3": {
+      "figure": null,
+      "pdf_page": 579,
+      "reason": "no caption",
+      "caption": "Precordial Leads"
+    },
+    "cardiac-surgery-important-lecture:p0580-u1": {
+      "figure": null,
+      "pdf_page": 580,
+      "reason": "no caption",
+      "caption": "Precordial Leads"
+    },
+    "cardiac-surgery-important-lecture:p0580-u2": {
+      "figure": null,
+      "pdf_page": 580,
+      "reason": "no caption",
+      "caption": "Anatomic Groups (Summary)"
+    },
+    "cardiac-surgery-important-lecture:p0580-u3": {
+      "figure": null,
+      "pdf_page": 580,
+      "reason": "no caption",
+      "caption": "The QRS Axis"
+    },
+    "cardiac-surgery-important-lecture:p0581-u1": {
+      "figure": null,
+      "pdf_page": 581,
+      "reason": "no caption",
+      "caption": "CAG position"
+    },
+    "cardiac-surgery-important-lecture:p0582-u1": {
+      "figure": null,
+      "pdf_page": 582,
+      "reason": "no caption",
+      "caption": "How to read CAG view"
+    },
+    "cardiac-surgery-important-lecture:p0582-u2": {
+      "figure": null,
+      "pdf_page": 582,
+      "reason": "no caption",
+      "caption": "Assessment of severity"
+    },
+    "cardiac-surgery-important-lecture:p0583-u1": {
+      "figure": null,
+      "pdf_page": 583,
+      "reason": "no caption",
+      "caption": "Assessment of severity"
+    },
+    "cardiac-surgery-important-lecture:p0584-u1": {
+      "figure": null,
+      "pdf_page": 584,
+      "reason": "no caption",
+      "caption": "General concepts of Echocardiography"
+    },
+    "cardiac-surgery-important-lecture:p0584-u2": {
+      "figure": null,
+      "pdf_page": 584,
+      "reason": "no caption",
+      "caption": "2.Phased array sector scanner"
+    },
+    "cardiac-surgery-important-lecture:p0585-u1": {
+      "figure": null,
+      "pdf_page": 585,
+      "reason": "no caption",
+      "caption": "Echo windows & views"
+    },
+    "cardiac-surgery-important-lecture:p0585-u2": {
+      "figure": null,
+      "pdf_page": 585,
+      "reason": "no caption",
+      "caption": "Echo Techniques"
+    },
+    "cardiac-surgery-important-lecture:p0585-u3": {
+      "figure": null,
+      "pdf_page": 585,
+      "reason": "no caption",
+      "caption": "2-D echo"
+    },
+    "cardiac-surgery-important-lecture:p0586-u1": {
+      "figure": null,
+      "pdf_page": 586,
+      "reason": "no caption",
+      "caption": "M-mode echo( 1-D echo)"
+    },
+    "cardiac-surgery-important-lecture:p0587-u1": {
+      "figure": null,
+      "pdf_page": 587,
+      "reason": "no caption",
+      "caption": " RWMA- Segmental / Hypokinesia, Akinesia, Dyskinesia"
+    },
+    "cardiac-surgery-important-lecture:p0587-u2": {
+      "figure": null,
+      "pdf_page": 587,
+      "reason": "no caption",
+      "caption": "LV dimension measurement"
+    },
+    "cardiac-surgery-important-lecture:p0588-u1": {
+      "figure": null,
+      "pdf_page": 588,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0588-u2": {
+      "figure": null,
+      "pdf_page": 588,
+      "reason": "no caption",
+      "caption": "Modes of Doppler Echo"
+    },
+    "cardiac-surgery-important-lecture:p0588-u3": {
+      "figure": null,
+      "pdf_page": 588,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0589-u1": {
+      "figure": null,
+      "pdf_page": 589,
+      "reason": "no caption",
+      "caption": "time known as spectral Doppler"
+    },
+    "cardiac-surgery-important-lecture:p0589-u2": {
+      "figure": null,
+      "pdf_page": 589,
+      "reason": "no caption",
+      "caption": "Tissue Doppler Imaging"
+    },
+    "cardiac-surgery-important-lecture:p0590-u1": {
+      "figure": null,
+      "pdf_page": 590,
+      "reason": "no caption",
+      "caption": "Indications for Cardiac CTA"
+    },
+    "cardiac-surgery-important-lecture:p0593-u1": {
+      "figure": null,
+      "pdf_page": 593,
+      "reason": "no caption",
+      "caption": "MRI scan of the Heart"
+    },
+    "cardiac-surgery-important-lecture:p0593-u2": {
+      "figure": null,
+      "pdf_page": 593,
+      "reason": "no caption",
+      "caption": "CTA of aorta"
+    },
+    "cardiac-surgery-important-lecture:p0593-u3": {
+      "figure": null,
+      "pdf_page": 593,
+      "reason": "no caption",
+      "caption": "MRA of aorta"
+    },
+    "cardiac-surgery-important-lecture:p0594-u1": {
+      "figure": null,
+      "pdf_page": 594,
+      "reason": "no caption",
+      "caption": "FFR/ FFR-CT"
+    },
+    "cardiac-surgery-important-lecture:p0594-u2": {
+      "figure": null,
+      "pdf_page": 594,
+      "reason": "no caption",
+      "caption": "Myocardial Perfusion Imaging( MPI)"
+    },
+    "cardiac-surgery-important-lecture:p0595-u1": {
+      "figure": null,
+      "pdf_page": 595,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0595-u2": {
+      "figure": null,
+      "pdf_page": 595,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0596-u1": {
+      "figure": null,
+      "pdf_page": 596,
+      "reason": "no caption",
+      "caption": "Absolute contraindications for stress MPI"
+    },
+    "cardiac-surgery-important-lecture:p0596-u2": {
+      "figure": null,
+      "pdf_page": 596,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0596-u3": {
+      "figure": null,
+      "pdf_page": 596,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0597-u1": {
+      "figure": null,
+      "pdf_page": 597,
+      "reason": "no caption",
+      "caption": " SAX- short axis view  VLA- vertical long axis view  HLA- horizontal long axis view"
+    },
+    "cardiac-surgery-important-lecture:p0597-u2": {
+      "figure": null,
+      "pdf_page": 597,
+      "reason": "no caption",
+      "caption": " Nitrates (long acting) 12 hr"
+    },
+    "cardiac-surgery-important-lecture:p0598-u1": {
+      "figure": null,
+      "pdf_page": 598,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0598-u2": {
+      "figure": null,
+      "pdf_page": 598,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0599-u1": {
+      "figure": null,
+      "pdf_page": 599,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0600-u1": {
+      "figure": null,
+      "pdf_page": 600,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0600-u2": {
+      "figure": null,
+      "pdf_page": 600,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0601-u1": {
+      "figure": null,
+      "pdf_page": 601,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0601-u2": {
+      "figure": null,
+      "pdf_page": 601,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0602-u1": {
+      "figure": null,
+      "pdf_page": 602,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0602-u2": {
+      "figure": null,
+      "pdf_page": 602,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0603-u1": {
+      "figure": null,
+      "pdf_page": 603,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0603-u2": {
+      "figure": null,
+      "pdf_page": 603,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0604-u1": {
+      "figure": null,
+      "pdf_page": 604,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0604-u2": {
+      "figure": null,
+      "pdf_page": 604,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0605-u1": {
+      "figure": null,
+      "pdf_page": 605,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0605-u2": {
+      "figure": null,
+      "pdf_page": 605,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0606-u1": {
+      "figure": null,
+      "pdf_page": 606,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0606-u2": {
+      "figure": null,
+      "pdf_page": 606,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0607-u1": {
+      "figure": null,
+      "pdf_page": 607,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0607-u2": {
+      "figure": null,
+      "pdf_page": 607,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0608-u1": {
+      "figure": null,
+      "pdf_page": 608,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0608-u2": {
+      "figure": null,
+      "pdf_page": 608,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0609-u1": {
+      "figure": null,
+      "pdf_page": 609,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0609-u2": {
+      "figure": null,
+      "pdf_page": 609,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0610-u1": {
+      "figure": null,
+      "pdf_page": 610,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0610-u2": {
+      "figure": null,
+      "pdf_page": 610,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0611-u1": {
+      "figure": null,
+      "pdf_page": 611,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0611-u2": {
+      "figure": null,
+      "pdf_page": 611,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0612-u1": {
+      "figure": null,
+      "pdf_page": 612,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0613-u1": {
+      "figure": null,
+      "pdf_page": 613,
+      "reason": "no caption",
+      "caption": " Massive  Unilateral VS bilateral  Sub pulmonic  Loculated  Supine position  Lateral decubitus position"
+    },
+    "cardiac-surgery-important-lecture:p0613-u2": {
+      "figure": null,
+      "pdf_page": 613,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0614-u1": {
+      "figure": null,
+      "pdf_page": 614,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0614-u2": {
+      "figure": null,
+      "pdf_page": 614,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0615-u1": {
+      "figure": null,
+      "pdf_page": 615,
+      "reason": "no caption",
+      "caption": "Air Bronchogram In a normal chest x-ray, the tracheobronchial tree is not visible beyond the 4th order. As the bronchial tree branches, the cartilaginous rings become thinner, and eventually disappear"
+    },
+    "cardiac-surgery-important-lecture:p0616-u1": {
+      "figure": null,
+      "pdf_page": 616,
+      "reason": "no caption",
+      "caption": "Echocardiography for the Surgeons"
+    },
+    "cardiac-surgery-important-lecture:p0616-u2": {
+      "figure": null,
+      "pdf_page": 616,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0617-u1": {
+      "figure": null,
+      "pdf_page": 617,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0617-u2": {
+      "figure": null,
+      "pdf_page": 617,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0618-u1": {
+      "figure": null,
+      "pdf_page": 618,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0618-u2": {
+      "figure": null,
+      "pdf_page": 618,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0619-u1": {
+      "figure": null,
+      "pdf_page": 619,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0619-u2": {
+      "figure": null,
+      "pdf_page": 619,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0620-u1": {
+      "figure": null,
+      "pdf_page": 620,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0620-u2": {
+      "figure": null,
+      "pdf_page": 620,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0621-u1": {
+      "figure": null,
+      "pdf_page": 621,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0621-u2": {
+      "figure": null,
+      "pdf_page": 621,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0622-u1": {
+      "figure": null,
+      "pdf_page": 622,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0623-u1": {
+      "figure": null,
+      "pdf_page": 623,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0623-u2": {
+      "figure": null,
+      "pdf_page": 623,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0624-u1": {
+      "figure": null,
+      "pdf_page": 624,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0624-u2": {
+      "figure": null,
+      "pdf_page": 624,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0625-u1": {
+      "figure": null,
+      "pdf_page": 625,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0625-u2": {
+      "figure": null,
+      "pdf_page": 625,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0626-u1": {
+      "figure": null,
+      "pdf_page": 626,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0626-u2": {
+      "figure": null,
+      "pdf_page": 626,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0626-u3": {
+      "figure": null,
+      "pdf_page": 626,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0627-u1": {
+      "figure": null,
+      "pdf_page": 627,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0627-u2": {
+      "figure": null,
+      "pdf_page": 627,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0627-u3": {
+      "figure": null,
+      "pdf_page": 627,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0628-u1": {
+      "figure": null,
+      "pdf_page": 628,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0628-u2": {
+      "figure": null,
+      "pdf_page": 628,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0629-u1": {
+      "figure": null,
+      "pdf_page": 629,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0629-u2": {
+      "figure": null,
+      "pdf_page": 629,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0630-u1": {
+      "figure": null,
+      "pdf_page": 630,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0630-u2": {
+      "figure": null,
+      "pdf_page": 630,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0631-u1": {
+      "figure": null,
+      "pdf_page": 631,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0631-u2": {
+      "figure": null,
+      "pdf_page": 631,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0632-u1": {
+      "figure": null,
+      "pdf_page": 632,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0632-u2": {
+      "figure": null,
+      "pdf_page": 632,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0633-u1": {
+      "figure": null,
+      "pdf_page": 633,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0633-u2": {
+      "figure": null,
+      "pdf_page": 633,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0634-u1": {
+      "figure": null,
+      "pdf_page": 634,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0634-u2": {
+      "figure": null,
+      "pdf_page": 634,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0635-u1": {
+      "figure": null,
+      "pdf_page": 635,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0635-u2": {
+      "figure": null,
+      "pdf_page": 635,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0636-u1": {
+      "figure": null,
+      "pdf_page": 636,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0636-u2": {
+      "figure": null,
+      "pdf_page": 636,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0637-u1": {
+      "figure": null,
+      "pdf_page": 637,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0637-u2": {
+      "figure": null,
+      "pdf_page": 637,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0638-u1": {
+      "figure": null,
+      "pdf_page": 638,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0638-u2": {
+      "figure": null,
+      "pdf_page": 638,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0639-u1": {
+      "figure": null,
+      "pdf_page": 639,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0639-u2": {
+      "figure": null,
+      "pdf_page": 639,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0640-u1": {
+      "figure": null,
+      "pdf_page": 640,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0640-u2": {
+      "figure": null,
+      "pdf_page": 640,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0641-u1": {
+      "figure": null,
+      "pdf_page": 641,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0641-u2": {
+      "figure": null,
+      "pdf_page": 641,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0642-u1": {
+      "figure": null,
+      "pdf_page": 642,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0642-u2": {
+      "figure": null,
+      "pdf_page": 642,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0643-u1": {
+      "figure": null,
+      "pdf_page": 643,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0643-u2": {
+      "figure": null,
+      "pdf_page": 643,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0644-u1": {
+      "figure": null,
+      "pdf_page": 644,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0644-u2": {
+      "figure": null,
+      "pdf_page": 644,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0645-u1": {
+      "figure": null,
+      "pdf_page": 645,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0645-u2": {
+      "figure": null,
+      "pdf_page": 645,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0646-u1": {
+      "figure": null,
+      "pdf_page": 646,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0647-u1": {
+      "figure": null,
+      "pdf_page": 647,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0647-u2": {
+      "figure": null,
+      "pdf_page": 647,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0648-u1": {
+      "figure": null,
+      "pdf_page": 648,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0648-u2": {
+      "figure": null,
+      "pdf_page": 648,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0649-u1": {
+      "figure": null,
+      "pdf_page": 649,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0649-u2": {
+      "figure": null,
+      "pdf_page": 649,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0649-u3": {
+      "figure": null,
+      "pdf_page": 649,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0650-u1": {
+      "figure": null,
+      "pdf_page": 650,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0650-u2": {
+      "figure": null,
+      "pdf_page": 650,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0651-u1": {
+      "figure": null,
+      "pdf_page": 651,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0651-u2": {
+      "figure": null,
+      "pdf_page": 651,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0652-u1": {
+      "figure": null,
+      "pdf_page": 652,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0652-u2": {
+      "figure": null,
+      "pdf_page": 652,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0652-u3": {
+      "figure": null,
+      "pdf_page": 652,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0653-u1": {
+      "figure": null,
+      "pdf_page": 653,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0653-u2": {
+      "figure": null,
+      "pdf_page": 653,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0654-u1": {
+      "figure": null,
+      "pdf_page": 654,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0654-u2": {
+      "figure": null,
+      "pdf_page": 654,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0655-u1": {
+      "figure": null,
+      "pdf_page": 655,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0655-u2": {
+      "figure": null,
+      "pdf_page": 655,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0656-u1": {
+      "figure": null,
+      "pdf_page": 656,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0656-u2": {
+      "figure": null,
+      "pdf_page": 656,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0657-u1": {
+      "figure": null,
+      "pdf_page": 657,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0657-u2": {
+      "figure": null,
+      "pdf_page": 657,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0658-u1": {
+      "figure": null,
+      "pdf_page": 658,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0658-u2": {
+      "figure": null,
+      "pdf_page": 658,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0659-u1": {
+      "figure": null,
+      "pdf_page": 659,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0659-u2": {
+      "figure": null,
+      "pdf_page": 659,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0660-u1": {
+      "figure": null,
+      "pdf_page": 660,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0660-u2": {
+      "figure": null,
+      "pdf_page": 660,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0661-u1": {
+      "figure": null,
+      "pdf_page": 661,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0661-u2": {
+      "figure": null,
+      "pdf_page": 661,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0662-u1": {
+      "figure": null,
+      "pdf_page": 662,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0662-u2": {
+      "figure": null,
+      "pdf_page": 662,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0663-u1": {
+      "figure": null,
+      "pdf_page": 663,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0663-u2": {
+      "figure": null,
+      "pdf_page": 663,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0670-u1": {
+      "figure": null,
+      "pdf_page": 670,
+      "reason": "no caption",
+      "caption": "Chemical disinfectants in health care"
+    },
+    "cardiac-surgery-important-lecture:p0670-u2": {
+      "figure": null,
+      "pdf_page": 670,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0670-u3": {
+      "figure": null,
+      "pdf_page": 670,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0670-u4": {
+      "figure": null,
+      "pdf_page": 670,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0671-u1": {
+      "figure": null,
+      "pdf_page": 671,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0671-u2": {
+      "figure": null,
+      "pdf_page": 671,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0672-u1": {
+      "figure": null,
+      "pdf_page": 672,
+      "reason": "no caption",
+      "caption": "concentration, relative humidity (45%-74%)  Appropriate aeration is required to remove residual EO"
+    },
+    "cardiac-surgery-important-lecture:p0672-u2": {
+      "figure": null,
+      "pdf_page": 672,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0673-u1": {
+      "figure": null,
+      "pdf_page": 673,
+      "reason": "no caption",
+      "caption": "Hydrogen Peroxide Gas Plasma Sterilization"
+    },
+    "cardiac-surgery-important-lecture:p0673-u2": {
+      "figure": null,
+      "pdf_page": 673,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0674-u1": {
+      "figure": null,
+      "pdf_page": 674,
+      "reason": "no caption",
+      "caption": "Flash Sterilization"
+    },
+    "cardiac-surgery-important-lecture:p0675-u1": {
+      "figure": null,
+      "pdf_page": 675,
+      "reason": "no caption",
+      "caption": "Critical Items"
+    },
+    "cardiac-surgery-important-lecture:p0676-u1": {
+      "figure": null,
+      "pdf_page": 676,
+      "reason": "no caption",
+      "caption": "• Meticulous physical cleaning followed by appropriate high-level disinfection"
+    },
+    "cardiac-surgery-important-lecture:p0678-u1": {
+      "figure": null,
+      "pdf_page": 678,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0678-u2": {
+      "figure": null,
+      "pdf_page": 678,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0679-u1": {
+      "figure": null,
+      "pdf_page": 679,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0679-u2": {
+      "figure": null,
+      "pdf_page": 679,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-important-lecture:p0681-u1": {
+      "figure": null,
+      "pdf_page": 681,
+      "reason": "no caption",
+      "caption": "Gravity Displacement Autoclaves"
+    },
+    "cardiac-surgery-important-lecture:p0681-u2": {
+      "figure": null,
+      "pdf_page": 681,
+      "reason": "no caption",
+      "caption": "High-Vacuum Autoclaves"
+    },
+    "cardiac-surgery-important-lecture:p0681-u3": {
+      "figure": null,
+      "pdf_page": 681,
+      "reason": "no caption",
+      "caption": "Low-Temperature"
+    },
+    "cardiac-surgery-important-lecture:p0682-u1": {
+      "figure": null,
+      "pdf_page": 682,
+      "reason": "no caption",
+      "caption": "Hydrogen Peroxide Gas Plasma"
+    },
+    "cardiac-surgery-important-lecture:p0683-u1": {
+      "figure": null,
+      "pdf_page": 683,
+      "reason": "no caption",
+      "caption": "Pasteurisation and Boiling"
+    },
+    "cardiac-surgery-important-lecture:p0683-u2": {
+      "figure": null,
+      "pdf_page": 683,
+      "reason": "no caption",
+      "caption": "Filtration"
+    },
+    "cardiac-surgery-important-lecture:p0684-u1": {
+      "figure": null,
+      "pdf_page": 684,
+      "reason": "no caption",
+      "caption": "Automated Endoscope Re-processors"
+    }
+  },
+  "excluded_count": 837
+}

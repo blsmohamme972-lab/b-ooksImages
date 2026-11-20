@@ -1,0 +1,310 @@
+{
+  "book": "master-techniques-cardiac",
+  "status": "done",
+  "total_pages": 920,
+  "next_page": 921,
+  "figures_expected": 305,
+  "images_cataloged": 320,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        920
+      ],
+      "added": 308
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        920
+      ],
+      "added": 15
+    }
+  ],
+  "excluded": {
+    "master-techniques-cardiac:p0002-u1": {
+      "figure": null,
+      "pdf_page": 2,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "master-techniques-cardiac:p0003-u1": {
+      "figure": null,
+      "pdf_page": 3,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "master-techniques-cardiac:p0005-u1": {
+      "figure": null,
+      "pdf_page": 5,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "master-techniques-cardiac:p0033-u1": {
+      "figure": null,
+      "pdf_page": 33,
+      "reason": "no caption",
+      "caption": "Aortic stenosis is defined as mild, moderate, and severe, and the corresponding AVA, mean gradients, and peak jet velocities are shown in Table 1.1. In the presence of normal cardiac output, the trans"
+    },
+    "master-techniques-cardiac:p0081-u1": {
+      "figure": null,
+      "pdf_page": 81,
+      "reason": "no caption",
+      "caption": "INDICATIONS/CONTRAINDICATIONS"
+    },
+    "master-techniques-cardiac:p0093-u1": {
+      "figure": null,
+      "pdf_page": 93,
+      "reason": "no caption",
+      "caption": "TABLE 3.2 Classification of Bicuspid Aortic Valves"
+    },
+    "master-techniques-cardiac:p0140-u1": {
+      "figure": null,
+      "pdf_page": 140,
+      "reason": "no caption",
+      "caption": "Times for MIAVR Compared to Full-Sternotomy AVR"
+    },
+    "master-techniques-cardiac:p0140-u2": {
+      "figure": null,
+      "pdf_page": 140,
+      "reason": "no caption",
+      "caption": "TABLE 6.2 Postoperative Outcomes for MIAVR vs. Full-Sternotomy AVR"
+    },
+    "master-techniques-cardiac:p0256-u1": {
+      "figure": null,
+      "pdf_page": 256,
+      "reason": "no caption",
+      "caption": "CONCLUSIONS"
+    },
+    "master-techniques-cardiac:fig-13.1": {
+      "figure": "13.1",
+      "pdf_page": 260,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 13.1 Number of patients with nondissection aneurysms of the descending aorta in Japan."
+    },
+    "master-techniques-cardiac:p0280-u1": {
+      "figure": null,
+      "pdf_page": 280,
+      "reason": "no caption",
+      "caption": "Instruction for Use Catalogue"
+    },
+    "master-techniques-cardiac:p0280-u2": {
+      "figure": null,
+      "pdf_page": 280,
+      "reason": "no caption",
+      "caption": "TABLE 14.2 Access Possibilities for TEVAR Delivery"
+    },
+    "master-techniques-cardiac:p0281-u1": {
+      "figure": null,
+      "pdf_page": 281,
+      "reason": "no caption",
+      "caption": "TABLE 14.3 Indications for Lumbar Drain Placement"
+    },
+    "master-techniques-cardiac:fig-14.1": {
+      "figure": "14.1",
+      "pdf_page": 283,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 14.1 Algorithm for lumbar drain management. It includes consideration of"
+    },
+    "master-techniques-cardiac:fig-16.3": {
+      "figure": "16.3",
+      "pdf_page": 322,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 16.3 Algorithm of mitral valve repair strategies and techniques in patients with type I allowing full leaflet motion at the same time. This prevents any risk of recurrence by stabilizing the an"
+    },
+    "master-techniques-cardiac:fig-16.9": {
+      "figure": "16.9",
+      "pdf_page": 332,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 16.9 Algorithm of mitral valve repair strategies and techniques in patients with type IIIA techniques include cutting of the secondary strut chord to the anterior leaflet in the setting of a “h"
+    },
+    "master-techniques-cardiac:fig-16.10": {
+      "figure": "16.10",
+      "pdf_page": 332,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 16.10 Algorithm of mitral valve repair strategies and techniques in patients with type IIIB techniques include cutting of the secondary strut chord to the anterior leaflet in the setting of a “"
+    },
+    "master-techniques-cardiac:p0341-u1": {
+      "figure": null,
+      "pdf_page": 341,
+      "reason": "no caption",
+      "caption": "After careful review of the transesophageal echocardiogram, the mechanism of regurgitation is determined. When ischemic (functional) mitral regurgitation is present the valve is normal and ventricular"
+    },
+    "master-techniques-cardiac:p0359-u1": {
+      "figure": null,
+      "pdf_page": 359,
+      "reason": "no caption",
+      "caption": "TABLE 18.1 Contraindications: Minimally Invasive Mitral Valve Surgery"
+    },
+    "master-techniques-cardiac:p0360-u1": {
+      "figure": null,
+      "pdf_page": 360,
+      "reason": "no caption",
+      "caption": "TABLE 18.3 Echo-Based Annuloplasty Banda Sizing"
+    },
+    "master-techniques-cardiac:p0370-u1": {
+      "figure": null,
+      "pdf_page": 370,
+      "reason": "no caption",
+      "caption": "Figure 18.8 da Vinci SI surgeon operating console. A: Dual operating console. B: Surgeon’s"
+    },
+    "master-techniques-cardiac:p0371-u1": {
+      "figure": null,
+      "pdf_page": 371,
+      "reason": "no caption",
+      "caption": "Figure 18.9 da Vinci XI surgical system (2014). A: da Vinci XI surgeon operating console. B:"
+    },
+    "master-techniques-cardiac:p0388-u1": {
+      "figure": null,
+      "pdf_page": 388,
+      "reason": "no caption",
+      "caption": "TABLE 18.5 Perfusion and Aortic Clamping: Pitfalls and Prevention"
+    },
+    "master-techniques-cardiac:p0390-u1": {
+      "figure": null,
+      "pdf_page": 390,
+      "reason": "no caption",
+      "caption": "Recommended References and Readings"
+    },
+    "master-techniques-cardiac:fig-20.5": {
+      "figure": "20.5",
+      "pdf_page": 422,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 20.5 Actuarial survival following mitral valve repair. (From Kumar AS, Talwar S, Saxena A,"
+    },
+    "master-techniques-cardiac:p0429-u1": {
+      "figure": null,
+      "pdf_page": 429,
+      "reason": "no caption",
+      "caption": "Patients with elevated Wilkins score may undergo BMV if they are at prohibitive risk for open surgery. These MS patients are often elderly, have advanced valve deformities, undergo BMV to achieve goal"
+    },
+    "master-techniques-cardiac:p0438-u1": {
+      "figure": null,
+      "pdf_page": 438,
+      "reason": "no caption",
+      "caption": "CONCLUSIONS"
+    },
+    "master-techniques-cardiac:fig-23.3": {
+      "figure": "23.3",
+      "pdf_page": 478,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 23.3 Repair of right ventricular injury. A: The right ventricular wound is temporarily surgery for traumatic valvular injury has been valve replacement, but as surgeons have gained experience w"
+    },
+    "master-techniques-cardiac:fig-25.1": {
+      "figure": "25.1",
+      "pdf_page": 507,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 25.1 Comparison of skeletonized and pedicled internal mammary artery harvest involves harvesting the IMA with the medial and lateral internal mammary veins along with the internal thoracic fasc"
+    },
+    "master-techniques-cardiac:p0550-u1": {
+      "figure": null,
+      "pdf_page": 550,
+      "reason": "no caption",
+      "caption": "Robotic-Assisted CABG and HCR"
+    },
+    "master-techniques-cardiac:p0560-u1": {
+      "figure": null,
+      "pdf_page": 560,
+      "reason": "no caption",
+      "caption": "TABLE 27.2 Pearls and Pitfalls Step by Step"
+    },
+    "master-techniques-cardiac:p0572-u1": {
+      "figure": null,
+      "pdf_page": 572,
+      "reason": "no caption",
+      "caption": "TABLE 27.3 Results of Minimally Invasive Surgical Revascularization"
+    },
+    "master-techniques-cardiac:p0631-u1": {
+      "figure": null,
+      "pdf_page": 631,
+      "reason": "no caption",
+      "caption": "aneurysm, causing direct involvement and enlargement of the mitral annulus in the portion underlying the posterior leaflet or the posterior commissure, respectively, when the dilatation is between the"
+    },
+    "master-techniques-cardiac:fig-32.5": {
+      "figure": "32.5",
+      "pdf_page": 672,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 32.5 This is a treatment algorithm for the management of AAOCA. The primary decision"
+    },
+    "master-techniques-cardiac:p0720-u1": {
+      "figure": null,
+      "pdf_page": 720,
+      "reason": "no caption",
+      "caption": "TABLE 35.1 Screening Studies for Prospective Heart Transplantation Candidates"
+    },
+    "master-techniques-cardiac:p0721-u1": {
+      "figure": null,
+      "pdf_page": 721,
+      "reason": "no caption",
+      "caption": "TABLE 35.2 Contraindications to Heart Transplantation"
+    },
+    "master-techniques-cardiac:p0753-u1": {
+      "figure": null,
+      "pdf_page": 753,
+      "reason": "no caption",
+      "caption": "TABLE 37.2 Clinical Trials of Durable, Implantable Continuous-Flow Rotary Devices in the"
+    },
+    "master-techniques-cardiac:p0753-u2": {
+      "figure": null,
+      "pdf_page": 753,
+      "reason": "no caption",
+      "caption": "United States"
+    },
+    "master-techniques-cardiac:fig-37.1": {
+      "figure": "37.1",
+      "pdf_page": 754,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 37.1 Continuous flow LVAD/BiVAD implants 2008–2013. Actuarial and parametric survival"
+    },
+    "master-techniques-cardiac:p0755-u1": {
+      "figure": null,
+      "pdf_page": 755,
+      "reason": "no caption",
+      "caption": "CONCLUSIONS"
+    },
+    "master-techniques-cardiac:p0783-u1": {
+      "figure": null,
+      "pdf_page": 783,
+      "reason": "no caption",
+      "caption": "TABLE 39.1 Choice of Pacemaker Generator in Selected Indications for Pacing"
+    },
+    "master-techniques-cardiac:p0784-u1": {
+      "figure": null,
+      "pdf_page": 784,
+      "reason": "no caption",
+      "caption": "TABLE 39.2 The Pacemaker Code"
+    },
+    "master-techniques-cardiac:p0784-u2": {
+      "figure": null,
+      "pdf_page": 784,
+      "reason": "no caption",
+      "caption": "According to the Pacing Indication"
+    },
+    "master-techniques-cardiac:p0791-u1": {
+      "figure": null,
+      "pdf_page": 791,
+      "reason": "no caption",
+      "caption": "SURGERY"
+    },
+    "master-techniques-cardiac:p0864-u1": {
+      "figure": null,
+      "pdf_page": 864,
+      "reason": "no caption",
+      "caption": "TABLE 43.1 Indications for Surgery in Patients With IE"
+    }
+  },
+  "excluded_count": 45,
+  "dropped": [
+    "master-techniques-cardiac:fig-9.3",
+    "master-techniques-cardiac:fig-9.3-p180",
+    "master-techniques-cardiac:fig-41.6"
+  ],
+  "drop_reasons": {
+    "master-techniques-cardiac:fig-9.3": "false caption: running-text sentence, not a legend",
+    "master-techniques-cardiac:fig-9.3-p180": "false caption: running-text sentence, not a legend",
+    "master-techniques-cardiac:fig-41.6": "instrument photograph without anatomy/imaging of low value (kept as non-chart? no: single instrument) "
+  }
+}

@@ -1,0 +1,106 @@
+{
+  "book": "pediatric-thoracic-surgery",
+  "status": "done",
+  "total_pages": 429,
+  "next_page": 430,
+  "figures_expected": 223,
+  "images_cataloged": 224,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        429
+      ],
+      "added": 224
+    }
+  ],
+  "excluded": {
+    "pediatric-thoracic-surgery:p0001-u1": {
+      "figure": null,
+      "pdf_page": 1,
+      "reason": "no caption",
+      "caption": "Pediatric Thoracic Surgery"
+    },
+    "pediatric-thoracic-surgery:fig-2.1": {
+      "figure": "2.1",
+      "pdf_page": 29,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 2.1 Normal ultrasonographic appearance of the fetal thorax of a major bronchus is probably responsible for this condition. Obstruction may result from primary atresia, or be the consequence of a "
+    },
+    "pediatric-thoracic-surgery:p0086-u1": {
+      "figure": null,
+      "pdf_page": 86,
+      "reason": "no caption",
+      "caption": "Fig. 7.4 a,b Esophagitis after caustic ingestion"
+    },
+    "pediatric-thoracic-surgery:p0087-u1": {
+      "figure": null,
+      "pdf_page": 87,
+      "reason": "no caption",
+      "caption": "Fig. 7.5 a,b Esophagitis in GERD"
+    },
+    "pediatric-thoracic-surgery:p0089-u1": {
+      "figure": null,
+      "pdf_page": 89,
+      "reason": "no caption",
+      "caption": "Fig. 7.6 a,b Barrett’s esophagus"
+    },
+    "pediatric-thoracic-surgery:p0091-u1": {
+      "figure": null,
+      "pdf_page": 91,
+      "reason": "no caption",
+      "caption": "Fig. 7.7 a,b Manifestations of eosinophilic esophagitis"
+    },
+    "pediatric-thoracic-surgery:p0093-u1": {
+      "figure": null,
+      "pdf_page": 93,
+      "reason": "no caption",
+      "caption": "c"
+    },
+    "pediatric-thoracic-surgery:p0095-u1": {
+      "figure": null,
+      "pdf_page": 95,
+      "reason": "no caption",
+      "caption": "c"
+    },
+    "pediatric-thoracic-surgery:fig-9.3": {
+      "figure": "9.3",
+      "pdf_page": 122,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 9.3 Esophageal contrast study reveals a dilated prox- imal esophagus and the “bird’s beak” appearance of the distal esophagus in achalasia smooth tapering of the distal esophagus accounting for t"
+    },
+    "pediatric-thoracic-surgery:p0250-u1": {
+      "figure": null,
+      "pdf_page": 250,
+      "reason": "no caption",
+      "caption": "Fig. 22.1 a H&E staining of a section of an IBPS specimen shows disorganized airspaces with secretory bronchial-like cysts lined by a ciliated mucus-secreting epithelium. In b, stained for elastic fib"
+    },
+    "pediatric-thoracic-surgery:p0277-u1": {
+      "figure": null,
+      "pdf_page": 277,
+      "reason": "no caption",
+      "caption": "Fig. 25.5 a Right PNX; b quite complete resolution of the radiographic picture after the insertion of the drainage. From [13]"
+    },
+    "pediatric-thoracic-surgery:p0282-u1": {
+      "figure": null,
+      "pdf_page": 282,
+      "reason": "no caption",
+      "caption": "Fig. 25.12 a X-ray of left pneumothorax with pneumomediastinum; b CT of the pneumomediastinum"
+    },
+    "pediatric-thoracic-surgery:p0394-u1": {
+      "figure": null,
+      "pdf_page": 394,
+      "reason": "no caption",
+      "caption": "Fig.35.1 a Chest X-ray showing subtle left apical posterior mediastinal mass which was identified incidentally. This patient with inflammatory bowel disease had a chest X-ray performed prior to starti"
+    },
+    "pediatric-thoracic-surgery:p0395-u1": {
+      "figure": null,
+      "pdf_page": 395,
+      "reason": "no caption",
+      "caption": "35 Posterior Mediastinal Tumors 409"
+    }
+  },
+  "excluded_count": 14
+}

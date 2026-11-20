@@ -1,0 +1,256 @@
+{
+  "book": "tsra-review-cardiothoracic-3e",
+  "status": "done",
+  "total_pages": 974,
+  "next_page": 975,
+  "figures_expected": 2,
+  "images_cataloged": 2,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        974
+      ],
+      "added": 2
+    }
+  ],
+  "excluded": {
+    "tsra-review-cardiothoracic-3e:p0198-u1": {
+      "figure": null,
+      "pdf_page": 198,
+      "reason": "no caption",
+      "caption": "When to intervene?"
+    },
+    "tsra-review-cardiothoracic-3e:p0337-u1": {
+      "figure": null,
+      "pdf_page": 337,
+      "reason": "no caption",
+      "caption": "Primary Hyperhidrosis"
+    },
+    "tsra-review-cardiothoracic-3e:p0340-u1": {
+      "figure": null,
+      "pdf_page": 340,
+      "reason": "no caption",
+      "caption": "CRPS describes chronic neuropathic pain that follows soft tissue / bone injury (Type I) or causalgia (Type II), lasting longer than clinically anticipated. The most common symptom is a burning or achi"
+    },
+    "tsra-review-cardiothoracic-3e:fig-46.1": {
+      "figure": "46.1",
+      "pdf_page": 357,
+      "reason": "ECG tracing",
+      "caption": "Figure 46-1. Cardiac cycle with superimposed pressure volume loop, aortic pressure, atrial pressure and EKG tracing. (Reprinted with permission from Opie LH. Mechanisms of cardiac contraction and rela"
+    },
+    "tsra-review-cardiothoracic-3e:p0362-u1": {
+      "figure": null,
+      "pdf_page": 362,
+      "reason": "no caption",
+      "caption": "SVI ="
+    },
+    "tsra-review-cardiothoracic-3e:p0368-u1": {
+      "figure": null,
+      "pdf_page": 368,
+      "reason": "no caption",
+      "caption": "Trans Thoracic ECHO (TTE) Parasternal Long Axis (PLAX Increased Depth + PLAX)"
+    },
+    "tsra-review-cardiothoracic-3e:p0369-u1": {
+      "figure": null,
+      "pdf_page": 369,
+      "reason": "no caption",
+      "caption": "Adjustments can be made be in the PLAX view to obtain images of the RV inflow and outflow to allow for evaluation of the right atrium, tricuspid valve, right ventricle, RVOT, pulmonic valve, and pulmo"
+    },
+    "tsra-review-cardiothoracic-3e:p0369-u2": {
+      "figure": null,
+      "pdf_page": 369,
+      "reason": "no caption",
+      "caption": "Parasternal Short Axis (PSAX)"
+    },
+    "tsra-review-cardiothoracic-3e:p0370-u1": {
+      "figure": null,
+      "pdf_page": 370,
+      "reason": "no caption",
+      "caption": "Continuing inferiorly to the mid-papillary view, the anterolateral and posteromedial papillary muscles can be seen which provides an excellent view at the mid-LV level to evaluate for LV wall motion a"
+    },
+    "tsra-review-cardiothoracic-3e:p0370-u2": {
+      "figure": null,
+      "pdf_page": 370,
+      "reason": "no caption",
+      "caption": "Apical 4 Chamber (A4C)"
+    },
+    "tsra-review-cardiothoracic-3e:p0371-u1": {
+      "figure": null,
+      "pdf_page": 371,
+      "reason": "no caption",
+      "caption": "By angling the transducer beam anteriorly in the chest, the A5c may be brought into the imaging sector which allows for evaluation of the LVOT, aortic valve, and proximal ascending aorta."
+    },
+    "tsra-review-cardiothoracic-3e:p0371-u2": {
+      "figure": null,
+      "pdf_page": 371,
+      "reason": "no caption",
+      "caption": "Apical 2 Chamber (A2C)"
+    },
+    "tsra-review-cardiothoracic-3e:p0371-u3": {
+      "figure": null,
+      "pdf_page": 371,
+      "reason": "no caption",
+      "caption": "Apical 3 Chamber (A3C)"
+    },
+    "tsra-review-cardiothoracic-3e:p0372-u1": {
+      "figure": null,
+      "pdf_page": 372,
+      "reason": "no caption",
+      "caption": "Subxiphoid (SC)"
+    },
+    "tsra-review-cardiothoracic-3e:p0372-u2": {
+      "figure": null,
+      "pdf_page": 372,
+      "reason": "no caption",
+      "caption": "Supra Sternal Notch (SSN)"
+    },
+    "tsra-review-cardiothoracic-3e:p0373-u1": {
+      "figure": null,
+      "pdf_page": 373,
+      "reason": "no caption",
+      "caption": "Mid-Esophageal 4 Chamber (ME4C)"
+    },
+    "tsra-review-cardiothoracic-3e:p0374-u1": {
+      "figure": null,
+      "pdf_page": 374,
+      "reason": "no caption",
+      "caption": "Mid Esophageal 5 Chamber (ME5C)"
+    },
+    "tsra-review-cardiothoracic-3e:p0375-u1": {
+      "figure": null,
+      "pdf_page": 375,
+      "reason": "no caption",
+      "caption": "All surgeons should be familiar with the ME2C view to evaluate mitral pathology for consideration of repair or replacement. The imaging plane crosses both the anterolateral and posteromedial commissur"
+    },
+    "tsra-review-cardiothoracic-3e:p0376-u1": {
+      "figure": null,
+      "pdf_page": 376,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "tsra-review-cardiothoracic-3e:p0377-u1": {
+      "figure": null,
+      "pdf_page": 377,
+      "reason": "no caption",
+      "caption": "The ME LAX view allows for excellent visualization of the LVOT, the aortic valve, Sinus of Valsalva, and the ascending aorta. The anterior (far field) aortic cusp is the right coronary cusp. The poste"
+    },
+    "tsra-review-cardiothoracic-3e:p0378-u1": {
+      "figure": null,
+      "pdf_page": 378,
+      "reason": "no caption",
+      "caption": "The ME SAX view places the aortic valve in the center of the image providing excellent evaluation of aortic valve leaflet pathology and mobility, as well as right heart inflow and outflow (pulmonary v"
+    },
+    "tsra-review-cardiothoracic-3e:p0379-u1": {
+      "figure": null,
+      "pdf_page": 379,
+      "reason": "no caption",
+      "caption": "Every trainee should be familiar with this view for central line insertion and peripheral venous cannulation at the time of minimally invasive cardiac surgery or ECMO. The IVC (image left), right atri"
+    },
+    "tsra-review-cardiothoracic-3e:p0379-u2": {
+      "figure": null,
+      "pdf_page": 379,
+      "reason": "no caption",
+      "caption": "Trans-Gastric Short Axis (TG SAX)"
+    },
+    "tsra-review-cardiothoracic-3e:p0380-u1": {
+      "figure": null,
+      "pdf_page": 380,
+      "reason": "no caption",
+      "caption": "The TG SAX view allows for interrogation of mitral valve pathology and LV size and function (global and regional wall motion). The probe can be adjusted to evaluate various segments of the left ventri"
+    },
+    "tsra-review-cardiothoracic-3e:p0381-u1": {
+      "figure": null,
+      "pdf_page": 381,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "tsra-review-cardiothoracic-3e:p0382-u1": {
+      "figure": null,
+      "pdf_page": 382,
+      "reason": "no caption",
+      "caption": "The DTG view is obtained by advancing the probe deep into the stomach with flexion to direct the probe posteriorly. Using 2D and Doppler imaging, multiple structures of the heart can be appreciated in"
+    },
+    "tsra-review-cardiothoracic-3e:p0383-u1": {
+      "figure": null,
+      "pdf_page": 383,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "tsra-review-cardiothoracic-3e:p0384-u1": {
+      "figure": null,
+      "pdf_page": 384,
+      "reason": "no caption",
+      "caption": "Withdrawal of the probe allows for the examiner to obtain upper esophageal views allowing for evaluation of the aortic arch in long and short axis as well as the pulmonary artery. The innominate vein "
+    },
+    "tsra-review-cardiothoracic-3e:p0425-u1": {
+      "figure": null,
+      "pdf_page": 425,
+      "reason": "no caption",
+      "caption": "Decision to Screen While ECAS accounts for a minority of perioperative strokes, it represents a modifiable factor subject to therapy by the operating surgeon. The ACC/AHA guidelines have defined key f"
+    },
+    "tsra-review-cardiothoracic-3e:p0427-u1": {
+      "figure": null,
+      "pdf_page": 427,
+      "reason": "no caption",
+      "caption": "carotid stenoses and in those with unilateral ≥50% stenosis and contralateral occlusion."
+    },
+    "tsra-review-cardiothoracic-3e:p0428-u1": {
+      "figure": null,
+      "pdf_page": 428,
+      "reason": "no caption",
+      "caption": "While currently there is no consensus on the subject, approximate agreement on the management of patients with co-existing disease is illustrated below."
+    },
+    "tsra-review-cardiothoracic-3e:p0717-u1": {
+      "figure": null,
+      "pdf_page": 717,
+      "reason": "no caption",
+      "caption": "There are 5-6 types of ASDs (Figures 2 and 3):"
+    },
+    "tsra-review-cardiothoracic-3e:p0719-u1": {
+      "figure": null,
+      "pdf_page": 719,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "tsra-review-cardiothoracic-3e:p0719-u2": {
+      "figure": null,
+      "pdf_page": 719,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "tsra-review-cardiothoracic-3e:p0827-u1": {
+      "figure": null,
+      "pdf_page": 827,
+      "reason": "no caption",
+      "caption": "The single truncal valve can be trileaflet (70%), quadricuspid (20%), or bicuspid (10%), and leaflets are generally thickened and malformed. Valvar regurgitation is frequently present. A VSD is almost"
+    },
+    "tsra-review-cardiothoracic-3e:p0833-u1": {
+      "figure": null,
+      "pdf_page": 833,
+      "reason": "no caption",
+      "caption": "APW is often an isolated defect, but associated lesions such as patent ductus arteriosus (PDA), interrupted aortic arch, ventricular septal defect (VSD), atrial septal defect (ASD), and tetralogy of F"
+    },
+    "tsra-review-cardiothoracic-3e:p0864-u1": {
+      "figure": null,
+      "pdf_page": 864,
+      "reason": "no caption",
+      "caption": "practice management guidelines:"
+    },
+    "tsra-review-cardiothoracic-3e:p0957-u1": {
+      "figure": null,
+      "pdf_page": 957,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "tsra-review-cardiothoracic-3e:p0967-u1": {
+      "figure": null,
+      "pdf_page": 967,
+      "reason": "no caption",
+      "caption": ""
+    }
+  },
+  "excluded_count": 39
+}

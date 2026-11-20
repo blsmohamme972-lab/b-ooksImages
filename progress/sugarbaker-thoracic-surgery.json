@@ -1,0 +1,424 @@
+{
+  "book": "sugarbaker-thoracic-surgery",
+  "status": "done",
+  "total_pages": 1435,
+  "next_page": 1436,
+  "figures_expected": 1130,
+  "images_cataloged": 1144,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        1435
+      ],
+      "added": 1146
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        1435
+      ],
+      "added": 6
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        1435
+      ],
+      "added": 1
+    }
+  ],
+  "excluded": {
+    "sugarbaker-thoracic-surgery:p0006-u1": {
+      "figure": null,
+      "pdf_page": 6,
+      "reason": "no caption",
+      "caption": "Everett D. Sugarbaker, MD"
+    },
+    "sugarbaker-thoracic-surgery:p0007-u1": {
+      "figure": null,
+      "pdf_page": 7,
+      "reason": "no caption",
+      "caption": "IN MEMORIAM"
+    },
+    "sugarbaker-thoracic-surgery:p0036-u1": {
+      "figure": null,
+      "pdf_page": 36,
+      "reason": "no caption",
+      "caption": "Chapter 7 Mechanical Ventilation"
+    },
+    "sugarbaker-thoracic-surgery:fig-7.3": {
+      "figure": "7.3",
+      "pdf_page": 100,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 7-3. Pressure-control ventilation (PVC) delivers airway inflation pressure using time cycling rather than a user-specified tidal volume using volume cycling. In this figure, all breaths are sho"
+    },
+    "sugarbaker-thoracic-surgery:p0109-u1": {
+      "figure": null,
+      "pdf_page": 109,
+      "reason": "no caption",
+      "caption": "Esmolol Propranolol Metoprolol"
+    },
+    "sugarbaker-thoracic-surgery:fig-9.8": {
+      "figure": "9.8",
+      "pdf_page": 118,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 9-8. Water seal algorithm for lung resections."
+    },
+    "sugarbaker-thoracic-surgery:p0120-u1": {
+      "figure": null,
+      "pdf_page": 120,
+      "reason": "no caption",
+      "caption": "Chapter 16 Transhiatal Esophagectomy"
+    },
+    "sugarbaker-thoracic-surgery:fig-20.18": {
+      "figure": "20.18",
+      "pdf_page": 216,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 20-18. Overall survival for all cases. (Kaplan–Meier method)."
+    },
+    "sugarbaker-thoracic-surgery:fig-20.19": {
+      "figure": "20.19",
+      "pdf_page": 216,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 20-19. Survival curves according to N category."
+    },
+    "sugarbaker-thoracic-surgery:fig-20.20": {
+      "figure": "20.20",
+      "pdf_page": 217,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 20-20. Survival curves according to stage groupings."
+    },
+    "sugarbaker-thoracic-surgery:fig-27.2": {
+      "figure": "27.2",
+      "pdf_page": 257,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 27-2. Dose–volume histogram (DVH) of a patient receiving radiation therapy for esophageal cancer. The red dotted line represents the esophageal tumor, all of which receives the prescribed dose "
+    },
+    "sugarbaker-thoracic-surgery:p0260-u1": {
+      "figure": null,
+      "pdf_page": 260,
+      "reason": "no caption",
+      "caption": "Chapter 28 Overview: Anatomy and Pathophysiology of Benign Esophageal Disease"
+    },
+    "sugarbaker-thoracic-surgery:p0302-u1": {
+      "figure": null,
+      "pdf_page": 302,
+      "reason": "no caption",
+      "caption": "Chapter 36 Esophagectomy for Primary or Secondary Motility Disorders"
+    },
+    "sugarbaker-thoracic-surgery:p0334-u1": {
+      "figure": null,
+      "pdf_page": 334,
+      "reason": "no caption",
+      "caption": "Chapter 41 Surgery and Endoscopic Interventions for Barrett’s Esophagus"
+    },
+    "sugarbaker-thoracic-surgery:p0400-u1": {
+      "figure": null,
+      "pdf_page": 400,
+      "reason": "no caption",
+      "caption": "Chapter 50 Surgical Management of Corrosive Injury to the Esophagus"
+    },
+    "sugarbaker-thoracic-surgery:fig-50.7": {
+      "figure": "50.7",
+      "pdf_page": 434,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 50-7. Algorithm for acute treatment of caustic ingestion."
+    },
+    "sugarbaker-thoracic-surgery:p0438-u1": {
+      "figure": null,
+      "pdf_page": 438,
+      "reason": "no caption",
+      "caption": "Chapter 52 Minimally Invasive Techniques for Esophageal Repair"
+    },
+    "sugarbaker-thoracic-surgery:p0466-u1": {
+      "figure": null,
+      "pdf_page": 466,
+      "reason": "no caption",
+      "caption": "Chapter 59 Tracheobronchial Injuries"
+    },
+    "sugarbaker-thoracic-surgery:p0514-u1": {
+      "figure": null,
+      "pdf_page": 514,
+      "reason": "no caption",
+      "caption": "Chapter 67 Ablative Endoscopic Therapy for Endobronchial Lesions"
+    },
+    "sugarbaker-thoracic-surgery:fig-67.1": {
+      "figure": "67.1",
+      "pdf_page": 568,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 67-1. Algorithm for the endoscopic management of central airway obstruction. (Reproduced with permission from Reference 25.)"
+    },
+    "sugarbaker-thoracic-surgery:p0576-u1": {
+      "figure": null,
+      "pdf_page": 576,
+      "reason": "no caption",
+      "caption": "Chapter 69 Role of the Pathologist and Pathology-Specific Treatment of Lung Cancer"
+    },
+    "sugarbaker-thoracic-surgery:fig-68.5": {
+      "figure": "68.5",
+      "pdf_page": 584,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 68-5. Survival curves for clinical and pathologic staging comparing the sixth edition of the TNM Classification of Malignant Tumors with amend- ments to the seventh edition proposed by the Inte"
+    },
+    "sugarbaker-thoracic-surgery:p0602-u1": {
+      "figure": null,
+      "pdf_page": 602,
+      "reason": "no caption",
+      "caption": "Chapter 79 Resection of Bronchogenic Carcinoma with Oligometastatic Disease"
+    },
+    "sugarbaker-thoracic-surgery:fig-78.1": {
+      "figure": "78.1",
+      "pdf_page": 677,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 78-1. Complete resection versus incomplete resection: overall actu- arial survival after pulmonary metastasectomy. The number of patients at risk at 5, 10, and 15 years is shown at the bottom o"
+    },
+    "sugarbaker-thoracic-surgery:fig-78.2": {
+      "figure": "78.2",
+      "pdf_page": 677,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 78-2. Probability of incomplete resection according to the number of pulmonary nodules for metastatic renal cell carcinoma. Filled circles are actuarial probabilities, and the solid line is log"
+    },
+    "sugarbaker-thoracic-surgery:p0690-u1": {
+      "figure": null,
+      "pdf_page": 690,
+      "reason": "no caption",
+      "caption": "Chapter 81 Cardiopulmonary Bypass for Extended Thoracic Resections"
+    },
+    "sugarbaker-thoracic-surgery:p0712-u1": {
+      "figure": null,
+      "pdf_page": 712,
+      "reason": "no caption",
+      "caption": "Chapter 82 Bronchopleural Fistula After Pneumonectomy"
+    },
+    "sugarbaker-thoracic-surgery:p0724-u1": {
+      "figure": null,
+      "pdf_page": 724,
+      "reason": "no caption",
+      "caption": "Chapter 86 Management of Superficial Central Airway Lung Cancers"
+    },
+    "sugarbaker-thoracic-surgery:fig-85.1": {
+      "figure": "85.1",
+      "pdf_page": 733,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 85-1. Stereotactic body radiother- apy (SBRT) plan for a patient with stage I squamous cell carcinoma. This patient has a history of a liver transplant and did not have the performance status t"
+    },
+    "sugarbaker-thoracic-surgery:p0754-u1": {
+      "figure": null,
+      "pdf_page": 754,
+      "reason": "no caption",
+      "caption": "Chapter 89 Adjuvant and Neoadjuvant Chemotherapy"
+    },
+    "sugarbaker-thoracic-surgery:p0778-u1": {
+      "figure": null,
+      "pdf_page": 778,
+      "reason": "no caption",
+      "caption": "Chapter 96 Pediatric Primary and Secondary Lung Tumors"
+    },
+    "sugarbaker-thoracic-surgery:p0832-u1": {
+      "figure": null,
+      "pdf_page": 832,
+      "reason": "no caption",
+      "caption": "Chapter 101 Endoscopic Approaches for Treatment of Emphysema"
+    },
+    "sugarbaker-thoracic-surgery:p0878-u1": {
+      "figure": null,
+      "pdf_page": 878,
+      "reason": "no caption",
+      "caption": "Chapter 107 Surgical Approaches for Chronic Empyema and for Management of Chronic Bronchopleural Fistula"
+    },
+    "sugarbaker-thoracic-surgery:p0892-u1": {
+      "figure": null,
+      "pdf_page": 892,
+      "reason": "no caption",
+      "caption": "COMMON FUNGAL INFECTIONS IN THORACIC SURGERY POPULATIONS"
+    },
+    "sugarbaker-thoracic-surgery:fig-104.4": {
+      "figure": "104.4",
+      "pdf_page": 902,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 104-4. Treatment algorithm for interstitial lung disease."
+    },
+    "sugarbaker-thoracic-surgery:fig-107.9": {
+      "figure": "107.9",
+      "pdf_page": 920,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 107-9. Management algorithm for empyema and hemothorax. Reproduced with permission from Landreneau RJ, Keenan RJ, Hazelrigg SR, et al. Thoracoscopy for empyema and hemothorax. Chest. 1996;109:1"
+    },
+    "sugarbaker-thoracic-surgery:p0926-u1": {
+      "figure": null,
+      "pdf_page": 926,
+      "reason": "no caption",
+      "caption": "Chapter 113 Artificial Lung"
+    },
+    "sugarbaker-thoracic-surgery:fig-108.2": {
+      "figure": "108.2",
+      "pdf_page": 929,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 108-2. Characteristic “scooped” expiratory flow histogram of patients with BOS, with marked absolute reduction in FEV1."
+    },
+    "sugarbaker-thoracic-surgery:p0978-u1": {
+      "figure": null,
+      "pdf_page": 978,
+      "reason": "no caption",
+      "caption": "Chapter 120 Thoracoscopy with Intrapleural Sclerosis for Malignant Pleural Effusion"
+    },
+    "sugarbaker-thoracic-surgery:fig-122.26": {
+      "figure": "122.26",
+      "pdf_page": 1042,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 122-26. Kaplan–Meier survival curve for all patients surviving sur- gery (n = 176). (Reproduced with permission from Sugarbaker DJ, Flores RM, Jaklitsch MT, et al. Resection margins, extrapleur"
+    },
+    "sugarbaker-thoracic-surgery:fig-122.27": {
+      "figure": "122.27",
+      "pdf_page": 1043,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 122-27. Kaplan–Meier survival curves for patients with epithelial subtype. (Reproduced with permission from Sugarbaker DJ, Flores RM, Jaklitsch MT, et al. Resection margins, extrapleural nodal "
+    },
+    "sugarbaker-thoracic-surgery:p1048-u1": {
+      "figure": null,
+      "pdf_page": 1048,
+      "reason": "no caption",
+      "caption": "WORKUP ALGORITHM FOR BIOPSY-PROVEN MPM"
+    },
+    "sugarbaker-thoracic-surgery:p1072-u1": {
+      "figure": null,
+      "pdf_page": 1072,
+      "reason": "no caption",
+      "caption": "Chapter 133 Surgical Management of Chylothorax"
+    },
+    "sugarbaker-thoracic-surgery:fig-126.8": {
+      "figure": "126.8",
+      "pdf_page": 1078,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 126-8. Algorithm for workup and treatment of parapneumonic effusion. (Reproduced with permission from Maskell NA, Butland RJ. BTS guidelines for the investigation of a unilateral pleural effusi"
+    },
+    "sugarbaker-thoracic-surgery:p1078-u1": {
+      "figure": null,
+      "pdf_page": 1078,
+      "reason": "no caption",
+      "caption": "Yes No"
+    },
+    "sugarbaker-thoracic-surgery:p1116-u1": {
+      "figure": null,
+      "pdf_page": 1116,
+      "reason": "no caption",
+      "caption": "Chapter 138 Options for Soft Tissue Chest Wall Reconstruction"
+    },
+    "sugarbaker-thoracic-surgery:p1139-u1": {
+      "figure": null,
+      "pdf_page": 1139,
+      "reason": "no caption",
+      "caption": "A"
+    },
+    "sugarbaker-thoracic-surgery:p1139-u2": {
+      "figure": null,
+      "pdf_page": 1139,
+      "reason": "no caption",
+      "caption": "Sternal resection is primarily required for primary or secondary malignancy, infection, or radiation osteonecrosis. The major- ity of sternal tumors are malignant and frequently represent metastasis o"
+    },
+    "sugarbaker-thoracic-surgery:p1154-u1": {
+      "figure": null,
+      "pdf_page": 1154,
+      "reason": "no caption",
+      "caption": "Chapter 143 Thoracic Outlet Syndromes"
+    },
+    "sugarbaker-thoracic-surgery:p1180-u1": {
+      "figure": null,
+      "pdf_page": 1180,
+      "reason": "no caption",
+      "caption": "4. Where is your pain? (Draw on diagram)"
+    },
+    "sugarbaker-thoracic-surgery:p1222-u1": {
+      "figure": null,
+      "pdf_page": 1222,
+      "reason": "no caption",
+      "caption": "Chapter 154 Acute and Chronic Traumatic Rupture of the Diaphragm"
+    },
+    "sugarbaker-thoracic-surgery:p1268-u1": {
+      "figure": null,
+      "pdf_page": 1268,
+      "reason": "no caption",
+      "caption": "Chapter 159 Thoracoscopic Approach to Thymectomy with Advice on Patients with Myasthenia Gravis"
+    },
+    "sugarbaker-thoracic-surgery:fig-160.1": {
+      "figure": "160.1",
+      "pdf_page": 1301,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 160-1. The locations of the thymus gland and ectopic extracap- sular tissue are shown. There is a high incidence of thymic tissue lateral to the phrenic nerves. Reproduced with permission from "
+    },
+    "sugarbaker-thoracic-surgery:p1340-u1": {
+      "figure": null,
+      "pdf_page": 1340,
+      "reason": "no caption",
+      "caption": "recurrent grade 2–4 symptoms"
+    },
+    "sugarbaker-thoracic-surgery:p1340-u2": {
+      "figure": null,
+      "pdf_page": 1340,
+      "reason": "no caption",
+      "caption": "Grade 1, 2"
+    },
+    "sugarbaker-thoracic-surgery:p1340-u3": {
+      "figure": null,
+      "pdf_page": 1340,
+      "reason": "no caption",
+      "caption": "recurrent grade 2–4 symptoms"
+    },
+    "sugarbaker-thoracic-surgery:p1346-u1": {
+      "figure": null,
+      "pdf_page": 1346,
+      "reason": "no caption",
+      "caption": "Chapter 169 Genomics, Molecular Markers, and Targeted Therapies in Non Small-Cell Lung Cancer"
+    },
+    "sugarbaker-thoracic-surgery:fig-47.3": {
+      "figure": "47.3",
+      "pdf_page": 404,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 47-3. Airway."
+    },
+    "sugarbaker-thoracic-surgery:fig-47.5": {
+      "figure": "47.5",
+      "pdf_page": 406,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 47-5. Breathing."
+    },
+    "sugarbaker-thoracic-surgery:fig-124.10A": {
+      "figure": "124.10A",
+      "pdf_page": 1063,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Fig. 124-10A–D. All of these survival statistics were calculated from the time of surgery, not the time of diagnosis or time of first treatment."
+    },
+    "sugarbaker-thoracic-surgery:fig-170.1": {
+      "figure": "170.1",
+      "pdf_page": 1378,
+      "reason": "legend without picture (not in PDF)",
+      "caption": "Figure 170-1. Genetic changes involved in the progression from Barrett metaplasia to esophageal adenocarcinoma. Many of the early changes persist as the lesions progress to dysplasia and adenocarcinom"
+    }
+  },
+  "excluded_count": 61,
+  "dropped": [
+    "sugarbaker-thoracic-surgery:fig-20.2",
+    "sugarbaker-thoracic-surgery:fig-34.1",
+    "sugarbaker-thoracic-surgery:fig-124.10A",
+    "sugarbaker-thoracic-surgery:fig-170.1",
+    "sugarbaker-thoracic-surgery:fig-12.3",
+    "sugarbaker-thoracic-surgery:fig-47.3",
+    "sugarbaker-thoracic-surgery:fig-47.5",
+    "sugarbaker-thoracic-surgery:fig-140.7A"
+  ],
+  "drop_reasons": {
+    "sugarbaker-thoracic-surgery:fig-20.2": "statistical chart / table / algorithm / tracing (out of scope)",
+    "sugarbaker-thoracic-surgery:fig-34.1": "statistical chart / table / algorithm / tracing (out of scope)",
+    "sugarbaker-thoracic-surgery:fig-124.10A": "statistical chart / table / algorithm / tracing (out of scope)",
+    "sugarbaker-thoracic-surgery:fig-170.1": "statistical chart / table / algorithm / tracing (out of scope)",
+    "sugarbaker-thoracic-surgery:fig-12.3": "staging classification table (out of scope)",
+    "sugarbaker-thoracic-surgery:fig-47.3": "text box, no picture (out of scope)",
+    "sugarbaker-thoracic-surgery:fig-47.5": "text box, no picture (out of scope)",
+    "sugarbaker-thoracic-surgery:fig-140.7A": "false caption: running-text sentence, not a legend"
+  }
+}

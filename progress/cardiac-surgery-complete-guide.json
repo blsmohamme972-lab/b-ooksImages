@@ -1,0 +1,1202 @@
+{
+  "book": "cardiac-surgery-complete-guide",
+  "status": "done",
+  "total_pages": 1043,
+  "next_page": 1044,
+  "figures_expected": 551,
+  "images_cataloged": 569,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        1043
+      ],
+      "added": 563
+    },
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        1043
+      ],
+      "added": 11
+    }
+  ],
+  "excluded": {
+    "cardiac-surgery-complete-guide:p0027-u1": {
+      "figure": null,
+      "pdf_page": 27,
+      "reason": "no caption",
+      "caption": "DSE dobutamine stress echocardiography, cMRI cardiac magnetic reso- nance imaging, CT computed tomography, MIBI dipyridamole technetium-99m sestambi, NPV negative predictive value, PET-CT Single- phot"
+    },
+    "cardiac-surgery-complete-guide:p0039-u1": {
+      "figure": null,
+      "pdf_page": 39,
+      "reason": "no caption",
+      "caption": "ITU intensive therapy unit, LVEF left ventricular ejection fraction, RV right ventricular aThis is NOT comprehensive"
+    },
+    "cardiac-surgery-complete-guide:p0051-u1": {
+      "figure": null,
+      "pdf_page": 51,
+      "reason": "no caption",
+      "caption": "aMRI-conditional pacemakers are now available and routinely used in certain centres. However, there is now substantial data demonstrating safe use of conventional pacemakers in MRI provided certain pr"
+    },
+    "cardiac-surgery-complete-guide:p0064-u1": {
+      "figure": null,
+      "pdf_page": 64,
+      "reason": "no caption",
+      "caption": "CMR Cardiac magnetic resonance, DS Dobutamine stress, LGE Late gadolinium enhancement; 82Rb 18F-FDG PET Rubidium, fluorine fluorode- oxyglucose positron emission tomography, 201Tl MPI SPECT Thallium m"
+    },
+    "cardiac-surgery-complete-guide:p0072-u1": {
+      "figure": null,
+      "pdf_page": 72,
+      "reason": "no caption",
+      "caption": "CABG coronary artery bypass grafting aFrom Refs. [5, 6, 12–16]"
+    },
+    "cardiac-surgery-complete-guide:p0072-u2": {
+      "figure": null,
+      "pdf_page": 72,
+      "reason": "no caption",
+      "caption": "aWorld Health Organisation definition of anaemia: Anaemia is a haemo- globin of ≤13 g/dL in adult males and ≤12 g /dL in adult females. A haemoglobin of ≤8 g/dL is regarded as an absolute contraindica"
+    },
+    "cardiac-surgery-complete-guide:p0072-u3": {
+      "figure": null,
+      "pdf_page": 72,
+      "reason": "no caption",
+      "caption": "Table 6.3 Factors in pillar two of patient blood management"
+    },
+    "cardiac-surgery-complete-guide:p0074-u1": {
+      "figure": null,
+      "pdf_page": 74,
+      "reason": "no caption",
+      "caption": "aData are from 1754 patients treated with aprotinin prior to licence ces- sation in 2007 and 1754 patient treated with4 gram tranexamic acid post license cessation. Data show numbers and proportions f"
+    },
+    "cardiac-surgery-complete-guide:p0075-u1": {
+      "figure": null,
+      "pdf_page": 75,
+      "reason": "no caption",
+      "caption": "References"
+    },
+    "cardiac-surgery-complete-guide:p0079-u1": {
+      "figure": null,
+      "pdf_page": 79,
+      "reason": "no caption",
+      "caption": "↓ decreased, IABP intra-arotic balloon pump, LV left ventricular, MAP mean arterial pressure, nl normal, NO nitric oxide, RV right ventricular"
+    },
+    "cardiac-surgery-complete-guide:p0090-u1": {
+      "figure": null,
+      "pdf_page": 90,
+      "reason": "no caption",
+      "caption": "Problems with impulse formation Chronotropic incompetence: The heart rate is unable to change in response to the body’s metabolic demand. Tachy-brady syndrome (Sinus node disease): intermittent episod"
+    },
+    "cardiac-surgery-complete-guide:p0091-u1": {
+      "figure": null,
+      "pdf_page": 91,
+      "reason": "no caption",
+      "caption": "Table 8.2 Guideline recommendations for pacing"
+    },
+    "cardiac-surgery-complete-guide:p0096-u1": {
+      "figure": null,
+      "pdf_page": 96,
+      "reason": "no caption",
+      "caption": "Table 8.3 Daily checks required on epicardial leads"
+    },
+    "cardiac-surgery-complete-guide:p0097-u1": {
+      "figure": null,
+      "pdf_page": 97,
+      "reason": "no caption",
+      "caption": "Post-operative heart block"
+    },
+    "cardiac-surgery-complete-guide:p0108-u1": {
+      "figure": null,
+      "pdf_page": 108,
+      "reason": "no caption",
+      "caption": "Ca++ calcium, MPTP mitochondrial permeability transition pore, ROS reactive oxygen species"
+    },
+    "cardiac-surgery-complete-guide:p0110-u1": {
+      "figure": null,
+      "pdf_page": 110,
+      "reason": "no caption",
+      "caption": "Measuring infusion pressure of retrograde cardioplegia delivery prevents edema and endothelial damage and can confirm correct placement of the cannula. The permitted coronary sinus pressure range is f"
+    },
+    "cardiac-surgery-complete-guide:p0111-u1": {
+      "figure": null,
+      "pdf_page": 111,
+      "reason": "no caption",
+      "caption": "Table 10.4 Composition of Custodiol™ cardioplegia solution"
+    },
+    "cardiac-surgery-complete-guide:p0111-u2": {
+      "figure": null,
+      "pdf_page": 111,
+      "reason": "no caption",
+      "caption": "Table 10.5 Methods of cold cardioplegia perfusion"
+    },
+    "cardiac-surgery-complete-guide:p0112-u1": {
+      "figure": null,
+      "pdf_page": 112,
+      "reason": "no caption",
+      "caption": "Table 10.9 Adjuncts in cardioplegia solutions"
+    },
+    "cardiac-surgery-complete-guide:p0117-u1": {
+      "figure": null,
+      "pdf_page": 117,
+      "reason": "no caption",
+      "caption": "Table 11.1 Classification of heparin-induced thrombocytopenia"
+    },
+    "cardiac-surgery-complete-guide:p0118-u1": {
+      "figure": null,
+      "pdf_page": 118,
+      "reason": "no caption",
+      "caption": "Low probability score (≤3): a high negative predictive value for HIT (99.8%) Intermediate (4–5): positive predictive value of 14% High (>6) probability scores: positive predictive value 64% From [22] "
+    },
+    "cardiac-surgery-complete-guide:p0118-u2": {
+      "figure": null,
+      "pdf_page": 118,
+      "reason": "no caption",
+      "caption": "Table 11.5 HIT scoring system after cardiopulmonary bypass (CPB)"
+    },
+    "cardiac-surgery-complete-guide:p0119-u1": {
+      "figure": null,
+      "pdf_page": 119,
+      "reason": "no caption",
+      "caption": "The Guidelines of the BCSH [19] recommend that non-expert laboratories should use an antigen assay of high sensitivity for measuring only the IgG class, and report the actual optical density, degree o"
+    },
+    "cardiac-surgery-complete-guide:p0120-u1": {
+      "figure": null,
+      "pdf_page": 120,
+      "reason": "no caption",
+      "caption": "IV intravenous, PCI percutaneous coronary interventions, APTT activated partial thromboplastin time, ACT activated clotting time, AMI acute myocardial infarction, CRCL creatinine clearance"
+    },
+    "cardiac-surgery-complete-guide:p0122-u1": {
+      "figure": null,
+      "pdf_page": 122,
+      "reason": "no caption",
+      "caption": "APTT activated partial thromboplastin time, CPB cardiopulmonary bypass, UFH unfractionated heparin, VAD ventricular assist device"
+    },
+    "cardiac-surgery-complete-guide:p0125-u1": {
+      "figure": null,
+      "pdf_page": 125,
+      "reason": "no caption",
+      "caption": "J&J Johnson and Johnson B.Braun, Melsungen, Germany; Baxter, Deerfield, IL, USA; Covidien, Dublin, Republic of Ireland; Cryolife, Kennesaw, GA, USA; Davol Inc., Warwick, RI, USA; Ethicon, Somerville, "
+    },
+    "cardiac-surgery-complete-guide:p0142-u1": {
+      "figure": null,
+      "pdf_page": 142,
+      "reason": "no caption",
+      "caption": "EVH endoscopic vein harvesting, OVH open vein harvesting, NA not available, NIWHD non-infective wound healing disturbances, NM not measured"
+    },
+    "cardiac-surgery-complete-guide:p0152-u1": {
+      "figure": null,
+      "pdf_page": 152,
+      "reason": "no caption",
+      "caption": "\u0007Indications for CABG"
+    },
+    "cardiac-surgery-complete-guide:p0156-u1": {
+      "figure": null,
+      "pdf_page": 156,
+      "reason": "no caption",
+      "caption": "CABG coronary artery bypass grafting, CHF congestive heart failure, LV left ventricular, NA not available"
+    },
+    "cardiac-surgery-complete-guide:p0156-u2": {
+      "figure": null,
+      "pdf_page": 156,
+      "reason": "no caption",
+      "caption": "Table 15.4 Perioperative antiplatelet therapy in patients undergoing CABG"
+    },
+    "cardiac-surgery-complete-guide:fig-16.5": {
+      "figure": "16.5",
+      "pdf_page": 162,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 16.5 Decision-making algorithm for choice of surgical strategy (RCA right coronary artery). ∗Poor distal targets necessitating grafting of main body of right coronary artery"
+    },
+    "cardiac-surgery-complete-guide:p0162-u1": {
+      "figure": null,
+      "pdf_page": 162,
+      "reason": "no caption",
+      "caption": "Yes No"
+    },
+    "cardiac-surgery-complete-guide:p0163-u1": {
+      "figure": null,
+      "pdf_page": 163,
+      "reason": "no caption",
+      "caption": "CABG coronary artery bypass grafting, Less less with off-pump CABG, More more with off-pump CABG, same same with off-pump and on-pump CABG, NA not available, NA∗ more graft occlusion with off-pump CAB"
+    },
+    "cardiac-surgery-complete-guide:p0169-u1": {
+      "figure": null,
+      "pdf_page": 169,
+      "reason": "no caption",
+      "caption": "CABG coronary artery bypass grafting, CTA computed tomographic angiography, MACCE major adverse cardiac and cerebrovascular event, MICABG minimally invasive coronary artery bypass grafting, OPCAB off-"
+    },
+    "cardiac-surgery-complete-guide:p0182-u1": {
+      "figure": null,
+      "pdf_page": 182,
+      "reason": "no caption",
+      "caption": "1. Bonatti J, Wehman B, de Biasi AR, Jeudy J, Griffith B, Lehr"
+    },
+    "cardiac-surgery-complete-guide:p0184-u1": {
+      "figure": null,
+      "pdf_page": 184,
+      "reason": "no caption",
+      "caption": "PAD peripheral arterial disease"
+    },
+    "cardiac-surgery-complete-guide:p0202-u1": {
+      "figure": null,
+      "pdf_page": 202,
+      "reason": "no caption",
+      "caption": "IMA internal mammary artery, BIMA bilateral internal mammary arteries aMetachronous studies from the same center"
+    },
+    "cardiac-surgery-complete-guide:p0211-u1": {
+      "figure": null,
+      "pdf_page": 211,
+      "reason": "no caption",
+      "caption": "SVG saphenous vein graft, LITA left internal thoracic artery, RITA right internal thoracic artery, RA radial artery, RGEA right gastroepiploic artery A significant number of SVG patent at >10 years ha"
+    },
+    "cardiac-surgery-complete-guide:fig-22.9": {
+      "figure": "22.9",
+      "pdf_page": 212,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 22.9 Survival graph for total arterial (TAR) or multiple arterial bypass grafting (MABG) versus single internal thoracic artery and saphenous vein graft (SITA/SVG). Composite graph based on multi"
+    },
+    "cardiac-surgery-complete-guide:p0216-u1": {
+      "figure": null,
+      "pdf_page": 216,
+      "reason": "no caption",
+      "caption": "TIA transient ischemic attack, CT computed tomography, MRI mag- netic resonance imaging, TEE transesophageal echocardiography"
+    },
+    "cardiac-surgery-complete-guide:p0226-u1": {
+      "figure": null,
+      "pdf_page": 226,
+      "reason": "no caption",
+      "caption": "ATS Annals of Thoracic Surgery, EHJ European Heart Journal, EJCTS European Journal of Cardiothoracic Surgery, IJC International Journal of Cardiology, JCTS Journal of Cardiothoracic Surgery, N/A not a"
+    },
+    "cardiac-surgery-complete-guide:p0235-u1": {
+      "figure": null,
+      "pdf_page": 235,
+      "reason": "no caption",
+      "caption": "CABG coronary artery bypass grafting, IMR ischemic mitral regurgita- tion, LVEF left ventricular ejection fraction, MR mitral regurgitation, MVrpr mitral valve repair, NYHA New York Heart Association"
+    },
+    "cardiac-surgery-complete-guide:p0239-u1": {
+      "figure": null,
+      "pdf_page": 239,
+      "reason": "no caption",
+      "caption": "\u0007Incidence"
+    },
+    "cardiac-surgery-complete-guide:p0239-u2": {
+      "figure": null,
+      "pdf_page": 239,
+      "reason": "no caption",
+      "caption": "Table 26.2 Comparison of true and false left ventricular aneurysms"
+    },
+    "cardiac-surgery-complete-guide:p0250-u1": {
+      "figure": null,
+      "pdf_page": 250,
+      "reason": "no caption",
+      "caption": "Table 27.1 Coronary endarterectomy indications"
+    },
+    "cardiac-surgery-complete-guide:p0259-u1": {
+      "figure": null,
+      "pdf_page": 259,
+      "reason": "no caption",
+      "caption": "Success rate = proportion of patients who experienced a decrease of two or more angina classes"
+    },
+    "cardiac-surgery-complete-guide:p0264-u1": {
+      "figure": null,
+      "pdf_page": 264,
+      "reason": "no caption",
+      "caption": "Table 29.1 Gene therapy and stem cell applications for cardiac disease"
+    },
+    "cardiac-surgery-complete-guide:p0266-u1": {
+      "figure": null,
+      "pdf_page": 266,
+      "reason": "no caption",
+      "caption": "Table 29.2 Gene therapy delivery vectors"
+    },
+    "cardiac-surgery-complete-guide:p0274-u1": {
+      "figure": null,
+      "pdf_page": 274,
+      "reason": "no caption",
+      "caption": "Coronary artery aneurysms or ectasia are present in 0.3– 4.7% of the population and are defined as a dilatation of a localized segment of the artery greater than 1.5-times that of the diameter of the "
+    },
+    "cardiac-surgery-complete-guide:p0278-u1": {
+      "figure": null,
+      "pdf_page": 278,
+      "reason": "no caption",
+      "caption": "aAdapted from Dodge-Khatami et al. [35]"
+    },
+    "cardiac-surgery-complete-guide:p0278-u2": {
+      "figure": null,
+      "pdf_page": 278,
+      "reason": "no caption",
+      "caption": "aAdapted from Dodge-Khatami et al. [35]"
+    },
+    "cardiac-surgery-complete-guide:p0285-u1": {
+      "figure": null,
+      "pdf_page": 285,
+      "reason": "no caption",
+      "caption": "aCarbomedics, Medtronic Hall, ATS, St. Jude, On-X, and LivaNova Bicarbon bMitral or tricuspid replacement, previous thromboembolism, atrial fibrillation, mitral stenosis, or LVEF <35%"
+    },
+    "cardiac-surgery-complete-guide:p0288-u1": {
+      "figure": null,
+      "pdf_page": 288,
+      "reason": "no caption",
+      "caption": "aReproduced with permission from Zoghbi et al. J Am Soc Echocardiogr. 2009 Sep;22(9):975–1014 [29] bIn the United States an INR goal of 1.5–2.0 may be reasonable for patients with On-X AVR and no risk"
+    },
+    "cardiac-surgery-complete-guide:p0299-u1": {
+      "figure": null,
+      "pdf_page": 299,
+      "reason": "no caption",
+      "caption": "Table 34.1 Evolution of the Bentall procedure"
+    },
+    "cardiac-surgery-complete-guide:p0309-u1": {
+      "figure": null,
+      "pdf_page": 309,
+      "reason": "no caption",
+      "caption": "AR aortic regurgitation, FAA functional aortic annulus, AAD type A aor- tic dissection"
+    },
+    "cardiac-surgery-complete-guide:p0320-u1": {
+      "figure": null,
+      "pdf_page": 320,
+      "reason": "no caption",
+      "caption": "329"
+    },
+    "cardiac-surgery-complete-guide:fig-36.15": {
+      "figure": "36.15",
+      "pdf_page": 329,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 36.15 Comparison of the recurrence of aortic insufficiency greater than 2+ between types of aortic insufficiency. Asterisk indicates P = 0.03. (Boodhwani M, de Kerchove L, Glineur D, Poncelet A, "
+    },
+    "cardiac-surgery-complete-guide:fig-36.16": {
+      "figure": "36.16",
+      "pdf_page": 329,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 36.16 Kaplan-Meier curves displaying overall survival (solid), cardiac survival (longer dash), and valve-related survival (shorter dash). (pts patients.) (From Price J, de Kerchove L, Glineur D, "
+    },
+    "cardiac-surgery-complete-guide:fig-36.17": {
+      "figure": "36.17",
+      "pdf_page": 329,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 36.17 Freedom from reoperation on the aortic valve after reim- plantation and remodeling procedures. (David TE, Feindel CM, David CM, Manlhiot C. A quarter of a century of experience with aortic "
+    },
+    "cardiac-surgery-complete-guide:fig-36.18": {
+      "figure": "36.18",
+      "pdf_page": 330,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 36.18 (a) All-cause mortality using Kaplan-Meier method. (b) Major adverse valve-related events. AVS aortic valve sparing, bio-CVG bioprosthetic composite valve graft, m-CVH mechanical composite "
+    },
+    "cardiac-surgery-complete-guide:fig-36.19": {
+      "figure": "36.19",
+      "pdf_page": 331,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 36.19 Survival after aortic valve repair for bicuspid aortic valve disease. Each symbol (O) represents a death positioned nonparametrically, vertical bars are confidence limits equivalent to ±1 s"
+    },
+    "cardiac-surgery-complete-guide:fig-36.20": {
+      "figure": "36.20",
+      "pdf_page": 332,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 36.20 (a) Overall survival was 97 ± 2% at 8 years. (b) Freedom from aortic valve (AV) reoperation and replacement was 94% ± 2% and 96% ± 2% at 5 years, respectively. (c) Patients undergoing aorti"
+    },
+    "cardiac-surgery-complete-guide:p0341-u1": {
+      "figure": null,
+      "pdf_page": 341,
+      "reason": "no caption",
+      "caption": "AS aortic stenosis, AR aortic regurgitation, PPM prosthesis-patient mismatch"
+    },
+    "cardiac-surgery-complete-guide:p0343-u1": {
+      "figure": null,
+      "pdf_page": 343,
+      "reason": "no caption",
+      "caption": "AV aortic valve, AVR aortic valve replacement, BP bioprosthesis, CI confidence interval, FU follow-up, HR hazard ratio, MP mechanical prosthe- sis, MR mortality rate, NS not significant, TE thromboemb"
+    },
+    "cardiac-surgery-complete-guide:fig-39.1": {
+      "figure": "39.1",
+      "pdf_page": 348,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 39.1 Incidence of any cardiovascular event (total of medical or surgical; indicated by solid line), medical events (cardiac death, congestive heart failure, new cardiac symptoms, stroke, and endo"
+    },
+    "cardiac-surgery-complete-guide:p0354-u1": {
+      "figure": null,
+      "pdf_page": 354,
+      "reason": "no caption",
+      "caption": "Table 39.2 Factors impacting choice of prosthetic valve"
+    },
+    "cardiac-surgery-complete-guide:p0356-u1": {
+      "figure": null,
+      "pdf_page": 356,
+      "reason": "no caption",
+      "caption": "aAdapted from 2018 AATS consensus guidelines [67]. (Copyrighted and used with permission from The American Association for Thoracic Surgery)"
+    },
+    "cardiac-surgery-complete-guide:p0361-u1": {
+      "figure": null,
+      "pdf_page": 361,
+      "reason": "no caption",
+      "caption": "AF atrial fibrillation, AVR aortic valve replacement, CABG coronary artery bypass grafting, ERO effective regurgitant orifice, LVEF left ventricular ejection fraction, LVESD left ventricular end-systo"
+    },
+    "cardiac-surgery-complete-guide:p0362-u1": {
+      "figure": null,
+      "pdf_page": 362,
+      "reason": "no caption",
+      "caption": "MS mitral stenosis, MVA mitral valve area, NYHA New York Heart Association"
+    },
+    "cardiac-surgery-complete-guide:p0384-u1": {
+      "figure": null,
+      "pdf_page": 384,
+      "reason": "no caption",
+      "caption": "All levels of evidence: B HF heart failure, IE infective endocarditis, NVE native valve endocarditis"
+    },
+    "cardiac-surgery-complete-guide:fig-44.2": {
+      "figure": "44.2",
+      "pdf_page": 393,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 44.2 Kaplan-Meier Curves for the cumulative probability of survival at 1 year with surgical and medical management of prosthetic valve infective endocarditis. (From Lalani T, et al. In-hospital a"
+    },
+    "cardiac-surgery-complete-guide:p0401-u1": {
+      "figure": null,
+      "pdf_page": 401,
+      "reason": "no caption",
+      "caption": "ICD implantable cardioverter defibrillator, PPM permanent pacemaker"
+    },
+    "cardiac-surgery-complete-guide:p0401-u2": {
+      "figure": null,
+      "pdf_page": 401,
+      "reason": "no caption",
+      "caption": "ICD implantable cardioverter defibrillator, PPM permanent pacemaker"
+    },
+    "cardiac-surgery-complete-guide:p0415-u1": {
+      "figure": null,
+      "pdf_page": 415,
+      "reason": "no caption",
+      "caption": "CABG coronary artery bypass grafting aModified from Ref. [1]"
+    },
+    "cardiac-surgery-complete-guide:p0419-u1": {
+      "figure": null,
+      "pdf_page": 419,
+      "reason": "no caption",
+      "caption": "aModified from Refs. [26, 45, 60]"
+    },
+    "cardiac-surgery-complete-guide:p0426-u1": {
+      "figure": null,
+      "pdf_page": 426,
+      "reason": "no caption",
+      "caption": "Values in % BAV balloon aortic valvuloplasty, N/A not available, SAVR surgical aortic valve replacement, TAVI transcatheter aortic valve implantation aMajor or disabling stroke at 30 days bPPM: new pe"
+    },
+    "cardiac-surgery-complete-guide:p0428-u1": {
+      "figure": null,
+      "pdf_page": 428,
+      "reason": "no caption",
+      "caption": "DAPT dual antiplatelet therapy, SAPT single antiplatelet therapy, MACCE major adverse cardiac and cerebrovascular events, MI myocar- dial infarction"
+    },
+    "cardiac-surgery-complete-guide:p0432-u1": {
+      "figure": null,
+      "pdf_page": 432,
+      "reason": "no caption",
+      "caption": "PR pulmonary regurgitation, PRF pulmonary regurgitation fraction, RVEF right ventricular ejection fraction, TTE transthoracic echocar- diography, TV tricuspid valve"
+    },
+    "cardiac-surgery-complete-guide:p0437-u1": {
+      "figure": null,
+      "pdf_page": 437,
+      "reason": "no caption",
+      "caption": "Table 49.5 Procedural complications after percutaneous pulmonary valve replacement"
+    },
+    "cardiac-surgery-complete-guide:p0440-u1": {
+      "figure": null,
+      "pdf_page": 440,
+      "reason": "no caption",
+      "caption": "MR mitral regurgitation, NYHA New York Heart Association"
+    },
+    "cardiac-surgery-complete-guide:p0441-u1": {
+      "figure": null,
+      "pdf_page": 441,
+      "reason": "no caption",
+      "caption": "DMR degenerative mitral regurgitation, E-T-E edge-to-edge repair, FMR functional mitral regurgitation, Fr French, MRO mitral regurgitant orifice, TA trans-apical, TA/TS trans-apical/trans-septal, TV/T"
+    },
+    "cardiac-surgery-complete-guide:p0442-u1": {
+      "figure": null,
+      "pdf_page": 442,
+      "reason": "no caption",
+      "caption": "AA arterial access, CS coronary sinus, DA direct annuloplasty, DMR degenerative mitral regurgitation, FMR functional mitral regurgitation, IA indirect annuloplasty, LA left atrial, MA mitral annulus, "
+    },
+    "cardiac-surgery-complete-guide:p0444-u1": {
+      "figure": null,
+      "pdf_page": 444,
+      "reason": "no caption",
+      "caption": "460"
+    },
+    "cardiac-surgery-complete-guide:p0467-u1": {
+      "figure": null,
+      "pdf_page": 467,
+      "reason": "no caption",
+      "caption": "Data are presented as a number and percentage (%) unless otherwise indicated An adverse event comprises 30-day death or persisting (present at the time of discharge) stroke, paraplegia, paraparesis, o"
+    },
+    "cardiac-surgery-complete-guide:p0473-u1": {
+      "figure": null,
+      "pdf_page": 473,
+      "reason": "no caption",
+      "caption": "Adapted from Refs. [1, 8, 23]"
+    },
+    "cardiac-surgery-complete-guide:p0482-u1": {
+      "figure": null,
+      "pdf_page": 482,
+      "reason": "no caption",
+      "caption": "aFrom Ref. [15]"
+    },
+    "cardiac-surgery-complete-guide:fig-56.21": {
+      "figure": "56.21",
+      "pdf_page": 509,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 56.21 Kaplan-Meier survival analysis in the presence and absence of dissection for descending thoracic aortic aneurysms and thoracoab- dominal aortic aneurysms in our series"
+    },
+    "cardiac-surgery-complete-guide:p0520-u1": {
+      "figure": null,
+      "pdf_page": 520,
+      "reason": "no caption",
+      "caption": "aReproduced with permission from Coselli JS, Trocciola SM, de la Cruz KI, LeMaire SA. Arch Aneurysm. Mastery of Cardiothoracic Surgery. third ed.: Lippincott Williams & Wilkins; 2013 [2]"
+    },
+    "cardiac-surgery-complete-guide:p0544-u1": {
+      "figure": null,
+      "pdf_page": 544,
+      "reason": "no caption",
+      "caption": "Table 60.2 Independent predictors of neurological dysfunction spe- cific to ascending aorta and arch surgery"
+    },
+    "cardiac-surgery-complete-guide:p0550-u1": {
+      "figure": null,
+      "pdf_page": 550,
+      "reason": "no caption",
+      "caption": "ADO amplatz duct occluder, ASO amplatz septal occluder, AVP II amplatz vascular plug II, PDA patent ductus arteriosus occluder, VSD ventricular septal occluder"
+    },
+    "cardiac-surgery-complete-guide:p0562-u1": {
+      "figure": null,
+      "pdf_page": 562,
+      "reason": "no caption",
+      "caption": "DM diabetes mellitus, HTN hypertension, RA rheumatoid arthritis, SLE systemic lupus erythematosus"
+    },
+    "cardiac-surgery-complete-guide:p0578-u1": {
+      "figure": null,
+      "pdf_page": 578,
+      "reason": "no caption",
+      "caption": "599"
+    },
+    "cardiac-surgery-complete-guide:p0579-u1": {
+      "figure": null,
+      "pdf_page": 579,
+      "reason": "no caption",
+      "caption": "600"
+    },
+    "cardiac-surgery-complete-guide:fig-67.1": {
+      "figure": "67.1",
+      "pdf_page": 592,
+      "reason": "ECG tracing",
+      "caption": "Fig. 67.1 Haemodynamic function of the balloon. (A) ECG. (B, C) Balloon deflation, corresponding to systole during the cardiac cycle, and inflation, corresponding to diastole. (D) Balloon action. (E) "
+    },
+    "cardiac-surgery-complete-guide:p0593-u1": {
+      "figure": null,
+      "pdf_page": 593,
+      "reason": "no caption",
+      "caption": "Table 67.2 Indications for the use of intra-aortic balloon pump"
+    },
+    "cardiac-surgery-complete-guide:p0593-u2": {
+      "figure": null,
+      "pdf_page": 593,
+      "reason": "no caption",
+      "caption": "Table 67.3 Contraindications for the use of intra-aortic balloon pump"
+    },
+    "cardiac-surgery-complete-guide:p0595-u1": {
+      "figure": null,
+      "pdf_page": 595,
+      "reason": "no caption",
+      "caption": "Table 67.4 Complications associated with intra-aortic balloon pump"
+    },
+    "cardiac-surgery-complete-guide:p0598-u1": {
+      "figure": null,
+      "pdf_page": 598,
+      "reason": "no caption",
+      "caption": "IAB intra-aortic balloon, IABP intra-aortic balloon pump"
+    },
+    "cardiac-surgery-complete-guide:p0604-u1": {
+      "figure": null,
+      "pdf_page": 604,
+      "reason": "no caption",
+      "caption": "CNS central nervous system, DIC disseminated intravascular coagula- tion, ECLS extracorporeal life support aAs detected by ultrasound or computed tomography"
+    },
+    "cardiac-surgery-complete-guide:p0609-u1": {
+      "figure": null,
+      "pdf_page": 609,
+      "reason": "no caption",
+      "caption": "Adapted from Gilotra and Stevens [35] ECMO extracorporeal membrane oxygenation, VAD ventricular assist device"
+    },
+    "cardiac-surgery-complete-guide:p0611-u1": {
+      "figure": null,
+      "pdf_page": 611,
+      "reason": "no caption",
+      "caption": "Adapted from Gilotra and Stevens [35] and Nagpal et al. [36] *Relative contraindication"
+    },
+    "cardiac-surgery-complete-guide:fig-71.1": {
+      "figure": "71.1",
+      "pdf_page": 622,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 71.1 Survival of patients with severe pulmonary hypertension derived from multiple studies. The number of patients in each study is within parentheses and the reference number for each study is i"
+    },
+    "cardiac-surgery-complete-guide:fig-71.6": {
+      "figure": "71.6",
+      "pdf_page": 626,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 71.6 Cumulative incidence of acute cardiac rejection after heart, heart-lung and heart/kidney multi-organ transplantation. (Reprinted from Pinderski et al. [25] with permission from Elsevier)"
+    },
+    "cardiac-surgery-complete-guide:fig-71.7": {
+      "figure": "71.7",
+      "pdf_page": 626,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 71.7 Cumulative incidence of acute lung rejection after double lung or heart-lung transplantation. (Reprinted from Pinderski et al. [25] with permission from Elsevier)"
+    },
+    "cardiac-surgery-complete-guide:fig-71.8": {
+      "figure": "71.8",
+      "pdf_page": 627,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 71.8 Kaplan-Meier depiction of freedom from bronchiolitis obliterans syndrome after double lung transplantation versus heart-lung transplantation. (Reprinted from Pinderski et al. [25] with permi"
+    },
+    "cardiac-surgery-complete-guide:fig-71.9": {
+      "figure": "71.9",
+      "pdf_page": 628,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 71.9 Kaplan-Meier depiction of freedom from cardiac allograft vasculopathy after heart transplantation, heart-lung transplantation or heart/kidney transplantation. (Reprinted from Pinderski et al"
+    },
+    "cardiac-surgery-complete-guide:fig-71.10": {
+      "figure": "71.10",
+      "pdf_page": 628,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 71.10 Kaplan-Meier depiction of survival after adult heart-lung transplantation between January 1982 and June 2015; median sur- vival = 3.3 years, conditional median survival = 10.3 years. (Modif"
+    },
+    "cardiac-surgery-complete-guide:fig-71.11": {
+      "figure": "71.11",
+      "pdf_page": 629,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 71.11 Relative incidence of leading causes of death after adult heart-lung transplantation between January 1992 and June 2014; only known causes of death are included in the tabulation. OB oblite"
+    },
+    "cardiac-surgery-complete-guide:p0632-u1": {
+      "figure": null,
+      "pdf_page": 632,
+      "reason": "no caption",
+      "caption": "Table 72.1 Summary of immunosuppression medications used in heart transplantation"
+    },
+    "cardiac-surgery-complete-guide:p0633-u1": {
+      "figure": null,
+      "pdf_page": 633,
+      "reason": "no caption",
+      "caption": "AMR antibody mediated rejection, CMV cytomegalovirus, EMBx endomyocardial biopsy, MOA mechanism of action aBelimumab, Epratuzumab and photopheresis are also therapies available for rejection that are "
+    },
+    "cardiac-surgery-complete-guide:p0636-u1": {
+      "figure": null,
+      "pdf_page": 636,
+      "reason": "no caption",
+      "caption": "Table 72.2 Common heart transplant regimens"
+    },
+    "cardiac-surgery-complete-guide:p0637-u1": {
+      "figure": null,
+      "pdf_page": 637,
+      "reason": "no caption",
+      "caption": "Ab antibody, ATG antithymocyte globulin, CNI calcineurin inhibitor, DSA donor specific antibody, ECMO extracorporeal membrane oxygenation, HLA human leukocyte antigen, IABP intra-aortic balloon pump, "
+    },
+    "cardiac-surgery-complete-guide:fig-73.2": {
+      "figure": "73.2",
+      "pdf_page": 642,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 73.2 Relative incidence of leading causes of death in adult transplant recipients in different time periods after hear transplantation surgery (January 1994–June 2016). (Source: Lund et al. 2017 "
+    },
+    "cardiac-surgery-complete-guide:p0647-u1": {
+      "figure": null,
+      "pdf_page": 647,
+      "reason": "no caption",
+      "caption": "Modified from Burke A, Jeudy J Jr., Virmani R, et al.: Cardiac tumours: an update. Heart 2008:94;117–123 aBased on 250 tumor resections from five institutional surgical series bBased on authors’ exper"
+    },
+    "cardiac-surgery-complete-guide:p0648-u1": {
+      "figure": null,
+      "pdf_page": 648,
+      "reason": "no caption",
+      "caption": "Modified from Butany J, Nair V, Naseemuddin A, et al.: Cardiac tumours: diagnosis and management. Lancet Oncol 2005;6:219–28"
+    },
+    "cardiac-surgery-complete-guide:p0652-u1": {
+      "figure": null,
+      "pdf_page": 652,
+      "reason": "no caption",
+      "caption": "AV aortic valve, MV mitral valve, IVS interventricular septum Modified from Burke A, Jeudy J, Jr., Virmani R: Cardiac tumours: an update. Heart 2008;94:117–123 aAngiosarcomas predominately arise in ri"
+    },
+    "cardiac-surgery-complete-guide:p0654-u1": {
+      "figure": null,
+      "pdf_page": 654,
+      "reason": "no caption",
+      "caption": "aData derived from 100 cardiac myxomas reviewed by the authors, excluding incidental myxomas found at autopsy"
+    },
+    "cardiac-surgery-complete-guide:p0656-u1": {
+      "figure": null,
+      "pdf_page": 656,
+      "reason": "no caption",
+      "caption": "Table 74.7 Differentiating features of cardiac myxoma and mural thrombus"
+    },
+    "cardiac-surgery-complete-guide:p0656-u2": {
+      "figure": null,
+      "pdf_page": 656,
+      "reason": "no caption",
+      "caption": "\u0007Angiosarcoma If the subtypes of undifferentiated and myofibroblastic sar- comas are considered separately, angiosarcoma is the most common type of cardiac sarcoma [83], accounting for approximately 3"
+    },
+    "cardiac-surgery-complete-guide:p0677-u1": {
+      "figure": null,
+      "pdf_page": 677,
+      "reason": "no caption",
+      "caption": "CMV cytomegalovirus, EBV Epstein-Barr virus, HHV-6 Human herpes virus 6, RA rheumatoid arthritis, SLE systemic lupus erythematosus aAdapted from [4]"
+    },
+    "cardiac-surgery-complete-guide:p0677-u2": {
+      "figure": null,
+      "pdf_page": 677,
+      "reason": "no caption",
+      "caption": "CRP C-reactive protein, CMR cardiac magnetic resonance, CT computed tomography, ESR eruthrocyte sedimentation rate aAdapted from [4]"
+    },
+    "cardiac-surgery-complete-guide:fig-77.1": {
+      "figure": "77.1",
+      "pdf_page": 678,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 77.1 Comparison of survival and relapse rates in patients with recurrent pericarditis who underwent pericardiectomy vs. medical man- agement only. (a) Kaplan-Meier curve for survival in patients "
+    },
+    "cardiac-surgery-complete-guide:p0679-u1": {
+      "figure": null,
+      "pdf_page": 679,
+      "reason": "no caption",
+      "caption": "12 15 0 3 6 9 12 15"
+    },
+    "cardiac-surgery-complete-guide:p0680-u1": {
+      "figure": null,
+      "pdf_page": 680,
+      "reason": "no caption",
+      "caption": "Table 77.4 Pericardial effusion—presentation, symptoms, and initial management"
+    },
+    "cardiac-surgery-complete-guide:p0680-u2": {
+      "figure": null,
+      "pdf_page": 680,
+      "reason": "no caption",
+      "caption": "aAdapted from [4]"
+    },
+    "cardiac-surgery-complete-guide:p0681-u1": {
+      "figure": null,
+      "pdf_page": 681,
+      "reason": "no caption",
+      "caption": "Table 77.6 Step-by-step pericardiectomy"
+    },
+    "cardiac-surgery-complete-guide:p0682-u1": {
+      "figure": null,
+      "pdf_page": 682,
+      "reason": "no caption",
+      "caption": "(continued)"
+    },
+    "cardiac-surgery-complete-guide:p0683-u1": {
+      "figure": null,
+      "pdf_page": 683,
+      "reason": "no caption",
+      "caption": "Table 77.6 (continued)"
+    },
+    "cardiac-surgery-complete-guide:fig-77.2": {
+      "figure": "77.2",
+      "pdf_page": 684,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 77.2 Comparison of survival and freedom from reoperation in patients with effusive pericarditis who underwent surgical management. (a) Kaplan-Meier curve comparing survival of patients who underw"
+    },
+    "cardiac-surgery-complete-guide:fig-77.4": {
+      "figure": "77.4",
+      "pdf_page": 687,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 77.4 Kaplan-Meier estimates of survival among patients with completion pericardiectomy. (a) Long-term survival of patients who require a completion pericardiectomy less than 1 year vs. more than "
+    },
+    "cardiac-surgery-complete-guide:fig-77.5": {
+      "figure": "77.5",
+      "pdf_page": 688,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 77.5 Kaplan-Meier survival estimate among etiology of constrictive pericarditis. Long-term survival of patients with constrictive pericarditis undergoing pericardiectomy, stratified by disease et"
+    },
+    "cardiac-surgery-complete-guide:fig-78.8": {
+      "figure": "78.8",
+      "pdf_page": 696,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 78.8 Treatment algorithm proposed by the World Symposium on Pulmonary Hypertension [6]"
+    },
+    "cardiac-surgery-complete-guide:fig-78.9": {
+      "figure": "78.9",
+      "pdf_page": 697,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 78.9 Treatment algorithm used at UC San Diego for treatment of chronic thromboembolic pulmonary hypertension (CTEPH) [17]. BPA balloon pulmonary angioplasty, PH pulmonary hypertension, PTE pul- m"
+    },
+    "cardiac-surgery-complete-guide:fig-80.4": {
+      "figure": "80.4",
+      "pdf_page": 711,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 80.4 Flowchart illustrating preoperative evaluation of latent obstruction in patients with hypertrophic cardiomyopathy"
+    },
+    "cardiac-surgery-complete-guide:fig-80.6": {
+      "figure": "80.6",
+      "pdf_page": 712,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 80.6 Histogram showing distribution of basal septal thickness among 1486 patients undergoing transaortic septal myectomy at Mayo Clinic. (Reproduced from Nguyen et al. [26] with permission of the"
+    },
+    "cardiac-surgery-complete-guide:p0717-u1": {
+      "figure": null,
+      "pdf_page": 717,
+      "reason": "no caption",
+      "caption": "aDoes not include myectomy associated with valve replacement, coro- nary artery bypass grafting, or resection of a subaortic membrane bWithin 30 days of the myectomy cIncludes two patients with prior "
+    },
+    "cardiac-surgery-complete-guide:fig-80.14": {
+      "figure": "80.14",
+      "pdf_page": 718,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 80.14 Survival free from all-cause mortality after septal myec- tomy for obstructive hypertrophic cardiomyopathy (n = 289) compared with the age- and gender-matched general U.S. white population."
+    },
+    "cardiac-surgery-complete-guide:fig-80.15": {
+      "figure": "80.15",
+      "pdf_page": 718,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 80.15 Survival free from hypertrophic cardiomyopathy-related death among patients in three subgroups: surgical myectomy (n = 289), nonoperated with obstruction (n = 228), and nonobstructive (n = "
+    },
+    "cardiac-surgery-complete-guide:fig-80.16": {
+      "figure": "80.16",
+      "pdf_page": 718,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 80.16 Implantable cardioverter defibrillator discharge rates in patients following septal myectomy (n = 56) compared to unoperated patients with hypertrophic cardiomyopathy (n = 69). Average annu"
+    },
+    "cardiac-surgery-complete-guide:p0728-u1": {
+      "figure": null,
+      "pdf_page": 728,
+      "reason": "no caption",
+      "caption": "CO cardiac output, DM diabetes mellitus, LV left ventricle, SIRS sys- temic inflammatory response syndrome"
+    },
+    "cardiac-surgery-complete-guide:p0748-u1": {
+      "figure": null,
+      "pdf_page": 748,
+      "reason": "no caption",
+      "caption": "\u0007Introduction"
+    },
+    "cardiac-surgery-complete-guide:p0762-u1": {
+      "figure": null,
+      "pdf_page": 762,
+      "reason": "no caption",
+      "caption": "Table 87.1 Components of St. Thomas no. 2 solution (Plegisol)"
+    },
+    "cardiac-surgery-complete-guide:p0762-u2": {
+      "figure": null,
+      "pdf_page": 762,
+      "reason": "no caption",
+      "caption": "lular calcium than mature myocardium [24, 25]. The sar- coplasmic reticulum is underdeveloped in the pediatric heart, has reduced storage capacity for calcium, and the activity of the sarcoplasmic cal"
+    },
+    "cardiac-surgery-complete-guide:p0763-u1": {
+      "figure": null,
+      "pdf_page": 763,
+      "reason": "no caption",
+      "caption": "Table 87.3 Crystalloid components of del Nido cardioplegia solution"
+    },
+    "cardiac-surgery-complete-guide:p0772-u1": {
+      "figure": null,
+      "pdf_page": 772,
+      "reason": "no caption",
+      "caption": "Data are percent reported (percent survived) CNS central nervous system, CAVHD continuous arteriovenous hemodialysis, CT computer tomography, ECMO extracorporeal membrane oxy- genation, ECPR extracorp"
+    },
+    "cardiac-surgery-complete-guide:p0773-u1": {
+      "figure": null,
+      "pdf_page": 773,
+      "reason": "no caption",
+      "caption": "Table 88.3 The components of the experimental circuit"
+    },
+    "cardiac-surgery-complete-guide:p0779-u1": {
+      "figure": null,
+      "pdf_page": 779,
+      "reason": "no caption",
+      "caption": "Ventricular assist devices"
+    },
+    "cardiac-surgery-complete-guide:p0780-u1": {
+      "figure": null,
+      "pdf_page": 780,
+      "reason": "no caption",
+      "caption": "Ventricular assist devices"
+    },
+    "cardiac-surgery-complete-guide:p0781-u1": {
+      "figure": null,
+      "pdf_page": 781,
+      "reason": "no caption",
+      "caption": "Ventricular assist devices"
+    },
+    "cardiac-surgery-complete-guide:p0791-u1": {
+      "figure": null,
+      "pdf_page": 791,
+      "reason": "no caption",
+      "caption": "AAOLCA anomalous aortic origin of left coronary artery, AAORCA anomalous aortic origin of right coronary artery, ALCAPA anomalous left coro- nary artery from pulmonary artery, ARCAPA anomalous right c"
+    },
+    "cardiac-surgery-complete-guide:p0791-u2": {
+      "figure": null,
+      "pdf_page": 791,
+      "reason": "no caption",
+      "caption": "aCommon features"
+    },
+    "cardiac-surgery-complete-guide:fig-93.1": {
+      "figure": "93.1",
+      "pdf_page": 820,
+      "reason": "ECG tracing",
+      "caption": "Fig. 93.1 12-Lead ECG demonstrating sinus tachycardia with biventricular hypertrophy"
+    },
+    "cardiac-surgery-complete-guide:fig-101.2": {
+      "figure": "101.2",
+      "pdf_page": 884,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 101.2 Long term cumulative incidence of severe pulmonary regurgitation (PR) following Tetralogy of Fallot repair stratified by right ven- tricular outflow tract repair technique (No transannular "
+    },
+    "cardiac-surgery-complete-guide:p0886-u1": {
+      "figure": null,
+      "pdf_page": 886,
+      "reason": "no caption",
+      "caption": "TV"
+    },
+    "cardiac-surgery-complete-guide:p0904-u1": {
+      "figure": null,
+      "pdf_page": 904,
+      "reason": "no caption",
+      "caption": "MBTS modified Blalock-Taussig shunt, PA pulmonary artery, PDA pat- ent ductus arteriosus, RV right ventricular artery"
+    },
+    "cardiac-surgery-complete-guide:fig-104.3-p905": {
+      "figure": "104.3",
+      "pdf_page": 905,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 104.3 Management algorithm for patients with mild right ventricular hypoplasia (tricuspid valve Z-score >2). Note that whilst surgery and catheter based interventions are presented separately, a "
+    },
+    "cardiac-surgery-complete-guide:fig-104.4": {
+      "figure": "104.4",
+      "pdf_page": 906,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 104.4 Management algorithm for patients with moderate right ventricular hypoplasia (tricuspid valve Z-score −2.5 to −4.5). Note that whilst surgery and catheter based interventions are presented "
+    },
+    "cardiac-surgery-complete-guide:fig-104.5": {
+      "figure": "104.5",
+      "pdf_page": 907,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 104.5 Management algorithm for patients with severe right ventricular hypoplasia (tricuspid valve Z-score <5) Note that whilst surgery and catheter based interventions are presented separately, a"
+    },
+    "cardiac-surgery-complete-guide:fig-105.14": {
+      "figure": "105.14",
+      "pdf_page": 919,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 105.14 Freedom from re-intervention due to either atrioventricular (AVV) dysfunction or left ventricular outflow tract obstruction (LVOTO) following atrioventricular septal defect repair. Cox reg"
+    },
+    "cardiac-surgery-complete-guide:p0923-u1": {
+      "figure": null,
+      "pdf_page": 923,
+      "reason": "no caption",
+      "caption": "\u0007Associated Anomalies [1, 5, 18]"
+    },
+    "cardiac-surgery-complete-guide:fig-107.5": {
+      "figure": "107.5",
+      "pdf_page": 934,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 107.5 Algorithm for initial management of Ebstein’s anomaly in neonates. O2 oxygen, PVR pulmonary vascular resistance, PGE1 prostaglandin, iNO inhaled nitric oxide"
+    },
+    "cardiac-surgery-complete-guide:p0954-u1": {
+      "figure": null,
+      "pdf_page": 954,
+      "reason": "no caption",
+      "caption": "LV left ventricle, RV right ventricle, VSD ventricular septal defect"
+    },
+    "cardiac-surgery-complete-guide:p0960-u1": {
+      "figure": null,
+      "pdf_page": 960,
+      "reason": "no caption",
+      "caption": "ECG electrocardiogram, CMV cytomegalovirus, EBV Epstein-Barr virus, HIV human immunodeficiency virus, HLA human leukocyte anti- gen, CT computerized tomography, MRI magnetic resonance imaging, EEG ele"
+    },
+    "cardiac-surgery-complete-guide:p0960-u2": {
+      "figure": null,
+      "pdf_page": 960,
+      "reason": "no caption",
+      "caption": "Table 110.3 Contraindications to pediatric heart transplantation"
+    },
+    "cardiac-surgery-complete-guide:fig-110.2": {
+      "figure": "110.2",
+      "pdf_page": 964,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 110.2 Kaplan–Meier survival by era (Transplants: January 1982 to June 2013). (Reproduced with permission from Dipchand et al. [11])"
+    },
+    "cardiac-surgery-complete-guide:fig-110.3": {
+      "figure": "110.3",
+      "pdf_page": 964,
+      "reason": "statistical chart / algorithm",
+      "caption": "Fig. 110.3 Relative incidence of leading causes of death (Deaths: January 2004 to June 2014). (Reproduced with permission from Dipchand et al. [11])"
+    },
+    "cardiac-surgery-complete-guide:p0970-u1": {
+      "figure": null,
+      "pdf_page": 970,
+      "reason": "no caption",
+      "caption": "plantation (status 1B). 15. A 68-year-old man had aortic valve replacement with"
+    },
+    "cardiac-surgery-complete-guide:p0970-u2": {
+      "figure": null,
+      "pdf_page": 970,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-complete-guide:p0971-u1": {
+      "figure": null,
+      "pdf_page": 971,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-complete-guide:p0972-u1": {
+      "figure": null,
+      "pdf_page": 972,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-complete-guide:p0972-u2": {
+      "figure": null,
+      "pdf_page": 972,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-complete-guide:p0973-u1": {
+      "figure": null,
+      "pdf_page": 973,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-complete-guide:p0974-u1": {
+      "figure": null,
+      "pdf_page": 974,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-complete-guide:p0974-u2": {
+      "figure": null,
+      "pdf_page": 974,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-complete-guide:p0975-u1": {
+      "figure": null,
+      "pdf_page": 975,
+      "reason": "no caption",
+      "caption": "of tearing pain in his back. His blood pressure was 190/110, HR was 90 and rhythm was normal sinus. A representative frame from his CT angiogram is shown. Which of the following is the most appropri- "
+    },
+    "cardiac-surgery-complete-guide:p0975-u2": {
+      "figure": null,
+      "pdf_page": 975,
+      "reason": "no caption",
+      "caption": "10"
+    },
+    "cardiac-surgery-complete-guide:p0975-u3": {
+      "figure": null,
+      "pdf_page": 975,
+      "reason": "no caption",
+      "caption": "from patients with ascending aortic aneurysms has been used to determine the diameter at which the probability of rupture or acute dissection increases significantly. At this “hinge point” (arrow in t"
+    },
+    "cardiac-surgery-complete-guide:p0976-u1": {
+      "figure": null,
+      "pdf_page": 976,
+      "reason": "no caption",
+      "caption": "90 mmHg C. Insert a lumbar drain and remove cerebrospinal fluid D. Obtain a thoracic aortogram to assess the patency of"
+    },
+    "cardiac-surgery-complete-guide:p0977-u1": {
+      "figure": null,
+      "pdf_page": 977,
+      "reason": "no caption",
+      "caption": "interposition graft utilizing femoral vein-to-femoral artery cardiopulmonary bypass, followed by explor- atory laparotomy. D. Stent graft repair of the aortic transaction followed"
+    },
+    "cardiac-surgery-complete-guide:p0977-u2": {
+      "figure": null,
+      "pdf_page": 977,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-complete-guide:p0978-u1": {
+      "figure": null,
+      "pdf_page": 978,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-complete-guide:p0978-u2": {
+      "figure": null,
+      "pdf_page": 978,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-complete-guide:p0979-u1": {
+      "figure": null,
+      "pdf_page": 979,
+      "reason": "no caption",
+      "caption": "unknown origin on the medical service for 2 weeks. His admitting symptoms consisted of progressive malaise, fever, chills, and arthralgias. Lab results included pancytopenia, hyperuricemia, and 2/2 bl"
+    },
+    "cardiac-surgery-complete-guide:p0981-u1": {
+      "figure": null,
+      "pdf_page": 981,
+      "reason": "no caption",
+      "caption": "operation, and avoid manipulation of the involved area. B. externally open up and explore the haematoma to"
+    },
+    "cardiac-surgery-complete-guide:p0982-u1": {
+      "figure": null,
+      "pdf_page": 982,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-complete-guide:p0982-u2": {
+      "figure": null,
+      "pdf_page": 982,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-complete-guide:p0982-u3": {
+      "figure": null,
+      "pdf_page": 982,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-complete-guide:p0983-u1": {
+      "figure": null,
+      "pdf_page": 983,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "cardiac-surgery-complete-guide:p0983-u2": {
+      "figure": null,
+      "pdf_page": 983,
+      "reason": "no caption",
+      "caption": "ical history was evaluated for complaints of short- ness of breath, mild chest discomfort and fullness in his head after going for his morning walk. During stress testing in his cardiologist’s office "
+    },
+    "cardiac-surgery-complete-guide:p0984-u1": {
+      "figure": null,
+      "pdf_page": 984,
+      "reason": "no caption",
+      "caption": "peripheral edema is scheduled for mitral valve repair (flail P2 resection and ring annuloplasty). PA pres- sure at catheterization was 56/18 and the preopera- tive echo showed moderate tricuspid regur"
+    },
+    "cardiac-surgery-complete-guide:p0985-u1": {
+      "figure": null,
+      "pdf_page": 985,
+      "reason": "no caption",
+      "caption": "cal prostheses"
+    },
+    "cardiac-surgery-complete-guide:p0987-u1": {
+      "figure": null,
+      "pdf_page": 987,
+      "reason": "no caption",
+      "caption": "data recorded at cardiac catheterization"
+    },
+    "cardiac-surgery-complete-guide:p1013-u1": {
+      "figure": null,
+      "pdf_page": 1013,
+      "reason": "no caption",
+      "caption": "From: Takach TJ, Reul OJ, Duncan JM, et al. Sinus of valsalva aneuyrsm or fistula: management and outcome. Ann Thorac Surg 1999; 68: 1573–1577"
+    }
+  },
+  "excluded_count": 193,
+  "dropped": [
+    "cardiac-surgery-complete-guide:fig-12.4",
+    "cardiac-surgery-complete-guide:fig-73.1",
+    "cardiac-surgery-complete-guide:fig-80.2",
+    "cardiac-surgery-complete-guide:fig-1.2",
+    "cardiac-surgery-complete-guide:fig-1.2-p15"
+  ],
+  "drop_reasons": {
+    "cardiac-surgery-complete-guide:fig-12.4": "statistical chart / table / algorithm / tracing (out of scope)",
+    "cardiac-surgery-complete-guide:fig-73.1": "statistical chart / table / algorithm / tracing (out of scope)",
+    "cardiac-surgery-complete-guide:fig-80.2": "statistical chart / table / algorithm / tracing (out of scope)",
+    "cardiac-surgery-complete-guide:fig-1.2": "false caption: running-text sentence",
+    "cardiac-surgery-complete-guide:fig-1.2-p15": "false caption: running-text sentence"
+  }
+}

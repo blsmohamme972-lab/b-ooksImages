@@ -48,7 +48,15 @@ named a specific book. States: `not_started` → `in_progress` (pages left) → 
 (all pages done, review items left) → `done`.
 
 Also re-list the Drive folder (`drive_folder_id` in `sources/sources.json`) with the Google
-Drive search tool (`parentId = '<folder id>'`, page through every `nextPageToken`). Any file
+Drive search tool (`parentId = '<folder id>'`, page through every `nextPageToken`). **New files appear in the folder while you work** (the user keeps uploading), so re-list at the start of
+every session and again before you finish. Rules for registering them:
+- **One edition per book.** If the folder holds two editions/copies of the same book (compare titles and the
+  PDF metadata with `tools/probe.py`), extract only the newest and record the other under
+  `"skipped_editions"` in `sources/sources.json`. Never extract the same book twice.
+- A multi-part book (`.part-aa`, `.part-ab`, ...) is complete only when the parts are contiguous from `aa`
+  and the last part is smaller than 99614720 bytes. Otherwise list it under `"incomplete_uploads"` and
+  recheck on the next session; do not extract it yet.
+- Any file
 not yet in `sources.json` is a new source: add it (group `.part-aa`, `.part-ab`, … of one book
 into one entry, with each part's id and exact byte size). **No Drive file may be left out.**
 
@@ -81,6 +89,13 @@ Books in scope: Doty, Khonsari, Cardiac Surgery in the Adult, Mavroudis, Sabisto
 Shields, Pearson, Rutherford, Haimovici, Netter, Braunwald, Feigenbaum. (Kirklin is in Drive;
 the user has not yet confirmed whether to include it — ask before starting it.)
 
+### Keep going without stopping
+
+The user wants continuous work until every book in `sources.json` is `done`. An hourly wake-up message
+(scheduled task `b-ooksImages hourly continue`) re-enters the session if it was cut off by usage limits: when it
+fires, run `tools/status.py` and continue at `NEXT:` exactly as above. Open one PR per finished book (or per
+batch of small books) and subscribe to it; never leave finished work only on the branch.
+
 ### 3. Extract
 
 ```bash
@@ -93,6 +108,10 @@ from the middle of the book (a scratch run: delete its outputs afterwards, so pr
 contiguous from page 1), look at the images and captions, and fix the script if needed.**
 Special books: **Doty** has its legend ("Figure 11-2 A ... B ...") on the page *before* the
 drawings page, so it is extracted with `python3 tools/extract_doty.py doty-cardiac` (done).
+**Scanned books** (every page one big image, no text; `tools/probe.py` shows `text=0/..`) use
+`python3 tools/extract_scanned.py <slug>` (OCR with rapidocr; ~7 s per page; run it in the background).
+**A book made of phone photographs of text pages** (e.g. Thoracic Surgery Secrets) has no figures: close it in
+`progress/<slug>.json` with a note. Probe every new book first: `python3 tools/probe.py <slug>`.
 **Netter's Atlas in Drive is the Spanish edition** (plates, no "Figure n.n" legends); the repo is
 English only, so it has NOT been extracted; ask the user before touching it.
 Mixed layouts are normal: if a book has many `needs_review` entries, find the layout cause
@@ -116,7 +135,7 @@ book), add the number to `"audit_ok"` in `progress/<slug>.json`.
 ### 5. Review flagged images
 
 ```bash
-python3 tools/review_sheet.py <slug> --count 8 --out /tmp/sheet.png     # then open the PNG with Read
+python3 tools/review_sheet.py <slug>[,<slug2>,...] --count 8 --out /tmp/sheet.png     # then open the PNG with Read
 ```
 
 The sheet shows each flagged page with numbered RED boxes on candidate pictures and BLUE boxes on

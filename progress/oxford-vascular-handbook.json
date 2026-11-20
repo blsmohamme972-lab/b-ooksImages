@@ -1,0 +1,510 @@
+{
+  "book": "oxford-vascular-handbook",
+  "status": "done",
+  "total_pages": 417,
+  "next_page": 418,
+  "figures_expected": 21,
+  "images_cataloged": 22,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        417
+      ],
+      "added": 22
+    }
+  ],
+  "excluded": {
+    "oxford-vascular-handbook:p0024-u1": {
+      "figure": null,
+      "pdf_page": 24,
+      "reason": "no caption",
+      "caption": "Fig. . Atheromatous plaque in artery."
+    },
+    "oxford-vascular-handbook:p0024-u2": {
+      "figure": null,
+      "pdf_page": 24,
+      "reason": "no caption",
+      "caption": "Prevalence of vascular disease in a population 62 years of age and over"
+    },
+    "oxford-vascular-handbook:p0026-u1": {
+      "figure": null,
+      "pdf_page": 26,
+      "reason": "no caption",
+      "caption": "Fig. .3 Emboli in the arterial circulation."
+    },
+    "oxford-vascular-handbook:p0028-u1": {
+      "figure": null,
+      "pdf_page": 28,
+      "reason": "no caption",
+      "caption": "Fusiform— circumferential expansion"
+    },
+    "oxford-vascular-handbook:p0028-u2": {
+      "figure": null,
+      "pdf_page": 28,
+      "reason": "no caption",
+      "caption": "Fig. .4 Types of aneurysms."
+    },
+    "oxford-vascular-handbook:p0035-u1": {
+      "figure": null,
+      "pdf_page": 35,
+      "reason": "no caption",
+      "caption": "Fig. .5 Normal venous return from the leg."
+    },
+    "oxford-vascular-handbook:p0154-u1": {
+      "figure": null,
+      "pdf_page": 154,
+      "reason": "no caption",
+      "caption": "Fig. . Harvesting of cephalic and basilic veins in continuous loop for extra length."
+    },
+    "oxford-vascular-handbook:p0162-u1": {
+      "figure": null,
+      "pdf_page": 162,
+      "reason": "no caption",
+      "caption": "Exposure of the aorta 141"
+    },
+    "oxford-vascular-handbook:p0164-u1": {
+      "figure": null,
+      "pdf_page": 164,
+      "reason": "no caption",
+      "caption": "Fig. 2.2 Position of patient for a retroperitoneal approach to the aorta."
+    },
+    "oxford-vascular-handbook:p0166-u1": {
+      "figure": null,
+      "pdf_page": 166,
+      "reason": "no caption",
+      "caption": "Fig. 2.3 Extraperitoneal exposure of the iliac arteries."
+    },
+    "oxford-vascular-handbook:p0168-u1": {
+      "figure": null,
+      "pdf_page": 168,
+      "reason": "no caption",
+      "caption": "(a)"
+    },
+    "oxford-vascular-handbook:p0168-u2": {
+      "figure": null,
+      "pdf_page": 168,
+      "reason": "no caption",
+      "caption": "Skin incision Inguinal ligament"
+    },
+    "oxford-vascular-handbook:p0168-u3": {
+      "figure": null,
+      "pdf_page": 168,
+      "reason": "no caption",
+      "caption": "Fig. 2.5 Exposure of the CFA, SFA, and the profunda artery."
+    },
+    "oxford-vascular-handbook:p0169-u1": {
+      "figure": null,
+      "pdf_page": 169,
+      "reason": "no caption",
+      "caption": "Popliteal artery and veins deep in wound behind femur"
+    },
+    "oxford-vascular-handbook:p0170-u1": {
+      "figure": null,
+      "pdf_page": 170,
+      "reason": "no caption",
+      "caption": "Tibia"
+    },
+    "oxford-vascular-handbook:p0171-u1": {
+      "figure": null,
+      "pdf_page": 171,
+      "reason": "no caption",
+      "caption": "Fig. 2.8 Posterior approach to the right popliteal artery."
+    },
+    "oxford-vascular-handbook:p0173-u1": {
+      "figure": null,
+      "pdf_page": 173,
+      "reason": "no caption",
+      "caption": "Peroneal artery"
+    },
+    "oxford-vascular-handbook:p0173-u2": {
+      "figure": null,
+      "pdf_page": 173,
+      "reason": "no caption",
+      "caption": "Incision just behind posterior border of tibia extending down upper 1/3 of calf"
+    },
+    "oxford-vascular-handbook:p0173-u3": {
+      "figure": null,
+      "pdf_page": 173,
+      "reason": "no caption",
+      "caption": "Anterior tibial artery"
+    },
+    "oxford-vascular-handbook:p0174-u1": {
+      "figure": null,
+      "pdf_page": 174,
+      "reason": "no caption",
+      "caption": "Fig. 2. Exposure of the distal peroneal artery."
+    },
+    "oxford-vascular-handbook:p0177-u1": {
+      "figure": null,
+      "pdf_page": 177,
+      "reason": "no caption",
+      "caption": "Fig. 2.2 Exposure of the carotid bifurcation."
+    },
+    "oxford-vascular-handbook:p0179-u1": {
+      "figure": null,
+      "pdf_page": 179,
+      "reason": "no caption",
+      "caption": "Fig. 2.3 Supraclavicular exposure of the subclavian artery. (a) Site of incision; (b) deep exposure."
+    },
+    "oxford-vascular-handbook:p0179-u2": {
+      "figure": null,
+      "pdf_page": 179,
+      "reason": "no caption",
+      "caption": "(a)"
+    },
+    "oxford-vascular-handbook:p0181-u1": {
+      "figure": null,
+      "pdf_page": 181,
+      "reason": "no caption",
+      "caption": "Fig. 2.4 Exposure of the axillary artery."
+    },
+    "oxford-vascular-handbook:p0182-u1": {
+      "figure": null,
+      "pdf_page": 182,
+      "reason": "no caption",
+      "caption": "Fig. 2.5 Exposure of the brachial artery."
+    },
+    "oxford-vascular-handbook:p0186-u1": {
+      "figure": null,
+      "pdf_page": 186,
+      "reason": "no caption",
+      "caption": "Toe Heel"
+    },
+    "oxford-vascular-handbook:p0187-u1": {
+      "figure": null,
+      "pdf_page": 187,
+      "reason": "no caption",
+      "caption": "Graft"
+    },
+    "oxford-vascular-handbook:p0188-u1": {
+      "figure": null,
+      "pdf_page": 188,
+      "reason": "no caption",
+      "caption": "Fig. 2.8 Patch closure of an arteriotomy."
+    },
+    "oxford-vascular-handbook:p0191-u1": {
+      "figure": null,
+      "pdf_page": 191,
+      "reason": "no caption",
+      "caption": "Loose suture"
+    },
+    "oxford-vascular-handbook:p0191-u2": {
+      "figure": null,
+      "pdf_page": 191,
+      "reason": "no caption",
+      "caption": "Tear in arterial wall from stitch hole"
+    },
+    "oxford-vascular-handbook:p0192-u1": {
+      "figure": null,
+      "pdf_page": 192,
+      "reason": "no caption",
+      "caption": "PTFE"
+    },
+    "oxford-vascular-handbook:p0203-u1": {
+      "figure": null,
+      "pdf_page": 203,
+      "reason": "no caption",
+      "caption": "Fig. 3. Aortic stent graft in place."
+    },
+    "oxford-vascular-handbook:p0208-u1": {
+      "figure": null,
+      "pdf_page": 208,
+      "reason": "no caption",
+      "caption": "Fig. 3.2 Opening the aortic sac to display the aortic aneurysm neck and aortic bifurcation for anastomoses."
+    },
+    "oxford-vascular-handbook:p0209-u1": {
+      "figure": null,
+      "pdf_page": 209,
+      "reason": "no caption",
+      "caption": "Fig. 3.3 Inlay technique for aortic graft anastomosis."
+    },
+    "oxford-vascular-handbook:p0211-u1": {
+      "figure": null,
+      "pdf_page": 211,
+      "reason": "no caption",
+      "caption": "IIA aneurysm"
+    },
+    "oxford-vascular-handbook:p0212-u1": {
+      "figure": null,
+      "pdf_page": 212,
+      "reason": "no caption",
+      "caption": "Fig. 3.5 Preparation of the anastomosis site at the common iliac bifurcation."
+    },
+    "oxford-vascular-handbook:p0213-u1": {
+      "figure": null,
+      "pdf_page": 213,
+      "reason": "no caption",
+      "caption": "Ligate neck and branches externally"
+    },
+    "oxford-vascular-handbook:p0213-u2": {
+      "figure": null,
+      "pdf_page": 213,
+      "reason": "no caption",
+      "caption": "Ligate neck and branches externally"
+    },
+    "oxford-vascular-handbook:p0222-u1": {
+      "figure": null,
+      "pdf_page": 222,
+      "reason": "no caption",
+      "caption": "Fig. 3.7 End-to-end aortic graft anastomosis."
+    },
+    "oxford-vascular-handbook:p0223-u1": {
+      "figure": null,
+      "pdf_page": 223,
+      "reason": "no caption",
+      "caption": "Fig. 3.8 End-to-side aortic graft anastomosis."
+    },
+    "oxford-vascular-handbook:p0227-u1": {
+      "figure": null,
+      "pdf_page": 227,
+      "reason": "no caption",
+      "caption": "Fig. 3.0 Retroperitoneal approach to the abdominal aorta."
+    },
+    "oxford-vascular-handbook:p0227-u2": {
+      "figure": null,
+      "pdf_page": 227,
+      "reason": "no caption",
+      "caption": "Pericardium"
+    },
+    "oxford-vascular-handbook:p0227-u3": {
+      "figure": null,
+      "pdf_page": 227,
+      "reason": "no caption",
+      "caption": "CCA"
+    },
+    "oxford-vascular-handbook:p0229-u1": {
+      "figure": null,
+      "pdf_page": 229,
+      "reason": "no caption",
+      "caption": "Fig. 3. Opening a suprarenal aneurysm behind the left renal artery."
+    },
+    "oxford-vascular-handbook:p0229-u2": {
+      "figure": null,
+      "pdf_page": 229,
+      "reason": "no caption",
+      "caption": "Fig. 3.2 Anastomosing the renal and visceral artery origins to the graft."
+    },
+    "oxford-vascular-handbook:p0235-u1": {
+      "figure": null,
+      "pdf_page": 235,
+      "reason": "no caption",
+      "caption": "Old graft New graft Renal artery"
+    },
+    "oxford-vascular-handbook:p0236-u1": {
+      "figure": null,
+      "pdf_page": 236,
+      "reason": "no caption",
+      "caption": "Fig. 3.4 Replacement of an infected aortic graft with an axillo-bifemoral graft."
+    },
+    "oxford-vascular-handbook:p0240-u1": {
+      "figure": null,
+      "pdf_page": 240,
+      "reason": "no caption",
+      "caption": "I II III V IV"
+    },
+    "oxford-vascular-handbook:p0244-u1": {
+      "figure": null,
+      "pdf_page": 244,
+      "reason": "no caption",
+      "caption": "Proximal"
+    },
+    "oxford-vascular-handbook:p0256-u1": {
+      "figure": null,
+      "pdf_page": 256,
+      "reason": "no caption",
+      "caption": "Fig. 5. CFA endarterectomy."
+    },
+    "oxford-vascular-handbook:p0259-u1": {
+      "figure": null,
+      "pdf_page": 259,
+      "reason": "no caption",
+      "caption": "Fig. 5.2 Deep (subsartorial) tunnel for an infrainguinal bypass graft."
+    },
+    "oxford-vascular-handbook:p0265-u1": {
+      "figure": null,
+      "pdf_page": 265,
+      "reason": "no caption",
+      "caption": "Fig. 5.3 Taking the hood of the common femoral vein with the GSV."
+    },
+    "oxford-vascular-handbook:p0266-u1": {
+      "figure": null,
+      "pdf_page": 266,
+      "reason": "no caption",
+      "caption": "(a) (b)"
+    },
+    "oxford-vascular-handbook:p0268-u1": {
+      "figure": null,
+      "pdf_page": 268,
+      "reason": "no caption",
+      "caption": "Fig. 5.5 Sequential bypass graft with PTFE and vein."
+    },
+    "oxford-vascular-handbook:p0270-u1": {
+      "figure": null,
+      "pdf_page": 270,
+      "reason": "no caption",
+      "caption": "Fig. 5.6 Composite femoro-distal bypass graft using PTFE and vein."
+    },
+    "oxford-vascular-handbook:p0272-u1": {
+      "figure": null,
+      "pdf_page": 272,
+      "reason": "no caption",
+      "caption": "Fig. 5.7 Vein cuff for a femoro-distal bypass graft."
+    },
+    "oxford-vascular-handbook:p0275-u1": {
+      "figure": null,
+      "pdf_page": 275,
+      "reason": "no caption",
+      "caption": "Fig. 5.8 Repair of a right popliteal aneurysm via a posterior approach."
+    },
+    "oxford-vascular-handbook:p0278-u1": {
+      "figure": null,
+      "pdf_page": 278,
+      "reason": "no caption",
+      "caption": "Fig. 5.9 Medial approach to popliteal aneurysm."
+    },
+    "oxford-vascular-handbook:p0281-u1": {
+      "figure": null,
+      "pdf_page": 281,
+      "reason": "no caption",
+      "caption": "Fig. 5.0 Femoral embolectomy."
+    },
+    "oxford-vascular-handbook:p0283-u1": {
+      "figure": null,
+      "pdf_page": 283,
+      "reason": "no caption",
+      "caption": "Fig. 5. Popliteal embolectomy."
+    },
+    "oxford-vascular-handbook:p0286-u1": {
+      "figure": null,
+      "pdf_page": 286,
+      "reason": "no caption",
+      "caption": "Fig. 5.2 Fasciotomy of the leg."
+    },
+    "oxford-vascular-handbook:p0296-u1": {
+      "figure": null,
+      "pdf_page": 296,
+      "reason": "no caption",
+      "caption": "Skin incision"
+    },
+    "oxford-vascular-handbook:p0299-u1": {
+      "figure": null,
+      "pdf_page": 299,
+      "reason": "no caption",
+      "caption": "Posterior ﬂap"
+    },
+    "oxford-vascular-handbook:p0302-u1": {
+      "figure": null,
+      "pdf_page": 302,
+      "reason": "no caption",
+      "caption": "Fig. 6.3 Through-knee amputation."
+    },
+    "oxford-vascular-handbook:p0304-u1": {
+      "figure": null,
+      "pdf_page": 304,
+      "reason": "no caption",
+      "caption": "Fig. 6.4 Transmetatarsal amputation."
+    },
+    "oxford-vascular-handbook:p0304-u2": {
+      "figure": null,
+      "pdf_page": 304,
+      "reason": "no caption",
+      "caption": "Fig. 6.4 Transmetatarsal amputation."
+    },
+    "oxford-vascular-handbook:p0307-u1": {
+      "figure": null,
+      "pdf_page": 307,
+      "reason": "no caption",
+      "caption": "Fig. 6.5 Racquet incision for toe amputation."
+    },
+    "oxford-vascular-handbook:p0308-u1": {
+      "figure": null,
+      "pdf_page": 308,
+      "reason": "no caption",
+      "caption": "Skin ﬂap which can be brought down to close defect"
+    },
+    "oxford-vascular-handbook:p0308-u2": {
+      "figure": null,
+      "pdf_page": 308,
+      "reason": "no caption",
+      "caption": "Skin ﬂap which can be brought down to close defect"
+    },
+    "oxford-vascular-handbook:p0314-u1": {
+      "figure": null,
+      "pdf_page": 314,
+      "reason": "no caption",
+      "caption": "Fig. 7. Division of the ICA at its origin, in preparation for an eversion endarterectomy."
+    },
+    "oxford-vascular-handbook:p0315-u1": {
+      "figure": null,
+      "pdf_page": 315,
+      "reason": "no caption",
+      "caption": "Fig. 7.2 Eversion endarterectomy of the ICA."
+    },
+    "oxford-vascular-handbook:p0316-u1": {
+      "figure": null,
+      "pdf_page": 316,
+      "reason": "no caption",
+      "caption": "Fig. 7.3 Incision for conventional CEA."
+    },
+    "oxford-vascular-handbook:p0316-u2": {
+      "figure": null,
+      "pdf_page": 316,
+      "reason": "no caption",
+      "caption": "Fig. 7.4 Pruitt–Inahara shunt in place during CEA."
+    },
+    "oxford-vascular-handbook:p0322-u1": {
+      "figure": null,
+      "pdf_page": 322,
+      "reason": "no caption",
+      "caption": "Fig. 7.5 Transposition of the subclavian artery."
+    },
+    "oxford-vascular-handbook:p0324-u1": {
+      "figure": null,
+      "pdf_page": 324,
+      "reason": "no caption",
+      "caption": "Fig. 7.6 Carotid–subclavian bypass graft."
+    },
+    "oxford-vascular-handbook:p0339-u1": {
+      "figure": null,
+      "pdf_page": 339,
+      "reason": "no caption",
+      "caption": "Intima/medial ﬂap for endarterectomy extending into origins of renal arteries"
+    },
+    "oxford-vascular-handbook:p0341-u1": {
+      "figure": null,
+      "pdf_page": 341,
+      "reason": "no caption",
+      "caption": "Fig. 8.2 Aorto-renal bypass graft."
+    },
+    "oxford-vascular-handbook:p0343-u1": {
+      "figure": null,
+      "pdf_page": 343,
+      "reason": "no caption",
+      "caption": "Fig. 8.3 Spleno-renal bypass graft."
+    },
+    "oxford-vascular-handbook:p0348-u1": {
+      "figure": null,
+      "pdf_page": 348,
+      "reason": "no caption",
+      "caption": "Fig. 9. The three arteries of the gut."
+    },
+    "oxford-vascular-handbook:p0352-u1": {
+      "figure": null,
+      "pdf_page": 352,
+      "reason": "no caption",
+      "caption": "Fig. 9.3 Exposure of the SMA origin."
+    },
+    "oxford-vascular-handbook:p0352-u2": {
+      "figure": null,
+      "pdf_page": 352,
+      "reason": "no caption",
+      "caption": "Fig. 9.2 The origin of the coeliac axis."
+    }
+  },
+  "excluded_count": 81,
+  "audit_missing": [],
+  "audit_unfound": []
+}

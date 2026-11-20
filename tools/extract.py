@@ -32,7 +32,7 @@ from common import (IMAGES_DIR, ROOT, get_book, load_sources, norm_label, read_c
                     read_progress, write_catalog, write_progress)
 
 CAPTION_RE = re.compile(
-    r"^[\s\u2022\u00b7\u25aa\u25a0\u00a0]*(?:FIGURE|Figure|FIG\.?|Fig\.?|PLATE|Plate)\s*([A-Z]?\d+[A-Za-z]?(?:\s*[\.\-–—]\s*\d+[A-Za-z]?)*)\b")
+    r"^[\s\u2022\u00b7\u25aa\u25a0\u00a0]*(?:FIGURE|Figure|FIG\.?|Fig\.?|PLATE|Plate)\s*([A-Z]?\d+[A-Za-z]?(?:\.\d+[A-Za-z]?|\s*[\-–—]\s*\d+[A-Za-z]?)*)\b")
 MIN_SIDE = 40          # pt; smaller visuals are icons/bullets
 MIN_AREA = 4000        # pt^2
 SCAN_COVER = 0.85      # an image covering this much of the page = scanned page
@@ -183,6 +183,14 @@ def captions_on(page):
                 # mixed-case "Figure 13.4 . Although ..." (space before the period) is running text
                 if ok and not upper and re.match(r"\s+\.", txt[m.end():]):
                     ok = False
+                # legends that are not running text even though a lowercase word follows:
+                #   "Fig 3.3: structures ...", "Fig. 1.5a,b", "Fig. 13.5 and 13.6 ..."
+                tail = txt[m.end():]
+                if not upper and (tail[:1] == ":" or tail[:1] in "\u2002\u2003"
+                                  or re.match(r"[\u2013\u2014\-][a-z]\s*(?:$|[A-Z])", tail)
+                                  or re.match(r",\s*[a-z](?:[,\u2013\-][a-z])*\s*(?:$|[A-Z])", tail)
+                                  or re.match(r"\s*(?:and|&|to)\s+\d+[\.\-]\d+[a-z]?\s+[A-Z]", tail)):
+                    ok = True
             if ok:
                 if cur:
                     caps.append(cur)
@@ -195,6 +203,10 @@ def captions_on(page):
     for c in caps:
         c["text"] = clean(c["text"])
     return caps
+
+
+def area_of(page):
+    return page.rect.width * page.rect.height
 
 
 def cost(g, c, panels=()):
@@ -359,7 +371,37 @@ def main():
                     assigned[i].append(g)
             elif not is_banner(g):
                 loose.append(g)
-        return {"pno": pno, "caps": caps, "assigned": assigned, "loose": loose, "scanned": scanned}
+        # overlapping picture boxes (white backgrounds) merged into one blob: pair legends with the
+        # individual image objects instead (legend lies inside / just below its own image)
+        if len(caps) >= 2 and any(not v for v in assigned.values()):
+            imgs = []
+            for inf in page.get_image_info():
+                r = pymupdf.Rect(inf["bbox"]) & page.rect
+                if min(r.width, r.height) >= 60 and r.width * r.height < SCAN_COVER * area_of(page):
+                    imgs.append(r)
+            if len(imgs) >= len(caps):
+                alt = {i: [] for i in range(len(caps))}
+                ok_all = True
+                for i, c in enumerate(caps):
+                    cy = c["rect"].y0
+                    cand = [r for r in imgs if r.y0 - 6 <= cy <= r.y1 + 14 and r.x0 - 20 <= c["rect"].x0 <= r.x1 + 20]
+                    if not cand:
+                        ok_all = False
+                        break
+                    alt[i] = [min(cand, key=lambda r: r.y1)]
+                if ok_all and len({id(v[0]) for v in alt.values()}) == len(caps):
+                    assigned = alt
+                    loose = []
+        # stacked pictures with side legends: as many pictures as legends -> pair them top to bottom
+        if len(caps) >= 2 and len(groups) == len(caps) and any(not v for v in assigned.values()):
+            order_g = sorted(groups, key=lambda r: (round(r.y0 / 12), r.x0))
+            order_c = sorted(range(len(caps)), key=lambda k: (round(caps[k]["rect"].y0 / 12), caps[k]["rect"].x0))
+            assigned = {i: [] for i in range(len(caps))}
+            loose = []
+            for g, k in zip(order_g, order_c):
+                assigned[k].append(g)
+        return {"pno": pno, "caps": caps, "assigned": assigned, "loose": loose, "scanned": scanned,
+                "ngroups": len(groups)}
 
     def steal_from(prev):
         """A figure printed at the bottom of the previous page, caption at the top of this one."""
@@ -399,6 +441,11 @@ def main():
                     rect |= g
                 add(eid, label, c["text"], rect, pno, "auto", None, "figure")
             else:
+                if info["ngroups"] == 0 and not info["scanned"]:
+                    # legend with no picture anywhere on the page (e.g. online-only figures): nothing to save
+                    excluded[eid] = {"figure": label, "pdf_page": pno, "reason": "legend without picture (not in PDF)",
+                                     "caption": c["text"][:200]}
+                    continue
                 why = "scanned page: whole page saved, crop it" if info["scanned"] else \
                       "no image found near caption (figure may be on previous/next page): whole page saved"
                 add(eid, label, c["text"], doc[pno - 1].rect, pno, "needs_review", why, "figure")

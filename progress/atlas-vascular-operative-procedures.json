@@ -1,0 +1,626 @@
+{
+  "book": "atlas-vascular-operative-procedures",
+  "status": "done",
+  "total_pages": 286,
+  "next_page": 287,
+  "figures_expected": 225,
+  "images_cataloged": 225,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        286
+      ],
+      "added": 225
+    }
+  ],
+  "excluded": {
+    "atlas-vascular-operative-procedures:p0001-b0": {
+      "figure": null,
+      "pdf_page": 1,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0002-b0": {
+      "figure": null,
+      "pdf_page": 2,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0002-b1": {
+      "figure": null,
+      "pdf_page": 2,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0002-b2": {
+      "figure": null,
+      "pdf_page": 2,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0003-b0": {
+      "figure": null,
+      "pdf_page": 3,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0006-b0": {
+      "figure": null,
+      "pdf_page": 6,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0009-b0": {
+      "figure": null,
+      "pdf_page": 9,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0010-b0": {
+      "figure": null,
+      "pdf_page": 10,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0015-b1": {
+      "figure": null,
+      "pdf_page": 15,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0017-b0": {
+      "figure": null,
+      "pdf_page": 17,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0019-b2": {
+      "figure": null,
+      "pdf_page": 19,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0025-b0": {
+      "figure": null,
+      "pdf_page": 25,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0027-b2": {
+      "figure": null,
+      "pdf_page": 27,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0029-b2": {
+      "figure": null,
+      "pdf_page": 29,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0030-b2": {
+      "figure": null,
+      "pdf_page": 30,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0033-f28": {
+      "figure": "28",
+      "pdf_page": 33,
+      "reason": "legend without picture",
+      "caption": "Figure 28 The saphenous vein graft is carefuly tunneled to the anterior tibial wound, making sure that the graft does not rotate or kink in the tunnel."
+    },
+    "atlas-vascular-operative-procedures:p0036-b0": {
+      "figure": null,
+      "pdf_page": 36,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0037-f34": {
+      "figure": "34",
+      "pdf_page": 37,
+      "reason": "legend without picture",
+      "caption": "Figure 34 The greater saphenous vein is harvested from a supramalleolar level to the lower thigh. The vein is ligated just below a large tributary to preserve flow through the remaining segment and to"
+    },
+    "atlas-vascular-operative-procedures:p0041-f39": {
+      "figure": "39",
+      "pdf_page": 41,
+      "reason": "legend without picture",
+      "caption": "Figure39 The dorsalis pedis artery is exposed on the dorsum of the foot, beneath the dense fascia of the extensor retinaculum."
+    },
+    "atlas-vascular-operative-procedures:p0042-b0": {
+      "figure": null,
+      "pdf_page": 42,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0043-b1": {
+      "figure": null,
+      "pdf_page": 43,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0048-b0": {
+      "figure": null,
+      "pdf_page": 48,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0050-b1": {
+      "figure": null,
+      "pdf_page": 50,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0051-b0": {
+      "figure": null,
+      "pdf_page": 51,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0051-b1": {
+      "figure": null,
+      "pdf_page": 51,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0052-f49": {
+      "figure": "49",
+      "pdf_page": 52,
+      "reason": "legend without picture",
+      "caption": "Figure 49 illustrates the use of autogenous vein that is anastomosed to the profunda femoris artery well below the level of the common femoral bifurcation.The vein is tunneled laterally to the anterio"
+    },
+    "atlas-vascular-operative-procedures:p0054-b0": {
+      "figure": null,
+      "pdf_page": 54,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0057-b2": {
+      "figure": null,
+      "pdf_page": 57,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0060-f55": {
+      "figure": "55",
+      "pdf_page": 60,
+      "reason": "legend without picture",
+      "caption": "Figure 55 The lesser saphenous vein is harvested through a longitudinal incision running along the midline of the posterior calf. The incision curves laterally at its inferior aspect, foliowing the ve"
+    },
+    "atlas-vascular-operative-procedures:p0063-f59": {
+      "figure": "59",
+      "pdf_page": 63,
+      "reason": "legend without picture",
+      "caption": "Figure 59 The proximal anastomosis is performed to the popliteal artery using a thigh tourniquet to avoid clamping the somewhat diseased vessel. The vein is used in a nonreversed fashion, incising the"
+    },
+    "atlas-vascular-operative-procedures:p0063-b0": {
+      "figure": null,
+      "pdf_page": 63,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0067-b0": {
+      "figure": null,
+      "pdf_page": 67,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0076-b0": {
+      "figure": null,
+      "pdf_page": 76,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0077-f70": {
+      "figure": "70",
+      "pdf_page": 77,
+      "reason": "legend without picture",
+      "caption": "Figure 70 The infrarenal aorta and iliac vesseis are exposed in their entirety, including careful isolation of each lumbar artery and the inferior mesenteric artery. The proximal external iliac arteri"
+    },
+    "atlas-vascular-operative-procedures:p0080-b0": {
+      "figure": null,
+      "pdf_page": 80,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0085-b0": {
+      "figure": null,
+      "pdf_page": 85,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0089-b0": {
+      "figure": null,
+      "pdf_page": 89,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0095-f89": {
+      "figure": "89",
+      "pdf_page": 95,
+      "reason": "legend without picture",
+      "caption": "Figure 89 The axilary artery is clamped, as are its large branches"
+    },
+    "atlas-vascular-operative-procedures:p0097-f90": {
+      "figure": "90",
+      "pdf_page": 97,
+      "reason": "legend without picture",
+      "caption": "Figure 90 The proximal anastomosis is constructed to the first portion of the axillary artery, just proximai to the pectoralis major muscle."
+    },
+    "atlas-vascular-operative-procedures:p0097-f92": {
+      "figure": "92",
+      "pdf_page": 97,
+      "reason": "legend without picture",
+      "caption": "Figure 92 The axiliary limb is anastomosed to the hood of the femorofemoral graft, maximizing flow through the greatest length of the inflow 91"
+    },
+    "atlas-vascular-operative-procedures:p0098-b0": {
+      "figure": null,
+      "pdf_page": 98,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0099-b0": {
+      "figure": null,
+      "pdf_page": 99,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0102-f95": {
+      "figure": "95",
+      "pdf_page": 102,
+      "reason": "legend without picture",
+      "caption": "Figure 95 The left renal vein can be safely divided to gain additionai proximal exposure."
+    },
+    "atlas-vascular-operative-procedures:p0102-f96": {
+      "figure": "96",
+      "pdf_page": 102,
+      "reason": "legend without picture",
+      "caption": "Figure 96 Alternatively, a narrow blade retractor may be positioned to draw the renal vein cephalad, exposing the pararenal aortic segment."
+    },
+    "atlas-vascular-operative-procedures:p0102-f94": {
+      "figure": "94",
+      "pdf_page": 102,
+      "reason": "legend without picture",
+      "caption": "Figure 94 The small bowel and duodenum are retracted to the right, placed behind a wide blade retractor. The retroperitoneum is incised to enter the plane just above the aortic adventitia. The incisio"
+    },
+    "atlas-vascular-operative-procedures:p0102-b0": {
+      "figure": null,
+      "pdf_page": 102,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0104-b0": {
+      "figure": null,
+      "pdf_page": 104,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0104-b1": {
+      "figure": null,
+      "pdf_page": 104,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0108-f101": {
+      "figure": "101",
+      "pdf_page": 108,
+      "reason": "legend without picture",
+      "caption": "Figure 101 The aneurysm is opened, and the grumous thrombotic material is digitally removed. The proximal and distal necks are \"T-ed\" off, leaving the posterior wall intact. Lurmbar backbleeding is co"
+    },
+    "atlas-vascular-operative-procedures:p0110-f103": {
+      "figure": "103",
+      "pdf_page": 110,
+      "reason": "legend without picture",
+      "caption": "Figure 103 The extent of calcium deposition usually is much greater distally than proximally. A limited endarterectomy is feasible to allow the placement of sutures, but the surgeon should be careful "
+    },
+    "atlas-vascular-operative-procedures:p0110-b1": {
+      "figure": null,
+      "pdf_page": 110,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0111-b0": {
+      "figure": null,
+      "pdf_page": 111,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0114-f107": {
+      "figure": "107",
+      "pdf_page": 114,
+      "reason": "legend without picture",
+      "caption": "Figure 107 The distal common iliac and proximal external iliac arteries are separately controlled, pulling up on the vessel tapes to gain hypogastric control."
+    },
+    "atlas-vascular-operative-procedures:p0115-f109": {
+      "figure": "109",
+      "pdf_page": 115,
+      "reason": "legend without picture",
+      "caption": "Figure 109 When a cuff of normal-caliber common iliac artery exists, ligation just above the hypogastric takeoff preserves hypogastric flow with anastomosis of the graft limb to the distal external il"
+    },
+    "atlas-vascular-operative-procedures:p0115-b0": {
+      "figure": null,
+      "pdf_page": 115,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0116-b0": {
+      "figure": null,
+      "pdf_page": 116,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0116-b1": {
+      "figure": null,
+      "pdf_page": 116,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0120-b0": {
+      "figure": null,
+      "pdf_page": 120,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0120-b1": {
+      "figure": null,
+      "pdf_page": 120,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0125-b0": {
+      "figure": null,
+      "pdf_page": 125,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0126-f118": {
+      "figure": "118",
+      "pdf_page": 126,
+      "reason": "legend without picture",
+      "caption": "Figure 118 Patient positioning for resection of a thoracoabdominal aneurysm. The upper torso is placed in a full lateral position, and the pelvis is tilted at 30° to provide access to the groins. The "
+    },
+    "atlas-vascular-operative-procedures:p0126-b0": {
+      "figure": null,
+      "pdf_page": 126,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0133-f125": {
+      "figure": "125",
+      "pdf_page": 133,
+      "reason": "legend without picture",
+      "caption": "Figure 125 illustrales this maneuver in a type 4 thoracoabdominal aneurysm. The aneurysm has been exposed, as have the visceral vessels and left iliac artery. To avoid the difficulties associated with"
+    },
+    "atlas-vascular-operative-procedures:p0143-b0": {
+      "figure": null,
+      "pdf_page": 143,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0147-b0": {
+      "figure": null,
+      "pdf_page": 147,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0153-f141": {
+      "figure": "141",
+      "pdf_page": 153,
+      "reason": "legend without picture",
+      "caption": "Figure 141 When minimally diseased, the aorta is used as the site of inflow. Saphenous vein frorn the upper thigh or a prosthetic graft may be used. Proximal and distal aortic clamps are applied as sh"
+    },
+    "atlas-vascular-operative-procedures:p0155-f143": {
+      "figure": "143",
+      "pdf_page": 155,
+      "reason": "legend without picture",
+      "caption": "Figure 143 Concormitant aneurysm resection (or aortobifemoral bypass for occlusive disease) and renal artery bypass may be appropriate when the renal lesion is causing symptoms of hypertension or rena"
+    },
+    "atlas-vascular-operative-procedures:p0159-f146": {
+      "figure": "146",
+      "pdf_page": 159,
+      "reason": "legend without picture",
+      "caption": "Fig. 146, inset). The renal artery is occluded, and an end-to-end or end-to-side anastomo- sis is constructed between the splenic artery and the left renal artery (Fig. 147). At the conclusion of this"
+    },
+    "atlas-vascular-operative-procedures:p0164-f151": {
+      "figure": "151",
+      "pdf_page": 164,
+      "reason": "legend without picture",
+      "caption": "Figure 151 As an alternative approach, the gastroduodenal artery is ligated, and the proximal anastomosis is performed over the beveled stump with 6-0 polypropylene"
+    },
+    "atlas-vascular-operative-procedures:p0174-f161": {
+      "figure": "161",
+      "pdf_page": 174,
+      "reason": "legend without picture",
+      "caption": "Figure 161 After endarterectorny of the celiac orifice. the graft is sewn in place. Proximally, the anastomosis is performed with 5-0 polypropylene suture; distally, 6-0 suture is employed."
+    },
+    "atlas-vascular-operative-procedures:p0175-f162": {
+      "figure": "162",
+      "pdf_page": 175,
+      "reason": "legend without picture",
+      "caption": "Figure 162 A bifurcated prosthesis provides an efficient option for antegrade celiac and superior mesenteric artery bypass."
+    },
+    "atlas-vascular-operative-procedures:p0178-f167": {
+      "figure": "167",
+      "pdf_page": 178,
+      "reason": "legend without picture",
+      "caption": "Figure 167 The slit is extended into a circular ostium with the aid of an aortic punch."
+    },
+    "atlas-vascular-operative-procedures:p0178-b1": {
+      "figure": null,
+      "pdf_page": 178,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0189-f179": {
+      "figure": "179",
+      "pdf_page": 189,
+      "reason": "legend without picture",
+      "caption": "Figure 179 The propagated clot is extruded with a No. 3 balloon catheter."
+    },
+    "atlas-vascular-operative-procedures:p0192-b0": {
+      "figure": null,
+      "pdf_page": 192,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0193-b0": {
+      "figure": null,
+      "pdf_page": 193,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0201-b0": {
+      "figure": null,
+      "pdf_page": 201,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0211-b0": {
+      "figure": null,
+      "pdf_page": 211,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0215-b0": {
+      "figure": null,
+      "pdf_page": 215,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0217-b0": {
+      "figure": null,
+      "pdf_page": 217,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0218-f205": {
+      "figure": "205",
+      "pdf_page": 218,
+      "reason": "legend without picture",
+      "caption": "Figure 205 The carotid bifurcation is exposed with lateral mobilization of the internal jugular"
+    },
+    "atlas-vascular-operative-procedures:p0221-b0": {
+      "figure": null,
+      "pdf_page": 221,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0225-b0": {
+      "figure": null,
+      "pdf_page": 225,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0228-b0": {
+      "figure": null,
+      "pdf_page": 228,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0229-f214": {
+      "figure": "214",
+      "pdf_page": 229,
+      "reason": "legend without picture",
+      "caption": "Figure 214 Patient positioning for an axilloaxillary bypass."
+    },
+    "atlas-vascular-operative-procedures:p0233-b0": {
+      "figure": null,
+      "pdf_page": 233,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0237-b0": {
+      "figure": null,
+      "pdf_page": 237,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0247-f232": {
+      "figure": "232",
+      "pdf_page": 247,
+      "reason": "legend without picture",
+      "caption": "Figure 232 The ascending aorta is exposed with division of the superior pericardium, The left brachiocephalic vein is mobilized, ligating and dividing small tributaries."
+    },
+    "atlas-vascular-operative-procedures:p0249-f235": {
+      "figure": "235",
+      "pdf_page": 249,
+      "reason": "legend without picture",
+      "caption": "Figure 235 The aortic clamp is removed, and a clamp is placed on the graft while inspecting the suture line for hemostasis. The graft is tunneied beneath the left brachiocephalic"
+    },
+    "atlas-vascular-operative-procedures:p0251-b0": {
+      "figure": null,
+      "pdf_page": 251,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0262-b0": {
+      "figure": null,
+      "pdf_page": 262,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0263-b0": {
+      "figure": null,
+      "pdf_page": 263,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0266-f247": {
+      "figure": "247",
+      "pdf_page": 266,
+      "reason": "legend without picture",
+      "caption": "Figure 247 Localized excision of superficial varicosities is performed through incisions placed at intervals along the length of the veins. The greater saphenous vein can be preserved, if desired. Usi"
+    },
+    "atlas-vascular-operative-procedures:p0266-b0": {
+      "figure": null,
+      "pdf_page": 266,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0267-b0": {
+      "figure": null,
+      "pdf_page": 267,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0273-b0": {
+      "figure": null,
+      "pdf_page": 273,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0275-f251": {
+      "figure": "251",
+      "pdf_page": 275,
+      "reason": "legend without picture",
+      "caption": "Figure 251 The construction of a temporary arteriovenous fistula may improve the patency of the thrombectomized iliac venous segment. A, A branch of the saphenous vein or the saphenous vein itself is "
+    },
+    "atlas-vascular-operative-procedures:p0275-b0": {
+      "figure": null,
+      "pdf_page": 275,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0275-b1": {
+      "figure": null,
+      "pdf_page": 275,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "atlas-vascular-operative-procedures:p0276-b0": {
+      "figure": null,
+      "pdf_page": 276,
+      "reason": "no caption",
+      "caption": ""
+    }
+  },
+  "excluded_count": 100,
+  "extractor": "extract_scanned.py",
+  "audit_missing": [],
+  "audit_unfound": [],
+  "audit_note": "Scanned book (no text layer): extracted by OCR (tools/extract_scanned.py), figure numbers come from OCR. audit.py cannot run. Some crops where the legend sits beside the drawing include the small legend text block."
+}

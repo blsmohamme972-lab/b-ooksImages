@@ -1,0 +1,34 @@
+{
+  "book": "tsra-clinical-scenarios",
+  "status": "done",
+  "total_pages": 696,
+  "next_page": 697,
+  "figures_expected": 0,
+  "images_cataloged": 0,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        696
+      ],
+      "added": 0
+    }
+  ],
+  "excluded": {
+    "tsra-clinical-scenarios:p0008-u1": {
+      "figure": null,
+      "pdf_page": 8,
+      "reason": "no caption",
+      "caption": "Justin Watson MD Clauden Louis MD, MS"
+    },
+    "tsra-clinical-scenarios:fig-1": {
+      "figure": "1",
+      "pdf_page": 529,
+      "reason": "statistical chart / algorithm",
+      "caption": "Figure 1: Simplified decision tree approach to setting the pacing mode"
+    }
+  },
+  "excluded_count": 2
+}
