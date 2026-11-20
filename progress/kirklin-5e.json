@@ -1,0 +1,3146 @@
+{
+  "book": "kirklin-5e",
+  "status": "done",
+  "total_pages": 1976,
+  "next_page": 1977,
+  "figures_expected": 1198,
+  "images_cataloged": 1201,
+  "needs_review": 0,
+  "sessions": [
+    {
+      "date": "2026-11-20",
+      "pages": [
+        1,
+        1976
+      ],
+      "added": 1220
+    }
+  ],
+  "excluded": {
+    "kirklin-5e:p0002-u1": {
+      "figure": null,
+      "pdf_page": 2,
+      "reason": "no caption",
+      "caption": "Contact Customer Support via https://service.elsevier.com/app/home/supporthub/elsevierebooksplus/"
+    },
+    "kirklin-5e:p0002-u2": {
+      "figure": null,
+      "pdf_page": 2,
+      "reason": "no caption",
+      "caption": "Activate your eBook today!"
+    },
+    "kirklin-5e:p0005-u1": {
+      "figure": null,
+      "pdf_page": 5,
+      "reason": "no caption",
+      "caption": "James K. Kirklin, MD"
+    },
+    "kirklin-5e:p0006-u1": {
+      "figure": null,
+      "pdf_page": 6,
+      "reason": "no caption",
+      "caption": "Last digit is the print number: 9 8 7 6 5 4 3 2 1"
+    },
+    "kirklin-5e:p0007-u1": {
+      "figure": null,
+      "pdf_page": 7,
+      "reason": "no caption",
+      "caption": "Christo I. Tchervenkov, MD, CM, FRCSC Eugene H. Blackstone, MD"
+    },
+    "kirklin-5e:p0007-u2": {
+      "figure": null,
+      "pdf_page": 7,
+      "reason": "no caption",
+      "caption": "Francis D. Pagani, MD, PhD"
+    },
+    "kirklin-5e:p0007-u3": {
+      "figure": null,
+      "pdf_page": 7,
+      "reason": "no caption",
+      "caption": "Christo I. Tchervenkov, MD, CM, FRCSC Eugene H. Blackstone, MD"
+    },
+    "kirklin-5e:p0007-u4": {
+      "figure": null,
+      "pdf_page": 7,
+      "reason": "no caption",
+      "caption": "Hartzell V. Schaff, MD James K. Kirklin, MD"
+    },
+    "kirklin-5e:p0007-u5": {
+      "figure": null,
+      "pdf_page": 7,
+      "reason": "no caption",
+      "caption": "Hartzell V. Schaff, MD James K. Kirklin, MD"
+    },
+    "kirklin-5e:fig-1.32": {
+      "figure": "1.32",
+      "pdf_page": 39,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 1.32 Optimal aortic valve radius calculated according to the principle of minimal work for two levels of cardiac output. Energy loss per second (erg · s21) due to viscous friction (red line) "
+    },
+    "kirklin-5e:fig-1.35": {
+      "figure": "1.35",
+      "pdf_page": 43,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 1.35 Relation between diameter of tricuspid valve and body surface area, according to whether measurements were made in fixed autopsy specimens (Rowlatt and colleagues102), by cineangiography"
+    },
+    "kirklin-5e:fig-2.6": {
+      "figure": "2.6",
+      "pdf_page": 56,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 2.6 Relationship between probability of freedom from a major postoperative neurologic event and hypothermic circulatory arrest time in 219 infants younger than 3 months (8 events) undergoing "
+    },
+    "kirklin-5e:p0056-u1": {
+      "figure": null,
+      "pdf_page": 56,
+      "reason": "no caption",
+      "caption": "Circulatory Arrest"
+    },
+    "kirklin-5e:fig-2.7": {
+      "figure": "2.7",
+      "pdf_page": 57,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 2.7 Risk of paraplegia or paresis according to duration of spinal cord ischemia. Dashed lines represent 70% confidence limits. P value for relationship is .98. \u0003(From Kouchoukos NT, Masetti P"
+    },
+    "kirklin-5e:fig-2.8": {
+      "figure": "2.8",
+      "pdf_page": 57,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 2.8 Freehand nomogram for the kidney of the relation between probability of safe total circulatory arrest and duration of circulatory arrest at two temperatures. Normothermic relationship is "
+    },
+    "kirklin-5e:fig-2.9": {
+      "figure": "2.9",
+      "pdf_page": 58,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 2.9 Probability of safe (absence of structural or functional damage) circulatory arrest according to duration. (A) Estimate at nasopharyngeal temperatures of 37°C, 28°C, and 18°C. (B) Estimat"
+    },
+    "kirklin-5e:fig-2.11": {
+      "figure": "2.11",
+      "pdf_page": 65,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 2.11 Nomogram of equation expressing relationship of oxygen consumption ("
+    },
+    "kirklin-5e:p0066-u1": {
+      "figure": null,
+      "pdf_page": 66,
+      "reason": "no caption",
+      "caption": "(2-2)"
+    },
+    "kirklin-5e:fig-2.13": {
+      "figure": "2.13",
+      "pdf_page": 71,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 2.13 C3a levels at end of CPB, expressed in a cumulative per- centile plot. Steep vertical (blue) line on the left represents closed cases, 100% of which had near-normal or normal levels. Cur"
+    },
+    "kirklin-5e:fig-2.14": {
+      "figure": "2.14",
+      "pdf_page": 71,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 2.14 Nomogram of probability of morbidity after CPB, according to level of C3a. Relationships are shown for three different CPB times in patients 1 year of age. \u0003(From Kirklin JK, Westaby S, "
+    },
+    "kirklin-5e:fig-2.20": {
+      "figure": "2.20",
+      "pdf_page": 80,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 2.20 Nomogram from a multivariable analysis (see Table 2.4) of probability of morbidity (cardiac, pulmonary, renal, and coagulation dys- function) after CPB according to its duration. Relatio"
+    },
+    "kirklin-5e:fig-2.21": {
+      "figure": "2.21",
+      "pdf_page": 80,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 2.21 Nomogram from a multivariable analysis of probability of morbidity after CPB according to age at operation in children at three dif- ferent CPB times. Dashed lines enclose 70% confidence"
+    },
+    "kirklin-5e:fig-3.2": {
+      "figure": "3.2",
+      "pdf_page": 102,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 3.2 (A) Relationship between early postoperative cardiac index and probability of hospital death in patients undergoing mitral valve surgery (P , .05), cold ischemic arrest, or intermittent i"
+    },
+    "kirklin-5e:fig-4.5": {
+      "figure": "4.5",
+      "pdf_page": 147,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 4.5 Relationship of cardiac index in the early hours after mitral valve replacement to the probability of cardiac death (UAB, 1975-1979). Solid line is the point estimate, and dashed lines ar"
+    },
+    "kirklin-5e:fig-4.6": {
+      "figure": "4.6",
+      "pdf_page": 147,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 4.6 Relationship of early postoperative cardiac index (average of all early postoperative values) to probability of cardiac death in infants and small children. This graph suggests that conva"
+    },
+    "kirklin-5e:fig-4.8": {
+      "figure": "4.8",
+      "pdf_page": 151,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 4.8 Relationship among mean arterial blood pressure, mean atrial pressure, and cardiac output after cardiac surgical procedures in infants. Nomogram depicts specific solutions of the multivar"
+    },
+    "kirklin-5e:fig-4.12": {
+      "figure": "4.12",
+      "pdf_page": 164,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 4.12 CSU-ALS algorithm."
+    },
+    "kirklin-5e:fig-4.15": {
+      "figure": "4.15",
+      "pdf_page": 167,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 4.15 Relationship between age at operation and duration of CPB (represented by solid isobars and their dashed 70% confidence limits) to probability of pulmonary dysfunction after cardiac surg"
+    },
+    "kirklin-5e:fig-4.16": {
+      "figure": "4.16",
+      "pdf_page": 168,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 4.16 Relationship between duration of CPB and increase in interstitial fluid (ECF-PV) 4 to 6 hours after operation. The x’s represent patients undergoing closure of left-to-right shunts; circ"
+    },
+    "kirklin-5e:p0169-u1": {
+      "figure": null,
+      "pdf_page": 169,
+      "reason": "no caption",
+      "caption": "TABLE 4.16 Commonly Used Neuromuscular Blockers for Paralysis during Ventilator Support"
+    },
+    "kirklin-5e:fig-4.17": {
+      "figure": "4.17",
+      "pdf_page": 183,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 4.17 Proportion of patients febrile (temperature . 37.8°C) after sixth postoperative day, starting with the group febrile on the sixth day. Note continuation of fever in some patients to near"
+    },
+    "kirklin-5e:p0195-u1": {
+      "figure": null,
+      "pdf_page": 195,
+      "reason": "no caption",
+      "caption": "Reassess Extubate"
+    },
+    "kirklin-5e:p0198-u1": {
+      "figure": null,
+      "pdf_page": 198,
+      "reason": "no caption",
+      "caption": "cation"
+    },
+    "kirklin-5e:fig-6.1": {
+      "figure": "6.1",
+      "pdf_page": 217,
+      "reason": "ECG tracing",
+      "caption": "• Figure 6.1 ​M-mode view showing the left ventricular cavity (A) and the mitral valve (B) over the cardiac cycle (see ECG tracing) during systole and diastole. IVS, interventricular septum; LV, left "
+    },
+    "kirklin-5e:fig-7.1": {
+      "figure": "7.1",
+      "pdf_page": 261,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.1 Fundamental logistic relation of a scale of risk (logit units) to absolute probability of an event. (A) Logistic relation, shown when risk factors are translated into logit units,83 is de"
+    },
+    "kirklin-5e:fig-7.2": {
+      "figure": "7.2",
+      "pdf_page": 263,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.2 Predicted and observed survival after coronary artery bypass grafting, illustrating both ability to predict from multivariable equations and pitfalls in doing so. (A) Observed overall sur"
+    },
+    "kirklin-5e:fig-7.3": {
+      "figure": "7.3",
+      "pdf_page": 270,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.3 Comparison of relational information model with a semistructured one presented as a di- rected acyclic graph. (A) Relational. Tables are related by ID and source. Note that second table i"
+    },
+    "kirklin-5e:p0272-u1": {
+      "figure": null,
+      "pdf_page": 272,
+      "reason": "no caption",
+      "caption": "What one must avoid is an uncontrolled approach to entry of data in a spreadsheet (Table 7.3A). Each column contains data in multiple formats with a mix of alphabetical and numeric data, units associa"
+    },
+    "kirklin-5e:p0272-u2": {
+      "figure": null,
+      "pdf_page": 272,
+      "reason": "no caption",
+      "caption": "Accuracy of data entry is improved by recording only primary information (e.g., date of birth, date of operation) and not indices derived or calculated from them (e.g., patient age at operation, body "
+    },
+    "kirklin-5e:p0272-u3": {
+      "figure": null,
+      "pdf_page": 272,
+      "reason": "no caption",
+      "caption": "Source Information Core Data Element(s) Question to Answer"
+    },
+    "kirklin-5e:fig-7.4D": {
+      "figure": "7.4D",
+      "pdf_page": 273,
+      "reason": "chapter out of scope",
+      "caption": "Fig. 7.4D."
+    },
+    "kirklin-5e:fig-7.4": {
+      "figure": "7.4",
+      "pdf_page": 275,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.4 Completeness of follow-up event chart. In (A) representing anniversary follow-up, blue circles represent patients alive at last follow-up and X’s deaths plotted at the time of death on th"
+    },
+    "kirklin-5e:fig-7.5": {
+      "figure": "7.5",
+      "pdf_page": 279,
+      "reason": "chapter out of scope",
+      "caption": "Figure 7.5"
+    },
+    "kirklin-5e:fig-7.6": {
+      "figure": "7.6",
+      "pdf_page": 280,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.6 Sample of “postage stamp” plots of raw binary variables as a function of date of surgery (here the number of years after time zero of surgery). Blue portions of bars indicate the variable"
+    },
+    "kirklin-5e:p0281-u1": {
+      "figure": null,
+      "pdf_page": 281,
+      "reason": "no caption",
+      "caption": "5 6 7 8 9 B"
+    },
+    "kirklin-5e:fig-7.7": {
+      "figure": "7.7",
+      "pdf_page": 282,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.7 Sample of “postage stamp” plots of raw ordinal variables as a function of date of surgery and presented as stacked plots. These show the distribution of grade of mitral valve regurgitatio"
+    },
+    "kirklin-5e:fig-7.8": {
+      "figure": "7.8",
+      "pdf_page": 287,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.8 Distribution of a continuous variable, age at operation. (A) Histogram of age at operation of 102 patients undergoing coronary artery bypass grafting. Approximately 30% were 50 to 55 year"
+    },
+    "kirklin-5e:fig-7.9": {
+      "figure": "7.9",
+      "pdf_page": 288,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.9 Gaussian bell-shaped distribution curve for age. (A) Distribu- tion curve (smooth line) fitted to data summarized in underlying bar graph (see also Fig. 7.8A). (B) Distribution with mean "
+    },
+    "kirklin-5e:fig-7.10": {
+      "figure": "7.10",
+      "pdf_page": 289,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.10 Illustration of a normally distributed variable and three skewed distributions. In (A), proba- bility density functions (histograms and a smooth curve) are skewed “to the right” (long ta"
+    },
+    "kirklin-5e:p0290-u1": {
+      "figure": null,
+      "pdf_page": 290,
+      "reason": "no caption",
+      "caption": "1500 1000 2000 B"
+    },
+    "kirklin-5e:fig-7.11": {
+      "figure": "7.11",
+      "pdf_page": 296,
+      "reason": "chapter out of scope",
+      "caption": "Figure 7.11"
+    },
+    "kirklin-5e:fig-7.12": {
+      "figure": "7.12",
+      "pdf_page": 298,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.12 Demonstration of a lurking variable. Survival after stress testing is shown on an expanded scale and stratified according to use and nonuse of long-term aspirin therapy. (A) Risk-unadjus"
+    },
+    "kirklin-5e:fig-7.13": {
+      "figure": "7.13",
+      "pdf_page": 299,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.13 Calibration of 1-second forced expiratory volume (FEV1) to risk of hospital mortality. Scale of risk is given on vertical axis (akin to logit units of Fig. 7.1), and eight groups of equa"
+    },
+    "kirklin-5e:fig-7.14": {
+      "figure": "7.14",
+      "pdf_page": 299,
+      "reason": "chapter out of scope",
+      "caption": "Figure 7.14"
+    },
+    "kirklin-5e:fig-7.15": {
+      "figure": "7.15",
+      "pdf_page": 302,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.15 Example of automated variable selection by bootstrap aggregation (bagging). Fifteen vari- ables labeled A through O are depicted as potential predictors of death after mitral valve surge"
+    },
+    "kirklin-5e:fig-7.16": {
+      "figure": "7.16",
+      "pdf_page": 303,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.16 The lasso solution is the point where the ellipsoid touches the lasso constraint region |x| 1|y| 1|z| # C."
+    },
+    "kirklin-5e:fig-7.17": {
+      "figure": "7.17",
+      "pdf_page": 303,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.17 The ridge solution (p 5 3 dimensions) is the point where the ellipsoid centered at the ordinary least square value touches the constraint region x2 1 y2 1 z2 5 C."
+    },
+    "kirklin-5e:fig-7.18": {
+      "figure": "7.18",
+      "pdf_page": 304,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.18 Use of random forests for variable selection. (A) Example of a random tree. A bootstrap sample of patients from original data set is used to create a random tree. At the root node, a ran"
+    },
+    "kirklin-5e:p0305-u1": {
+      "figure": null,
+      "pdf_page": 305,
+      "reason": "no caption",
+      "caption": "9 9 9"
+    },
+    "kirklin-5e:p0305-u2": {
+      "figure": null,
+      "pdf_page": 305,
+      "reason": "no caption",
+      "caption": "0 0"
+    },
+    "kirklin-5e:p0305-u3": {
+      "figure": null,
+      "pdf_page": 305,
+      "reason": "no caption",
+      "caption": "8 8 8 8 8 8"
+    },
+    "kirklin-5e:p0305-u4": {
+      "figure": null,
+      "pdf_page": 305,
+      "reason": "no caption",
+      "caption": "0 0"
+    },
+    "kirklin-5e:p0305-u5": {
+      "figure": null,
+      "pdf_page": 305,
+      "reason": "no caption",
+      "caption": "40 30 20 10 0"
+    },
+    "kirklin-5e:fig-7.19": {
+      "figure": "7.19",
+      "pdf_page": 306,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.19 Illustration of how randomly permuting a variable leads to different terminal node assign- ments, which is at the heart of why permutation importance works. Red nodes are tree nodes that"
+    },
+    "kirklin-5e:fig-7.20": {
+      "figure": "7.20",
+      "pdf_page": 308,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.20 Illustration of receiver operating characteristic (ROC) curves. These are for renal failure after either coronary artery bypass grafting or cardiac valve procedures in 15,844 patients op"
+    },
+    "kirklin-5e:fig-7.21": {
+      "figure": "7.21",
+      "pdf_page": 311,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.21 Illustration of ordinal longitudinal outcomes. Diagram illustrates the assumption that aortic regurgitation across stented bovine pericardial aortic valve prostheses progresses from grad"
+    },
+    "kirklin-5e:fig-7.22": {
+      "figure": "7.22",
+      "pdf_page": 315,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.22 Right-censored time-related-events data. Conceptual graph of incomplete data in a group (cohort) of patients followed after operation cross-sectionally (see “Follow-up Information” in Se"
+    },
+    "kirklin-5e:fig-7.23": {
+      "figure": "7.23",
+      "pdf_page": 316,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.23 Compartmental mass-balance analog of a time-related termi- nating event such as death. Decrease in survivors as interval (time t) after operation increases is proportional to hazard rate"
+    },
+    "kirklin-5e:fig-7.24": {
+      "figure": "7.24",
+      "pdf_page": 317,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.24 Nonparametric and parametric depictions of survival after repair of atrioventricular septal defects. (A) Nonparametric estimates are represented by individual circles, and their 70% conf"
+    },
+    "kirklin-5e:fig-7.25": {
+      "figure": "7.25",
+      "pdf_page": 318,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.25 Conceptual depiction of time-varying patterns of hazard. (A) Survivorship (proportion event free), its corresponding cumulative hazard function, and hazard function (time-related instant"
+    },
+    "kirklin-5e:fig-7.26": {
+      "figure": "7.26",
+      "pdf_page": 319,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.26 Cumulative hazard depiction of data set used in Fig. 7.24. An early phase component is apparent. Thereafter it is unclear whether there is a constant hazard phase or a rising one. This m"
+    },
+    "kirklin-5e:fig-7.27": {
+      "figure": "7.27",
+      "pdf_page": 320,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.27 Death after coronary artery bypass grafting (CABG), illus- trating survivorship and hazard functions and decomposition of hazard into phases. (A) Survival. Solid blue line is survival es"
+    },
+    "kirklin-5e:fig-7.28": {
+      "figure": "7.28",
+      "pdf_page": 321,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.28 Validation of time-related multivariable equation. A multivari- able equation for time-related death after left ventricular reconstruction (Dor operation) was solved for each patient in "
+    },
+    "kirklin-5e:fig-7.29": {
+      "figure": "7.29",
+      "pdf_page": 322,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.29 Internal validation of a parametric multivariable analysis of death after repair of tetralogy of Fallot. Transanular patching (TAP) versus simple repair is not a risk factor in the multi"
+    },
+    "kirklin-5e:fig-7.30": {
+      "figure": "7.30",
+      "pdf_page": 323,
+      "reason": "chapter out of scope",
+      "caption": "Figure 7.30"
+    },
+    "kirklin-5e:fig-7.31": {
+      "figure": "7.31",
+      "pdf_page": 324,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.31 Repeated morbid events data. Conceptual graph of incomplete data in a group (cohort) of patients followed cross-sectionally after mitral valve replacement (MVR) with a mechanical prosthe"
+    },
+    "kirklin-5e:fig-7.32": {
+      "figure": "7.32",
+      "pdf_page": 325,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.32 Illustration of repeated events data. Repeated bloodstream infections after left ventricular assist device (LVAD) insertion are shown. (A) Cumulative number of bloodstream infections, ex"
+    },
+    "kirklin-5e:fig-7.33": {
+      "figure": "7.33",
+      "pdf_page": 326,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.33 Freedom (risk-adjusted) from a postcommissurotomy thromboembolic event, illustrating analyses of repeated morbid events as a modulated renewal process. Top curve represents freedom from "
+    },
+    "kirklin-5e:fig-7.34": {
+      "figure": "7.34",
+      "pdf_page": 326,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.34 Freedom from transplant rejection after 1 year or any rejec- tion episode later than 1 year, stratified according to number of rejection episodes during first year after transplantation."
+    },
+    "kirklin-5e:fig-7.35": {
+      "figure": "7.35",
+      "pdf_page": 327,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.35 Weighted repeated events. This compartmental analog shows patients experiencing an initial episode, such as a cardiac valve replacement, at time zero. A repeating morbid event is then sh"
+    },
+    "kirklin-5e:fig-7.36": {
+      "figure": "7.36",
+      "pdf_page": 327,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.36 Competing risks data. Conceptual graph of incomplete data in a group (cohort) of patients followed after coronary artery bypass grafting (CABG) for death (D), redo CABG, or percutaneous "
+    },
+    "kirklin-5e:fig-7.37": {
+      "figure": "7.37",
+      "pdf_page": 328,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.37 Competing risks cartoon using a bucket and water analogy. In each case, the large bucket is initially filled with water at time zero and represents event-free survival. Each spigot repre"
+    },
+    "kirklin-5e:fig-7.38": {
+      "figure": "7.38",
+      "pdf_page": 329,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.38 Illustration of competing risks. Figure depicts time-related competing events after coronary artery bypass grafting. (A) Risk-unadjusted migration rates (hazard functions) into each of t"
+    },
+    "kirklin-5e:fig-7.39": {
+      "figure": "7.39",
+      "pdf_page": 330,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.39 Explant for structural valve deterioration (SVD) of a biopros- thetic aortic valve (AV) and the effect of competing risk of death. The Ka- plan-Meier curve depicts the unconditional prob"
+    },
+    "kirklin-5e:fig-7.40": {
+      "figure": "7.40",
+      "pdf_page": 331,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.40 Visualization of continuous longitudinal repeated measurements data, here forced expira- tory volume in 1 second, expressed as percent of predicted (FEV1 [%]), after lung transplant. (A)"
+    },
+    "kirklin-5e:fig-7.41": {
+      "figure": "7.41",
+      "pdf_page": 332,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.41 Atrial fibrillation (AF) detected on weekly transtelephonic monitoring (TTM) rhythm strips. (A) Boxcar “postage-stamp” depiction of individual-patient AF status. Lines at 0 indicate no A"
+    },
+    "kirklin-5e:p0333-u1": {
+      "figure": null,
+      "pdf_page": 333,
+      "reason": "no caption",
+      "caption": "• Figure 7.41, cont’d (B) Individual patient data with blue circles indicating no AF detected and red X’s presence of AF on the rhythm strip. Note that there are at times gaps due either to unanalyzab"
+    },
+    "kirklin-5e:p0333-u2": {
+      "figure": null,
+      "pdf_page": 333,
+      "reason": "no caption",
+      "caption": "# of patients"
+    },
+    "kirklin-5e:fig-7.42": {
+      "figure": "7.42",
+      "pdf_page": 334,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.42 Ordinal longitudinal data, here aortic valve (AV) regurgitation grade on transthoracic echo- cardiography after valve replacement with a bioprosthesis. (A) At most assessments, individua"
+    },
+    "kirklin-5e:fig-7.43": {
+      "figure": "7.43",
+      "pdf_page": 335,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.43 Forced 1-second expiratory volume (FEV1 [% of predicted]) after lung transplantation (dashed lines) and its influence on hazard of death (solid lines). (A) Single lung transplant. (B) Do"
+    },
+    "kirklin-5e:fig-7.44": {
+      "figure": "7.44",
+      "pdf_page": 336,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.44 Individual survival estimates for patients eligible for esophagectomy alone or neoadjuvant therapy. Bold line is average treatment effect. (A) cT2N0M0 adenocarcinoma eligible for esophag"
+    },
+    "kirklin-5e:fig-7.45": {
+      "figure": "7.45",
+      "pdf_page": 337,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.45 “Slide rule” for calculating risk of developing coronary heart disease sometime during the next 6 years for men (left) and women (right). These slide rules as depicted were distributed t"
+    },
+    "kirklin-5e:fig-7.46": {
+      "figure": "7.46",
+      "pdf_page": 344,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.46 Illustration of use of a balancing score for a Natural Experiment. Neither diabetes in (A) nor non-diabetes in (B) are exchangeable, and neither is the level of HbA1c. Thus, a balancing "
+    },
+    "kirklin-5e:fig-7.47": {
+      "figure": "7.47",
+      "pdf_page": 345,
+      "reason": "chapter out of scope",
+      "caption": "Figure 7.47"
+    },
+    "kirklin-5e:p0345-u1": {
+      "figure": null,
+      "pdf_page": 345,
+      "reason": "no caption",
+      "caption": "–5 5 10 0 Standardized regression coefficient B"
+    },
+    "kirklin-5e:fig-7.48": {
+      "figure": "7.48",
+      "pdf_page": 346,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.48 Distribution of propensity scores for conventional and less invasive approaches for aortic valve replacement.575 \u0003(Johnston DR, Atik FA, Rajeswaran J, Blackstone EH, Nowicki ER, Sabik JF"
+    },
+    "kirklin-5e:fig-7.49": {
+      "figure": "7.49",
+      "pdf_page": 346,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.49 Mirrored histogram of distribution of propensity scores for conventional (bars above zero line) and less invasive (bars below zero line) approaches for aortic valve replacement. Darkened"
+    },
+    "kirklin-5e:fig-7.50": {
+      "figure": "7.50",
+      "pdf_page": 347,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.50 Demonstration of changing risk across propensity score for mitral valve repair versus re- placement. Because of small numbers of patients with mitral valve replacement in quintiles III t"
+    },
+    "kirklin-5e:fig-7.51": {
+      "figure": "7.51",
+      "pdf_page": 349,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.51 Illustration of prediction from multivariable models. Ob- served hospital mortality after repair (1984 to September 1985) of isolated complete atrioventricular septal defects in patients"
+    },
+    "kirklin-5e:fig-7.52": {
+      "figure": "7.52",
+      "pdf_page": 349,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.52 Illustration of prediction when risk factors modulate and neutralize one another. Observed hospital mortality after repair (1984 to September 1985) of complete and partial atrioventricul"
+    },
+    "kirklin-5e:p0350-u1": {
+      "figure": null,
+      "pdf_page": 350,
+      "reason": "no caption",
+      "caption": "As mentioned before, even though in observational data set tings we are only able to observe the outcome for the assigned treatment Za and not for the causal treatment Zc, and therefore we can observe"
+    },
+    "kirklin-5e:fig-7.53": {
+      "figure": "7.53",
+      "pdf_page": 352,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.53 Example in which the true causal relationship is quadratic, but due to correlation between the treatment variable and the covariate, the relationship appears nearly linear in a naive ana"
+    },
+    "kirklin-5e:fig-7.54": {
+      "figure": "7.54",
+      "pdf_page": 357,
+      "reason": "chapter out of scope",
+      "caption": "Fig. 7.54. The font is Times New Roman 20 point. Each sentence is written as an indented paragraph (1/2”) with a full line of space between each sentence. Words (important or not) that either need emp"
+    },
+    "kirklin-5e:fig-7.54-p357": {
+      "figure": "7.54",
+      "pdf_page": 357,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.54 Speech box page showing (1) Times New Roman, 20 point type; (2) each sentence written as an indented paragraph (1/2”) with a full line of space between them; (3) words to emphasize under"
+    },
+    "kirklin-5e:fig-7.55": {
+      "figure": "7.55",
+      "pdf_page": 359,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.55 Census-tract-level life expectancy in Cleveland and Cuyahoga County, Ohio. Data: US Centers for Disease Control and Prevention’s United States Small-Area Life Expectancy Estimates Projec"
+    },
+    "kirklin-5e:fig-7.56": {
+      "figure": "7.56",
+      "pdf_page": 360,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.56 1930s-era redlining map of Cleveland, Ohio. \u0003(Source: Mapping Inequality: Redlining in New Deal America. https://dsl.richmond.edu/panorama/redlining. Accessed 2022-12-11.)"
+    },
+    "kirklin-5e:fig-7.57": {
+      "figure": "7.57",
+      "pdf_page": 361,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.57 2017-2018 CDC Places estimates of the prevalence of cardiovascular risk factors (obesity, top left; current smoking, top right; insufficient sleep amount, bottom left) and health insuran"
+    },
+    "kirklin-5e:fig-7.56.640": {
+      "figure": "7.56.640",
+      "pdf_page": 361,
+      "reason": "chapter out of scope",
+      "caption": "Fig. 7.56.640"
+    },
+    "kirklin-5e:fig-7.58": {
+      "figure": "7.58",
+      "pdf_page": 363,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 7.58 Directed acyclic graphs (DAGs). (A) Investigation of effects of social determinants of health on development, treatment, and outcomes of aortic valve stenosis. The DAG was drawn to ident"
+    },
+    "kirklin-5e:p0364-u1": {
+      "figure": null,
+      "pdf_page": 364,
+      "reason": "no caption",
+      "caption": "• Figure 7.58, cont’d (B) Investigation of the determinants and/or consequences of unbalanced atrioventricular septal defect. ASD, atrial septal defect; AV, aortic valve; CoA, coarctation of the aorta"
+    },
+    "kirklin-5e:fig-8.1": {
+      "figure": "8.1",
+      "pdf_page": 373,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 8.1 Longitudinal marked reductions in Society of Thoracic Surgeons coronary artery bypass grafting (CABG) adverse outcomes between 1998 and 2016."
+    },
+    "kirklin-5e:fig-8.2": {
+      "figure": "8.2",
+      "pdf_page": 374,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 8.2 Longitudinal marked improvements in Society of Thoracic Surgeons coronary artery bypass grafting (CABG) process measure compliance between 1998 and 2016. IMA, internal mammary (thoracic) "
+    },
+    "kirklin-5e:fig-8.3": {
+      "figure": "8.3",
+      "pdf_page": 375,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 8.3 Distribution of mortality and morbidity scores in the Society of Thoracic Surgeons participant- level aortic valve replacement plus concomitant coronary artery bypass grafting (AVR 1 CABG"
+    },
+    "kirklin-5e:fig-8.4": {
+      "figure": "8.4",
+      "pdf_page": 376,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 8.4 Distribution of surgeon mortality and morbidity scores in the Society of Thoracic Surgeons individual surgeon multiprocedural compos- ite measure (Shahian and colleagues).129 Both scores "
+    },
+    "kirklin-5e:fig-8.5": {
+      "figure": "8.5",
+      "pdf_page": 379,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 8.5 The prototypical Society of Thoracic Surgeons (STS) coro- nary artery bypass grafting (CABG) composite measure contains two outcome domains (risk adjusted mortality and risk-adjusted avoi"
+    },
+    "kirklin-5e:fig-8.6": {
+      "figure": "8.6",
+      "pdf_page": 380,
+      "reason": "chapter out of scope",
+      "caption": "Figure 8.6"
+    },
+    "kirklin-5e:fig-8.7": {
+      "figure": "8.7",
+      "pdf_page": 392,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 8.7 Simple cartoons preceed a more thorough and extensive explanation of congenital hearat surgery survival statistics the parents and public are seeing. (https://www.childrensheartsurgery.in"
+    },
+    "kirklin-5e:fig-8.8": {
+      "figure": "8.8",
+      "pdf_page": 393,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 8.8 Screenshot of survival data for Great Orman Street Hospital for Children from the public website https://www.childrensheartsurgery.info/data/map. Note that survival, not mortality, is rep"
+    },
+    "kirklin-5e:fig-8.9": {
+      "figure": "8.9",
+      "pdf_page": 393,
+      "reason": "chapter out of scope",
+      "caption": "• Figure 8.9 Background, limitations, and a simple verbal explanation assist in educating parents and the public in understanding the outcome statistics. Only survival statistics are shown because sur"
+    },
+    "kirklin-5e:p0396-u1": {
+      "figure": null,
+      "pdf_page": 396,
+      "reason": "no caption",
+      "caption": "The transcatheter aortic valve replacement (TAVR) team notes that anular calcium extends into the anterior mitral leaflet increasing the risk of anular disruption."
+    },
+    "kirklin-5e:p0397-u1": {
+      "figure": null,
+      "pdf_page": 397,
+      "reason": "no caption",
+      "caption": "Complex Adaptive System"
+    },
+    "kirklin-5e:p0398-u1": {
+      "figure": null,
+      "pdf_page": 398,
+      "reason": "no caption",
+      "caption": "The Heart Team recommends coronary artery bypass grafting (CABG)."
+    },
+    "kirklin-5e:p0399-u1": {
+      "figure": null,
+      "pdf_page": 399,
+      "reason": "no caption",
+      "caption": "A 65-year-old male presents a few days after an anteroseptal infarct in cardiogenic shock. He is stabilized and supported with a microaxial pump. Imaging shows a large anterior and apical pseudoaneury"
+    },
+    "kirklin-5e:fig-9.11": {
+      "figure": "9.11",
+      "pdf_page": 420,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 9.11 Nomograms of specific solutions of multivariable risk factor equations illustrating effect of number of coronary artery systems with important stenoses on time-related freedom from cardi"
+    },
+    "kirklin-5e:fig-9.13": {
+      "figure": "9.13",
+      "pdf_page": 421,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 9.13 Nomograms illustrating effect of severity of angina (expressed as Canadian class) on sur- vival in patients randomly assigned to initial medical treatment in the Veterans Administration "
+    },
+    "kirklin-5e:fig-9.15": {
+      "figure": "9.15",
+      "pdf_page": 423,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 9.15 Nomogram illustrating effect of diabetes on survival after percutaneous coronary intervention (PCI) in elderly patients (same equa- tion as in Fig. 9.11). \u0003(Equation from Garrahy and col"
+    },
+    "kirklin-5e:fig-9.16": {
+      "figure": "9.16",
+      "pdf_page": 423,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 9.16 Nomogram illustrating effect of hypertension on time- related probability of freedom from cardiac death in patients randomly assigned to initial medical treatment in the Veterans Adminis"
+    },
+    "kirklin-5e:p0427-u1": {
+      "figure": null,
+      "pdf_page": 427,
+      "reason": "no caption",
+      "caption": "• Figure 9.18, cont’d"
+    },
+    "kirklin-5e:fig-9.39": {
+      "figure": "9.39",
+      "pdf_page": 450,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 9.39 Regression curve comparison of observed mortality rates for off-pump coronary artery bypass grafting (OPCAB) and coronary artery bypass grafting (CABG) on cardiopulmonary bypass (CPB) ac"
+    },
+    "kirklin-5e:fig-9.41": {
+      "figure": "9.41",
+      "pdf_page": 451,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 9.41 Survival after coronary artery bypass grafting (CABG). (A) Time-related survival in a heterogeneous group of patients. Circles, Indi- vidual deaths, positioned along horizontal axis at t"
+    },
+    "kirklin-5e:fig-9.43": {
+      "figure": "9.43",
+      "pdf_page": 455,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 9.43 Nomogram of an equation describing comparative benefit of coronary artery bypass graft- ing (CABG) or percutaneous coronary intervention (PCI) over medical treatment. Comparative benefit"
+    },
+    "kirklin-5e:fig-9.44": {
+      "figure": "9.44",
+      "pdf_page": 457,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 9.44 Nomograms of specific solutions of KU Leuven multivariable risk factor equation for death after coronary artery bypass grafting (CABG), illustrating strength and shape of certain risk fa"
+    },
+    "kirklin-5e:p0457-u1": {
+      "figure": null,
+      "pdf_page": 457,
+      "reason": "no caption",
+      "caption": "100"
+    },
+    "kirklin-5e:p0457-u2": {
+      "figure": null,
+      "pdf_page": 457,
+      "reason": "no caption",
+      "caption": "0"
+    },
+    "kirklin-5e:fig-9.45": {
+      "figure": "9.45",
+      "pdf_page": 458,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 9.45 Nomograms illustrating advantage in terms of survival (A) and hazard function (B), using internal thoracic artery (ITA) in coronary artery bypass grafting for an elderly patient in curre"
+    },
+    "kirklin-5e:fig-9.46": {
+      "figure": "9.46",
+      "pdf_page": 459,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 9.46 Freedom from return of angina after coronary artery bypass grafting (CABG). (A) Time-related probability of freedom from angina after CABG in a heterogeneous group of patients. (B) Hazar"
+    },
+    "kirklin-5e:fig-9.47": {
+      "figure": "9.47",
+      "pdf_page": 459,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 9.47 Freedom from first myocardial infarction after coronary ar- tery bypass grafting, including those occurring perioperatively. (A) Time- related probability of freedom from first myocardia"
+    },
+    "kirklin-5e:fig-9.49": {
+      "figure": "9.49",
+      "pdf_page": 461,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 9.49 Freedom from myocardial infarction after coronary artery bypass grafting (CABG) exclusive of perioperative infarction, according to number of previous post-CABG episodes of infarction. T"
+    },
+    "kirklin-5e:fig-9.50": {
+      "figure": "9.50",
+      "pdf_page": 462,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 9.50 Sudden death after coronary artery bypass grafting. (A) Freedom from sudden death. (B) Hazard function. \u0003(From Sergeant and colleagues.445)"
+    },
+    "kirklin-5e:fig-9.51": {
+      "figure": "9.51",
+      "pdf_page": 462,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 9.51 Nomogram of specific risk-adjusted solution of multivariable equation for sudden death after coronary artery bypass grafting (CABG), illustrating effect of pre-CABG ejection fraction. \u0003("
+    },
+    "kirklin-5e:p0466-u1": {
+      "figure": null,
+      "pdf_page": 466,
+      "reason": "no caption",
+      "caption": "Radial artery (RA)"
+    },
+    "kirklin-5e:fig-9.55": {
+      "figure": "9.55",
+      "pdf_page": 469,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 9.55 Reintervention after coronary artery bypass grafting. (A) Freedom from reintervention. (B) Hazard function. \u0003(From Sergeant and colleagues.761)"
+    },
+    "kirklin-5e:fig-9.56": {
+      "figure": "9.56",
+      "pdf_page": 470,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 9.56 Nomograms illustrating strength and shape of risk factors for reintervention after coronary artery bypass grafting (CABG) in KU Leu- ven experience. (A) Effect of age at initial CABG, de"
+    },
+    "kirklin-5e:p0470-u1": {
+      "figure": null,
+      "pdf_page": 470,
+      "reason": "no caption",
+      "caption": "5"
+    },
+    "kirklin-5e:fig-9.57": {
+      "figure": "9.57",
+      "pdf_page": 472,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 9.57 Survival after nonrandomly assigned medical treatment and coronary bypass grafting (Surgical) treatment in patients with three-system coronary artery disease and severe angina. Symbols r"
+    },
+    "kirklin-5e:fig-9.58": {
+      "figure": "9.58",
+      "pdf_page": 476,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 9.58 In a time-segmented hazard analysis of the EXCEL trial PCI resulted in fewer primary outcome events (death, stroke, or myocardial infarction) than CABG (hazard ratio [HR] 0.61, 95% confi"
+    },
+    "kirklin-5e:fig-10.15": {
+      "figure": "10.15",
+      "pdf_page": 490,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 10.15 Probability of death from any cause among patients with depressed LV function and dominant anterior akinesis or dyskinesis who were randomized to CABG alone or CABG plus surgical ventri"
+    },
+    "kirklin-5e:fig-10.16": {
+      "figure": "10.16",
+      "pdf_page": 490,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 10.16 Weighted Kaplan-Meier survival curves for the comparison between the Di Donato cohort and the STICH-SVR cohort. AHR, adjusted hazard ratio; CI, confidence interval; SVR, surgical ventri"
+    },
+    "kirklin-5e:p0497-u1": {
+      "figure": null,
+      "pdf_page": 497,
+      "reason": "no caption",
+      "caption": "B C"
+    },
+    "kirklin-5e:p0497-u2": {
+      "figure": null,
+      "pdf_page": 497,
+      "reason": "no caption",
+      "caption": "B C"
+    },
+    "kirklin-5e:p0497-u3": {
+      "figure": null,
+      "pdf_page": 497,
+      "reason": "no caption",
+      "caption": "B C"
+    },
+    "kirklin-5e:p0497-u4": {
+      "figure": null,
+      "pdf_page": 497,
+      "reason": "no caption",
+      "caption": "B C"
+    },
+    "kirklin-5e:p0497-u5": {
+      "figure": null,
+      "pdf_page": 497,
+      "reason": "no caption",
+      "caption": "• Figure 10.18, cont’d"
+    },
+    "kirklin-5e:p0500-u1": {
+      "figure": null,
+      "pdf_page": 500,
+      "reason": "no caption",
+      "caption": "D"
+    },
+    "kirklin-5e:p0500-u2": {
+      "figure": null,
+      "pdf_page": 500,
+      "reason": "no caption",
+      "caption": "C"
+    },
+    "kirklin-5e:p0502-u1": {
+      "figure": null,
+      "pdf_page": 502,
+      "reason": "no caption",
+      "caption": "External patch"
+    },
+    "kirklin-5e:p0502-u2": {
+      "figure": null,
+      "pdf_page": 502,
+      "reason": "no caption",
+      "caption": "D RV patch"
+    },
+    "kirklin-5e:p0502-u3": {
+      "figure": null,
+      "pdf_page": 502,
+      "reason": "no caption",
+      "caption": "• Figure 10.21, cont’d"
+    },
+    "kirklin-5e:p0504-u1": {
+      "figure": null,
+      "pdf_page": 504,
+      "reason": "no caption",
+      "caption": "C"
+    },
+    "kirklin-5e:p0504-u2": {
+      "figure": null,
+      "pdf_page": 504,
+      "reason": "no caption",
+      "caption": "D E"
+    },
+    "kirklin-5e:p0504-u3": {
+      "figure": null,
+      "pdf_page": 504,
+      "reason": "no caption",
+      "caption": "C"
+    },
+    "kirklin-5e:fig-10.23": {
+      "figure": "10.23",
+      "pdf_page": 505,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 10.23 Survival after repair of postinfarction ventricular septal defect. (A) Percent survival. (B) Hazard function. The early, rapidly declin- ing phase of hazard is followed by an appreciabl"
+    },
+    "kirklin-5e:p0519-u1": {
+      "figure": null,
+      "pdf_page": 519,
+      "reason": "no caption",
+      "caption": "B • Figure 11.1,cont’d (B) Right fibrous trigone is part of the central fibrous body and adjacent to the posteromedial commissure at the intersection of the membranous septum, mitral and tricuspid anu"
+    },
+    "kirklin-5e:fig-11.4": {
+      "figure": "11.4",
+      "pdf_page": 524,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 11.4 Cumulative incidence of atrial fibrillation (AFib), heart failure (HF), or mitral valve (MV) surgery/cardiovascular death (CVD) during non- surgical management of patients (n 5 394) with"
+    },
+    "kirklin-5e:fig-11.24": {
+      "figure": "11.24",
+      "pdf_page": 539,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 11.24 Freedom from major thromboembolism (including throm- bosis and fatal) following mitral valve replacement with CarboMedics and St. Jude Medical prostheses. CM, CarboMedics; PNS, not stat"
+    },
+    "kirklin-5e:fig-11.36": {
+      "figure": "11.36",
+      "pdf_page": 545,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 11.36 Survival after mitral commissurotomy by either closed or open technique. (A) Survival. Each circle represents a death, positioned according to Kaplan-Meier estimator, vertical bars repr"
+    },
+    "kirklin-5e:fig-11.37": {
+      "figure": "11.37",
+      "pdf_page": 546,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 11.37 Nomograms representing solutions of multivariable equations, illustrating effect of post- commissurotomy mitral regurgitation on (A) risk-adjusted survival, and (B) freedom from mitral "
+    },
+    "kirklin-5e:fig-11.40": {
+      "figure": "11.40",
+      "pdf_page": 547,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 11.40 Mitral valve replacement after open or closed commis- surotomy. Format is as in Fig. 11.36A. (A) Time-related freedom. (B) Hazard function for mitral valve replacement after mitral comm"
+    },
+    "kirklin-5e:fig-11.44": {
+      "figure": "11.44",
+      "pdf_page": 550,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 11.44 Overall survival comparison for mitral valve repair and re- placement patients (P 5 .0004). Blue line represents expected survival for the general population. Numbers at the bottom indi"
+    },
+    "kirklin-5e:fig-11.45": {
+      "figure": "11.45",
+      "pdf_page": 550,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 11.45 Freedom from reoperation after mitral valve repair in patients with rheumatic and degenerative etiologies for mitral regurgitation. A number of patients at risk in each group is shown b"
+    },
+    "kirklin-5e:fig-11.46": {
+      "figure": "11.46",
+      "pdf_page": 551,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 11.46 Freedom from reoperation after mitral valve repair in chil- dren younger than age 12 years. Vertical bars represent one standard error. \u0003(From Chauvaud S, Fuzellier JF, Houel R, Berrebi"
+    },
+    "kirklin-5e:fig-11.48": {
+      "figure": "11.48",
+      "pdf_page": 552,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 11.48 Patients undergoing primary isolated and combined mitral valve replacement. (A) Survival. Red curve is survival of an age/gender/ethnic- ity–matched general population. (B) Hazard funct"
+    },
+    "kirklin-5e:fig-11.49": {
+      "figure": "11.49",
+      "pdf_page": 552,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 11.49 Nonparametric and parametric depictions of survival after mitral valve replacement for nonischemic mitral valve disease according to whether replacement was an isolated procedure (with "
+    },
+    "kirklin-5e:fig-11.50": {
+      "figure": "11.50",
+      "pdf_page": 553,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 11.50 Survival after original and subsequent valve replacements. Depiction is as in Fig. 11.36, except parametric estimates not shown. (Depiction is for all valve replacement operations, but "
+    },
+    "kirklin-5e:fig-11.51": {
+      "figure": "11.51",
+      "pdf_page": 554,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 11.51 Nomogram representing probability of death within 30 days of mitral valve replacement, with or without concomitant cardiac procedures, in patients with mitral stenosis, according to len"
+    },
+    "kirklin-5e:fig-11.53": {
+      "figure": "11.53",
+      "pdf_page": 558,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 11.53 Hazard function for reoperation for mechanical prostheses and bioprostheses, determined by separate analyses. Hazard function for mechanical prostheses has an early peaking phase and a "
+    },
+    "kirklin-5e:fig-11.57": {
+      "figure": "11.57",
+      "pdf_page": 567,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 11.57 Time-related survival after coronary artery bypass grafting (CABG) and either mitral valve repair or replacement. (A) Each symbol represents a death according to the Kaplan-Meier estima"
+    },
+    "kirklin-5e:p0577-u1": {
+      "figure": null,
+      "pdf_page": 577,
+      "reason": "no caption",
+      "caption": "Aortic Stenosis"
+    },
+    "kirklin-5e:fig-12.8": {
+      "figure": "12.8",
+      "pdf_page": 579,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.8 ​Nonrigorously derived survival curves for patients with sur- gically untreated severe aortic stenosis (solid line) and severe aortic regur- gitation (dashed line). Time zero is the time"
+    },
+    "kirklin-5e:p0585-u1": {
+      "figure": null,
+      "pdf_page": 585,
+      "reason": "no caption",
+      "caption": "B"
+    },
+    "kirklin-5e:p0585-u2": {
+      "figure": null,
+      "pdf_page": 585,
+      "reason": "no caption",
+      "caption": "• Figure 12.11, cont'd"
+    },
+    "kirklin-5e:p0586-u1": {
+      "figure": null,
+      "pdf_page": 586,
+      "reason": "no caption",
+      "caption": "• Figure 12.11, cont'd"
+    },
+    "kirklin-5e:p0588-u1": {
+      "figure": null,
+      "pdf_page": 588,
+      "reason": "no caption",
+      "caption": "• Figure 12.12, cont'd"
+    },
+    "kirklin-5e:p0589-u1": {
+      "figure": null,
+      "pdf_page": 589,
+      "reason": "no caption",
+      "caption": "C"
+    },
+    "kirklin-5e:p0592-u1": {
+      "figure": null,
+      "pdf_page": 592,
+      "reason": "no caption",
+      "caption": "C"
+    },
+    "kirklin-5e:p0592-u2": {
+      "figure": null,
+      "pdf_page": 592,
+      "reason": "no caption",
+      "caption": "• Figure 12.15, cont'd"
+    },
+    "kirklin-5e:p0592-u3": {
+      "figure": null,
+      "pdf_page": 592,
+      "reason": "no caption",
+      "caption": "• Figure 12.15, cont'd"
+    },
+    "kirklin-5e:p0593-u1": {
+      "figure": null,
+      "pdf_page": 593,
+      "reason": "no caption",
+      "caption": "• Figure 12.15, cont'd"
+    },
+    "kirklin-5e:p0593-u2": {
+      "figure": null,
+      "pdf_page": 593,
+      "reason": "no caption",
+      "caption": "• Figure 12.15, cont'd"
+    },
+    "kirklin-5e:p0595-u1": {
+      "figure": null,
+      "pdf_page": 595,
+      "reason": "no caption",
+      "caption": "replacement"
+    },
+    "kirklin-5e:p0595-u2": {
+      "figure": null,
+      "pdf_page": 595,
+      "reason": "no caption",
+      "caption": "Noncoronary"
+    },
+    "kirklin-5e:p0595-u3": {
+      "figure": null,
+      "pdf_page": 595,
+      "reason": "no caption",
+      "caption": "Stitches"
+    },
+    "kirklin-5e:p0595-u4": {
+      "figure": null,
+      "pdf_page": 595,
+      "reason": "no caption",
+      "caption": "(C) Placement of stitches to attach device to aortic anulus. A generally level plane is achieved by sewing through anulus, except in intercusp triangles, where stitches are placed below hinge point of"
+    },
+    "kirklin-5e:p0598-u1": {
+      "figure": null,
+      "pdf_page": 598,
+      "reason": "no caption",
+      "caption": "E"
+    },
+    "kirklin-5e:p0598-u2": {
+      "figure": null,
+      "pdf_page": 598,
+      "reason": "no caption",
+      "caption": "Left anterior"
+    },
+    "kirklin-5e:p0598-u3": {
+      "figure": null,
+      "pdf_page": 598,
+      "reason": "no caption",
+      "caption": "• Figure 12.17, cont'd"
+    },
+    "kirklin-5e:p0598-u4": {
+      "figure": null,
+      "pdf_page": 598,
+      "reason": "no caption",
+      "caption": "G"
+    },
+    "kirklin-5e:p0599-u1": {
+      "figure": null,
+      "pdf_page": 599,
+      "reason": "no caption",
+      "caption": "•"
+    },
+    "kirklin-5e:p0599-u2": {
+      "figure": null,
+      "pdf_page": 599,
+      "reason": "no caption",
+      "caption": "•"
+    },
+    "kirklin-5e:p0599-u3": {
+      "figure": null,
+      "pdf_page": 599,
+      "reason": "no caption",
+      "caption": "J"
+    },
+    "kirklin-5e:p0599-u4": {
+      "figure": null,
+      "pdf_page": 599,
+      "reason": "no caption",
+      "caption": "J"
+    },
+    "kirklin-5e:p0600-u1": {
+      "figure": null,
+      "pdf_page": 600,
+      "reason": "no caption",
+      "caption": "Pulmonary"
+    },
+    "kirklin-5e:p0602-u1": {
+      "figure": null,
+      "pdf_page": 602,
+      "reason": "no caption",
+      "caption": "Pulmonary"
+    },
+    "kirklin-5e:p0603-u1": {
+      "figure": null,
+      "pdf_page": 603,
+      "reason": "no caption",
+      "caption": "Pulmonary"
+    },
+    "kirklin-5e:p0605-u1": {
+      "figure": null,
+      "pdf_page": 605,
+      "reason": "no caption",
+      "caption": "E"
+    },
+    "kirklin-5e:p0605-u2": {
+      "figure": null,
+      "pdf_page": 605,
+      "reason": "no caption",
+      "caption": "Continued"
+    },
+    "kirklin-5e:p0605-u3": {
+      "figure": null,
+      "pdf_page": 605,
+      "reason": "no caption",
+      "caption": "C"
+    },
+    "kirklin-5e:p0605-u4": {
+      "figure": null,
+      "pdf_page": 605,
+      "reason": "no caption",
+      "caption": "C"
+    },
+    "kirklin-5e:p0606-u1": {
+      "figure": null,
+      "pdf_page": 606,
+      "reason": "no caption",
+      "caption": "Saphenous"
+    },
+    "kirklin-5e:p0606-u2": {
+      "figure": null,
+      "pdf_page": 606,
+      "reason": "no caption",
+      "caption": "• Figure 12.19, cont'd"
+    },
+    "kirklin-5e:p0606-u3": {
+      "figure": null,
+      "pdf_page": 606,
+      "reason": "no caption",
+      "caption": "• Figure 12.19, cont'd"
+    },
+    "kirklin-5e:p0607-u1": {
+      "figure": null,
+      "pdf_page": 607,
+      "reason": "no caption",
+      "caption": "I"
+    },
+    "kirklin-5e:p0607-u2": {
+      "figure": null,
+      "pdf_page": 607,
+      "reason": "no caption",
+      "caption": "Completed repair"
+    },
+    "kirklin-5e:fig-12.26": {
+      "figure": "12.26",
+      "pdf_page": 615,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.26 ​Hazard functions for each mode of death after primary aortic valve replacement in a group of 1533 patients. (An age-gender-ethnicity–matched general population has an incidence of deat"
+    },
+    "kirklin-5e:fig-12.27": {
+      "figure": "12.27",
+      "pdf_page": 616,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.27 ​Relation of age at operation to probability of hospital death from all causes after primary isolated or combined aortic valve replacement. Nomogram of multivariable logistic equation. "
+    },
+    "kirklin-5e:fig-12.29": {
+      "figure": "12.29",
+      "pdf_page": 618,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.29 ​Survival among patients undergoing replacement of aortic valve and ascending aorta with a prosthetic valve cylinder. (A) Overall results in 168 patients. Vertical bars enclose 70% conf"
+    },
+    "kirklin-5e:fig-12.30": {
+      "figure": "12.30",
+      "pdf_page": 619,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.30 ​Freedom from reoperation among patients having under- gone replacement of aortic valve and ascending aorta with a prosthetic valve cylinder, according to whether interposition (open) o"
+    },
+    "kirklin-5e:fig-12.31": {
+      "figure": "12.31",
+      "pdf_page": 619,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.31 ​Freedom from reoperation on remaining more-distal aorta after prosthetic valve cylinder replacement of aortic valve and ascending aorta, according to whether Marfan syndrome was presen"
+    },
+    "kirklin-5e:fig-12.32": {
+      "figure": "12.32",
+      "pdf_page": 620,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.32 ​Nomogram illustrating risk-adjusted probability of cardiac death within 2 weeks of aortic valve replacement, according to aortic clamp time and preoperative NYHA functional status (V r"
+    },
+    "kirklin-5e:fig-12.34": {
+      "figure": "12.34",
+      "pdf_page": 621,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.34 ​Competing risks of adverse events following aortic valve replacement with mechanical prosthesis (St. Jude Medical). Death related to valve reduced survival to 79%. Complications relate"
+    },
+    "kirklin-5e:fig-12.33": {
+      "figure": "12.33",
+      "pdf_page": 621,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.33 ​Survival after replacement of aortic valve with an allograft. Each symbol represents a death (Kaplan-Meier estimates); vertical bars, 68% confidence limits; and number in parentheses, "
+    },
+    "kirklin-5e:fig-12.38": {
+      "figure": "12.38",
+      "pdf_page": 626,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.38 ​Proportion of patients free of important (moderate or se- vere) allograft valve regurgitation (antibiotic sterilization) after valve replace- ment. As detailed in an earlier publicatio"
+    },
+    "kirklin-5e:fig-12.40": {
+      "figure": "12.40",
+      "pdf_page": 627,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.40 ​Freedom from important allograft aortic valve regurgitation according to age of donor, providing nonviable valves. Only regurgitation from valve wear (degeneration) is included. Number"
+    },
+    "kirklin-5e:fig-12.41": {
+      "figure": "12.41",
+      "pdf_page": 627,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.41 ​Freedom from important regurgitation according to aortic root diameter after allograft aortic valve insertion. Data set and format are as in Fig. 12.40. ​(From Barratt-Boyes and collea"
+    },
+    "kirklin-5e:fig-12.44": {
+      "figure": "12.44",
+      "pdf_page": 629,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.44 ​Nomogram of estimated risk-adjusted probability of bio- prosthetic degeneration within 5 years of inserting first-generation stent- mounted porcine xenografts, according to patient’s g"
+    },
+    "kirklin-5e:fig-12.45": {
+      "figure": "12.45",
+      "pdf_page": 630,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.45 ​Age-related explant for structural valve deterioration (SVD) of bovine pericardial aortic valve pros- theses. Dashed lines enclose 68% confidence limits of estimates. (A) Freedom from "
+    },
+    "kirklin-5e:fig-12.46": {
+      "figure": "12.46",
+      "pdf_page": 630,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.46 ​Risk-adjusted estimates of age-related explant for structural valve deterioration (SVD) of bovine pericardial aortic valve prostheses. Depiction is from a competing risks analysis that"
+    },
+    "kirklin-5e:fig-12.48": {
+      "figure": "12.48",
+      "pdf_page": 631,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.48 ​Freedom from replacement device endocarditis after an original valve replacement operation, first reoperation, and second reop- eration. Note expanded vertical axis. Each symbol repres"
+    },
+    "kirklin-5e:fig-12.47": {
+      "figure": "12.47",
+      "pdf_page": 631,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.47 ​Comparison of freedom from structural deterioration of bioprostheses after aortic valve replacement among first-, second-, and third-generation devices. ​(From Fann and colleagues407 a"
+    },
+    "kirklin-5e:fig-12.50": {
+      "figure": "12.50",
+      "pdf_page": 632,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.50 ​Hazard function for replacement device endocarditis after valve replacement for native valve endocarditis, according to whether device was a mechanical prosthesis or bioprosthesis. In "
+    },
+    "kirklin-5e:fig-12.49": {
+      "figure": "12.49",
+      "pdf_page": 632,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.49 ​Hazard function for replacement device endocarditis after primary valve replacement. Graph is applicable to patients under- going aortic valve replacement. Initial peaking phase of haz"
+    },
+    "kirklin-5e:fig-12.51": {
+      "figure": "12.51",
+      "pdf_page": 634,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.51 ​Freedom from reoperation after original valve replacement operation, after first reoperation, and after second reoperation. ​(From Blackstone and Kirklin.231)"
+    },
+    "kirklin-5e:fig-12.52": {
+      "figure": "12.52",
+      "pdf_page": 635,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.52 ​Freedom from periprosthetic leakage without evident in- fection after original valve replacement operation and after first, second, and third reoperation. ​(From Blackstone and Kirklin"
+    },
+    "kirklin-5e:fig-12.53": {
+      "figure": "12.53",
+      "pdf_page": 635,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.53 ​Hazard function for reoperation after aortic valve replace- ment with a mechanical prosthesis or bioprosthesis, determined by sepa- rate analyses. For mechanical prostheses, there is a"
+    },
+    "kirklin-5e:fig-12.56": {
+      "figure": "12.56",
+      "pdf_page": 643,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.56 ​Predicted probabilities of 31 (moderate-severe) or 41 (severe) autograft valve regurgitation by means of generalized estimating equations over time. Regurgitation slowly increases from"
+    },
+    "kirklin-5e:fig-12.60": {
+      "figure": "12.60",
+      "pdf_page": 645,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 12.60 ​Hemodynamic performance of bioprosthetic heart valves in vivo. Indexed effective orifice area (EOA) plotted against mean pressure gradient across aortic bioprosthesis. Pulmonary autogr"
+    },
+    "kirklin-5e:p0647-u1": {
+      "figure": null,
+      "pdf_page": 647,
+      "reason": "no caption",
+      "caption": "Aorta"
+    },
+    "kirklin-5e:p0647-u2": {
+      "figure": null,
+      "pdf_page": 647,
+      "reason": "no caption",
+      "caption": "D"
+    },
+    "kirklin-5e:p0647-u3": {
+      "figure": null,
+      "pdf_page": 647,
+      "reason": "no caption",
+      "caption": "Aorta"
+    },
+    "kirklin-5e:fig-13.4": {
+      "figure": "13.4",
+      "pdf_page": 656,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 13.4 Natural history after occurrence of TR caused by flail leaflets in patients without associated diseases contributing to symptoms (Sx). Kaplan-Meier curves depict occurrence of new atrial"
+    },
+    "kirklin-5e:fig-14.7": {
+      "figure": "14.7",
+      "pdf_page": 674,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 14.7 ​Hazard function for prosthetic valve endocarditis (PVE) in patients with and without previous native valve endocarditis. \u0003(From Ivert TS, Dismukes WE, Cobbs CG, Blackstone EH, Kirklin J"
+    },
+    "kirklin-5e:fig-14.8": {
+      "figure": "14.8",
+      "pdf_page": 674,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 14.8 ​Hazard functions for prosthetic valve endocarditis (PVE) after original valve replacement and after reoperation. Both have early peaking and constant phases. \u0003(From Blackstone EH, Kirkl"
+    },
+    "kirklin-5e:fig-14.10": {
+      "figure": "14.10",
+      "pdf_page": 675,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 14.10 ​Risk of embolic events according to vegetation size in patients followed 1 to 942 days (mean, 151 days) after initiating antibiotic treatment for left-sided infective endocarditis (217"
+    },
+    "kirklin-5e:fig-14.17": {
+      "figure": "14.17",
+      "pdf_page": 685,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 14.17 ​Survival after surgery for native or prosthetic valve left-sided valve infective endocarditis (IE). Each symbol represents a death, and vertical bars 68% confidence limits, equivalent "
+    },
+    "kirklin-5e:fig-14.18": {
+      "figure": "14.18",
+      "pdf_page": 685,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 14.18 ​Survival after surgery for invasive versus noninvasive left-sided infective endocarditis ac- cording to valve position. Solid blue lines indicate noninvasive infective endocarditis and"
+    },
+    "kirklin-5e:fig-14.20": {
+      "figure": "14.20",
+      "pdf_page": 686,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 14.20 ​Prognostic factors of in-hospital mortality after surgery for infective endocarditis. Pooled odds ratios of 11 preoperative factors analyzed by systematic review and meta-analysis. \u0003(F"
+    },
+    "kirklin-5e:fig-14.19": {
+      "figure": "14.19",
+      "pdf_page": 686,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 14.19 ​Survival after surgery for invasive infective endocarditis. Depiction is for aortic unmatched (solid purple line) and balancing score matched (solid green line) patients and mitral unm"
+    },
+    "kirklin-5e:fig-14.21": {
+      "figure": "14.21",
+      "pdf_page": 688,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 14.21 ​Instantaneous risk of allograft infection (hazard function) for patients receiving allografts for nonendocarditis reasons (blue) or infective endocarditis (red). Inset: Hazard function"
+    },
+    "kirklin-5e:fig-14.22": {
+      "figure": "14.22",
+      "pdf_page": 689,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 14.22 ​Time-related allograft infection stratified by indication for allograft implant: non- endocarditis reasons or infective endocarditis. Vertical bars represent 68% confidence limits. (A)"
+    },
+    "kirklin-5e:fig-14.27": {
+      "figure": "14.27",
+      "pdf_page": 695,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 14.27 ​Composite Kaplan-Meyer curve detailing freedom from valve reinfection for patients receiv- ing bioprosthetic (pink) and mechanical (blue) valve for infective endocarditis (shaded regio"
+    },
+    "kirklin-5e:fig-14.30": {
+      "figure": "14.30",
+      "pdf_page": 696,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 14.30 ​Aortic valve replacement for infective endocarditis. Hazard function (solid lines) for recurrent endocarditis repaired using 141 mechani- cal and xenograft valves (18 events) and 53 al"
+    },
+    "kirklin-5e:fig-14.29": {
+      "figure": "14.29",
+      "pdf_page": 696,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 14.29 ​Hazard function for recurrent endocarditis in patients with freehand allografts (subcoronary technique; see “Allograft Aortic Valve” in Chapter 12) compared with those receiving prosth"
+    },
+    "kirklin-5e:fig-15.5": {
+      "figure": "15.5",
+      "pdf_page": 713,
+      "reason": "ECG tracing",
+      "caption": "• Figure 15.5 ​Electrocardiogram (top tracing), His bundle electrogram (bottom tracing), and a schematic diagram of conduction pathways. (A) Normal. (B) Wolff-Parkinson-White syndrome with complete at"
+    },
+    "kirklin-5e:p0720-u1": {
+      "figure": null,
+      "pdf_page": 720,
+      "reason": "no caption",
+      "caption": "incision"
+    },
+    "kirklin-5e:p0721-u1": {
+      "figure": null,
+      "pdf_page": 721,
+      "reason": "no caption",
+      "caption": "Left superior pulmonary vein"
+    },
+    "kirklin-5e:p0722-u1": {
+      "figure": null,
+      "pdf_page": 722,
+      "reason": "no caption",
+      "caption": "G"
+    },
+    "kirklin-5e:p0722-u2": {
+      "figure": null,
+      "pdf_page": 722,
+      "reason": "no caption",
+      "caption": "anulus"
+    },
+    "kirklin-5e:p0723-u1": {
+      "figure": null,
+      "pdf_page": 723,
+      "reason": "no caption",
+      "caption": "• Figure 15.7, cont’d"
+    },
+    "kirklin-5e:p0726-u1": {
+      "figure": null,
+      "pdf_page": 726,
+      "reason": "no caption",
+      "caption": "C Right pulmonary veins"
+    },
+    "kirklin-5e:p0726-u2": {
+      "figure": null,
+      "pdf_page": 726,
+      "reason": "no caption",
+      "caption": "Left atrium"
+    },
+    "kirklin-5e:p0727-u1": {
+      "figure": null,
+      "pdf_page": 727,
+      "reason": "no caption",
+      "caption": "E Completed repair"
+    },
+    "kirklin-5e:p0729-u1": {
+      "figure": null,
+      "pdf_page": 729,
+      "reason": "no caption",
+      "caption": "veins"
+    },
+    "kirklin-5e:fig-15.11": {
+      "figure": "15.11",
+      "pdf_page": 732,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 15.11 ​Unadjusted overall survival of patients undergoing for surgical ablation (SA) versus no SA at the time of coronary artery bypass grafting, valve procedures, and valve procedures plus c"
+    },
+    "kirklin-5e:fig-15.12": {
+      "figure": "15.12",
+      "pdf_page": 732,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 15.12 ​Adjusted overall survival of patients with preoperative atrial fibrillation undergoing cardiac surgery with or without concomitant surgical ablation (SA). (CI 5 confidence interval; HR"
+    },
+    "kirklin-5e:fig-15.14": {
+      "figure": "15.14",
+      "pdf_page": 733,
+      "reason": "ECG tracing",
+      "caption": "• Figure 15.14 ​Estimated correlation between follow-up strategy and atrial fibrillation detection after ablation procedure. ECG, Electrocardio- gram; 7-day ECG, 7-day Holter monitoring; Tele-ECG, tra"
+    },
+    "kirklin-5e:p0755-u1": {
+      "figure": null,
+      "pdf_page": 755,
+      "reason": "no caption",
+      "caption": "• Figure 17.3, cont’d (D) Via its circumscribed septal attachment, myxoma is delivered into right atrium. (E) Atrial septal defect is closed using pericardial or synthetic patch. Ao, Aorta; IVC, infer"
+    },
+    "kirklin-5e:fig-17.4": {
+      "figure": "17.4",
+      "pdf_page": 756,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 17.4 Time-related survival of 54 hospital survivors after removal of intracardiac myxomas. No death was related to recurrence of the myxoma, which was observed in no case. \u0003(From Bortolotti U"
+    },
+    "kirklin-5e:p0771-u1": {
+      "figure": null,
+      "pdf_page": 771,
+      "reason": "no caption",
+      "caption": "Posterior pericardial"
+    },
+    "kirklin-5e:p0771-u2": {
+      "figure": null,
+      "pdf_page": 771,
+      "reason": "no caption",
+      "caption": "D"
+    },
+    "kirklin-5e:fig-18.10": {
+      "figure": "18.10",
+      "pdf_page": 775,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 18.10 Kaplan-Meier estimated survival and 3 grades of tricuspid valve regurgitation (none/trivial, mild, and moderate/severe) following pericardiectomy. \u0003(From Calderon-Rojas J. Tricuspid val"
+    },
+    "kirklin-5e:fig-18.14": {
+      "figure": "18.14",
+      "pdf_page": 778,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 18.14 Kaplan-Meier curves for relapse in patients who underwent pericardiectomy vs medical management for relapsing pericarditis (P 5 .009). \u0003(From Khandaker M. Pericardiectomy versus medical"
+    },
+    "kirklin-5e:fig-19.23": {
+      "figure": "19.23",
+      "pdf_page": 797,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 19.23 Upper panel shows unadjusted sex-specific estimates of survival compared with corresponding age and sex-matched US population rates. In lower panel, survival estimates are adjusted for "
+    },
+    "kirklin-5e:fig-19.26": {
+      "figure": "19.26",
+      "pdf_page": 800,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 19.26 Longitudinal trends in right ventricular systolic pressure (RVSP) over follow-up for patients with HCM stratified by preoperative pulmonary hypertension. This analysis included 2349 rep"
+    },
+    "kirklin-5e:fig-19.28": {
+      "figure": "19.28",
+      "pdf_page": 801,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 19.28 Late mortality following septal reduction by alcohol septal ablation (ASA) or septal myectomy. The unadjusted 10-year all-cause mortality was 26% in the ASA group and 8.2% in the myecto"
+    },
+    "kirklin-5e:p0808-u1": {
+      "figure": null,
+      "pdf_page": 808,
+      "reason": "no caption",
+      "caption": "between inlet and outlet orifices of the pump. The efficiency of a pump is defined as the ratio of the useful power output to the required power input:"
+    },
+    "kirklin-5e:fig-20.6": {
+      "figure": "20.6",
+      "pdf_page": 811,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 20.6 (A) Diagram of a pressure-flow relationship or “head curve” for an axial flow rotary blood pump. The relationship between pressure and flow is nearly linear and represents a blood pump w"
+    },
+    "kirklin-5e:p0811-u1": {
+      "figure": null,
+      "pdf_page": 811,
+      "reason": "no caption",
+      "caption": "160"
+    },
+    "kirklin-5e:p0812-u1": {
+      "figure": null,
+      "pdf_page": 812,
+      "reason": "no caption",
+      "caption": "Hydrodynamic performance curves"
+    },
+    "kirklin-5e:fig-20.22": {
+      "figure": "20.22",
+      "pdf_page": 822,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 20.22 Testing left atrial cuff for hemostasis after placement of atrial quick connector. \u0003(Redrawn from Copeland JG, Dowling RD, Tsau PH. Total artificial hearts. In: Frazier OH, Kirklin JK, "
+    },
+    "kirklin-5e:fig-20.26": {
+      "figure": "20.26",
+      "pdf_page": 826,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 20.26 Kaplan-Meier survival estimates for patients by mechanical circulatory support device type. BiVAD, biventricular assist device."
+    },
+    "kirklin-5e:p0865-u1": {
+      "figure": null,
+      "pdf_page": 865,
+      "reason": "no caption",
+      "caption": "• Figure 21.9, cont’d (D), Right atrial anastomosis is commenced on interatrial septum. This suture line overlaps the atrial septal portion of the left atrial anastomosis. (E), Aortic and pulmonary tr"
+    },
+    "kirklin-5e:fig-21.12": {
+      "figure": "21.12",
+      "pdf_page": 873,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 21.12 Photopheresis benefit among 36 patients receiving photo- pheresis of 343 patients undergoing transplantation at University of Ala- bama at Birmingham (UAB) between 1990 and 2003. Vertic"
+    },
+    "kirklin-5e:fig-21.18": {
+      "figure": "21.18",
+      "pdf_page": 880,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 21.18 Incidence of acute rejection by 1-year posttransplant among adult heart transplant recipients by age, 2015-2016. The bars in- dicate the percentage of patients with rejection. Internati"
+    },
+    "kirklin-5e:fig-21.19": {
+      "figure": "21.19",
+      "pdf_page": 880,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 21.19 Incidence of acute rejection by 1-year posttransplant among adult heart transplant recipients by induction status, 2015-2016. International Society for Heart and Lung Transplantation re"
+    },
+    "kirklin-5e:fig-21.20": {
+      "figure": "21.20",
+      "pdf_page": 884,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 21.20 Hazard function (instantaneous risk over time) for first in- fection of each major category of infectious agent. TCRD, Transplant Cardiologists Research Database. \u0003(From Miller LW, Naft"
+    },
+    "kirklin-5e:fig-21.21": {
+      "figure": "21.21",
+      "pdf_page": 886,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 21.21 Malignancy after heart transplantation for various malig- nancies. Upper curves represent parametric estimates of freedom from malignancies; lower curves are corresponding hazard functi"
+    },
+    "kirklin-5e:fig-21.22": {
+      "figure": "21.22",
+      "pdf_page": 888,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 21.22 Freedom from Cardiac Allograft Vasculopathy by Era. In- ternational Society for Heart and Lung Transplantation registry. CAV, Cardiac allograft vasculopathy. \u0003(Reproduced with permissio"
+    },
+    "kirklin-5e:p0894-u1": {
+      "figure": null,
+      "pdf_page": 894,
+      "reason": "no caption",
+      "caption": "0 2 18 12 24"
+    },
+    "kirklin-5e:fig-21.38": {
+      "figure": "21.38",
+      "pdf_page": 903,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 21.38 Categorical risk factors for mortality in the first year after pediatric heart transplantation with 95% CL. January 2000–June 2017; n5 9376. CVA, cerebrovascular accident; DCD, dilated "
+    },
+    "kirklin-5e:fig-21.39": {
+      "figure": "21.39",
+      "pdf_page": 904,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 21.39 Multivariable hazard ratio plot for 1-year mortality after pediatric heart transplantation, with 95% confidence intervals, by recipient age (January 2000–June 2017; n59376). \u0003(From Sing"
+    },
+    "kirklin-5e:fig-21.40": {
+      "figure": "21.40",
+      "pdf_page": 904,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 21.40 Multivariable hazard ratio plot for 1 year mortality after pediatric heart transplantation, with 95% confidence limits, by recipient (A) glomerular filtration rate (GFR) and (B) bilirub"
+    },
+    "kirklin-5e:fig-21.41": {
+      "figure": "21.41",
+      "pdf_page": 904,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 21.41 Multivariable hazard ratio plot for 1-year mortality with 95% confidence limits by ischemic time (January 2000–June 2017; n59376). \u0003(From Singh TP, Cherikh WS, Hsich E, et al. The Inter"
+    },
+    "kirklin-5e:fig-21.42": {
+      "figure": "21.42",
+      "pdf_page": 904,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 21.42 Multivariable hazard ratio plot for 1-year mortality with 95% confidence limits, by center volume in the prior 3 years (January 2000–June 2017; n59376). \u0003(From Singh TP, Cherikh WS, Hsi"
+    },
+    "kirklin-5e:fig-21.43": {
+      "figure": "21.43",
+      "pdf_page": 905,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 21.43 Multivariable hazard ratio plot for 5-year mortality condi- tional upon survival to 1 year, with 95% confidence limits, by recipient age (January 1996–June 2013; n 5 7,022). \u0003(From Sing"
+    },
+    "kirklin-5e:fig-21.45": {
+      "figure": "21.45",
+      "pdf_page": 905,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 21.45 Kaplan-Meier analysis demonstrating similar posttrans- plant survival for patients of all ventricular strategies and stages of pallia- tion with congenital heart disease undergoing tran"
+    },
+    "kirklin-5e:fig-21.46": {
+      "figure": "21.46",
+      "pdf_page": 905,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 21.46 Kaplan-Meier analysis demonstrating superior posttrans- plant survival for Fontan patients undergoing heart transplantation more than 1 year after their Fontan completion. Tx indicates "
+    },
+    "kirklin-5e:fig-21.50": {
+      "figure": "21.50",
+      "pdf_page": 907,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 21.50 Kaplan-Meier analysis demonstrating similar posttrans- plant survival of the three most common single ventricle diagnoses under- going transplantation. HLHS, hypoplastic left heart synd"
+    },
+    "kirklin-5e:fig-22.2": {
+      "figure": "22.2",
+      "pdf_page": 916,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 22.2 Summary of all pooled incidence rates calculated by country (cases per 100,000 individuals/year) expressed in a world map.\u0003 (From Gouveia E Melo R, Mourão M, Caldeira D, et al. A systema"
+    },
+    "kirklin-5e:fig-22.12": {
+      "figure": "22.12",
+      "pdf_page": 923,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 22.12 Management and mortality over time by dissection type. Trends in mortality among patients with type A acute aortic dissection over 17 years of IRAD. Following the highlighted phrase, pl"
+    },
+    "kirklin-5e:fig-22.29": {
+      "figure": "22.29",
+      "pdf_page": 937,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 22.29 Kaplan-Meier survival curve for type A dissection stratified by treatment type. (From Booher AM, Isselbacher EM, Nienaber CA, et al. The IRAD classification system for characterizing su"
+    },
+    "kirklin-5e:fig-22.32": {
+      "figure": "22.32",
+      "pdf_page": 941,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 22.32 Management and mortality over time by dissection type. Trends in mortality among patients with type B acute aortic dissection over 17 years of IRAD. IRAD indicates International Registr"
+    },
+    "kirklin-5e:fig-22.33": {
+      "figure": "22.33",
+      "pdf_page": 941,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 22.33 Actuarial survivals for all patients subdivided according to treatment mode (triangles, medical, squares, surgical). For perspective, this graph also portrays survival curve for age- an"
+    },
+    "kirklin-5e:p0941-u1": {
+      "figure": null,
+      "pdf_page": 941,
+      "reason": "no caption",
+      "caption": "Group 3 Group 4 Group 5 Group 6"
+    },
+    "kirklin-5e:fig-24.9": {
+      "figure": "24.9",
+      "pdf_page": 993,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 24.9 Hazard function (deaths · day21), or instantaneous risk of death across time, after acute traumatic aortic disruption. Time zero is time of trauma. Dashed lines enclose 70% CLs. There is"
+    },
+    "kirklin-5e:fig-24.10": {
+      "figure": "24.10",
+      "pdf_page": 994,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 24.10 Risk of paraplegia according to duration (minutes) of aortic clamping in patients undergoing surgical repair of acute traumatic disrup- tion of the descending thoracic aorta. Blue line "
+    },
+    "kirklin-5e:fig-25.16": {
+      "figure": "25.16",
+      "pdf_page": 1013,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 25.16 Survival and classification of causes of death for PEA cohort. (A) Kaplan–Meier curve showing cohort survival. (B) Cumulative incidence of postoperative deaths improves with center expe"
+    },
+    "kirklin-5e:fig-26.9": {
+      "figure": "26.9",
+      "pdf_page": 1036,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 26.9 Nomograms expressing measured diameter of the indicated structure (isobars) in an indi- vidual of a given body surface area (horizontal axis) as a Z value (vertical axis). Mean normal va"
+    },
+    "kirklin-5e:p1037-u1": {
+      "figure": null,
+      "pdf_page": 1037,
+      "reason": "no caption",
+      "caption": "• Figure 26.9, cont’d"
+    },
+    "kirklin-5e:p1043-u1": {
+      "figure": null,
+      "pdf_page": 1043,
+      "reason": "no caption",
+      "caption": "30"
+    },
+    "kirklin-5e:p1053-u1": {
+      "figure": null,
+      "pdf_page": 1053,
+      "reason": "no caption",
+      "caption": "• Figure 28.3, cont’d (D) After anterior surface of ductus has been freed far enough medially so that junction of PDA with left pulmonary artery is visible, superior and inferior surfaces are similarl"
+    },
+    "kirklin-5e:fig-29.7": {
+      "figure": "29.7",
+      "pdf_page": 1070,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 29.7 ​Plot of Campbell’s survival computations of life expectancy for surgically untreated patients with ASDs who reach age 1 year, based on three sets of collected data. Spread among the dat"
+    },
+    "kirklin-5e:p1080-u1": {
+      "figure": null,
+      "pdf_page": 1080,
+      "reason": "no caption",
+      "caption": "LPA"
+    },
+    "kirklin-5e:p1080-u2": {
+      "figure": null,
+      "pdf_page": 1080,
+      "reason": "no caption",
+      "caption": "A"
+    },
+    "kirklin-5e:p1081-u1": {
+      "figure": null,
+      "pdf_page": 1081,
+      "reason": "no caption",
+      "caption": "Vertical"
+    },
+    "kirklin-5e:p1081-u2": {
+      "figure": null,
+      "pdf_page": 1081,
+      "reason": "no caption",
+      "caption": "• Figure 29.19, cont'd (C) Spatulated vertical vein is sewn to a trapdoor opening near base of left atrial appendage. (D) Wide opening at this anastomosis must result. (E) Pericardium is closed loosel"
+    },
+    "kirklin-5e:p1081-u3": {
+      "figure": null,
+      "pdf_page": 1081,
+      "reason": "no caption",
+      "caption": "1065 CHAPTER 29 Atrial Septal Defect, Partial Anomalous Pulmonary Venous Connection, Unroofed Coronary Sinus"
+    },
+    "kirklin-5e:fig-29.23": {
+      "figure": "29.23",
+      "pdf_page": 1084,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 29.23 ​Estimates of survival in hospital patients who were free of embolization after repair of atrial septal defect. “Good-risk” patients did not have preoperative embolization, preoperative"
+    },
+    "kirklin-5e:p1090-u1": {
+      "figure": null,
+      "pdf_page": 1090,
+      "reason": "no caption",
+      "caption": "C"
+    },
+    "kirklin-5e:p1093-u1": {
+      "figure": null,
+      "pdf_page": 1093,
+      "reason": "no caption",
+      "caption": "C"
+    },
+    "kirklin-5e:p1093-u2": {
+      "figure": null,
+      "pdf_page": 1093,
+      "reason": "no caption",
+      "caption": "orifice"
+    },
+    "kirklin-5e:p1101-u1": {
+      "figure": null,
+      "pdf_page": 1101,
+      "reason": "no caption",
+      "caption": "TABLE 30.1 Advantages and Disadvantages of Different Diagnostic Modalities for the Diagnosis of TAPVC"
+    },
+    "kirklin-5e:fig-30.7": {
+      "figure": "30.7",
+      "pdf_page": 1102,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 30.7 Survival of surgically untreated persons with total anomalous pulmonary venous connec- tion, according to clearly present or clearly absent obstruction to pulmonary venous drainage; base"
+    },
+    "kirklin-5e:fig-30.8": {
+      "figure": "30.8",
+      "pdf_page": 1103,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 30.8 Nomogram of multivariable equation relating survival of surgically untreated persons with total anomalous pulmonary venous connection (n 5 183) to type of connection and presence or abse"
+    },
+    "kirklin-5e:p1105-u1": {
+      "figure": null,
+      "pdf_page": 1105,
+      "reason": "no caption",
+      "caption": "• Figure 30.9, cont’d (C) Incision should be made over full length of the common pulmonary vein. Orifices of left and right pulmonary veins are located and inspected, and care is taken to avoid damagi"
+    },
+    "kirklin-5e:p1105-u2": {
+      "figure": null,
+      "pdf_page": 1105,
+      "reason": "no caption",
+      "caption": "Right atrium"
+    },
+    "kirklin-5e:p1105-u3": {
+      "figure": null,
+      "pdf_page": 1105,
+      "reason": "no caption",
+      "caption": "Right atrium"
+    },
+    "kirklin-5e:p1105-u4": {
+      "figure": null,
+      "pdf_page": 1105,
+      "reason": "no caption",
+      "caption": "F"
+    },
+    "kirklin-5e:p1109-u1": {
+      "figure": null,
+      "pdf_page": 1109,
+      "reason": "no caption",
+      "caption": "C"
+    },
+    "kirklin-5e:p1109-u2": {
+      "figure": null,
+      "pdf_page": 1109,
+      "reason": "no caption",
+      "caption": "Before repair"
+    },
+    "kirklin-5e:p1112-u1": {
+      "figure": null,
+      "pdf_page": 1112,
+      "reason": "no caption",
+      "caption": "C"
+    },
+    "kirklin-5e:p1112-u2": {
+      "figure": null,
+      "pdf_page": 1112,
+      "reason": "no caption",
+      "caption": "Completed repair D"
+    },
+    "kirklin-5e:fig-30.14": {
+      "figure": "30.14",
+      "pdf_page": 1113,
+      "reason": "ECG tracing",
+      "caption": "• Figure 30.14 Left and right atrial pulses and electrocardiogram in an infant a few hours after repair of TAPVC. Left atrial pressure pulse is characterized by a rapid y descent, probably because of "
+    },
+    "kirklin-5e:fig-30.16": {
+      "figure": "30.16",
+      "pdf_page": 1115,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 30.16 Freedom from reoperation after repair of total anomalous pulmonary venous connection in 112 patients at university of alabama at birmingham (UAB), 1967 to 1991. (A) Freedom from reopera"
+    },
+    "kirklin-5e:p1129-u1": {
+      "figure": null,
+      "pdf_page": 1129,
+      "reason": "no caption",
+      "caption": "Cor Triatriatum Sinister - Adults"
+    },
+    "kirklin-5e:p1150-u1": {
+      "figure": null,
+      "pdf_page": 1150,
+      "reason": "no caption",
+      "caption": "• Figure 32.15, cont'd"
+    },
+    "kirklin-5e:p1150-u2": {
+      "figure": null,
+      "pdf_page": 1150,
+      "reason": "no caption",
+      "caption": "4"
+    },
+    "kirklin-5e:p1152-u1": {
+      "figure": null,
+      "pdf_page": 1152,
+      "reason": "no caption",
+      "caption": "• Figure 32.16, cont'd"
+    },
+    "kirklin-5e:fig-32.21": {
+      "figure": "32.21",
+      "pdf_page": 1155,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 32.21 Life expectancy without surgery of patients with complete atrioventricular septal defects. (A) Plus signs represent nonparametric survival estimates; solid line, with its 70% confidence"
+    },
+    "kirklin-5e:p1155-u1": {
+      "figure": null,
+      "pdf_page": 1155,
+      "reason": "no caption",
+      "caption": "Associated morbidity"
+    },
+    "kirklin-5e:p1155-u2": {
+      "figure": null,
+      "pdf_page": 1155,
+      "reason": "no caption",
+      "caption": "Odds ratio (95% CI)"
+    },
+    "kirklin-5e:p1166-u1": {
+      "figure": null,
+      "pdf_page": 1166,
+      "reason": "no caption",
+      "caption": "C"
+    },
+    "kirklin-5e:p1166-u2": {
+      "figure": null,
+      "pdf_page": 1166,
+      "reason": "no caption",
+      "caption": "E Base of LIL"
+    },
+    "kirklin-5e:p1166-u3": {
+      "figure": null,
+      "pdf_page": 1166,
+      "reason": "no caption",
+      "caption": "C"
+    },
+    "kirklin-5e:fig-32.35": {
+      "figure": "32.35",
+      "pdf_page": 1172,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 32.35 Nomogram representing predicted 10-year survival (including hospital deaths) after repair of partial and complete atrioven- tricular septal defects with or without major associated card"
+    },
+    "kirklin-5e:fig-33.17": {
+      "figure": "33.17",
+      "pdf_page": 1192,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 33.17 Probability of hypertensive pulmonary vascular disease (HPDV) greater than grade 2 in patients with ventricular septal defect, given total pulmonary resistance index (units · m2). Dotte"
+    },
+    "kirklin-5e:p1195-u1": {
+      "figure": null,
+      "pdf_page": 1195,
+      "reason": "no caption",
+      "caption": "Inferences about the tendency toward spontaneous closure seem to be in disagreement with the results of some studies. Hoffman and Rudolph’s data (one of the sources for Fig. 33.21) indicate that 80% o"
+    },
+    "kirklin-5e:p1197-u1": {
+      "figure": null,
+      "pdf_page": 1197,
+      "reason": "no caption",
+      "caption": "LAO RAO Basal muscular VSD"
+    },
+    "kirklin-5e:p1197-u2": {
+      "figure": null,
+      "pdf_page": 1197,
+      "reason": "no caption",
+      "caption": "C3"
+    },
+    "kirklin-5e:p1197-u3": {
+      "figure": null,
+      "pdf_page": 1197,
+      "reason": "no caption",
+      "caption": "LAO RAO High anterior and apical muscular VSDs"
+    },
+    "kirklin-5e:p1199-u1": {
+      "figure": null,
+      "pdf_page": 1199,
+      "reason": "no caption",
+      "caption": "• Figure 33-20, cont’d"
+    },
+    "kirklin-5e:fig-33.21": {
+      "figure": "33.21",
+      "pdf_page": 1200,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 33.21 Probability of eventual spontaneous closure of a large ventricular septal defect (VSD) according to age at which patient is observed. Dotted lines enclose 70% confidence limits. Specifi"
+    },
+    "kirklin-5e:p1202-u1": {
+      "figure": null,
+      "pdf_page": 1202,
+      "reason": "no caption",
+      "caption": "C"
+    },
+    "kirklin-5e:p1202-u2": {
+      "figure": null,
+      "pdf_page": 1202,
+      "reason": "no caption",
+      "caption": "E Completed repair"
+    },
+    "kirklin-5e:p1204-u1": {
+      "figure": null,
+      "pdf_page": 1204,
+      "reason": "no caption",
+      "caption": "• Figure 33-25, cont’d"
+    },
+    "kirklin-5e:fig-33.29": {
+      "figure": "33.29",
+      "pdf_page": 1211,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 33.29 Preoperative and postoperative cardiac function 1 year after repair of large ventricular septal defect in infants. Shaded areas represent 95% confidence limits around normal value. (A) "
+    },
+    "kirklin-5e:fig-33.30": {
+      "figure": "33.30",
+      "pdf_page": 1211,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 33.30 Probability of late death (within 5 years of operation) in patients who have survived early postoperative period, according to pulmonary vascular resistance (Rp) preoperatively. Dashed "
+    },
+    "kirklin-5e:fig-33.31": {
+      "figure": "33.31",
+      "pdf_page": 1211,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 33.31 Probability of good late results (mean pulmonary artery pressure of ,25 mmHg 5 years after repair) in patients leaving hospital alive after operation and surviving 5 years, according to"
+    },
+    "kirklin-5e:fig-33.32": {
+      "figure": "33.32",
+      "pdf_page": 1212,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 33.32 Probability of good late results (mean pulmonary artery pressure of ,25 mmHg 5 years after repair) in patients leaving hospital alive after operation and surviving 5 years, according to"
+    },
+    "kirklin-5e:p1219-u1": {
+      "figure": null,
+      "pdf_page": 1219,
+      "reason": "no caption",
+      "caption": "• Figure 33-38, cont’d"
+    },
+    "kirklin-5e:p1222-u1": {
+      "figure": null,
+      "pdf_page": 1222,
+      "reason": "no caption",
+      "caption": "\u0003"
+    },
+    "kirklin-5e:p1227-u1": {
+      "figure": null,
+      "pdf_page": 1227,
+      "reason": "no caption",
+      "caption": "Aorta"
+    },
+    "kirklin-5e:fig-34.23": {
+      "figure": "34.23",
+      "pdf_page": 1249,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 34.23 Natural history of surgically untreated patients having te- tralogy of Fallot with pulmonary stenosis or pulmonary atresia. (A) Survival to age 60 years. Smooth lines represent survival"
+    },
+    "kirklin-5e:p1252-u1": {
+      "figure": null,
+      "pdf_page": 1252,
+      "reason": "no caption",
+      "caption": "Crista supraventricularis"
+    },
+    "kirklin-5e:p1252-u2": {
+      "figure": null,
+      "pdf_page": 1252,
+      "reason": "no caption",
+      "caption": "• Figure 34.27, cont’d"
+    },
+    "kirklin-5e:p1253-u1": {
+      "figure": null,
+      "pdf_page": 1253,
+      "reason": "no caption",
+      "caption": "• Figure 34.27, cont’d"
+    },
+    "kirklin-5e:p1259-u1": {
+      "figure": null,
+      "pdf_page": 1259,
+      "reason": "no caption",
+      "caption": "patch"
+    },
+    "kirklin-5e:p1271-u1": {
+      "figure": null,
+      "pdf_page": 1271,
+      "reason": "no caption",
+      "caption": "Superior branches of RPA B"
+    },
+    "kirklin-5e:p1271-u2": {
+      "figure": null,
+      "pdf_page": 1271,
+      "reason": "no caption",
+      "caption": "Superior branches of RPA B"
+    },
+    "kirklin-5e:fig-34.45": {
+      "figure": "34.45",
+      "pdf_page": 1278,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 34.45 Survival after repair of tetralogy of Fallot in infancy. Circles represent two individual deaths. Vertical bars represent 70% confidence limits (CL). Solid line represents parametric su"
+    },
+    "kirklin-5e:fig-34.46": {
+      "figure": "34.46",
+      "pdf_page": 1281,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 34.46 New York Heart Association (NYHA) functional class after repair of tetralogy of Fallot with pulmonary stenosis, according to interval between operation and last follow-up. Numbers in pa"
+    },
+    "kirklin-5e:fig-34.52": {
+      "figure": "34.52",
+      "pdf_page": 1285,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 34.52 Time-related risk of reaching the mutually exclusive compet- ing outcomes of (1) undergoing surgical reoperation, (2) death without reop- eration, and (3) remaining alive without reoper"
+    },
+    "kirklin-5e:fig-34.53": {
+      "figure": "34.53",
+      "pdf_page": 1285,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 34.53 Reintervention for residual or recurrent right ventricular outflow obstruction after repair of tetralogy of Fallot with pulmonary steno- sis (n 5 793). (Based on the study of Kirklin an"
+    },
+    "kirklin-5e:fig-34.54": {
+      "figure": "34.54",
+      "pdf_page": 1286,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 34.54 Nomogram illustrating relationship between postrepair (OR) PRV/LV and probability of reintervention for right ventricular outflow tract obstruction within 20 years. Analysis is based on"
+    },
+    "kirklin-5e:fig-34.55": {
+      "figure": "34.55",
+      "pdf_page": 1286,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 34.55 Nomogram illustrating effect of postrepair (OR) PRV/LV on probability of reoperation for pulmonary regurgitation within 20 years after repair of tetralogy of Fallot with pulmonary steno"
+    },
+    "kirklin-5e:fig-34.56": {
+      "figure": "34.56",
+      "pdf_page": 1287,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 34.56 Nomogram illustrating relationship between age at repair and probability of sudden death or an important arrhythmic event within 20 years of repair of tetralogy of Fallot with pulmonary"
+    },
+    "kirklin-5e:fig-34A.1": {
+      "figure": "34A.1",
+      "pdf_page": 1303,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 34A.1 Nomogram of equation relating body surface area to age in patients with tetralogy of Fallot. Equation is based on data from 1533 patients with tetralogy of Fallot and pulmonary stenosis"
+    },
+    "kirklin-5e:fig-35.12": {
+      "figure": "35.12",
+      "pdf_page": 1314,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 35.12 Natural history of surgically untreated patients having tetralogy of Fallot with pulmonary stenosis or pulmonary atresia. (A) Survival to age 60 years. Smooth lines represent survival o"
+    },
+    "kirklin-5e:fig-35.14": {
+      "figure": "35.14",
+      "pdf_page": 1316,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 35.14 Stanford treatment algorithm for the management of newborns with Tetralogy of Fallot and major aortopulmonary collateral arteries. \u0003(From Ma M, Mainwaring RD, Hanley FL. Comprehensive M"
+    },
+    "kirklin-5e:fig-35.22": {
+      "figure": "35.22",
+      "pdf_page": 1326,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 35.22 20-Year Experience with Repair of Pulmonary Atresia or Stenosis and MAPCAs: Compet- ing Outcome Curves by Year of Repair. These competing outcome curves depict the estimated cumulative "
+    },
+    "kirklin-5e:fig-35.23": {
+      "figure": "35.23",
+      "pdf_page": 1327,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 35.23 Nomogram illustrating relation between postrepair (OR) PRV/LV and death within 6 months of repair of tetralogy of Fallot with pul- monary atresia using a valved conduit. (Nomogram is sp"
+    },
+    "kirklin-5e:fig-35.26": {
+      "figure": "35.26",
+      "pdf_page": 1329,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 35.26 Freedom from conduit reoperation after placing an al- lograft valved conduit between ventricle and pulmonary trunk as part of cardiac repair. A polyester tube was used as a distal prolo"
+    },
+    "kirklin-5e:fig-35.27": {
+      "figure": "35.27",
+      "pdf_page": 1330,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 35.27 Kaplan-Meir Analysis of 103 conduits separated into small (8 to 11 mm), medium (12 to 14 mm), and large (15 to 17 mm) homografts. There was a statistical difference among the three grou"
+    },
+    "kirklin-5e:fig-35.29": {
+      "figure": "35.29",
+      "pdf_page": 1331,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 35.29 (A) Competing outcomes curve depicts cumulative probabilities of death, any PA reinter- vention, and survival free from PA reintervention. (B) Kaplan–Meier curves show freedom from any "
+    },
+    "kirklin-5e:fig-35.30": {
+      "figure": "35.30",
+      "pdf_page": 1331,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 35.30 Kaplan–Meier curves depict freedom from PA reinterventions. Top, Freedom from any PA reintervention (surgical or transcatheter) according to the early postrepair RV:aortic systolic pres"
+    },
+    "kirklin-5e:fig-36.8": {
+      "figure": "36.8",
+      "pdf_page": 1348,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 36.8 Actuarial reintervention-free rates after balloon dilation of pulmonary valve. At 1, 2, 5, and 10 years, these were 94%, 89%, 88%, and 84%, respectively. \u0003(From Rao PS, Galal O, Patnana "
+    },
+    "kirklin-5e:fig-36.9": {
+      "figure": "36.9",
+      "pdf_page": 1351,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 36.9 Nomogram of a regression equation (univariable) expressing the relation between dimensions of the tricuspid valve expressed as z-value (see “Dimensions of Normal Cardiac and Great Artery"
+    },
+    "kirklin-5e:fig-36.21": {
+      "figure": "36.21",
+      "pdf_page": 1358,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 36.21 Nomogram of a specific solution of a multivariable equation illustrating effects of dimension of tricuspid valve (expressed as z-value) and type of initial procedure on survival in neon"
+    },
+    "kirklin-5e:fig-36.22": {
+      "figure": "36.22",
+      "pdf_page": 1359,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 36.22 Nomogram of a specific solution of a multivariable equa- tion illustrating the relationship between dimensions of the tricuspid valve (expressed as z-value) and probability of being fre"
+    },
+    "kirklin-5e:fig-36.23": {
+      "figure": "36.23",
+      "pdf_page": 1359,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 36.23 Freedom from a transanular patch (TAP) in neonates with pulmonary atresia and intact ventricular septum undergoing an initial pul- monary valvotomy with or without a concomitant shunt o"
+    },
+    "kirklin-5e:p1372-u1": {
+      "figure": null,
+      "pdf_page": 1372,
+      "reason": "no caption",
+      "caption": "Aortic valve leaflet"
+    },
+    "kirklin-5e:p1372-u2": {
+      "figure": null,
+      "pdf_page": 1372,
+      "reason": "no caption",
+      "caption": "D"
+    },
+    "kirklin-5e:p1372-u3": {
+      "figure": null,
+      "pdf_page": 1372,
+      "reason": "no caption",
+      "caption": "D"
+    },
+    "kirklin-5e:p1372-u4": {
+      "figure": null,
+      "pdf_page": 1372,
+      "reason": "no caption",
+      "caption": "• Figure 37.10, cont’d"
+    },
+    "kirklin-5e:p1386-u1": {
+      "figure": null,
+      "pdf_page": 1386,
+      "reason": "no caption",
+      "caption": "Aortotomy"
+    },
+    "kirklin-5e:p1386-u2": {
+      "figure": null,
+      "pdf_page": 1386,
+      "reason": "no caption",
+      "caption": "B"
+    },
+    "kirklin-5e:fig-39.1": {
+      "figure": "39.1",
+      "pdf_page": 1415,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 39.1 Vascular ring associated with right aortic arch. Center drawing depicts a double aortic arch with descending thoracic aorta as a midline or left-sided structure. Ligamentum arteriosum (d"
+    },
+    "kirklin-5e:p1441-u1": {
+      "figure": null,
+      "pdf_page": 1441,
+      "reason": "no caption",
+      "caption": "• Figure 40.8, cont’d"
+    },
+    "kirklin-5e:p1443-u1": {
+      "figure": null,
+      "pdf_page": 1443,
+      "reason": "no caption",
+      "caption": "• Figure 40.9, cont’d"
+    },
+    "kirklin-5e:p1448-u1": {
+      "figure": null,
+      "pdf_page": 1448,
+      "reason": "no caption",
+      "caption": "• Figure 40.13, cont’d"
+    },
+    "kirklin-5e:p1450-u1": {
+      "figure": null,
+      "pdf_page": 1450,
+      "reason": "no caption",
+      "caption": "• Figure 40.15, cont’d"
+    },
+    "kirklin-5e:p1454-u1": {
+      "figure": null,
+      "pdf_page": 1454,
+      "reason": "no caption",
+      "caption": "(B) After standard preparation for CPB, cannulation is performed with the arterial cannula placed into brachiocephalic artery through a standard purse string, or preferably using a PTFE graft anastomo"
+    },
+    "kirklin-5e:fig-40.19": {
+      "figure": "40.19",
+      "pdf_page": 1455,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 40.19 Unadjusted survival curves for patients with coarctation of the aorta by age at repair (A), coarcta- tion type with associated anomalies"
+    },
+    "kirklin-5e:p1456-u1": {
+      "figure": null,
+      "pdf_page": 1456,
+      "reason": "no caption",
+      "caption": "(B), and type of repair (C). Coarction repair as a neonate was associated with worse survival than that of patients who underwent repair at 6 to 12 months of age, with much of the difference becom- in"
+    },
+    "kirklin-5e:fig-40.29": {
+      "figure": "40.29",
+      "pdf_page": 1463,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 40.29 Freedom from aortic root or ascending aorta complica- tions for patients with isolated bicuspid aortic valve (244 patients) and patients with associated bicuspid aortic valve and coarct"
+    },
+    "kirklin-5e:fig-40.31": {
+      "figure": "40.31",
+      "pdf_page": 1464,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 40.31 Early survival after repair of coarctation of aorta in neonates (n 5 127) with no other hypoplastic left heart components (hypoplastic left heart class I), according to whether the coar"
+    },
+    "kirklin-5e:p1475-u1": {
+      "figure": null,
+      "pdf_page": 1475,
+      "reason": "no caption",
+      "caption": "• Figure 40.39, cont’d"
+    },
+    "kirklin-5e:fig-40.42": {
+      "figure": "40.42",
+      "pdf_page": 1479,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 40.42 Relationship of date of operation to probability of death within 3 years after repair of interrupted aortic arch with coexisting ven- tricular septal defect (VSD). Depictions are nomogr"
+    },
+    "kirklin-5e:fig-40.43": {
+      "figure": "40.43",
+      "pdf_page": 1480,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 40.43 Risk-adjusted survival of neonate undergoing single-stage repair at age 7 days of either type A or B interrupted aortic arch (IAA) and single large ventricular septal defect. Graph repr"
+    },
+    "kirklin-5e:fig-40.44": {
+      "figure": "40.44",
+      "pdf_page": 1480,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 40.44 Relationship between arterial pH immediately preopera- tively and probability of death within 2 weeks of repair of interrupted arch, according to coexisting cardiac anomaly. Depiction i"
+    },
+    "kirklin-5e:fig-40.45": {
+      "figure": "40.45",
+      "pdf_page": 1481,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 40.45 Competing risks for first and second subsequent left ventricular outflow tract (LVOT) procedures. (A) All patients began at index interrupted aortic arch (IAA) repair (n 5 423) and coul"
+    },
+    "kirklin-5e:fig-40.46": {
+      "figure": "40.46",
+      "pdf_page": 1481,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 40.46 Freedom from reoperation from all causes in 94 patients undergoing initial interrupted arch repair between 1975 and 1999. ​(From Schreiber C, Eicken A, Vogt M, et al. Repair of interrup"
+    },
+    "kirklin-5e:fig-40.47": {
+      "figure": "40.47",
+      "pdf_page": 1482,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 40.47 Freedom from reoperation from all causes in 65 patients undergoing initial operation for interrupted aortic arch between 1982 and 2005. ​(From Malhotra SP, Hanley FL. Routine continuous"
+    },
+    "kirklin-5e:fig-40.48": {
+      "figure": "40.48",
+      "pdf_page": 1482,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 40.48 Cumulative hazard for subsequent procedures of any type after repair of interrupted aortic arch. Graph demonstrates cumulative number of events per patient at any given point since inde"
+    },
+    "kirklin-5e:p1517-u1": {
+      "figure": null,
+      "pdf_page": 1517,
+      "reason": "no caption",
+      "caption": "LPA"
+    },
+    "kirklin-5e:p1517-u2": {
+      "figure": null,
+      "pdf_page": 1517,
+      "reason": "no caption",
+      "caption": "trunk"
+    },
+    "kirklin-5e:p1517-u3": {
+      "figure": null,
+      "pdf_page": 1517,
+      "reason": "no caption",
+      "caption": "Pulmonary trunk"
+    },
+    "kirklin-5e:fig-43.20": {
+      "figure": "43.20",
+      "pdf_page": 1520,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 43.20 Survival among hospital survivors of complete truncus repair. Survival curves are shown for all patients and for infants (patients under age 1 year at repair). Number of patients remain"
+    },
+    "kirklin-5e:fig-43.21": {
+      "figure": "43.21",
+      "pdf_page": 1521,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 43.21 Overall survival of patients under- going complete truncus repair. Shaded area de- picts 95% Confidence intervals (CI). Number of patients remaining at risk is shown beneath graph. \u0003(Fr"
+    },
+    "kirklin-5e:fig-43.22": {
+      "figure": "43.22",
+      "pdf_page": 1523,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 43.22 Freedom from conduit reoperation according to type of right ventricle–pulmonary trunk conduit used at initial truncus repair. Solid line represents estimates for xenografts and dashed l"
+    },
+    "kirklin-5e:fig-43.23": {
+      "figure": "43.23",
+      "pdf_page": 1523,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 43.23 Freedom from truncal valve replacement in all patients and in patients with and without truncal valve regurgitation (TrVR) before com- plete truncus repair. Number of patients remaining"
+    },
+    "kirklin-5e:p1549-u1": {
+      "figure": null,
+      "pdf_page": 1549,
+      "reason": "no caption",
+      "caption": "• Figure 44.28, cont’d"
+    },
+    "kirklin-5e:p1556-u1": {
+      "figure": null,
+      "pdf_page": 1556,
+      "reason": "no caption",
+      "caption": "Left superior pulmonary vein"
+    },
+    "kirklin-5e:p1556-u2": {
+      "figure": null,
+      "pdf_page": 1556,
+      "reason": "no caption",
+      "caption": "Left superior pulmonary vein"
+    },
+    "kirklin-5e:p1556-u3": {
+      "figure": null,
+      "pdf_page": 1556,
+      "reason": "no caption",
+      "caption": "Left superior pulmonary vein"
+    },
+    "kirklin-5e:p1556-u4": {
+      "figure": null,
+      "pdf_page": 1556,
+      "reason": "no caption",
+      "caption": "• Figure 44.32, cont’d"
+    },
+    "kirklin-5e:p1557-u1": {
+      "figure": null,
+      "pdf_page": 1557,
+      "reason": "no caption",
+      "caption": "• Figure 44.32, cont’d"
+    },
+    "kirklin-5e:p1559-u1": {
+      "figure": null,
+      "pdf_page": 1559,
+      "reason": "no caption",
+      "caption": "• Figure 44.33, cont’d"
+    },
+    "kirklin-5e:p1562-u1": {
+      "figure": null,
+      "pdf_page": 1562,
+      "reason": "no caption",
+      "caption": "• Figure 44.34, cont’d (E) Proximal end of valved conduit is connected to distal aspect of right ventricular infundibulum incision with a running monofilament suture. This suture line covers approxima"
+    },
+    "kirklin-5e:fig-44.37": {
+      "figure": "44.37",
+      "pdf_page": 1569,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 44.37 ​Time-related freedom from junctional rhythm after atrial switch operation by Mustard technique. CL, Confidence limits. \u0003(Data from GLH are from same data set as depicted in Table 44.8 "
+    },
+    "kirklin-5e:fig-44.38": {
+      "figure": "44.38",
+      "pdf_page": 1572,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 44.38 ​Survival (Kaplan-Meier method), including hospital deaths, after Rastelli and Lecompte operations for transposition of great arteries, ventricular septal defect, and left ventricular o"
+    },
+    "kirklin-5e:fig-44.39": {
+      "figure": "44.39",
+      "pdf_page": 1574,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 44.39 ​Freedom from superior vena caval obstruction in hospital survivors of Mustard-type atrial switch operation (GLH, 1964–1981). Time of appearance of obstruction is taken as time of posto"
+    },
+    "kirklin-5e:p1584-u1": {
+      "figure": null,
+      "pdf_page": 1584,
+      "reason": "no caption",
+      "caption": "• Figure 45.5, cont’d"
+    },
+    "kirklin-5e:p1589-u1": {
+      "figure": null,
+      "pdf_page": 1589,
+      "reason": "no caption",
+      "caption": "• Figure 45.10, cont’d"
+    },
+    "kirklin-5e:fig-45.19": {
+      "figure": "45.19",
+      "pdf_page": 1599,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 45.19 ​Relationship between age at operation and early and long- term survival after repair of simple double outlet right ventricle. Depiction is a nomogram of a specific solution of a multiv"
+    },
+    "kirklin-5e:p1609-u1": {
+      "figure": null,
+      "pdf_page": 1609,
+      "reason": "no caption",
+      "caption": "• Figure 46.6, cont’d"
+    },
+    "kirklin-5e:fig-47.7": {
+      "figure": "47.7",
+      "pdf_page": 1618,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 47.7 Cumulative distribution of age at operation of patients with congenitally corrected transposition of the great arteries (CCTGA) and ventricular septal defect (VSD) with or without pulmon"
+    },
+    "kirklin-5e:p1625-u1": {
+      "figure": null,
+      "pdf_page": 1625,
+      "reason": "no caption",
+      "caption": "• Figure 47.15, cont’d"
+    },
+    "kirklin-5e:p1628-u1": {
+      "figure": null,
+      "pdf_page": 1628,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "kirklin-5e:p1629-u1": {
+      "figure": null,
+      "pdf_page": 1629,
+      "reason": "no caption",
+      "caption": "• Figure 47.18, cont’d"
+    },
+    "kirklin-5e:p1631-u1": {
+      "figure": null,
+      "pdf_page": 1631,
+      "reason": "no caption",
+      "caption": "• Figure 47.19, cont’d"
+    },
+    "kirklin-5e:fig-47.21": {
+      "figure": "47.21",
+      "pdf_page": 1633,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 47.21 Freedom from reoperation after surgery for congenitally corrected transposition of the great arteries. (A) All patients. (B) Patients stratified by associated morphologic defects. (C) P"
+    },
+    "kirklin-5e:fig-47.22": {
+      "figure": "47.22",
+      "pdf_page": 1635,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 47.22 Freedom from atrioventricular (AV) valve and ventricular dysfunction in 167 patients under- going either physiologic or anatomic repair for congenitally corrected transposition. (A) Fre"
+    },
+    "kirklin-5e:fig-47.23": {
+      "figure": "47.23",
+      "pdf_page": 1635,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 47.23 Reoperation and arrhythmia in 167 patients after undergoing repair for congenitally corrected transposition. (A) Freedom from reoperation. (B) Freedom from arrhythmia. Solid lines: Anat"
+    },
+    "kirklin-5e:p1636-u1": {
+      "figure": null,
+      "pdf_page": 1636,
+      "reason": "no caption",
+      "caption": "Fontan"
+    },
+    "kirklin-5e:p1649-u1": {
+      "figure": null,
+      "pdf_page": 1649,
+      "reason": "no caption",
+      "caption": "• Figure 47.34, cont’d"
+    },
+    "kirklin-5e:p1654-u1": {
+      "figure": null,
+      "pdf_page": 1654,
+      "reason": "no caption",
+      "caption": "• Figure 48.1, cont’d"
+    },
+    "kirklin-5e:p1666-u1": {
+      "figure": null,
+      "pdf_page": 1666,
+      "reason": "no caption",
+      "caption": "node Completed repair with remodeling anuloplasty"
+    },
+    "kirklin-5e:p1667-u1": {
+      "figure": null,
+      "pdf_page": 1667,
+      "reason": "no caption",
+      "caption": "• Figure 48.17, cont’d"
+    },
+    "kirklin-5e:p1668-u1": {
+      "figure": null,
+      "pdf_page": 1668,
+      "reason": "no caption",
+      "caption": "• Figure 48.17, cont’d"
+    },
+    "kirklin-5e:fig-48.23": {
+      "figure": "48.23",
+      "pdf_page": 1674,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 48.23 Cone repair provided a higher rate of successful repair and a lower incidence of moderate or greater recurrent insufficiency compared with former repair procedures. \u0003(Ftrom Burri M. Con"
+    },
+    "kirklin-5e:fig-48.24": {
+      "figure": "48.24",
+      "pdf_page": 1674,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 48.24 Freedom from reoperation: overall (black line), pediatric patients (green line); and adult patients (red line). \u0003(From Holst KA, Dearani JA, Said S, et al. Improving results of surgery "
+    },
+    "kirklin-5e:p1692-u1": {
+      "figure": null,
+      "pdf_page": 1692,
+      "reason": "no caption",
+      "caption": "​• Figure 49.11 Technique of mobilization of the posterior suspension apparatus by detachment of the poste- rior mitral leaflet and subsequent leaflet patch augmentation to correct type III mitral reg"
+    },
+    "kirklin-5e:fig-49.15": {
+      "figure": "49.15",
+      "pdf_page": 1694,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 49.15 In this graph, the mitral valve protheses are given a z value of their size relative to the normal mitral valve anulus size for the recipient’s body surface area at the time of implanta"
+    },
+    "kirklin-5e:fig-50.7": {
+      "figure": "50.7",
+      "pdf_page": 1707,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 50.7 Cumulative incidence curves for 54 patients presenting with originally moderate congenital valvar aortic stenosis (AS). Vertical bars represent 70% confidence limits. Mean age at present"
+    },
+    "kirklin-5e:fig-50.10": {
+      "figure": "50.10",
+      "pdf_page": 1711,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 50.10 Cumulative incidence curves depicting time-related free- dom from several unfavorable outcomes in 30 children and young adults (infants excluded) undergoing valvotomy for congenital val"
+    },
+    "kirklin-5e:p1720-u1": {
+      "figure": null,
+      "pdf_page": 1720,
+      "reason": "no caption",
+      "caption": "• Figure 50.17, cont’d"
+    },
+    "kirklin-5e:p1720-u2": {
+      "figure": null,
+      "pdf_page": 1720,
+      "reason": "no caption",
+      "caption": "• Figure 50.17, cont’d"
+    },
+    "kirklin-5e:p1725-u1": {
+      "figure": null,
+      "pdf_page": 1725,
+      "reason": "no caption",
+      "caption": "C"
+    },
+    "kirklin-5e:p1725-u2": {
+      "figure": null,
+      "pdf_page": 1725,
+      "reason": "no caption",
+      "caption": "E Completed repair"
+    },
+    "kirklin-5e:p1734-u1": {
+      "figure": null,
+      "pdf_page": 1734,
+      "reason": "no caption",
+      "caption": "• Figure 50.26, cont’d"
+    },
+    "kirklin-5e:fig-51.6": {
+      "figure": "51.6",
+      "pdf_page": 1745,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 51.6 ​Survival of neonates with hypoplastic left heart syndrome undergoing no treatment. Each symbol represents a death, positioned at the time of death along the horizontal axis and actuaria"
+    },
+    "kirklin-5e:p1749-u1": {
+      "figure": null,
+      "pdf_page": 1749,
+      "reason": "no caption",
+      "caption": "D E"
+    },
+    "kirklin-5e:p1749-u2": {
+      "figure": null,
+      "pdf_page": 1749,
+      "reason": "no caption",
+      "caption": "artery"
+    },
+    "kirklin-5e:p1749-u3": {
+      "figure": null,
+      "pdf_page": 1749,
+      "reason": "no caption",
+      "caption": "• Figure 51.8, cont’d"
+    },
+    "kirklin-5e:p1750-u1": {
+      "figure": null,
+      "pdf_page": 1750,
+      "reason": "no caption",
+      "caption": "F"
+    },
+    "kirklin-5e:p1750-u2": {
+      "figure": null,
+      "pdf_page": 1750,
+      "reason": "no caption",
+      "caption": "G"
+    },
+    "kirklin-5e:p1753-u1": {
+      "figure": null,
+      "pdf_page": 1753,
+      "reason": "no caption",
+      "caption": ""
+    },
+    "kirklin-5e:p1757-u1": {
+      "figure": null,
+      "pdf_page": 1757,
+      "reason": "no caption",
+      "caption": "• Figure 51.11, cont’d"
+    },
+    "kirklin-5e:p1761-u1": {
+      "figure": null,
+      "pdf_page": 1761,
+      "reason": "no caption",
+      "caption": "• Figure 51.12, cont’d"
+    },
+    "kirklin-5e:fig-51.13": {
+      "figure": "51.13",
+      "pdf_page": 1764,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 51.13 ​Freedom from death and transplant following randomization in the Single Ventricle Randomized Trial. MBTTS, modified Blalock-Taussig-Thomas Shunt; RVPAS, right ventricle to pulmonary ar"
+    },
+    "kirklin-5e:fig-51.15-p1767": {
+      "figure": "51.15",
+      "pdf_page": 1767,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 51.15 ​Kaplan-Meier estimated survival for 223 patients with HLHS who underwent hybrid staged palliation, primary transplant protocol and comfort care. \u0003(Data from Akintürk H, Yörüker U, Schr"
+    },
+    "kirklin-5e:p1791-u1": {
+      "figure": null,
+      "pdf_page": 1791,
+      "reason": "no caption",
+      "caption": "• Figure 52.18, cont’d"
+    },
+    "kirklin-5e:p1794-u1": {
+      "figure": null,
+      "pdf_page": 1794,
+      "reason": "no caption",
+      "caption": "• Figure 52.22, cont’d"
+    },
+    "kirklin-5e:fig-52.34": {
+      "figure": "52.34",
+      "pdf_page": 1801,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 52.34 ​Survival after septation operation for double inlet ventricle without atrioventricular valve replacement and without valved extracar- diac conduit, in patients with main chamber enlarg"
+    },
+    "kirklin-5e:fig-52.35": {
+      "figure": "52.35",
+      "pdf_page": 1802,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 52.35 ​Freedom from death or adverse events in patients judged at diagnosis to be suitable for a Fontan operation. This is essentially time- related suitability for Fontan operation. Patients"
+    },
+    "kirklin-5e:fig-52.36": {
+      "figure": "52.36",
+      "pdf_page": 1802,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 52.36 ​Freedom from death or other adverse events in patients judged at diagnosis to be suitable for septation operation. This is essen- tially time-related suitability for septation operatio"
+    },
+    "kirklin-5e:p1811-u1": {
+      "figure": null,
+      "pdf_page": 1811,
+      "reason": "no caption",
+      "caption": "• Figure 52.42, cont’d"
+    },
+    "kirklin-5e:p1813-u1": {
+      "figure": null,
+      "pdf_page": 1813,
+      "reason": "no caption",
+      "caption": "• Figure 52.43, cont’d"
+    },
+    "kirklin-5e:p1819-u1": {
+      "figure": null,
+      "pdf_page": 1819,
+      "reason": "no caption",
+      "caption": "•"
+    },
+    "kirklin-5e:p1826-u1": {
+      "figure": null,
+      "pdf_page": 1826,
+      "reason": "no caption",
+      "caption": "• Figure 52.47, cont’d"
+    },
+    "kirklin-5e:fig-52.51": {
+      "figure": "52.51",
+      "pdf_page": 1835,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 52.51 ​Actuarial and parametric survival after the Fontan operation using polytetrafluoroethylene (PTFE) tubes, the lower red line indicates the instantaneous risk (hazard) of death, in which"
+    },
+    "kirklin-5e:fig-52.50": {
+      "figure": "52.50",
+      "pdf_page": 1835,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 52.50 ​Survival after a “perfect” Fontan operation. Solid lines are parametric estimates enclosed between 70% confidence limits. Dash-dot-dash line represents estimates for a matched general "
+    },
+    "kirklin-5e:fig-52.52": {
+      "figure": "52.52",
+      "pdf_page": 1837,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 52.52 ​Illustration of incremental risk of younger and older age on outcome (death or takedown of repair) after Fontan operation. Illustration is a nomogram of a specific solution of a multiv"
+    },
+    "kirklin-5e:fig-52.54": {
+      "figure": "52.54",
+      "pdf_page": 1842,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 52.54 ​Reoperation for pathway obstruction after Fontan operation in a heterogeneous group of patients. (A) Time-related freedom from reoperation. (B) Hazard function. Note its gradual rise. "
+    },
+    "kirklin-5e:p1845-u1": {
+      "figure": null,
+      "pdf_page": 1845,
+      "reason": "no caption",
+      "caption": "“Absence of Fenestration” as a Risk Factor for Death: Multivariable Analysis"
+    },
+    "kirklin-5e:p1845-u2": {
+      "figure": null,
+      "pdf_page": 1845,
+      "reason": "no caption",
+      "caption": "TABLE 52.13 Single-Institution Studies Examining Early Mortality, Categorized by Use of Fenestration or Not"
+    },
+    "kirklin-5e:fig-53.7": {
+      "figure": "53.7",
+      "pdf_page": 1859,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 53.7 Actuarial survival selected by type of surgical management (univentricular repair or biventricular repair) in a group of 139 heterotaxy patients undergoing operation between 1989 and 200"
+    },
+    "kirklin-5e:fig-53.8": {
+      "figure": "53.8",
+      "pdf_page": 1859,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 53.8 Kaplan-Meier survival of 102 patients with right atrial isom- erism, stratified by presence of total anomalous pulmonary venous con- nection (TAPVC). \u0003(From Foerster SR, Gauvreau K, McEl"
+    },
+    "kirklin-5e:fig-53.9": {
+      "figure": "53.9",
+      "pdf_page": 1860,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 53.9 Kaplan-Meier survival curve stratified by Fontan, Kawashima, or other single ventricle operation as the final procedure during follow-up. Time 0 is the time of Fontan or Kawashima (if th"
+    },
+    "kirklin-5e:fig-54.1": {
+      "figure": "54.1",
+      "pdf_page": 1866,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 54.1 (A) Cumulative incidence of pneumonia and cancer death with 95% confidence intervals based on the results of competing risk model. (B) Cumulative incidence of various causes of cardiac m"
+    },
+    "kirklin-5e:fig-54.2": {
+      "figure": "54.2",
+      "pdf_page": 1867,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 54.2 Standardized mortality ratios (SMR) in various subgroups of patients. Points present the SMR, and horizontal lines the 95% confidence interval range. An SMR of 1 suggests that patients h"
+    },
+    "kirklin-5e:fig-54.4": {
+      "figure": "54.4",
+      "pdf_page": 1872,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 54.4 Flowchart on anticoagulation in mechanical valves and high-dose VKA a weeks 6-12 b monitoring LMWH:-starting dose for LMWH is 1 mg/kg body weight for enoxaparin and 100 IU/kg for daltepa"
+    },
+    "kirklin-5e:fig-54.5": {
+      "figure": "54.5",
+      "pdf_page": 1876,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 54.5 Incidence rate of infective endocarditis (IE) by main congenital cardiac defect. ASD, atrial septal defect; BAV, bicuspid aortic valve; cAVSD, complete atrioventricular septal defect; cc"
+    },
+    "kirklin-5e:p1879-u1": {
+      "figure": null,
+      "pdf_page": 1879,
+      "reason": "no caption",
+      "caption": "Arrhythmias, Ventricular Arrhythmia, Sinus Node Dysfunction (SND), Atrioventricular (AV) Block, and Ventricular Dyssynchrony are Shown Across Various Congenital Heart Defects (CHD) of Simple, Moderate"
+    },
+    "kirklin-5e:fig-54.16": {
+      "figure": "54.16",
+      "pdf_page": 1902,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 54.16 Temporal change in aortic sinus diameter; solid lines are parametric estimates of the mean aortic sinus diameter from the nonlinear longitudinal mixed model and are enclosed within dash"
+    },
+    "kirklin-5e:fig-54.17": {
+      "figure": "54.17",
+      "pdf_page": 1902,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 54.17 Solid lines are parametric estimates of the mean aortic sinus diameter after the RP from nonlinear longitudinal mixed model (AR group 5 red, AS group 5 green, AR/AS group 5 blue). Symbo"
+    },
+    "kirklin-5e:fig-54.18": {
+      "figure": "54.18",
+      "pdf_page": 1903,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 54.18 Kaplan-Meier curve demonstrating the excellent freedom from dilation of the aortic root, based on a z-score ,2.5, in patients undergoing a supported Ross operation. Number of patients w"
+    },
+    "kirklin-5e:fig-54.22": {
+      "figure": "54.22",
+      "pdf_page": 1908,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 54.22 Cumulative incidence of descending thoracic aortic aneu- rysms after native coarctation repair by (A) patch aortoplasty (n 5 494) or (B) other methods (n 5 397). \u0003(From Knyshov and coll"
+    },
+    "kirklin-5e:fig-54.34": {
+      "figure": "54.34",
+      "pdf_page": 1918,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 54.34 (A and B) Estimated freedom from reintervention, overall and by valve type. The 5-year freedom from reintervention rate is 92% (95% CI, 90%–94%). Figures are truncated at 14 years. Thre"
+    },
+    "kirklin-5e:fig-54.38": {
+      "figure": "54.38",
+      "pdf_page": 1925,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 54.38 Kaplan-Meier Curves for Endpoint-Free Survival After Sentinel Events Modified Kaplan- Meier style curves showing endpoint-free survival after first incidence of pacemaker placement (red"
+    },
+    "kirklin-5e:p1925-u1": {
+      "figure": null,
+      "pdf_page": 1925,
+      "reason": "no caption",
+      "caption": "40 35 30 25"
+    },
+    "kirklin-5e:fig-54.39": {
+      "figure": "54.39",
+      "pdf_page": 1926,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 54.39 Kaplan-Meier curves showing (A) more than moderate neoaortic regurgitation (AR)–free survival after arterial switch operation and (B) neoaortic valve surgery-free survival after arteria"
+    },
+    "kirklin-5e:fig-54.40": {
+      "figure": "54.40",
+      "pdf_page": 1927,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 54.40 Relationship between age and cardiac index (CI) at 100 watts in 22 adult patients (mean age 21 years) with prior Senning or Mus- tard operation for simple transposition of the great art"
+    },
+    "kirklin-5e:fig-54.41": {
+      "figure": "54.41",
+      "pdf_page": 1927,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 54.41 Relationship between age and stroke volume index (SVI) at 100 watts in 22 adult patients (mean age 21 years) with prior Senning or Mustard operation for simple transposition of the grea"
+    },
+    "kirklin-5e:fig-54.42": {
+      "figure": "54.42",
+      "pdf_page": 1928,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 54.42 Scatter plot of Age vs. Initial Visit and Last Contact. \u0003Reproduced from Broberg CS, van Dissel A, Minnier J, et al. Long-Term outcomes after atrial switch operation for transposition o"
+    },
+    "kirklin-5e:fig-54.43": {
+      "figure": "54.43",
+      "pdf_page": 1929,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 54.43 Kaplan-Meier curves showing (A) survival after neoaortic valve surgery and (B) reoperation- free survival after neo–aortic valve surgery. \u0003Reproduced from Nakayama Y, Shinkawa T, Matsum"
+    },
+    "kirklin-5e:fig-54.47": {
+      "figure": "54.47",
+      "pdf_page": 1935,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 54.47 Freedom from reoperation after initial tricuspid valve replacement compared with that after initial tricuspid valve repair in 294 patients (mean age 20 years at surgery) with Ebstein an"
+    },
+    "kirklin-5e:fig-54.56": {
+      "figure": "54.56",
+      "pdf_page": 1947,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 54.56 Survival in Adolescent and Adult Fontan Patients. (A) Kaplan-Meier curve of overall survival (whole cohort). Overall survival of all Fontan-treated patients with good survival into adul"
+    },
+    "kirklin-5e:fig-54.59": {
+      "figure": "54.59",
+      "pdf_page": 1950,
+      "reason": "statistical chart / algorithm",
+      "caption": "• Figure 54.59 Kaplan–Meier survival curve of freedom of death and transplantation in the center with a low threshold for Fontan conversion versus other centers. \u0003Reproduced from Poh CL, Cochrane A, G"
+    },
+    "kirklin-5e:p1950-u1": {
+      "figure": null,
+      "pdf_page": 1950,
+      "reason": "no caption",
+      "caption": "Freedom from death/or transplantation"
+    }
+  },
+  "excluded_count": 510,
+  "audit_missing": [],
+  "audit_unfound": [],
+  "dropped": [
+    "kirklin-5e:fig-3.1",
+    "kirklin-5e:fig-5.19",
+    "kirklin-5e:fig-6.60",
+    "kirklin-5e:fig-9.53",
+    "kirklin-5e:fig-9.54",
+    "kirklin-5e:fig-11.43",
+    "kirklin-5e:fig-11.42",
+    "kirklin-5e:fig-21.25",
+    "kirklin-5e:fig-21.23",
+    "kirklin-5e:fig-21.24",
+    "kirklin-5e:fig-25.21",
+    "kirklin-5e:fig-32.2B",
+    "kirklin-5e:fig-32.20",
+    "kirklin-5e:fig-34.24-p1250",
+    "kirklin-5e:fig-34.25",
+    "kirklin-5e:fig-35.14",
+    "kirklin-5e:fig-39.19",
+    "kirklin-5e:fig-41.3",
+    "kirklin-5e:fig-44.18",
+    "kirklin-5e:fig-48.17",
+    "kirklin-5e:fig-51.15"
+  ],
+  "drop_reasons": {
+    "kirklin-5e:fig-3.1": "process flow diagram (out of scope)",
+    "kirklin-5e:fig-5.19": "false caption: running-text sentence, not a legend",
+    "kirklin-5e:fig-6.60": "false caption: running-text sentence, not a legend",
+    "kirklin-5e:fig-9.53": "evidence-summary graphic (text/table, out of scope)",
+    "kirklin-5e:fig-9.54": "statistical patency curve (out of scope)",
+    "kirklin-5e:fig-11.43": "statistical survival curves (out of scope)",
+    "kirklin-5e:fig-11.42": "management flow-chart (out of scope)",
+    "kirklin-5e:fig-21.25": "statistical survival curves (out of scope)",
+    "kirklin-5e:fig-21.23": "statistical survival curves (out of scope)",
+    "kirklin-5e:fig-21.24": "statistical survival curves (out of scope)",
+    "kirklin-5e:fig-25.21": "false caption: running-text sentence, not a legend",
+    "kirklin-5e:fig-32.2B": "false caption: running-text sentence, not a legend",
+    "kirklin-5e:fig-32.20": "statistical plots (out of scope)",
+    "kirklin-5e:fig-34.24-p1250": "false caption: running-text sentence, not a legend",
+    "kirklin-5e:fig-34.25": "statistical probability curve (out of scope)",
+    "kirklin-5e:fig-35.14": "false caption: running-text sentence, not a legend",
+    "kirklin-5e:fig-39.19": "false caption: running-text sentence, not a legend",
+    "kirklin-5e:fig-41.3": "false caption: running-text sentence, not a legend",
+    "kirklin-5e:fig-44.18": "statistical scatter plot (out of scope)",
+    "kirklin-5e:fig-48.17": "false caption: running-text sentence, not a legend",
+    "kirklin-5e:fig-51.15": "false caption: running-text sentence, not a legend"
+  },
+  "audit_ok": [
+    "27.1",
+    "33.44",
+    "35.221",
+    "47.24",
+    "49.11",
+    "50.31"
+  ],
+  "audit_notes": {
+    "27.1": "bar chart of ICD revisions (statistical, out of scope)",
+    "33.44": "cross-reference without legend",
+    "35.221": "reference-number artifact",
+    "47.24": "cross-reference without legend",
+    "49.11": "cross-reference without legend",
+    "50.31": "cross-reference without legend"
+  }
+}

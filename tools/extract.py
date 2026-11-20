@@ -32,7 +32,7 @@ from common import (IMAGES_DIR, ROOT, get_book, load_sources, norm_label, read_c
                     read_progress, write_catalog, write_progress)
 
 CAPTION_RE = re.compile(
-    r"^\s*(?:FIGURE|Figure|FIG\.?|Fig\.?|PLATE|Plate)\s*([A-Z]?\d+[A-Za-z]?(?:\s*[\.\-–—]\s*\d+[A-Za-z]?)*)\b")
+    r"^[\s\u2022\u00b7\u25aa\u25a0\u00a0]*(?:FIGURE|Figure|FIG\.?|Fig\.?|PLATE|Plate)\s*([A-Z]?\d+[A-Za-z]?(?:\s*[\.\-–—]\s*\d+[A-Za-z]?)*)\b")
 MIN_SIDE = 40          # pt; smaller visuals are icons/bullets
 MIN_AREA = 4000        # pt^2
 SCAN_COVER = 0.85      # an image covering this much of the page = scanned page
@@ -178,8 +178,8 @@ def captions_on(page):
             if m:
                 rest = txt[m.end():].lstrip(" .:\u2002\u2009\u00a0–—-")
                 # "Figure 3.16 outlines ..." / "Figure 78.6, 10 days ..." are body sentences
-                upper = re.match(r"\s*(FIGURE|FIG|PLATE)", txt)
-                ok = not ((rest[:1].islower() or rest[:1] in ",;)") and not upper)
+                upper = re.match(r"[\s\u2022\u00b7\u25aa\u25a0\u00a0]*(FIGURE|FIG|PLATE)", txt)
+                ok = not ((rest[:1].islower() or (rest[:1] != "" and rest[:1] in ",;)")) and not upper)
                 # mixed-case "Figure 13.4 . Although ..." (space before the period) is running text
                 if ok and not upper and re.match(r"\s+\.", txt[m.end():]):
                     ok = False
