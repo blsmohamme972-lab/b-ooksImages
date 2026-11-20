@@ -1,0 +1,328 @@
+#!/usr/bin/env python3
+"""Extract every figure from a book PDF into images/ + catalog/, and record progress.
+
+Usage:
+  python3 tools/extract.py <slug> [--pdf PATH] [--start N] [--end N] [--pages-per-run N]
+
+Without --start it resumes at progress/<slug>.json "next_page".
+Without --end it runs --pages-per-run pages (default: to the end of the book).
+
+How a figure is found (nothing is skipped silently):
+  * every text block that STARTS with "Figure/FIG./Fig. <n.n>" is a caption;
+  * images and vector drawings on the page are grouped and each group is
+    attached to the closest caption (preferring the caption below it);
+  * the union of a caption's groups is rendered to JPEG (handles multi-panel
+    figures, vector art and masked images the same way);
+  * a caption with no visual nearby -> the whole page is saved, status needs_review;
+  * visuals on a page with no caption -> saved as "uncaptioned", status needs_review.
+Existing catalog entries (and anything in progress "dropped") are never overwritten.
+"""
+import argparse
+import datetime as dt
+import re
+import sys
+
+import pymupdf
+
+from common import (IMAGES_DIR, ROOT, get_book, load_sources, norm_label, read_catalog,
+                    read_progress, write_catalog, write_progress)
+
+CAPTION_RE = re.compile(
+    r"^\s*(?:FIGURE|Figure|FIG\.?|Fig\.?|PLATE|Plate)\s*([A-Z]?\d+[A-Za-z]?(?:\s*[\.\-–—]\s*\d+[A-Za-z]?)*)\b")
+MIN_SIDE = 40          # pt; smaller visuals are icons/bullets
+MIN_AREA = 4000        # pt^2
+SCAN_COVER = 0.85      # an image covering this much of the page = scanned page
+DPI = 150
+MAX_SIDE_PX = 1600
+JPEG_Q = 80
+
+
+def clean(t):
+    return re.sub(r"\s+", " ", t.replace("­", "")).strip()
+
+
+def chapter_map(doc):
+    toc = doc.get_toc(simple=True)
+    starts = sorted((p, t) for lvl, t, p in toc if lvl <= 2 and p > 0)
+    def lookup(pno):
+        title = None
+        for p, t in starts:
+            if p <= pno:
+                title = t
+            else:
+                break
+        return clean(title) if title else None
+    return lookup
+
+
+def page_visuals(page):
+    area = page.rect.width * page.rect.height
+    rects, scanned = [], False
+    for info in page.get_image_info():
+        r = pymupdf.Rect(info["bbox"]) & page.rect
+        if r.is_empty:
+            continue
+        if r.width * r.height >= SCAN_COVER * area:
+            scanned = True
+            continue
+        if min(r.width, r.height) >= MIN_SIDE and r.width * r.height >= MIN_AREA:
+            rects.append(r)
+    # vector art: ignore plain filled boxes (page/sidebar backgrounds) and rules,
+    # cluster the remaining paths, keep clusters with enough strokes to be a drawing
+    paths = []
+    for d in page.get_drawings():
+        r = pymupdf.Rect(d["rect"]) & page.rect
+        items = d.get("items", [])
+        if len(items) == 1 and items[0][0] == "re" and d.get("type") == "f":
+            continue
+        if r.is_empty or (r.width < 3 and r.height < 3) or r.width * r.height >= 0.6 * area:
+            continue
+        if (r.width < 3 or r.height < 3) and len(items) <= 2:   # a lone rule
+            continue
+        paths.append([r, len(items)])
+    clusters = []
+    for r, k in paths:
+        r = pymupdf.Rect(r)
+        merged = True
+        while merged:
+            merged = False
+            for c in clusters:
+                if (c[0] + (-12, -12, 12, 12)).intersects(r):
+                    clusters.remove(c)
+                    r |= c[0]
+                    k += c[1]
+                    merged = True
+                    break
+        clusters.append([r, k])
+    for r, k in clusters:
+        if k >= 8 and min(r.width, r.height) >= MIN_SIDE and r.width * r.height >= MIN_AREA:
+            rects.append(r)
+    # merge overlapping / touching rects into groups
+    groups = []
+    for r in rects:
+        r = pymupdf.Rect(r)
+        merged = True
+        while merged:
+            merged = False
+            for g in groups:
+                if (pymupdf.Rect(g) + (-8, -8, 8, 8)).intersects(r):
+                    groups.remove(g)
+                    r |= g
+                    merged = True
+                    break
+        groups.append(r)
+    return groups, scanned
+
+
+def captions_on(page):
+    caps = []
+    for b in page.get_text("blocks"):
+        x0, y0, x1, y1, text, _, btype = b
+        if btype != 0:
+            continue
+        m = CAPTION_RE.match(text)
+        if m:
+            caps.append({"label": norm_label(m.group(1)), "text": clean(text),
+                         "rect": pymupdf.Rect(x0, y0, x1, y1)})
+    return caps
+
+
+def cost(g, c):
+    cr = c["rect"]
+    if cr.y0 >= g.y1 - 6:                       # caption below figure
+        return cr.y0 - g.y1
+    if cr.y1 <= g.y0 + 6:                       # caption above figure
+        return (g.y0 - cr.y1) + 150
+    hgap = max(cr.x0 - g.x1, g.x0 - cr.x1, 0)   # side caption
+    return hgap + 60
+
+
+def render(page, clip, out):
+    clip = (clip + (-4, -4, 4, 4)) & page.rect
+    zoom = DPI / 72
+    longest = max(clip.width, clip.height) * zoom
+    if longest > MAX_SIDE_PX:
+        zoom *= MAX_SIDE_PX / longest
+    pix = page.get_pixmap(matrix=pymupdf.Matrix(zoom, zoom), clip=clip, alpha=False)
+    out.parent.mkdir(parents=True, exist_ok=True)
+    out.write_bytes(pix.tobytes(output="jpg", jpg_quality=JPEG_Q))
+    return pix.width, pix.height
+
+
+def nearby_text(page, rect, limit=300):
+    best = []
+    for b in page.get_text("blocks"):
+        if b[6] == 0:
+            r = pymupdf.Rect(b[:4])
+            d = min(abs(r.y0 - rect.y1), abs(rect.y0 - r.y1))
+            best.append((d, clean(b[4])))
+    best.sort(key=lambda x: x[0])
+    return (best[0][1][:limit]) if best else ""
+
+
+def main():
+    ap = argparse.ArgumentParser()
+    ap.add_argument("slug")
+    ap.add_argument("--pdf")
+    ap.add_argument("--start", type=int)
+    ap.add_argument("--end", type=int)
+    ap.add_argument("--pages-per-run", type=int)
+    a = ap.parse_args()
+
+    book = get_book(a.slug)
+    folder = load_sources()["drive_folder_id"]
+    pdf = a.pdf
+    if not pdf:
+        from common import CACHE_DIR
+        pdf = str(CACHE_DIR / a.slug / f"{a.slug}.pdf")
+    doc = pymupdf.open(pdf)
+    n = doc.page_count
+    prog = read_progress(a.slug)
+    prog["total_pages"] = n
+    start = a.start or prog.get("next_page", 1)
+    end = a.end or (min(n, start + a.pages_per_run - 1) if a.pages_per_run else n)
+    end = min(end, n)
+    if start > n:
+        print(f"{a.slug}: all {n} pages already extracted.")
+        return
+
+    entries = {e["id"]: e for e in read_catalog(a.slug)}
+    dropped = set(prog.get("dropped", []))
+    chapter = chapter_map(doc)
+    added = 0
+    src_base = {"book": book["title"], "edition": book.get("edition", ""), "slug": a.slug,
+                "drive_folder_id": folder, "drive_files": [p["name"] for p in book["parts"]],
+                "drive_file_ids": [p["id"] for p in book["parts"]]}
+
+    def add(eid, label, caption, rect, pno, status, reason, kind):
+        nonlocal added
+        if eid in entries or eid in dropped:
+            return
+        fname = eid.split(":", 1)[1] + ".jpg"
+        rel = f"images/{a.slug}/{fname}"
+        page = doc[pno - 1]
+        w, h = render(page, rect, ROOT / rel)
+        e = {"id": eid, "file": rel, "kind": kind, "figure": label, "caption": caption,
+             "caption_ar": "", "tags": [], "chapter": chapter(pno),
+             "source": dict(src_base, pdf_page=pno, printed_page=page.get_label() or None,
+                            citation=f"{book['title']}{', ' + book['edition'] + ' ed.' if book.get('edition') else ''}"
+                                     f"{', Figure ' + label if label else ''}, PDF page {pno}"),
+             "width": w, "height": h, "status": status}
+        if reason:
+            e["review_reason"] = reason
+        entries[eid] = e
+        added += 1
+
+    def is_banner(g):   # wide, short strips with no caption are chapter banners / headers
+        return g.width / max(g.height, 1) > 4 and g.height < 100
+
+    def analyse(pno):
+        page = doc[pno - 1]
+        caps = captions_on(page)
+        for c in caps:   # legend that runs onto the next page
+            if not re.search(r"[.)\]]$", c["text"]) and pno < n:
+                nb = [b for b in doc[pno].get_text("blocks") if b[6] == 0 and clean(b[4])]
+                if nb and clean(nb[0][4])[:1].islower():
+                    c["text"] += " " + clean(nb[0][4])
+        groups, scanned = page_visuals(page)
+        assigned = {i: [] for i in range(len(caps))}
+        loose = []
+        body = [pymupdf.Rect(b[:4]) for b in page.get_text("blocks")
+                if b[6] == 0 and len(clean(b[4])) > 40 and not CAPTION_RE.match(b[4])]
+
+        def blocked(g, c):
+            """body text between a figure and a caption means they don't belong together"""
+            cr = c["rect"]
+            top, bot = (cr.y1, g.y0) if cr.y1 <= g.y0 + 6 else (g.y1, cr.y0)
+            return any(r.y0 >= top - 2 and r.y1 <= bot + 2 and r.x0 < max(g.x1, cr.x1)
+                       and r.x1 > min(g.x0, cr.x0) for r in body)
+
+        for g in groups:
+            ok = [k for k in range(len(caps)) if not blocked(g, caps[k])]
+            if ok:
+                i = min(ok, key=lambda k: cost(g, caps[k]))
+                assigned[i].append(g)
+            elif not is_banner(g):
+                loose.append(g)
+        return {"pno": pno, "caps": caps, "assigned": assigned, "loose": loose, "scanned": scanned}
+
+    def steal_from(prev):
+        """A figure printed at the bottom of the previous page, caption at the top of this one."""
+        if prev is None:
+            return None
+        if prev["loose"]:
+            return prev["pno"], prev["loose"].pop(0)
+        best = None
+        for i, gs in prev["assigned"].items():
+            cr = prev["caps"][i]["rect"]
+            below = [g for g in gs if g.y0 >= cr.y1 - 6]   # sits under its "own" caption
+            if below and len(gs) > 1:
+                g = max(below, key=lambda r: r.y1)
+                if best is None or g.y1 > best[1].y1:
+                    best = (i, g)
+        if best:
+            prev["assigned"][best[0]].remove(best[1])
+            return prev["pno"], best[1]
+        return None
+
+    def emit(info):
+        pno, seen = info["pno"], {}
+        for i, c in enumerate(info["caps"]):
+            label = c["label"]
+            seen[label] = seen.get(label, 0) + 1
+            eid = f"{a.slug}:fig-{label}"
+            if seen[label] > 1 or any(x["figure"] == label and x["source"]["pdf_page"] != pno
+                                      for x in entries.values() if x["id"].startswith(eid)):
+                eid = f"{eid}-p{pno}"
+            gs = info["assigned"][i]
+            if c.get("stolen"):
+                spno, rect = c["stolen"]
+                add(eid, label, c["text"], rect, spno, "auto", None, "figure")
+            elif gs:
+                rect = pymupdf.Rect(gs[0])
+                for g in gs[1:]:
+                    rect |= g
+                add(eid, label, c["text"], rect, pno, "auto", None, "figure")
+            else:
+                why = "scanned page: whole page saved, crop it" if info["scanned"] else \
+                      "no image found near caption (figure may be on previous/next page): whole page saved"
+                add(eid, label, c["text"], doc[pno - 1].rect, pno, "needs_review", why, "figure")
+        for j, g in enumerate(info["loose"], 1):
+            add(f"{a.slug}:p{pno:04d}-u{j}", None, nearby_text(doc[pno - 1], g), g, pno,
+                "needs_review", "no caption found for this image: write a caption, or drop if decorative",
+                "uncaptioned")
+
+    prev = None
+    for pno in range(start, end + 1):
+        cur = analyse(pno)
+        for i, c in enumerate(cur["caps"]):
+            if not cur["assigned"][i]:
+                got = steal_from(prev)
+                if got:
+                    c["stolen"] = got
+        if prev:
+            emit(prev)
+        prev = cur
+        if pno % 50 == 0:
+            print(f"  page {pno}/{n}  (+{added})", file=sys.stderr)
+    if prev:
+        emit(prev)
+
+    write_catalog(a.slug, list(entries.values()))
+    allv = list(entries.values())
+    prog.update({
+        "next_page": end + 1,
+        "status": "extracted" if end >= n else "in_progress",
+        "images_cataloged": len(allv),
+        "needs_review": sum(1 for e in allv if e["status"] == "needs_review"),
+        "figures_expected": len({e["figure"] for e in allv if e["figure"]}),
+    })
+    prog.setdefault("sessions", []).append({
+        "date": dt.date.today().isoformat(), "pages": [start, end], "added": added})
+    write_progress(a.slug, prog)
+    print(f"{a.slug}: pages {start}-{end} of {n} done, +{added} images, "
+          f"{prog['needs_review']} need review, next_page={prog['next_page']}")
+
+
+if __name__ == "__main__":
+    main()

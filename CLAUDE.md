@@ -1,0 +1,148 @@
+# b-ooksImages — instructions for AI agents
+
+This repo is a large, searchable library of figures taken from medical textbooks.
+Every image has a **caption** and a **source** (book, edition, figure number, PDF page,
+Google Drive file). Sources live in a Google Drive folder and are listed in
+`sources/sources.json`.
+
+Two kinds of jobs come here. Identify which one you were given.
+
+---
+
+## Job A — "find me an image" (using the library)
+
+```bash
+python3 tools/search.py coarctation CT            # words in caption / tags / chapter / Arabic caption
+python3 tools/search.py "mitral valve" --book khonsari-safeguards
+python3 tools/search.py 54.23                     # by figure number
+python3 tools/search.py aortic valve --json       # full records
+```
+
+Each hit gives the image path (`images/<book>/<file>.jpg`), the caption and a ready-made
+citation. Look at the image (Read tool) before using it. Always give the citation with it.
+Catalog format: `catalog/<book>.jsonl`, one JSON object per line (see "Catalog record" below).
+
+---
+
+## Job B — "add images" / "اذهب أضف صور" (growing the library)
+
+The user may say just "add images", or "add images from <book>". Either way you pick up
+**exactly where the previous session stopped**. Follow these steps in order.
+
+### 1. Find where the last session stopped
+
+```bash
+pip install -r requirements.txt   # PyMuPDF
+python3 tools/status.py
+```
+
+`status.py` prints every book's state and a `NEXT:` line. Do what `NEXT:` says unless the user
+named a specific book. States: `not_started` → `in_progress` (pages left) → `extracted`
+(all pages done, review items left) → `done`.
+
+Also re-list the Drive folder (`drive_folder_id` in `sources/sources.json`) with the Google
+Drive search tool (`parentId = '<folder id>'`, page through every `nextPageToken`). Any file
+not yet in `sources.json` is a new source: add it (group `.part-aa`, `.part-ab`, … of one book
+into one entry, with each part's id and exact byte size). **No Drive file may be left out.**
+
+### 2. Get the PDF
+
+```bash
+python3 tools/fetch_source.py <slug>      # downloads all parts, checks sizes, joins them
+```
+
+Parts are raw byte chunks of one PDF; a single part is not a readable PDF. The joined file is
+cached in `~/.cache/b-ooks-sources/` and must never be committed. If the direct download
+fails, use the Google Drive MCP `download_file_content` tool for each part instead and join
+them in name order (`cat a b c > book.pdf`), then pass `--pdf` to the tools below.
+
+### 3. Extract
+
+```bash
+python3 tools/extract.py <slug>                      # resumes at progress next_page, runs to the end
+python3 tools/extract.py <slug> --pages-per-run 400  # or do a chunk (use for very large books)
+```
+
+A 600-page book takes ~20 s. The script finds every caption ("Figure/FIG./Fig. n.n"),
+crops the drawing/photo that belongs to it (also when the figure is on the page before its
+caption), writes `images/<slug>/fig-<n.n>.jpg`, appends to `catalog/<slug>.jsonl`, and
+updates `progress/<slug>.json`. Anything it is unsure about is still saved, with
+`status: needs_review` and a `review_reason`. It never overwrites existing entries, so
+re-running is safe.
+
+### 4. Check nothing is missing
+
+```bash
+python3 tools/audit.py <slug>
+```
+
+Lists every figure number the book's text mentions that has no image. For each one: find
+it in the PDF and add it (re-run extract on that page with `--start/--end`, or fix with
+`review.py`), or, if the text cites a figure that does not exist (e.g. a figure in another
+book), add the number to `"audit_ok"` in `progress/<slug>.json`.
+
+### 5. Review flagged images
+
+```bash
+python3 tools/review.py list <slug>
+```
+
+Open each flagged image with the Read tool, then one of:
+- crop: `python3 tools/review.py crop <id> 0.05 0.1 0.95 0.6 [--page N]` (fractions of the page), then `set <id> --ok`
+- caption an uncaptioned image: `python3 tools/review.py set <id> --caption "..." --ok`
+- drop a decorative/duplicate one: `python3 tools/review.py drop <id> --reason "chapter banner"`
+
+Optional enrichment that makes search better (do it when time allows, a batch at a time):
+`python3 tools/review.py set <id> --caption-ar "..." --tags "echo,mitral regurgitation"`.
+Never invent content: captions come from the book; Arabic captions translate the book caption.
+
+### 6. Validate, commit, push, merge — then hand off
+
+```bash
+python3 tools/validate.py         # must print OK
+python3 tools/status.py --fix
+```
+
+- Commit in batches of at most ~300 MB of images (one book per commit is typical); push
+  after each commit so a lost session loses nothing.
+- Commit message: `Add <N> images from <book> (pages a-b)`.
+- Open a pull request (not a draft) to `main` and enable auto-merge; the
+  `validate-and-merge` workflow validates the PR and merges it automatically. If GitHub says
+  auto-merge is unavailable, merge it yourself once the check is green.
+- `progress/*.json` **is** the hand-off: the next session reads it via `status.py`.
+  Before you stop, make sure the merged `main` has your progress file updated. If you stop
+  mid-book, `next_page` already says where to continue.
+- At the end, tell the user: books/pages done this session, images added, review items
+  left, and the `NEXT:` line from `status.py`.
+
+Only one session should work on a given book at a time. If two sessions run in parallel,
+give them different books.
+
+---
+
+## Catalog record
+
+```json
+{"id": "khonsari-safeguards:fig-3.3",
+ "file": "images/khonsari-safeguards/fig-3.3.jpg",
+ "kind": "figure",                     // or "uncaptioned"
+ "figure": "3.3",
+ "caption": "FIG. 3.3 Purse-string suture within the coronary sinus ...",   // from the book
+ "caption_ar": "",                     // optional Arabic caption
+ "tags": [],                           // optional search keywords
+ "chapter": "Chapter 3 ...",
+ "source": {"book": "...", "edition": "...", "slug": "...", "pdf_page": 61, "printed_page": null,
+            "drive_folder_id": "...", "drive_files": ["..."], "drive_file_ids": ["..."],
+            "citation": "Khonsari's Cardiac Surgery ..., Figure 3.3, PDF page 61"},
+ "width": 636, "height": 527,
+ "status": "auto"}                     // auto | needs_review | reviewed
+```
+
+## Rules
+
+- Every image in `images/` has exactly one catalog record, and every record has a caption and
+  a source. `tools/validate.py` enforces this and CI blocks merging otherwise.
+- Never commit source PDFs or `.part-*` files.
+- Never delete an image without `review.py drop --reason` (it is logged in progress).
+- Don't hand-edit `catalog/*.jsonl` in bulk with ad-hoc scripts that bypass these tools
+  unless you run `validate.py` after.

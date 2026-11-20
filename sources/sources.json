@@ -1,0 +1,54 @@
+{
+  "drive_folder_id": "1hJIx35cy5cr4Acn89xLzM52802Tv33Wx",
+  "note": "Every source in the Drive folder. Books split into .part-aa, .part-ab ... must be concatenated in order (they are raw byte chunks of one PDF). When new files appear in the Drive folder, add them here (tools/status.py warns nobody about Drive; the agent must re-list the folder at session start).",
+  "books": [
+    {"slug": "kirklin-5e", "title": "Kirklin/Barratt-Boyes Cardiac Surgery", "edition": "5th", "parts": [
+      {"name": "Kirklin_5th_cardiac_surgery.part-aa", "id": "1M1FfKyN5HvW00qnMM3waSz3gjLoh4iS0", "size": 99614720},
+      {"name": "Kirklin_5th_cardiac_surgery.part-ab", "id": "1HrHVPDcgZFchMQQW1hmPfxK1R2679MQg", "size": 99614720},
+      {"name": "Kirklin_5th_cardiac_surgery.part-ac", "id": "1zghGCu4nUWS6lbHAhtURj7yas4q0JRwc", "size": 99614720},
+      {"name": "Kirklin_5th_cardiac_surgery.part-ad", "id": "1lKdBs2N4jwBpVf1jXAZf_x8k445MzB-k", "size": 99614720},
+      {"name": "Kirklin_5th_cardiac_surgery.part-ae", "id": "1GLpTgnlLNSC_J4BpGb98-sVNOFoFSpnR", "size": 29618162}]},
+    {"slug": "braunwald", "title": "Braunwald's Heart Disease", "edition": "", "parts": [
+      {"name": "Braunwald_Heart_Disease.part-aa", "id": "1L5MZAUriE5DbrJzW2Gpmt48PJljaJyQR", "size": 99614720},
+      {"name": "Braunwald_Heart_Disease.part-ab", "id": "1U26bEeGnOAwoNx72kTV7eAXh7PuNcXU-", "size": 99614720},
+      {"name": "Braunwald_Heart_Disease.part-ac", "id": "1Tv1tWkeK6nOLvxuyWQjE7j37cnkIEVnB", "size": 99614720},
+      {"name": "Braunwald_Heart_Disease.part-ad", "id": "1H5qv58NL6A_0ThtuuzyzgjUDmTGQnpPW", "size": 99614720},
+      {"name": "Braunwald_Heart_Disease.part-ae", "id": "1SikWtnrOewK-DBH9GKnBoXLXHCakdquM", "size": 28817086}]},
+    {"slug": "rutherford-vascular", "title": "Rutherford's Vascular Surgery", "edition": "", "parts": [
+      {"name": "Rutherfords_Vascular_Surgery.part-aa", "id": "10pGmPeq2GXzeLRC2LOEgK4Xozw0gYDWu", "size": 99614720},
+      {"name": "Rutherfords_Vascular_Surgery.part-ab", "id": "1dlnKgYv0NLro3xCZ1jDb87vaIWZF3OkM", "size": 99614720},
+      {"name": "Rutherfords_Vascular_Surgery.part-ac", "id": "1JLr1_EzZGGeArqfI1DWuwbmPQ-y-Jcl5", "size": 99614720},
+      {"name": "Rutherfords_Vascular_Surgery.part-ad", "id": "1KuPvITq1ubkRMNeJrJNJGIWDg4vHnneY", "size": 75052523}]},
+    {"slug": "sabiston-chest", "title": "Sabiston & Spencer Surgery of the Chest", "edition": "", "parts": [
+      {"name": "Sabiston_Surgery_of_the_Chest.part-aa", "id": "1KhEMU8KlcT6Op8LyL_1NskHD3GEPcHyc", "size": 99614720},
+      {"name": "Sabiston_Surgery_of_the_Chest.part-ab", "id": "1Z5X5DnhY_obulgCAF9w7hVg8pSKKnmRx", "size": 99614720},
+      {"name": "Sabiston_Surgery_of_the_Chest.part-ac", "id": "1Ql7jRtkqAYBdCp_gpvlz4UUhfGPj37uG", "size": 99614720},
+      {"name": "Sabiston_Surgery_of_the_Chest.part-ad", "id": "1zDbSivMCaxpoHbi2AeB-ltyakz-m8ALh", "size": 99614720},
+      {"name": "Sabiston_Surgery_of_the_Chest.part-ae", "id": "1ryG1rVT4KymDQJTC1XUWYkWwIkno8wqH", "size": 99614720},
+      {"name": "Sabiston_Surgery_of_the_Chest.part-af", "id": "1TdWhhXVdJIMWOjUuBUpYgNgKaI_ZO6l5", "size": 39002969}]},
+    {"slug": "shields-thoracic", "title": "Shields' General Thoracic Surgery", "edition": "", "parts": [
+      {"name": "Shields_General_Thoracic_Surgery.part-aa", "id": "1eLhsOz2A3FPboXxO-Gu3ylh3SyT3dvlk", "size": 99614720},
+      {"name": "Shields_General_Thoracic_Surgery.part-ab", "id": "1Z1b9yxRpI9X2lrgPVlUuNlos_riKr0we", "size": 99614720},
+      {"name": "Shields_General_Thoracic_Surgery.part-ac", "id": "1T4XUCRPt8Oiw2rLtHO45q_ehA809cdOi", "size": 31124105}]},
+    {"slug": "pearson-thoracic-esophageal", "title": "Pearson's Thoracic and Esophageal Surgery", "edition": "", "parts": [
+      {"name": "Pearsons_Thoracic_Esophageal_Surgery.part-aa", "id": "1fIPOuWwBKDyV1oX_x_mUnzdsp1KSJMcm", "size": 99614720},
+      {"name": "Pearsons_Thoracic_Esophageal_Surgery.part-ab", "id": "1ZLeHkdaAxSn6ZVv3QaaCFQ0CFJ4zReY-", "size": 68367666}]},
+    {"slug": "netter-atlas", "title": "Netter Atlas of Human Anatomy", "edition": "", "parts": [
+      {"name": "Netter_Atlas_Anatomy.part-aa", "id": "16b-hycEXad9DsH_q08sT9PPCfjeM9js7", "size": 99614720},
+      {"name": "Netter_Atlas_Anatomy.part-ab", "id": "1l6JjDoJbv8AtWq2t6Ge-m8oAJI4VvoyY", "size": 20413758}]},
+    {"slug": "mavroudis-pediatric", "title": "Mavroudis Pediatric Cardiac Surgery", "edition": "", "parts": [
+      {"name": "Mavroudis_Pediatric_Cardiac_Surgery.part-aa", "id": "1kVVhuwPBEgSp8LTHa8o3UcB9wvBXODbN", "size": 99614720},
+      {"name": "Mavroudis_Pediatric_Cardiac_Surgery.part-ab", "id": "1yt-MtzRV1mhQHgRptTIqJIl8eUKyTeZx", "size": 7070365}]},
+    {"slug": "doty-cardiac", "title": "Doty's Cardiac Surgery", "edition": "", "parts": [
+      {"name": "Dotys_Cardiac_Surgery.part-aa", "id": "11gOJaNPmOcujVrKtrDSONSTyBvpBSz_5", "size": 99614720},
+      {"name": "Dotys_Cardiac_Surgery.part-ab", "id": "1xXwTE5SLF_Wh7J5Hemmii9JNyx8OWAjM", "size": 72659344}]},
+    {"slug": "feigenbaum-echo-6e", "title": "Feigenbaum's Echocardiography", "edition": "6th", "parts": [
+      {"name": "Feigenbaums_Echocardiography_6e.pdf", "id": "1o7jQnVgXuSdye5mScu4N-rdv6rqdU_vd", "size": 49494308}]},
+    {"slug": "haimovici-vascular-6e", "title": "Haimovici's Vascular Surgery", "edition": "6th", "parts": [
+      {"name": "Haimovicis_Vascular_Surgery_6e.pdf", "id": "1HShjdxWuwj98AcsaNhmz6tI7Bp3LjIuF", "size": 35081786}]},
+    {"slug": "cohn-adult-cardiac-5e", "title": "Cardiac Surgery in the Adult", "edition": "5th", "parts": [
+      {"name": "Cardiac_Surgery_in_the_Adult_Fifth_Edition.pdf", "id": "1V_8HckL8j5ghumPodlq_ZL8LuNG-xAz5", "size": 50012746}]},
+    {"slug": "khonsari-safeguards", "title": "Khonsari's Cardiac Surgery: Safeguards and Pitfalls in Operative Technique", "edition": "", "parts": [
+      {"name": "Khonsari_Cardiac_Surgery_Safeguards.pdf", "id": "1r5IBhF4HKnOuVpkUxb5a5uoORCJP5NI-", "size": 46125184}]}
+  ]
+}
