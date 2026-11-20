@@ -116,21 +116,27 @@ book), add the number to `"audit_ok"` in `progress/<slug>.json`.
 ### 5. Review flagged images
 
 ```bash
-python3 tools/review.py list <slug>
+python3 tools/review_sheet.py <slug> --count 8 --out /tmp/sheet.png     # then open the PNG with Read
 ```
 
-Open each flagged image with the Read tool, then one of:
-- crop: `python3 tools/review.py crop <id> 0.05 0.1 0.95 0.6 [--page N]` (fractions of the page), then `set <id> --ok`
-- caption an uncaptioned image: `python3 tools/review.py set <id> --caption "..." --ok`
-- drop a decorative/duplicate one: `python3 tools/review.py drop <id> --reason "chapter banner"`
+The sheet shows each flagged page with numbered RED boxes on candidate pictures and BLUE boxes on
+legends (`--prev` shows the page before: figure printed before its legend). Per image pick one:
+- picture boxes: `python3 tools/review.py cropgroups <id> 2` or `... 1,3` (union); `--page N` takes them from another page
+- grid pages where pictures merged: `python3 tools/review.py cropabove <id> [<id> ...]` (area above each legend, in its column)
+- by page fractions: `python3 tools/review.py crop <id> 0.05 0.1 0.95 0.6 [--page N]`, then `set <id> --ok`
+- running-text sentence mistaken for a legend, chart, algorithm, table, placeholder:
+  `python3 tools/review.py drop <id> --reason "..."` (reason is logged)
+- a figure the extractor missed: `python3 tools/review.py add <slug> <label> --page N --box x0 y0 x1 y1 --caption "..."`
+
+Merged pictures can also sit under legends that are NOT flagged (an "auto" entry holding a neighbour's
+picture); when you handle a grid page, re-crop its sibling legends too. Check the result visually.
 
 Optional enrichment that makes search better (do it when time allows, a batch at a time):
 `python3 tools/review.py set <id> --tags "echo,mitral regurgitation"`.
 Never invent content: captions come from the book. The repo is English only.
 
 Also check scope (see "Scope" below): `python3 tools/review.py excluded <slug>` lists what
-was skipped; undo a wrong exclusion with `review.py include`. Drop kept images that are
-statistical charts/tables the caption filter missed (`review.py drop <id> --reason "chart"`).
+was skipped; undo a wrong exclusion with `review.py include`.
 
 ### 6. Validate, commit, push, merge — then hand off
 

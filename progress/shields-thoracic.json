@@ -1,11 +1,11 @@
 {
   "book": "shields-thoracic",
-  "status": "extracted",
+  "status": "done",
   "total_pages": 4739,
   "next_page": 4740,
-  "figures_expected": 1930,
-  "images_cataloged": 1934,
-  "needs_review": 12,
+  "figures_expected": 1928,
+  "images_cataloged": 1928,
+  "needs_review": 0,
   "sessions": [
     {
       "date": "2026-11-20",
@@ -553,7 +553,24 @@
     }
   },
   "excluded_count": 89,
-  "audit_missing": [
+  "audit_missing": [],
+  "dropped": [
+    "shields-thoracic:fig-8.1",
+    "shields-thoracic:fig-91.9",
+    "shields-thoracic:fig-73.3",
+    "shields-thoracic:fig-96.2",
+    "shields-thoracic:fig-141.9",
+    "shields-thoracic:fig-173.4"
+  ],
+  "drop_reasons": {
+    "shields-thoracic:fig-8.1": "false caption: running-text sentence, not a legend",
+    "shields-thoracic:fig-91.9": "false caption: running-text sentence, not a legend",
+    "shields-thoracic:fig-73.3": "false caption: running-text sentence, not a legend",
+    "shields-thoracic:fig-96.2": "false caption: running-text sentence, not a legend",
+    "shields-thoracic:fig-141.9": "false caption: running-text sentence, not a legend",
+    "shields-thoracic:fig-173.4": "false caption: running-text sentence, not a legend"
+  },
+  "audit_unfound": [
     "33.10",
     "134.1675",
     "139.657"

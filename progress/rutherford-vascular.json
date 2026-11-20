@@ -1,11 +1,11 @@
 {
   "book": "rutherford-vascular",
-  "status": "extracted",
+  "status": "done",
   "total_pages": 3169,
   "next_page": 3170,
-  "figures_expected": 1582,
-  "images_cataloged": 1590,
-  "needs_review": 33,
+  "figures_expected": 1578,
+  "images_cataloged": 1583,
+  "needs_review": 0,
   "sessions": [
     {
       "date": "2026-11-20",
@@ -3229,7 +3229,28 @@
     }
   },
   "excluded_count": 535,
-  "audit_missing": [
+  "audit_missing": [],
+  "dropped": [
+    "rutherford-vascular:fig-2.2D",
+    "rutherford-vascular:fig-17.3",
+    "rutherford-vascular:fig-30.4",
+    "rutherford-vascular:fig-24.8",
+    "rutherford-vascular:fig-24.7",
+    "rutherford-vascular:fig-119.1",
+    "rutherford-vascular:fig-134.7-p2099",
+    "rutherford-vascular:fig-191.2"
+  ],
+  "drop_reasons": {
+    "rutherford-vascular:fig-2.2D": "false caption: running-text sentence, not a legend",
+    "rutherford-vascular:fig-17.3": "statistical figure/no picture on page",
+    "rutherford-vascular:fig-30.4": "false caption: running-text sentence, not a legend",
+    "rutherford-vascular:fig-24.8": "physiologic tracing, not imaging (out of scope)",
+    "rutherford-vascular:fig-24.7": "statistical box plot (out of scope)",
+    "rutherford-vascular:fig-119.1": "educational-pathway timeline chart (out of scope)",
+    "rutherford-vascular:fig-134.7-p2099": "false caption: running-text sentence, not a legend",
+    "rutherford-vascular:fig-191.2": "physiology flow-chart diagram (out of scope)"
+  },
+  "audit_unfound": [
     "9.51",
     "16.8",
     "17.35",
@@ -3245,12 +3266,16 @@
     "19.17",
     "20.11",
     "24.248",
-    "24.749",
     "35.3",
-    "36.3",
     "48.8",
     "157.152",
     "158.151",
     "158.152"
-  ]
+  ],
+  "audit_ok": [
+    "24.749"
+  ],
+  "audit_notes": {
+    "24.749": "running-text mention, not a figure"
+  }
 }

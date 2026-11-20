@@ -1,11 +1,11 @@
 {
   "book": "sabiston-chest",
-  "status": "extracted",
+  "status": "done",
   "total_pages": 2682,
   "next_page": 2683,
-  "figures_expected": 1573,
-  "images_cataloged": 1578,
-  "needs_review": 21,
+  "figures_expected": 1567,
+  "images_cataloged": 1569,
+  "needs_review": 0,
   "sessions": [
     {
       "date": "2026-11-20",
@@ -2401,8 +2401,30 @@
     }
   },
   "excluded_count": 397,
-  "audit_missing": [
-    "39.1",
+  "audit_missing": [],
+  "dropped": [
+    "sabiston-chest:fig-13.8",
+    "sabiston-chest:fig-36.10",
+    "sabiston-chest:fig-36.11",
+    "sabiston-chest:fig-48.5",
+    "sabiston-chest:fig-48.6",
+    "sabiston-chest:fig-49.4",
+    "sabiston-chest:fig-50.3",
+    "sabiston-chest:fig-5",
+    "sabiston-chest:fig-109.13"
+  ],
+  "drop_reasons": {
+    "sabiston-chest:fig-13.8": "statistical survival curve (and running-text caption)",
+    "sabiston-chest:fig-36.10": "pH-monitoring tracing/table, not imaging",
+    "sabiston-chest:fig-36.11": "impedance tracing, not imaging",
+    "sabiston-chest:fig-48.5": "cell-physiology schematic (out of scope)",
+    "sabiston-chest:fig-48.6": "false caption: running-text sentence, not a legend",
+    "sabiston-chest:fig-49.4": "molecular/cell-physiology diagram (out of scope)",
+    "sabiston-chest:fig-50.3": "false caption: running-text sentence, not a legend",
+    "sabiston-chest:fig-5": "false caption: running-text sentence, not a legend",
+    "sabiston-chest:fig-109.13": "notation formula diagram (out of scope)"
+  },
+  "audit_unfound": [
     "39.2",
     "39.5",
     "39.11",
@@ -2413,5 +2435,12 @@
     "39.22",
     "78.17",
     "80.9"
-  ]
+  ],
+  "audit_ok": [
+    "39.1"
+  ],
+  "audit_notes": {
+    "39.x": "'Fig. 39.n' strings are source credits inside other legends (figures of another book); not figures here",
+    "39.1": "running-text mention"
+  }
 }
